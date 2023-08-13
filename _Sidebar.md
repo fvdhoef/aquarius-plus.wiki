@@ -1,3 +1,3 @@
 - [User's Manual]()
-- [Software Development Kit (C)]()
+- [Software Development Kit]()
 - [Technical Reference Manual]()
