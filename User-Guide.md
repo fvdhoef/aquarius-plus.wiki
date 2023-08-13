@@ -1,6 +1,6 @@
 # Aquarius<sup>+</sup> User Guide
 
-Welcome to the Aquarius+ User Guide. Please select one of topics below:
+Welcome to the Aquarius+ User Guide. Please select one of the topics below:
 
 - [Quick Start](Quick-Start)
 - [Keyboard](Keyboard)
