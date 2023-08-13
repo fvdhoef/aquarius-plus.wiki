@@ -8,7 +8,7 @@ You can set up your Wi-Fi by running the settings program from the BASIC prompt:
 RUN"esp:settings.caq"
 ```
 
-This will open the settings program. Here you can type `HELP` to see a listing of all available commands. To set up Wi-Fi use the `WIFI SET` command and follow the on-screen instructions.
+This will open the settings program. Here you can type `HELP` to see a listing of all available commands. To set up Wi-Fi use the `WIFI SET` command and follow the on-screen instructions. After configuring Wi-Fi via this command, you can use the `WIFI` command to see if your Wi-Fi is successfully connected and the configured network settings.
 
 ## Hostname
 
