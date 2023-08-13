@@ -18,6 +18,16 @@ If you need to see your Wi-Fi status including the current IP address, use the `
 
 ## WiFi functions
 
+### Updating the firmware of your Aquarius+ via Wi-Fi from GitHub.
+
+You can use the `updategh` command in the settings program to update the firmware of your Aquarius+ over Wi-Fi directly from the [releases page](https://github.com/fvdhoef/aquarius-plus/releases) of the aquarius-plus GitHub repository.
+
+When using this command the system will ask you to type in the release tag of the version that you want to install. Note that this name is case-sensitive (you need to type in the uppercase and lowercase letters exactly as GitHub knows them).
+
+The name of the tag can be found on the release page next to a little icon of a tag, for example:  
+![tag example](https://github.com/fvdhoef/aquarius-plus/assets/48173585/fc216c69-f553-4d37-994b-5d3a7b36ad14)
+
+
 ### Time sync
 
 The Aquarius+ will sync the time with an internet time service. This time is used to give newly created files a correct time and date. Currently there is no setting yet to configure the time zone.
