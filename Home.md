@@ -1,4 +1,4 @@
-# Aquarius<sup>+</sup> Wiki
+# Aquarius<sup>+</sup> wiki
 
 Welcome to the Aquarius+ wiki!
 Here you can find all documentation for your Aquarius+.
