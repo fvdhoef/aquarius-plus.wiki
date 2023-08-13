@@ -2,6 +2,7 @@
 
 To be written.
 
+- [Quick Start](Quick-Start)
 - [Keyboard](Keyboard)
 - [Wi-Fi](WiFi)
 - [Bluetooth](Bluetooth)
