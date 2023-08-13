@@ -1,5 +1,7 @@
 # Aquarius<sup>+</sup> User Guide
 
+Welcome to the Aquarius+ User Guide. Please select one of topics below:
+
 - [Quick Start](Quick-Start)
 - [Keyboard](Keyboard)
 - [Wi-Fi](WiFi)
