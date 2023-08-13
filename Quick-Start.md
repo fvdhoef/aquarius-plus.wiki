@@ -12,7 +12,7 @@ Below are images of each of the four sides of the Aquarius+, identifying the por
 Ports (Left to Right):
 
 - LED light - When lit, indicates when the Aquarius+ is functioning
-- SD card slot - Your SD card goes in here. Note that this should be formatted before you insert it, and the contents of the [sdcard](sdcard) folder should be copied to it.
+- SD card slot - Your SD card goes in here. Note that this should be formatted before you insert it, and the contents of the [sdcard](https://github.com/fvdhoef/aquarius-plus/tree/master/EndUser/sdcard) folder should be copied to it.
 - Aquarius Control Pad Port 1 - This port is for an Aquarius Controller, used typically to control Player 1 in games.
 - Aquarius Control Pad Port 2 - This port is for an Aquarius Controller, used typically to control Player 2 in games.
 
