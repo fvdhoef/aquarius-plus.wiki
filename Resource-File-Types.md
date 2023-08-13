@@ -5,7 +5,7 @@ Below is a list of the common resource filetypes used on the Aquarius+ :
 * **CAQ**, Aquarius Cassette file- Originally designed as a means of "digitizing" cassette data, this file loads data in at... it is functionally equivalent to a BAS (BASIC) file.
 * **CHR**, Programmable Character Generator file - This 2k file stores 8 bytes, one byte per row top to bottom, for each bitmap character, proceeding through all 256 characters.
 * **MAP**, Tilemap Data file - This 4k file defines a 64 x 32 grid of tiles, referencing one of 512 tile patterns (2 byte index).
-* **PAL**, Aqarius Color Palette file - This 48 byte file stores the RGB values of the sixteen colors of a custom palette.
+* **PAL**, Aquarius Color Palette file - This 48 byte file stores the RGB values of the sixteen colors of a custom palette.
 * **ROM**, Aquarius ROM file - This stores a ROM image file (8k or 16k), usually serving as a cartridge loaded in at $C000.
 * **SCR**, Screen RAM file - This 2k file stores 1k of CHARRAM followed by 1k of COLRAM, including the two slots of 24 "spare" bytes after each section.
 * **SPR**, Sprite file - ???
