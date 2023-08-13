@@ -1,3 +1,5 @@
+# Aquarius<sup>+</sup> Technical Reference Manual
+
 # Memory map
 
 | Z80 Memory address | Description | Reg Hex/Int | Initial Register Value                                 |
