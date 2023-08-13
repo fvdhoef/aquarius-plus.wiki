@@ -83,4 +83,4 @@ Each of the example projects in the SDK contain a `.vscode` directory. This dire
 
 When you copy an example project folder to create your own program make sure to include these files to get a working setup.
 
-[Click here for more information on the project makefiles.](SDK:%20Project%20makefiles)
+[Click here for more information on the project makefiles.](SDK%3A-Project-makefiles)
