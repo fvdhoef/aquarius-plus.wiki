@@ -1,4 +1,4 @@
-# Aquarius<sup>+</sup> Technical Reference Manual
+# Overview
 
 # Memory map
 
