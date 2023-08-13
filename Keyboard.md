@@ -1,5 +1,12 @@
 # Keyboard
 
+## Connecting a keyboard to the Aquarius+
+Currently, only keyboards that can be connected to the USB port of the Aquarius+ are supported.
+
+Please not that USB HUBs are not supported and as such, keyboards with a built-in USB HUB will not work (such as most wired Apple USB keyboards).
+
+You can also use keyboards that include a USB wireless receiver such as a Logitech MK235 Mouse+Keyboard combination. This has the additional benefit of being able to use the mouse in the future, once this feature is implemented.
+
 ## Keyboard shortcuts
 
 | Key combo        | Description                                                                                      |
