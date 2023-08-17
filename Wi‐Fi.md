@@ -40,7 +40,7 @@ Depending on your operating system there are different possibilities of accessin
 
 - On macOS and Linux you can use a command line WebDav client called [cadaver](https://notroj.github.io/cadaver/).
 - On Windows you can mount the **Aquarius<sup>+</sup>** via the Windows explorer as a network drive. As path you type `http://aqplus/`
-- On macOS you can mount **Aquarius<sup>+</sup>** via Finder as a network drive. Use `Cmd-K` in Finder to open the Connect to server dialog, here type `http://aqplus/` and click connect.
+- On macOS you can mount **Aquarius<sup>+</sup>** via Finder as a network drive. Use `CMD+K` in Finder to open the Connect to server dialog, here type `http://aqplus/` and click connect.
 
 You can also upload and download files using [curl](https://curl.se), which is a command-line tool supporting many protocols.
 
