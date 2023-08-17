@@ -87,9 +87,9 @@ The Mini Diagnostic will go through the RAM and sound, and will also test the Aq
 
 - Only 16K of RAM is tested, even though the Aquarius<sup>+</sup> has 512k of RAM
 - Only the first AY-3-8910 sound chip is tested, even though the Aquarius<sup>+</sup> has TWO virtual sound chips.
-- The USB keyboard can emulate SOME of the functions of the Aquarius Controller in Port 1. To test buttons 1-6, press F1-F6, and to test the control disc, press the CURSOR keys.
+- The USB keyboard can emulate SOME of the functions of the Aquarius Controller in Port 1. To test buttons 1-6, press F1-F6, and to test the control disc, press the CURSOR keys. If this is not working, press the Scroll Lock on your USB keyboard to toggle this feature.
 
-When you are done, to RESET the **Aquarius+**, you can either switch it off an on again, OR you can press CTRL + ESC to reset via the keyboard.
+When you are done, to RESET the **Aquarius+**, you can either switch it off an on again, OR you can press `CTRL + ESC` to reset via the keyboard.
 
 Spend some time navigating the folders on the SD drive. Here are some basic navigation functions using the `CD` command:
 
@@ -102,7 +102,7 @@ Spend some time navigating the folders on the SD drive. Here are some basic navi
 
     CD "/"             <- Type this to go to the ROOT of the SD card
 
-The **Aquarius<sup>+</sup>** can `RUN` a few filetypes automatically. Find some of these filetypes in the folders and experiment.
+The **Aquarius<sup>+</sup>** can `RUN` a few filetypes automatically (it LOADs and RUNs them). Search for some of these filetypes in the folders and experiment with them.
 
     RUN "run-me.bas"   <- Loads and runs this BASIC program
 
@@ -110,7 +110,7 @@ The **Aquarius<sup>+</sup>** can `RUN` a few filetypes automatically. Find some 
 
     RUN "Utopia.rom"   <- Loads and runs this Aquarius ROM cartridge image
 
-Some BASIC and CAQ files can be ended by pressing CTRL + C, but not always. Sometimes the CTRL + ESC reset sequence must be typed to reset the system.
+Some BASIC and CAQ files can be ended by pressing CTRL + C, but not always. Sometimes the `CTRL + ESC` reset sequence must be typed to reset the system.
 
 **Aquarius<sup>+</sup>** can `LOAD` both CAQ and BASIC files/programs without running them.
 
@@ -132,4 +132,5 @@ You can also delete files on the SD card using the `DEL` command.
 
     DEL "MyProgram.bas"    <- This will delete your previously saved program
 
+## Conclusion
 There are many more commands and parameters that can be used to work with files on the **Aquarius<sup>+</sup>** SD card. The [User Guide](User%20Guide) offers more BASIC programming tips and tricks to unlock the features of the **Aquarius<sup>+</sup>**, or you can explore the [Developer Guide](Software%20Development%20Kit), a fully featured programming guide for the **Aquarius<sup>+</sup>**.
