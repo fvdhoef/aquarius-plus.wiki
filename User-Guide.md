@@ -24,6 +24,6 @@ Please select one of the topics below:
 
 - [Quick Start](Quick-Start)
 - [Keyboard](Keyboard)
-- [Wi-Fi](WiFi)
+- [Wi-Fi](Wi-Fi)
 - [Bluetooth](Bluetooth)
 - [Resource File Types](Resource%20File%20Types)
