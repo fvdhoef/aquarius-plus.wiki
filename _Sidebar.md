@@ -1,5 +1,6 @@
 ### [Home](Home)
 ### [User Guide](User%20Guide)
+  - [Quick Start](Quick-Start)
 ### [Developer Guide](Software%20Development%20Kit)
 ### [Maker Guide](Maker%20Guide)
 ### [Designer Guide](Technical%20Reference%20Manual)
