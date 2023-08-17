@@ -2,7 +2,7 @@
 ### [User Guide](User%20Guide)
   - [Quick Start](Quick-Start)
   - [Keyboard](Keyboard)
-  - [Wi-Fi](Wi-Fi)
+  - [Wi-Fi](Wi%E2%80%90Fi)
   - [Bluetooth](Bluetooth)
 ### [Developer Guide](Software%20Development%20Kit)
   - [Resource File Types](Resource%20File%20Types)
