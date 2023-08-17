@@ -39,10 +39,5 @@ While getting your hands on an **Aquarius<sup>+</sup>** is the first order of bu
 * **Maker** - Put your own mark on the **Aquarius<sup>+</sup>** by reading the [Aquarius<sup>+</sup> Maker Guide](Maker%20Guide), a step-by-step set of instructions on how to make (and sell!) your own **Aquarius<sup>+</sup>** systems.
 * **Designer** - Peek behind the curtains of how the **Aquarius<sup>+</sup>** works under the hood by reviewing the [Aquarius<sup>+</sup> Designer Guide](Technical%20Reference%20Manual), offering insight as to where the platform is headed, and how you can be a part of the ever-evolving story behind the platform.
 
-Please select one of the topics below:
-
-- [Quick Start](Quick-Start)
-- [Keyboard](Keyboard)
-- [Wi-Fi](Wi-Fi)
-- [Bluetooth](Bluetooth)
-- [Resource File Types](Resource%20File%20Types)
+## Conclusion
+You've started down a path that we hope will inevitably put you in front of the soon-to-be-familiar **Aquarius<sup>+</sup>** startup screen, trying to figure out what to do first. If you're intrigued thus far, we recommend the [**Aquarius<sup>+</sup> Quick Start Guide**](Quick-Start) as the next step on your journey.
