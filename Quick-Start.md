@@ -63,7 +63,7 @@ Also on the bottom are the four screws which hold the case together. Note that t
 
 ## **Turning on the Aquarius<sup>+</sup>**
 
-Once all devices and cables have been attached to the **Aquarius<sup>+</sup**>, it's time to turn the unit on. Reach to the right rear of the case and flip the power switch to the RIGHT side of the case to turn it on.
+Once all devices and cables have been attached to the **Aquarius<sup>+</sup>**, it's time to turn the unit on. Reach to the right rear of the case and flip the power switch to the RIGHT side of the case to turn it on.
 
 Your monitor should show the **Aquarius<sup>+</sup>** startup screen, prompting you to press the RETURN key to begin. After the RETURN key is pressed, you are brought to the **Aquarius<sup>+</sup>** BASIC screen. To see what's on your SD card, type the following text and press RETURN:
 
