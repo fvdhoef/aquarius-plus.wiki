@@ -98,7 +98,7 @@ You've now plugged in all components, so let's get this thing booted up!
 
 ## **Turning on the Aquarius<sup>+</sup>**
 
-Once all devices and cables have been attached to the **Aquarius<sup>+</sup>**, it's time to turn the unit on. Reach to the right rear of the case and flip the power switch to the RIGHT side of the case to turn it on.
+Once all devices and cables have been attached to the **Aquarius<sup>+</sup>**, it's time to turn the unit on. While facing the front of the **Aquarius<sup>+</sup>**, reach to the right rear of the case and flip the power switch to the RIGHT side of the case to turn it on. So long as there is an SD card in the slot, the Blue LED should turn on, and you should hear a BEEP through the speakers.
 
 Your monitor should show the **Aquarius<sup>+</sup>** startup screen, prompting you to press the RETURN key to begin. After the RETURN key is pressed, you are brought to the **Aquarius<sup>+</sup>** BASIC screen. To see what's on your SD card, type the following text and press RETURN:
 
