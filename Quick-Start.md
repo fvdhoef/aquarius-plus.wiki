@@ -1,71 +1,71 @@
 # Aquarius<sup>+</sup> Quick Start
 
-This document shows you how to quickly get up and running on your Aquarius+.
+This document shows you how to quickly get up and running on your Aquarius<sup>+</sup>.
 
 ## The Case
 
-Below are images of each of the four sides of the Aquarius+, identifying the ports and what they're used for.
+Below are images of each of the four sides of the Aquarius<sup>+</sup>, identifying the ports and what they're used for.
 
-### Front
+### **Front**
 
 ![Front of Case](https://github.com/fvdhoef/aquarius-plus/blob/master/EndUser/images/aqp_front.jpg)
 Ports (Left to Right):
 
-- LED light - When lit, indicates when the Aquarius+ is functioning
-- SD card slot - Your SD card goes in here. Note that this should be formatted before you insert it, and the contents of the [sdcard](https://github.com/fvdhoef/aquarius-plus/tree/master/EndUser/sdcard) folder should be copied to it.
-- Aquarius Control Pad Port 1 - This port is for an Aquarius Controller, used typically to control Player 1 in games.
-- Aquarius Control Pad Port 2 - This port is for an Aquarius Controller, used typically to control Player 2 in games.
+- **LED light** - When lit, indicates when the Aquarius<sup>+</sup> is functioning
+- **SD card slot** - Your SD card goes in here. Note that this should be formatted before you insert it, and the contents of the [sdcard](https://github.com/fvdhoef/aquarius-plus/tree/master/EndUser/sdcard) folder should be copied to it.
+- **Aquarius Control Pad Port 1** - This port is for an Aquarius Controller, used typically to control Player 1 in games.
+- **Aquarius Control Pad Port 2** - This port is for an Aquarius Controller, used typically to control Player 2 in games.
 
-### Left
+### **Left**
 
 ![Left of Case](https://github.com/fvdhoef/aquarius-plus/blob/master/EndUser/images/aqp_left.jpg)
 Ports (Left to Right):
 
-- OUT to Cassette Port\* - Use a standard 3mm / 1/8" audio connector and connect this port to the "mic" or "in" port on a Data Recorder.
-- IN from Cassette Port\* - Use a standard 3mm / 1/8" audio connector and connect this port to the "speaker" or "out" port on a Data Recorder.
-- Printer Port\* - Use an Aquarius Printer cable and connect this port to the Aquarius Thermal or Pen printers.
+- **OUT to Cassette Port (Mono)**\* - Use a standard 3mm / 1/8" audio connector and connect this port to the "mic" or "in" port on a Data Recorder.
+- **IN from Cassette Port (Mono)**\* - Use a standard 3mm / 1/8" audio connector and connect this port to the "speaker" or "out" port on a Data Recorder.
+- **Printer Port (TRS) **\* - Use an Aquarius Printer cable and connect this port to the Aquarius Thermal or Pen printers.
 
 \*_Note that on early versions of rev2 PCB, these jacks are surface-mounted to the PCB, and can be very delicate. They have since been changed to a through-hole mount for better stability, but care should be taken._
 
-### Right
+### **Right**
 
 ![Right of Case](https://github.com/fvdhoef/aquarius-plus/blob/master/EndUser/images/aqp_right.jpg)
 Ports:
 
-- Expansion/Cartridge Port - This port will accept Aquarius ROM software cartridges.
-  - RAM cartridges or expanders with RAM on-board will not work on the Aquarius+ and will usually cause the system to crash.
+- **Expansion/Cartridge Port** - This port will accept Aquarius ROM software cartridges.
+  - RAM cartridges or expanders with RAM on-board will not work on the Aquarius<sup>+</sup> and will usually cause the system to crash.
   - Cartridges or expanders which have IO devices that map to the same device IDs as the Aquarius+ (like the AY-3-8910 sound chip in the Mini, Micro, or MX expanders) will usually cause the system to crash.
 
-### Back
+### **Back**
 
 ![Back of Case](https://github.com/fvdhoef/aquarius-plus/blob/master/EndUser/images/aqp_back.jpg)
 Ports (Left to Right):
 
-- Power Switch - This allows 5v from the USB Micro Power Port to power the system. RIGHT is OFF. LEFT is ON.
-- VGA Port - Plug your standard VGA monitor into this port for video output.
-- Audio Out Port (Stereo)\* - This 3mm / 1/8" stereo audio out jack can be connected to powered speakers to output the Aquarius+ sound.
-- USB Keyboard Input = Connect a basic, wired USB keyboard to this port for text input. At this time, only wired USB keyboards work.
-- Micro USB Power In - This is the power input for the Aquarius+. A USB power supply with an output current rating of at least 2.1A is recommended.
+- **Power Switch** - This allows 5v from the USB Micro Power Port to power the system. When looking at the BACK of the case, RIGHT is OFF, and LEFT is ON.
+- **VGA Port** - Plug your standard VGA monitor into this port for video output.
+- **Audio Out Port (Stereo)**\* - This 3mm / 1/8" stereo audio out jack can be connected to powered speakers to output the Aquarius<sup>+</sup> sound.
+- **USB Keyboard Input** = Connect a basic, wired USB keyboard to this port for text input. At this time, only wired USB keyboards work.
+- **Micro USB Power In** - This is the power input for the Aquarius<sup>+</sup>. A USB power supply with an output current rating of at least 2.1A is recommended.
 
 \*_Note that on early versions of rev2 PCB, the Audio Out Port jack is surface-mounted to the PCB, and can be very delicate. It has since been changed to a through-hole mount for better stability, but care should be taken._
 
-### Top
+### **Top**
 
-The top of the Aquarius+ case features an inset logo and five "racing lines", reminiscent of the design of other Mattel Electronics devices from the late 1970's through early 1980's. The components inside the Aquarius+ don't usually get warm, but it's best if no other items or equipment are placed on top of the device while it's turned on.
+The top of the Aquarius<sup>+</sup> case features an inset logo and five "racing lines", reminiscent of the design of other Mattel Electronics devices from the late 1970's through early 1980's. The components inside the Aquarius<sup>+</sup> don't usually get warm, but it's best if no other items or equipment are placed on top of the device while it's turned on.
 
-### Bottom
+### **Bottom**
 
-The bottom of the Aquarius+ case has stylized ventilation grills that mimic those on the original Aquarius, surrounded by four rubber feet. While the Aquarius+ does not usually get warm, it's best to leave the area around the unit open so that airflow can naturally cool the components as needed.
+The bottom of the Aquarius<sup>+</sup> case has stylized ventilation grills that mimic those on the original Aquarius, surrounded by four rubber feet. While the Aquarius<sup>+</sup> does not usually get warm, it's best to leave the area around the unit open so that airflow can naturally cool the components as needed.
 
-In the middle of these grill holes is the Aquarius+ label, indicating the model number, serial number, and manufacture date of the device. Some units may also indicate unique features of the device, such as if it is a prototype or other limited edition.
+In the middle of these grill holes is the Aquarius<sup>+</sup> label, indicating the model number, serial number, and manufacture date of the device. Some units may also indicate unique features of the device, such as if it is a prototype or other limited edition.
 
 Also on the bottom are the four screws which hold the case together. Note that the screw posts can be fragile and may wear out after repeated opening and reclosing of the case. Care should be taken to not strip these posts out, but hot glue or construction adhesive (cured 48 hours) can be used to "re-thread" these posts.
 
-## Turning on the Aquarius+
+## **Turning on the Aquarius<sup>+</sup>**
 
-Once all devices and cables have been attached to the Aquarius+, it's time to turn the unit on. Reach to the right rear of the case and flip the power switch to the RIGHT side of the case to turn it on.
+Once all devices and cables have been attached to the Aquarius<sup>+</sup>, it's time to turn the unit on. Reach to the right rear of the case and flip the power switch to the RIGHT side of the case to turn it on.
 
-Your monitor should show the Aquarius+ startup screen, prompting you to press the RETURN key to begin. After the RETURN key is pressed, you are brought to the Aquarius+ BASIC screen. To see what's on your SD card, type the following text and press RETURN:
+Your monitor should show the Aquarius<sup>+</sup> startup screen, prompting you to press the RETURN key to begin. After the RETURN key is pressed, you are brought to the Aquarius<sup>+</sup> BASIC screen. To see what's on your SD card, type the following text and press RETURN:
 
     dir         <- Type this and hit RETURN
 
