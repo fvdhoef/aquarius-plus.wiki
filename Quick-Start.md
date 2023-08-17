@@ -61,6 +61,41 @@ In the middle of these grill holes is the **Aquarius<sup>+</sup>** label, indica
 
 Also on the bottom are the four screws which hold the case together. Note that the screw posts can be fragile and may wear out after repeated opening and reclosing of the case. Care should be taken to not strip these posts out, but hot glue or construction adhesive (cured 48 hours) can be used to "re-thread" these posts.
 
+## **Plugging In Peripherals**
+Now that we know where all the ports are and what they do, it's time to plug everything into your **Aquarius<sup>+</sup>**. Here's the recommended order and settings of the equipment:
+1. **VGA Monitor** - Since the VGA connector is on the back and the VGA cable is typically the bulkiest, it's recommended that you start with it.
+    - Most modern multisync monitors will work fine with the **Aquarius<sup>+</sup>**, but it's recommended that widescreen monitors be set to 4:3 aspect ratio rather than 16:9/Wide. This displays the **Aquarius<sup>+</sup>** content in the way it was designed.
+    - If you prefer to use an HDMI monitor, there are many inexpensive options to convert VGA to HDMI, some of which even allow patching in the **Aquarius<sup>+</sup>** audio signal, but make sure that your monitor actually HAS speakers before driving yourself nuts trying to figure out why sound doesn't work.
+2. **Audio Out** - While we're in the back, working with the monitor, it's best to plug in the audio as well.
+    - If you're attaching to a set of powered speakers, a common 1/8" / 3mm STEREO cable is plugged into the back of the **Aquarius<sup>+</sup>**. Sometimes these are pre-attached to the speakers. Sometimes an additional cable is needed, but most people who have used computers in the past will have at least one of these cables in their "tech drawer".
+    - If you're planning on using a set of headphones, note that the audio level coming from the back of the **Aquarius<sup>+</sup>** can be louder in some headphones, so use caution.
+    - If you're planning on patching the **Aquarius<sup>+</sup>** audio into a VGA to HDMI converter (with audio injection), an 1/8" / 3mm STEREO cable will be needed.
+3. **Power** - To power the **Aquarius<sup>+</sup>**, a USB Micro B power source of at least 1.4 amps is needed.
+    - Before plugging in this cord, make sure that the power switch is off (to the LEFT when facing the FRONT of the **Aquarius<sup>+</sup>**).
+    - Take care in plugging and unplugging the USB power. While a fortified USB Micro B port is used, excessive stress on the port can cause the solder lugs to fail.
+    - Wait until instructed to below before turning on the **Aquarius<sup>+</sup>**.
+4. **USB Keyboard** - Connect your wired [USB Keyboard](Keyboard) (or dongle-based wireless keyboard).
+    - Note that keyboards with internal USB hubs will not work at this time.
+    - Devices other than keyboards (mice, controllers, etc.) are not currently supported.
+5. **SD Card** - Typically, your **Aquarius<sup>+</sup>** will ship with a pre-formatted SD card that contains starter files from the [**sdcard**](https://github.com/fvdhoef/aquarius-plus/tree/master/EndUser/sdcard) section of this repository. Make sure it is inserted AT STARTUP or you will get an error when trying to access the disk.
+    - The SD card port features a click-in/click-out port that more carefully "ejects" the media.
+    - Make sure the SD card LOCK is not turned on, otherwise you will not be able to `SAVE` files.
+    - A feature is in the works to allow hot-swapping of SD cards without generating the error.
+6. **Hand Controllers** - If you have legacy Aquarius Hand Controllers you want to use with the system, plug them in now to the ports on the front of the **Aquarius<sup>+</sup>**... left is controller 1 and right is controller 2.
+    - Note that at this time, non-Aquarius controllers are not supported.
+    - If you don't have legacy Aquarius Hand Controllers, you can pair some [Bluetooth](Bluetooth) controllers instead.
+7. **Data Recorder** - If you have a legacy Aquarius Data Recorder, you can connect it to the **Aquarius<sup>+</sup>** using a pair of 1/8" / 3mm audio cables.
+    - The OUT to Cassette Port goes into the "mic" or "in" port on the recorder.
+    - The IN from Cassette Port goes into the "ear" or "out" port on the recorder.
+    - The legacy Aquarius Data Recorder Cable will not work on the **Aquarius<sup>+</sup>**.
+8. **Aquarius Printer** - If you have a legacy Aquarius Thermal or Color/Pen Printer, you can connect it using the legacy Aquarius Printer Cable.
+9. **Cartridge** - If you want to use a legacy Aquarius cartridge ROM, plug it into the **Aquarius<sup>+</sup>** cartridge port.
+    - Aquarius RAM cartridges or expanders like the Micro Expander / Aquarius MX with RAM in them will not work.
+    - ROM cartridges or expanders like the Micro Expander / Aquarius MX which have IO devices (sound chip) that interfere with those of the **Aquarius<sup>+</sup>** will not work.
+    - Legacy Aquarius ROM software cartridges can be dumped to a file named "filedump.rom" on the SD card (if inserted) by pressing `F12` when the ROM title screen appears.
+
+You've now plugged in all components, so let's get this thing booted up!
+
 ## **Turning on the Aquarius<sup>+</sup>**
 
 Once all devices and cables have been attached to the **Aquarius<sup>+</sup>**, it's time to turn the unit on. Reach to the right rear of the case and flip the power switch to the RIGHT side of the case to turn it on.
