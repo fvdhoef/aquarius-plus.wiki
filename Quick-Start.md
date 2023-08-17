@@ -9,7 +9,7 @@ Below are images of each of the four sides of the Aquarius<sup>+</sup>, identify
 ### **Front**
 
 ![Front of Case](https://github.com/fvdhoef/aquarius-plus/blob/master/EndUser/images/aqp_front.jpg)
-Ports (Left to Right):
+**Ports (Left to Right):**
 
 - **LED light** - When lit, indicates when the Aquarius<sup>+</sup> is functioning
 - **SD card slot** - Your SD card goes in here. Note that this should be formatted before you insert it, and the contents of the [sdcard](https://github.com/fvdhoef/aquarius-plus/tree/master/EndUser/sdcard) folder should be copied to it.
@@ -19,7 +19,7 @@ Ports (Left to Right):
 ### **Left**
 
 ![Left of Case](https://github.com/fvdhoef/aquarius-plus/blob/master/EndUser/images/aqp_left.jpg)
-Ports (Left to Right):
+**Ports (Left to Right):**
 
 - **OUT to Cassette Port (Mono)**\* - Use a standard 3mm / 1/8" audio connector and connect this port to the "mic" or "in" port on a Data Recorder.
 - **IN from Cassette Port (Mono)**\* - Use a standard 3mm / 1/8" audio connector and connect this port to the "speaker" or "out" port on a Data Recorder.
@@ -30,7 +30,7 @@ Ports (Left to Right):
 ### **Right**
 
 ![Right of Case](https://github.com/fvdhoef/aquarius-plus/blob/master/EndUser/images/aqp_right.jpg)
-Ports:
+**Port:**
 
 - **Expansion/Cartridge Port** - This port will accept Aquarius ROM software cartridges.
   - RAM cartridges or expanders with RAM on-board will not work on the Aquarius<sup>+</sup> and will usually cause the system to crash.
@@ -39,7 +39,7 @@ Ports:
 ### **Back**
 
 ![Back of Case](https://github.com/fvdhoef/aquarius-plus/blob/master/EndUser/images/aqp_back.jpg)
-Ports (Left to Right):
+**Ports (Left to Right):**
 
 - **Power Switch** - This allows 5v from the USB Micro Power Port to power the system. When looking at the BACK of the case, RIGHT is OFF, and LEFT is ON.
 - **VGA Port** - Plug your standard VGA monitor into this port for video output.
@@ -85,8 +85,8 @@ Now, lets run the Mini Expander Diagnostic ROM to show that the system is connec
 
 The Mini Diagnostic will go through the RAM and sound, and will also test the Aquarius Controllers, if you have them attached:
 
-- Only 16K of RAM is tested, even though the Aquarius+ has 512k of RAM
-- Only the first AY-3-8910 sound chip is tested, even though the Aquarius+ has TWO virtual sound chips.
+- Only 16K of RAM is tested, even though the Aquarius<sup>+</sup> has 512k of RAM
+- Only the first AY-3-8910 sound chip is tested, even though the Aquarius<sup>+</sup> has TWO virtual sound chips.
 - The USB keyboard can emulate SOME of the functions of the Aquarius Controller in Port 1. To test buttons 1-6, press F1-F6, and to test the control disc, press the CURSOR keys.
 
 When you are done, to RESET the Aquarius+, you can either switch it off an on again, OR you can press CTRL + ESC to reset via the keyboard.
@@ -102,7 +102,7 @@ Spend some time navigating the folders on the SD drive. Here are some basic navi
 
     CD "/"             <- Type this to go to the ROOT of the SD card
 
-The Aquarius+ can `RUN` a few filetypes automatically. Find some of these filetypes in the folders and experiment.
+The Aquarius<sup>+</sup> can `RUN` a few filetypes automatically. Find some of these filetypes in the folders and experiment.
 
     RUN "run-me.bas"   <- Loads and runs this BASIC program
 
@@ -112,7 +112,7 @@ The Aquarius+ can `RUN` a few filetypes automatically. Find some of these filety
 
 Some BASIC and CAQ files can be ended by pressing CTRL + C, but not always. Sometimes the CTRL + ESC reset sequence must be typed to reset the system.
 
-Aquarius+ can `LOAD` both CAQ and BASIC files/programs without running them.
+Aquarius<sup>+</sup> can `LOAD` both CAQ and BASIC files/programs without running them.
 
     LOAD "run-me.bas"  <- Loads the BASIC program without running it
     OK
@@ -132,4 +132,4 @@ You can also delete files on the SD card using the `DEL` command.
 
     DEL "MyProgram.bas"    <- This will delete your previously saved program
 
-There are many more commands and parameters that can be used to work with files on the Aquarius+ SD card. A fully featured programming guide for the Aquarius+ is forthcoming.
+There are many more commands and parameters that can be used to work with files on the Aquarius<sup>+</sup> SD card. The [User Guide](User%20Guide) offers more BASIC programming tips and tricks to unlock the features of the Aquarius<sup>+</sup>, or you can explore the [Developer Guide](Software%20Development%20Kit), a fully featured programming guide for the Aquarius<sup>+</sup>.
