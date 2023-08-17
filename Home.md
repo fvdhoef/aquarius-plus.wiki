@@ -1,10 +1,8 @@
 # Aquarius<sup>+</sup> wiki
 
-Welcome to the Aquarius+ wiki!
-Here you can find all documentation for your Aquarius+.
+Welcome to the **Aquarius<sup>+</sup>** wiki! Here you can find all documentation for your Aquarius<sup>+</sup>. The documentation is organized based on the way in which you want to interact with the Aquarius+:
 
-The documentation is split up in several manuals. Please select one from the list below:
-
-- [User Guide](User%20Guide)
-- [Technical Reference Manual](Technical%20Reference%20Manual)
-- [Software Development Kit](Software%20Development%20Kit)
+- **[User](User%20Guide)** - Choose this path if you're new to the **Aquarius<sup>+</sup>** or just want to interact with it as an end user. Some BASIC programming is included, but mainly as a means for getting around and trying out the **Aquarius<sup>+</sup>**.
+- **[Maker](Maker%20Guide)** - Choose this path if you want to build or manufacture all or part of your own **Aquarius<sup>+</sup>** system.
+- **[Developer](Software%20Development%20Kit)** - Choose this path if you want to develop applications for **Aquarius<sup>+</sup>**, including BASIC, C, or ASM programming.
+- **[Designer](Technical%20Reference%20Manual)** - Choose this path if you want to understand the inner workings of the **Aquarius<sup>+</sup>**, or if you want to create or enhance the hardware, software, or emulator.
