@@ -167,5 +167,10 @@ You can also delete files on the SD card using the `DEL` command.
 
     DEL "MyProgram.bas"    <- This will delete your previously saved program
 
+## Going Wireless
+Now that you've explored a bit with the **Aquarius<sup>+</sup>**, you can also bring it into the 21st century...
+* Connect your **Aquarius<sup>+</sup>** to [Wi-Fi](Wi%E2%80%90Fi) for online updates and to set the system clock.
+* Connect your **Aquarius<sup>+</sup>** to a [Bluetooth](Bluetooth) controller for a more comfortable gaming experience.
+
 ## Conclusion
 There are many more commands and parameters that can be used to work with files on the **Aquarius<sup>+</sup>** SD card. The [User Guide](User%20Guide) offers more BASIC programming tips and tricks to unlock the features of the **Aquarius<sup>+</sup>**, or you can explore the [Developer Guide](Software%20Development%20Kit), a fully featured programming guide for the **Aquarius<sup>+</sup>**.
