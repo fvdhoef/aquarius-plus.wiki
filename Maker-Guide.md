@@ -1,3 +1,3 @@
-# Aquarius<sup>+</sup> Maker's Guide
+# Aquarius<sup>+</sup> Maker Guide
 
 Content in development.
