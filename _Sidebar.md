@@ -1,6 +1,7 @@
 ### [Home](Home)
 ### [User Guide](User%20Guide)
   - [Quick Start](Quick-Start)
+  - [Intro to PlusBASIC Programming](PlusBASIC)
   - [Keyboard](Keyboard)
   - [Wi-Fi](Wi%E2%80%90Fi)
   - [Bluetooth](Bluetooth)
