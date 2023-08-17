@@ -1,4 +1,4 @@
-# Aquarius+ Wi-Fi
+# **Aquarius<sup>+</sup>** Wi-Fi
 
 ## Setting Up Wi-Fi
 
