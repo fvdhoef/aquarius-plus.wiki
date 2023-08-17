@@ -44,7 +44,7 @@ Below are images of each of the four sides of the **Aquarius<sup>+</sup>**, iden
 - **Power Switch** - This allows 5v from the USB Micro Power Port to power the system. When looking at the BACK of the case, RIGHT is OFF, and LEFT is ON.
 - **VGA Port** - Plug your standard VGA monitor into this port for video output.
 - **Audio Out Port (Stereo)**\* - This 3mm / 1/8" stereo audio out jack can be connected to powered speakers to output the **Aquarius<sup>+</sup>** sound.
-- **USB Keyboard Input** = Connect a basic, wired USB keyboard to this port for text input. At this time, only wired USB keyboards work.
+- **USB Keyboard Input** = Connect a USB keyboard to this port for text input. For more details go to the [Keyboard](Keyboard) page for details.
 - **Micro USB Power In** - This is the power input for the **Aquarius<sup>+</sup>**. A USB power supply with an output current rating of at least 2.1A is recommended.
 
 \*_Note that on early versions of rev2 PCB, the Audio Out Port jack is surface-mounted to the PCB, and can be very delicate. It has since been changed to a through-hole mount for better stability, but care should be taken._
