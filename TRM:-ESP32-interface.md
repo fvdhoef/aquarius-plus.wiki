@@ -8,27 +8,28 @@ Writing a 1 to _Transmit break_ will transmit a BREAK condition to indicate the 
 
 ## Commands
 
-| Value | Function | Description                                  | Category                    |
-| ----: | -------- | -------------------------------------------- | --------------------------- |
-|   $01 | RESET    | Indicate to ESP that system has been reset   | General                     |
-|   $02 | VERSION  | Get version string                           | General                     |
-|   $08 | KEYMODE  | Set keyboard buffer mode _(not implemented)_ | Keyboard                    |
-|   $10 | OPEN     | Open / create file                           | File                        |
-|   $11 | CLOSE    | Close open file                              | File                        |
-|   $12 | READ     | Read from file                               | File                        |
-|   $13 | WRITE    | Write to file                                | File                        |
-|   $14 | SEEK     | Move read/write pointer                      | File                        |
-|   $15 | TELL     | Get current read/write                       | File                        |
-|   $16 | OPENDIR  | Open directory                               | Directory                   |
-|   $17 | CLOSEDIR | Close open directory                         | Directory                   |
-|   $18 | READDIR  | Read from directory                          | Directory                   |
-|   $19 | DELETE   | Remove file or directory                     | File / Directory management |
-|   $1A | RENAME   | Rename / move file or directory              | File / Directory management |
-|   $1B | MKDIR    | Create directory                             | File / Directory management |
-|   $1C | CHDIR    | Change directory                             | File / Directory management |
-|   $1D | STAT     | Get file status                              | File / Directory management |
-|   $1E | GETCWD   | Get current working directory                | File / Directory management |
-|   $1F | CLOSEALL | Close any open file/directory descriptor     | File / Directory            |
+| Value | Function    | Description                                  | Category                    |
+| ----: | ----------- | -------------------------------------------- | --------------------------- |
+|   $01 | RESET       | Indicate to ESP that system has been reset   | General                     |
+|   $02 | VERSION     | Get version string                           | General                     |
+|   $03 | GETDATETIME | Get current date/time                        | General                     |
+|   $08 | KEYMODE     | Set keyboard buffer mode _(not implemented)_ | Keyboard                    |
+|   $10 | OPEN        | Open / create file                           | File                        |
+|   $11 | CLOSE       | Close open file                              | File                        |
+|   $12 | READ        | Read from file                               | File                        |
+|   $13 | WRITE       | Write to file                                | File                        |
+|   $14 | SEEK        | Move read/write pointer                      | File                        |
+|   $15 | TELL        | Get current read/write                       | File                        |
+|   $16 | OPENDIR     | Open directory                               | Directory                   |
+|   $17 | CLOSEDIR    | Close open directory                         | Directory                   |
+|   $18 | READDIR     | Read from directory                          | Directory                   |
+|   $19 | DELETE      | Remove file or directory                     | File / Directory management |
+|   $1A | RENAME      | Rename / move file or directory              | File / Directory management |
+|   $1B | MKDIR       | Create directory                             | File / Directory management |
+|   $1C | CHDIR       | Change directory                             | File / Directory management |
+|   $1D | STAT        | Get file status                              | File / Directory management |
+|   $1E | GETCWD      | Get current working directory                | File / Directory management |
+|   $1F | CLOSEALL    | Close any open file/directory descriptor     | File / Directory            |
 
 TODO: WiFi management commands
 
@@ -64,6 +65,22 @@ TODO: WiFi management commands
 | Offset | Value                          |
 | ------ | ------------------------------ |
 | 0-n    | Zero-terminated version string |
+
+### GETDATETIME
+
+#### Request
+
+| Offset | Value                                                                         |
+| ------ | ----------------------------------------------------------------------------- |
+| 0      | $03                                                                           |
+| 1      | Response type: $00 (to be used in future to support different response types) |
+
+#### Response (type: $00)
+
+| Offset | Value                                                    |
+| ------ | -------------------------------------------------------- |
+| 0      | 0 on success / error code (<0)                           |
+| 1-n    | Zero-terminated datetime string of format YYYYMMDDHHmmss |
 
 ### KEYMODE
 
