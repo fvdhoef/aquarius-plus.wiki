@@ -1,10 +1,12 @@
 ### [Home](Home)
-### [User Guide](User%20Guide)
+### User Guide
+  - [Introduction](User%20Guide)
   - [Quick Start](Quick-Start)
   - [Intro to PlusBASIC Programming](PlusBASIC)
-  - [Keyboard](Keyboard)
-  - [Wi-Fi](Wi%E2%80%90Fi)
-  - [Bluetooth](Bluetooth)
+  - Hardware
+    - [Keyboard](Keyboard)
+    - [Wi-Fi](Wi%E2%80%90Fi)
+    - [Bluetooth](Bluetooth)
 ### [Developer Guide](Software%20Development%20Kit)
   - [Resource File Types](Resource%20File%20Types)
 ### [Maker Guide](Maker%20Guide)
