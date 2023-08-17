@@ -16,7 +16,7 @@ The **Aquarius<sup>+</sup>** will register itself on your network using `aqplus`
 
 If you need to see your Wi-Fi status including the current IP address, use the `WIFI` command from the settings program.
 
-## WiFi functions
+## Wi-Fi Functions
 
 ### Updating the firmware of your **Aquarius<sup>+</sup>** via Wi-Fi from GitHub.
 
@@ -28,11 +28,11 @@ The name of the tag can be found on the release page next to a little icon of a 
 ![tag example](https://github.com/fvdhoef/aquarius-plus/assets/48173585/fc216c69-f553-4d37-994b-5d3a7b36ad14)
 
 
-### Time sync
+### Time Syncronization
 
-The **Aquarius<sup>+</sup>** will sync the time with an internet time service. This time is used to give newly created files a correct time and date. Currently there is no setting yet to configure the time zone.
+The **Aquarius<sup>+</sup>** will sync the time with an internet time service. This time is used to give newly created files a correct time and date. **Currently there is no setting yet to configure the time zone.**
 
-### File server (WebDav)
+### File Server (WebDav)
 
 The **Aquarius<sup>+</sup>** has an integrated file server implementing the WebDav protocol. This allows the contents of the SD card to be remotely accessed from your PC.
 
