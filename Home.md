@@ -1,6 +1,6 @@
 # **Aquarius<sup>+</sup>** wiki
 
-Welcome to the **Aquarius<sup>+</sup>** wiki! Here you can find all documentation for the **Aquarius<sup>+</sup>**. The documentation is organized based on the way in which you want to interact with the **Aquarius+**:
+Welcome to the **Aquarius<sup>+</sup>** wiki! Here you can find all documentation for the **Aquarius<sup>+</sup>**. The documentation is organized based on the way in which you want to interact with the **Aquarius<sup>+</sup>**:
 
 - **[User](User%20Guide)** - Choose this path if you're new to the **Aquarius<sup>+</sup>** or just want to interact with it as an end user. Some BASIC programming is included, but mainly as a means for getting around and trying out the **Aquarius<sup>+</sup>**.
 - **[Developer](Software%20Development%20Kit)** - Choose this path if you want to develop applications for **Aquarius<sup>+</sup>**, including BASIC, C, or ASM programming languages.
