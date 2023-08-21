@@ -46,7 +46,7 @@ In bash, you can set these environment variables like this:
 ```sh
 export AQPLUS_SDK=/Users/jkonrath/Documents/GitHub/aquarius-plus/SDK
 export AQPLUS_EMU_DISK=/Users/jkonrath/Documents/AquariusPlusDisk
-export AQPLUS_EMU="open -a /Users/jkonrath/Documents/GitHub/aquarius-plus/System/emulator/build/AquariusPlusEmu.app --args"
+export AQPLUS_EMU="open -a AquariusPlusEmu --args"
 ```
 
 You can then add the lines to your `~/.zshrc` (or `~/.bashrc` if you're using bash instead of the standard zsh).
