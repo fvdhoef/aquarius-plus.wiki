@@ -49,7 +49,7 @@ export AQPLUS_EMU_DISK=/Users/jkonrath/Documents/AquariusPlusDisk
 export AQPLUS_EMU="open -a /Users/jkonrath/Documents/GitHub/aquarius-plus/System/emulator/build/AquariusPlusEmu.app --args"
 ```
 
-You can then add the lines to your `~/.bashrc`.
+You can then add the lines to your `~/.zshrc` (or `~/.bashrc` if you're using bash instead of the standard zsh).
 
 
 ## Step 4: Setting up Visual Studio Code
@@ -72,7 +72,7 @@ There are many more useful extensions, but the ones mentioned above will suffice
 - Start Visual Studio Code.
 - Open an example project folder from the SDK folder using the **File > Open Folder...** menu item, for example **SDK/examples/hello_world**
 - You can click the **main.c** file to see the source code for this example.
-- Press CTRL+SHIFT+B to run a build task. A list will open where you can select several different options. Choose **Run project in emulator** from this menu. If everything is set up correctly, this will build your project. Copy the files into the emulator's sdcard directory, start the emulator and run your program.
+- Press CMD+SHIFT+B to run a build task. A list will open where you can select several different options. Choose **Run project in emulator** from this menu. If everything is set up correctly, this will build your project. Copy the files into the emulator's sdcard directory, start the emulator and run your program.
 
 Each of the example projects in the SDK contain a `.vscode` directory. This directory contains two important files:
 
