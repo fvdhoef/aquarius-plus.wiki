@@ -6,24 +6,47 @@
 
 **FORMAT:** PEEK ( _address_ )
 
-Action: Returns an integer in the range of 0 to 255, which is read from a memory location. 
- - _address_ is a memory location which must be in the range of -65535 to 65535. 
-   - If it isn't then the BASIC error message ?ILLEGAL QUANTITY occurs.
+Action: The PEEK function is used to read a one-byte (8-bit) binary value from a given memory location. 
+ - _address_ is a memory location which must be in the range -65535 to 65535. 
+ - The return value will be an integer in the range 0 - 255.  
+ - An _?Illegal Quantity_ error occurs if the argument is out of its respective range.
 
-**Example of PEEK Function:**
+***Example of PEEK Function:***
 
   10 PRINT PEEK(13312) AND 15   (Returns value of screen border color)
 
 ***
 
+## _Coming soon:_
+
+
 **FORMAT:** PEEK! ( _address_ )
 
-Action: As above, but returns an integer in the range of 0 to 65535.
- - The returned values is a 16 bit integer with the low 8 bits in _address_ and the high 8 bits in _address_ + 1.
+Action: As above, but reads a two-byte (16-bit) value.
+ - The low byte of the returned value is read from _address_ and the high 8 byte is read from _address_ + 1.
  - `PEEK!(_address_)` is equivalent to 'PEEK(_address_)+256*PEEK(_address_+1)`.
 
-**Example of PEEK! Function:**
+***Example of PEEK! Function:***
 
 ` 5 A=PEEK!(14550) `
 > Returns address of BASIC variable table
 
+***
+
+**FORMAT:** PEEK ( @ _page_ , _address_ )
+
+Action: This syntax reads a one-byte (8-bit) binary value from a given memory location in a specified page. 
+ - _page_ specifies the RAM page to read from. It is an expression which can be reduced to an 8-bit integer in the range 0 - 63.
+ - _address_ is a numeric expression which must be in the range of 0 to 16383.
+ - The return value will be an integer in the range 0 - 255.  
+ - An _?Illegal Quantity_ error occurs if any argument is out of its respective range.
+
+***
+
+**FORMAT:** PEEK! ( @ _page_ , _address_ )
+
+Action: Same as above, but writes a two-byte (16-bits) binary value.
+ - The low byte of value is read from the specified address and the high byte is read from the following address.
+ - If _address_ is 16383 (the last byte of the page), the high byte is read from address 0 of the following page.
+ - An _?Overflow_ error occurs on an attempt to read from the last address of pages 20, 21, and 63.
+ - An ?_Illegal_ Quantity error occurs if any argument is out of its respective range.
