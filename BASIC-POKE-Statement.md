@@ -25,7 +25,7 @@
    - The low byte of _value_ is written to the specified address and the high byte is written to the following address.
  - An _?Illegal Quantity_ error occurs if either argument is out of its respective range.
 
-**FORMAT:** POKE @page, _address_, _value_
+**FORMAT:** POKE @ _page_ , _address_, _value_
 
 **Action:** This syntax writes a one-byte (8-bits) binary value into a given memory location in a specified page . 
  - The _page_ specifies the RAM page to write to. It is an expression which can be reduced to an 8-bit integer. The allowed pages are:
@@ -36,7 +36,7 @@
  - The _value_ is an expression which can be reduced to an integer value of 0 to 255. 
  - An _?Illegal Quantity_ error occurs if any argument is out of its respective range.
 
-**FORMAT:** POKE! @page, _address_, _value_
+**FORMAT:** POKE! @ _page_ , _address_, _value_
 
 **Action:** Same as above, but writes a two-byte (16-bits) binary value.
  - _value_ is an expression which can be reduced to an integer in the range -65535 to 65535.    
