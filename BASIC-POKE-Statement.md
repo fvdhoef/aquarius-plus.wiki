@@ -5,9 +5,9 @@
 **FORMAT:** POKE _address_ , _value_
 
 **Action:** The POKE statement is used to write a one-byte (8-bits) binary value into a given memory location. 
- - The _location_ is an expression which must equal a value in the range of -65535 to 65535. 
- - The _value_ is an expression which can be reduced to an integer value of 0 to 255. 
- - If either argument is out of its respective range, the BASIC error message ?ILLEGAL QUANTITY occurs.
+ - _location_ is an expression which can be reduced to an integer in the range of -65535 to 65535. 
+ - _value_ is an expression which can be reduced to an integer in the range 0 to 255. 
+ - An ?Illegal Quantity error occurs if either argument is out of its respective range.
 
 ### Examples of POKE Statement:
 
@@ -21,14 +21,27 @@
 **FORMAT:** POKE! _address_ , _value_
 
 **Action:** Same as above, but writes a two-byte (16-bits) binary value.
- - The _value_ is an expression which can be reduced to an integer value of -65535 to 65535. 
+ - _value_ is an expression which can be reduced to an integer in the range -65535 to 65535.    
    - The low byte of _value_ is written to the specified address and the high byte is written to the following address.
- - If either argument is out of its respective range, the BASIC error message ?ILLEGAL QUANTITY occurs.
+ - An ?Illegal Quantity error occurs if either argument is out of its respective range.
 
 **FORMAT:** POKE @page, _address_, _value_
 
 **Action:** This syntax writes a one-byte (8-bits) binary value into a given memory location in a specified page . 
- - The _page_ specifies the RAM page to write to. The allowed values are:
-   * 
-The _location_ is an arithmetic expression which must equal a value in the range of -65535 to 65535. The _value_ is an expression which can be reduced to an integer value of 0 to 255. If either value is out of its respective range, the BASIC error message ?ILLEGAL QUANTITY occurs.
+ - The _page_ specifies the RAM page to write to. It is an expression which can be reduced to an 8-bit integer. The allowed pages are:
+   * 20 for Video RAM
+   * 21 for Character RAM
+   * 32 to 63 for main RAM
+ - The _location_ is a numeric expression which must be in the range of 0 to 16383. 
+ - The _value_ is an expression which can be reduced to an integer value of 0 to 255. 
+ - An ?Illegal Quantity error occurs if any argument is out of its respective range.
+
+**FORMAT:** POKE! @page, _address_, _value_
+
+**Action:** Same as above, but writes a two-byte (16-bits) binary value.
+ - _value_ is an expression which can be reduced to an integer in the range -65535 to 65535.    
+   - The low byte of _value_ is written to the specified address and the high byte is written to the following address.
+   - If _location_ is 16383 (the last byte of the page), the high byte is written to address 0 of the following page. 
+     - An ?Overflow error occurs on an attempt to write to the last byte of pages 20, 21, and 63.
+ - An ?Illegal Quantity error occurs if any argument is out of its respective range.
 
