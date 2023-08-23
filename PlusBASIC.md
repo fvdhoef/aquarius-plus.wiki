@@ -84,7 +84,7 @@ So, to do the same thing on the **Aquarius<sup>+</sup>** at the fine resolution,
 ```
 plus-BASIC0-line-demo-2.png
 
-Now we've fixed it! Interestingly, on the **Aquarius<sup>+</sup>**, the "bloxel" mode and pixel modes can work at the same time, so we could write a program that does draws one diagonal in "bloxel" mode and the other diagonal in bitmap mode:
+Now we've fixed it! Interestingly, on the **Aquarius<sup>+</sup>**, the "bloxel" mode and bitmap modes can work at the same time, so we could write a program that does draws one diagonal in "bloxel" mode and the other diagonal in bitmap mode:
 
 **PlusBASIC Line Combination Demo**
 ```
