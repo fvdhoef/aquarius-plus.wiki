@@ -82,7 +82,7 @@ So, to do the same thing on the **Aquarius<sup>+</sup>** at the fine resolution,
 20 REM Set Bitmap Mode Here
 30 LINEB (319,0)-(0,239)
 ```
-plus-BASIC0-line-demo-2.png
+plus-BASIC-line-demo-2.png
 
 Now we've fixed it!
 
@@ -95,7 +95,7 @@ Interestingly, on the **Aquarius<sup>+</sup>**, the "bloxel" mode and bitmap mod
 30 LINEB (319,0)-(0,239)
 40 LINE (0,0)-(79,71)
 ```
-plus-BASIC0-line-demo-3.png
+plus-BASIC-line-demo-3.png
 
 This draws a fine line from the upper right to lower left corners, and a coarse "bloxel" line from upper left to lower right. 
 
@@ -110,7 +110,7 @@ While the **bitmap mode** pixels are stored separately from those within the CHA
 30 LINEB (319,0)-(0,239),2
 40 LINE (0,0)-(79,71),1
 ```
-plus-BASIC0-line-demo-4.png
+plus-BASIC-line-demo-4.png
 
 Notice that since the coarse line is drawn second, its `RED` color overwrites the `GREEN` of the finer line within the 8x8 area of overlap. If we again repeatedly press the `RETURN` key to get the coarse line to scroll up and off, notice that the COLOR RAM beneath remains in place. This is because color value does not scroll with the character value. The small patch of `RED` in the middle of the fine line remains.
 
