@@ -41,30 +41,28 @@ plus-BASIC-line-demo-2.png
 
 Now we've fixed it!
 
-Interestingly, on the **Aquarius<sup>+</sup>**, the "bloxel" mode and bitmap modes can work at the same time, so we could write a program that draws one diagonal in "bloxel" mode and the other diagonal in bitmap mode:
+Interestingly, on the **Aquarius<sup>+</sup>**, the "bloxel" mode and bitmap modes can work at the same time, so we could write a program that draws one line in "bloxel" mode and the other line in bitmap mode:
 
 **PlusBASIC Line Combination Demo**
 ```
 10 CLS
 20 REM Set Bitmap Mode Here
 30 LINEB (319,0)-(0,239)
-40 LINE (0,0)-(79,71)
+40 LINE (79,0)-(0,71)
 ```
 plus-BASIC-line-demo-3.png
 
-This draws a fine line from the upper right to lower left corners, and a coarse "bloxel" line from upper left to lower right. 
+This draws a coarse "bloxel" line from upper right to lower left and then a fine line from the upper right on top of it. The problem is that for the most part, the "bloxel" line obscures the finer bitmap line. The "bloxels" used are actually combinations of sixty four **Aquarius<sup>+</sup>** character graphics that have been designed to represent a 2x3 grid of elements (2<sup>2x3</sup> = 64). Since they are characters, if you repeatedly hit the `RETURN` key in **immediate mode** the "bloxel" line will eventually scroll up the screen and disappear. The finer, bitmapped line will remain.
 
-The "bloxels" used are actually combinations of sixty four **Aquarius<sup>+</sup>** character graphics that have been designed to represent a 2x3 grid of elements (2<sup>2x3</sup> = 64). Since they are characters, if you repeatedly hit the `RETURN` key in **immediate mode** the "bloxel" line will eventually scroll up the screen and disappear. The finer, bitmapped line will remain.
-
-While the **bitmap mode** pixels are stored separately from those within the CHARACTER RAM, the underlying COLOR RAM settings are shared between the two. Let's expand our previous line combination demo by adding different colored lines. Both the `LINE` and `LINEB` commands have an optional color parameter after the x-y parameters which indicates the foreground (ink) color for the line. In our new cross-line demo, let's make the fine line `GREEN` (value 2) and the coarse line `RED`.
+Just as the **bitmap mode** pixels are stored separately from those within the CHARACTER RAM, the underlying COLOR RAM settings are also separated. Both the `LINE` and `LINEB` commands have an optional color parameter after the x-y parameters which indicates the foreground (ink) color for the line. In our new cross-line demo, let's draw a fine line in `GREEN` (value 2) over a coarse line in `RED`.
 
 **PlusBASIC Color Line Combination Demo**
 ```
 10 CLS
 20 REM Set Bitmap Mode Here
 30 LINEB (319,0)-(0,239),2
-40 LINE (0,0)-(79,71),1
+40 LINE (79,0)-(0,71),1
 ```
 plus-BASIC-line-demo-4.png
 
-Notice that since the coarse line is drawn second, its `RED` color overwrites the `GREEN` of the finer line within the 8x8 area of overlap. If we again repeatedly press the `RETURN` key to get the coarse line to scroll up and off, notice that the COLOR RAM beneath remains in place. This is because color value does not scroll with the character value. The small patch of `RED` in the middle of the fine line remains.
+**More to come...***
