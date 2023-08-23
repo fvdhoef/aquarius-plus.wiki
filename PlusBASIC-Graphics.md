@@ -4,7 +4,9 @@
 This page will introduce you to the **Aquarius<sup>+</sup>** graphics capabilities through the PlusBASIC programming environment. Since the PlusBASIC is an amalgamation of legacy Aquarius BASIC enviroments, we'll have to discuss the differences between the various graphics modes on the **Aquarius<sup>+</sup>**.
 
 ## Comparing Legacy BASIC Graphics Commands to PlusBASIC ##
-To fully unlock the capabilities of the **Aquarius<sup>+</sup>**, particularly those dealing with the advanced graphics and sound capabilities, commands from the earlier BASIC environments have to either be extended or new commands have to be added. For example, in the original stock Aquarius, there was no `LINE` command. Lines had to be drawn using a succession of `PSET` (pixel set) commands to draw individual pixels. In Aquarius Extended BASIC and MX BASIC, the `LINE (x1,y1)-(y1,y2)` command can be used. To draw a line diagonally from the upper right corner to the lower left corner of the screen, the following command would be used:
+To fully unlock the capabilities of the **Aquarius<sup>+</sup>**, particularly those dealing with the advanced graphics and sound capabilities, commands from the earlier BASIC environments have to either be extended or new commands have to be added. For example, in the original stock Aquarius, there was no `LINE` command. Lines had to be drawn using a succession of `PSET` (pixel set) commands to draw individual pixels.
+
+In Aquarius Extended BASIC and MX BASIC, the `LINE (x1,y1)-(y1,y2)` command can be used. To draw a line diagonally from the upper right corner to the lower left corner of the screen, the following command would be used:
 
 **Extended / MX BASIC**
 ```
