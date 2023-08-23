@@ -65,7 +65,8 @@ Just as the **bitmap mode** pixels are stored separately from those within the C
 ```
 plus-BASIC-line-demo-4.png
 
-Let's go back and look at that `0UT 224, 5` command we've been using. This tells the **Aquarius<sup>+</sup>** to go into Bitmap + Text mode (with text BEHIND the bitmap). For full details of how this is done, visit the IO Map section of the [Technical Resource Manual](https://github.com/fvdhoef/aquarius-plus/wiki/TRM%3A-Overview#io-map). The command `OUT 224, 5` sets the **VCTRL** (Video Control) register at port **224** to a value of **5**. Each of the bits in this register control the mode in which the **Aquarius<sup>+</sup>** operates:
+## The Graphics Mode Register ##
+Let's go back and look at that `0UT 224, 5` command we've been using. This tells the **Aquarius<sup>+</sup>** to go into Bitmap + Text mode (with text BEHIND the bitmap). The command `OUT 224, 5` sets the **VCTRL** (Video Control) register at port **224** to a value of **5**. Each of the bits in this register control the mode in which the **Aquarius<sup>+</sup>** operates:
 * **Bit 0** - Text Mode ON (1) or OFF (0)
 * **Bits 1 & 2** - Graphics Mode
   * Value 0 - All graphics modes disabled
@@ -119,6 +120,6 @@ If it's been a while since you've worked with binary math, let's look at the **V
     </tr>
 </table>
 
-And yes, you can also **read** the current value in the **VCTRL** register by using the `IN (224)` command, but since it returns a numeric value you'll have to process it to make use of it.
+And yes, you can also **read** the current value in the **VCTRL** register by using the `IN (224)` command, but since it returns a numeric value you'll have to process it to make use of it. For details on other **Aquarius<sup>+</sup>** registers, visit the IO Map section of the [Technical Resource Manual](https://github.com/fvdhoef/aquarius-plus/wiki/TRM%3A-Overview#io-map). 
 
 **More to come...***
