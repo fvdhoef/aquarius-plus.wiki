@@ -15,7 +15,7 @@ In Aquarius Extended BASIC and MX BASIC, the `LINE (x1,y1)-(y1,y2)` command can 
 ```
 ![MX BASIC line demonstration](https://github.com/fvdhoef/aquarius-plus/blob/37f96d46cccc8b7bfcc09c63b38468982497b921/EndUser/images/mx-BASIC-line-demo.png)
 
-On the **Aquarius<sup>+</sup>**, it should behave exactly the same way: a "bloxel" line (chunky pixels) drawn from the upper right to the lower left corner of the screen. But the **Aquarius<sup>+</sup>** has a high resolution bitmap mode, so we should be able to draw a much finer line. To differentiate a bitmapped graphics routine from a "bloxel" routine, we use the extended command `LINEB (x1,y1)-(x2,y2)`... think of it as LINE BITMAP...
+On the **Aquarius<sup>+</sup>**, it should behave exactly the same way: a "bloxel" line (chunky pixels) is drawn from the upper right to the lower left corner of the screen. But the **Aquarius<sup>+</sup>** has a high resolution bitmap mode, so we should be able to draw a much finer line. To differentiate a bitmapped graphics routine from a "bloxel" routine, we use the extended command `LINEB (x1,y1)-(x2,y2)`... think of it as LINE BITMAP...
 
 **PlusBASIC**
 ```
