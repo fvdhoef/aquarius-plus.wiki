@@ -6,7 +6,7 @@ This page will introduce you to the **Aquarius<sup>+</sup>** graphics capabiliti
 ## Comparing Legacy BASIC Graphics Commands to PlusBASIC ##
 To fully unlock the capabilities of the **Aquarius<sup>+</sup>**, particularly those dealing with the advanced graphics and sound capabilities, commands from the earlier BASIC environments have to either be extended or new commands have to be added. For example, in the original stock Aquarius, there was no `LINE` command. Lines had to be drawn using a succession of `PSET` (pixel set) commands to draw individual pixels.
 
-However, in Aquarius Extended BASIC and MX BASIC, a `LINE (x1,y1)-(y1,y2)` command exists. To draw a line diagonally from the upper right corner to the lower left corner of the screen, the following program could be used:
+However, in Aquarius Extended BASIC and MX BASIC, a `LINE (x1,y1)-(y1,y2)` command exists. To draw a line diagonally from the upper right corner to the lower left corner of the screen, type in and run the following short program:
 
 **Extended / MX BASIC**
 ```
