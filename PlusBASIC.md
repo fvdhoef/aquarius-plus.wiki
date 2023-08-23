@@ -5,5 +5,6 @@ The **Aquarius<sup>+</sup>** uses a modern implementation of the original Aquari
 To fully unlock the capabilities of the **Aquarius<sup>+</sup>**, particularly those dealing with the advanced graphics and sound capabilities, commands from the earlier BASIC environments have to either be extended or new commands have to be added. For example, in Aquarius Extended BASIC (and MX BASIC), the command to draw a line diagonally from the upper left corner to the lower right corner of the screen would look like this:
 
 ```
-LINE (40,0)-(40,71)
+10 CLS
+20 LINE (0,0)-(79,71)
 ```
