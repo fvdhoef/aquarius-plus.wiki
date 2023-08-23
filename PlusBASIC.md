@@ -72,7 +72,7 @@ plus-BASIC-line-demo-1.png
 
 But wait, it only drew a small line in the upper left corner, not across the full screen! That's because the resolution of the LINEB command is about four times greater than the original LINE command:
 * Aquarius "bloxel" resolution = 80 x 72, (0 to 79) x (0 to 71)
-* **Aquarius<sup>+</sup>** pixel resolution = 320 x 240, (0 to 319) x (0 to 239)
+* **Aquarius<sup>+</sup>** bitmap resolution = 320 x 240, (0 to 319) x (0 to 239)
 
 So, to do the same thing on the **Aquarius<sup>+</sup>** at the fine resolution, you have to expand the x and y values to the full range of pixels:
 
