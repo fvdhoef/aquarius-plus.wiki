@@ -99,7 +99,7 @@ plus-BASIC-line-demo-3.png
 
 This draws a fine line from the upper right to lower left corners, and a coarse "bloxel" line from upper left to lower right. 
 
-The "bloxels" used are actually combinations of sixty four **Aquarius<sup>+</sup>** character graphics that have been designed to represent a 2x3 grid of elements (2<sup>6</sup> = 64). Since they are characters, if you repeatedly hit the `RETURN` key in **immediate mode** the "bloxel" line will eventually scroll up the screen and disappear. The finer, bitmapped line will remain.
+The "bloxels" used are actually combinations of sixty four **Aquarius<sup>+</sup>** character graphics that have been designed to represent a 2x3 grid of elements (2<sup>2x3</sup> = 64). Since they are characters, if you repeatedly hit the `RETURN` key in **immediate mode** the "bloxel" line will eventually scroll up the screen and disappear. The finer, bitmapped line will remain.
 
 While the **bitmap mode** pixels are stored separately from those within the CHARACTER RAM, the underlying COLOR RAM settings are shared between the two. Let's expand our previous line combination demo by adding different colored lines. Both the `LINE` and `LINEB` commands have an optional color parameter after the x-y parameters which indicates the foreground (ink) color for the line. In our new cross-line demo, let's make the fine line `GREEN` (value 2) and the coarse line `RED`.
 
