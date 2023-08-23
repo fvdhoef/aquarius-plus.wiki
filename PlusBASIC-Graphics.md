@@ -20,7 +20,7 @@ On the **Aquarius<sup>+</sup>**, it should behave exactly the same way: a "bloxe
 **PlusBASIC**
 ```
 10 CLS
-20 REM Set Bitmap Mode here
+20 OUT 224, 5
 30 LINEB (79,0)-(0,71)
 ```
 plus-BASIC-line-demo-1.png
@@ -34,7 +34,7 @@ So, to do the same thing on the **Aquarius<sup>+</sup>** at the fine resolution,
 **PlusBASIC LineB Demo**
 ```
 10 CLS
-20 REM Set Bitmap Mode Here
+20 OUT 224, 5
 30 LINEB (319,0)-(0,239)
 ```
 plus-BASIC-line-demo-2.png
@@ -46,7 +46,7 @@ Interestingly, on the **Aquarius<sup>+</sup>**, the "bloxel" mode and bitmap mod
 **PlusBASIC Line Combination Demo**
 ```
 10 CLS
-20 REM Set Bitmap Mode Here
+20 OUT 224, 5
 30 LINEB (319,0)-(0,239)
 40 LINE (79,0)-(0,71)
 ```
@@ -59,10 +59,66 @@ Just as the **bitmap mode** pixels are stored separately from those within the C
 **PlusBASIC Color Line Combination Demo**
 ```
 10 CLS
-20 REM Set Bitmap Mode Here
+20 OUT 224, 5
 30 LINEB (319,0)-(0,239),2
 40 LINE (79,0)-(0,71),1
 ```
 plus-BASIC-line-demo-4.png
+
+Let's go back and look at that `0UT 224, 5` command we've been using. This tells the **Aquarius<sup>+</sup>** to go into Bitmap + Text mode (with text BEHIND the bitmap). For full details of how this is done, visit the IO Map section of the [Technical Resource Manual](https://github.com/fvdhoef/aquarius-plus/wiki/TRM%3A-Overview#io-map). The command `OUT 224, 5` sets the **VCTRL** (Video Control) register at port **224** to a value of **5**. Each of the bits in this register control the mode in which the **Aquarius<sup>+</sup>** operates:
+* **Bit 0** - Text Mode ON (1) or OFF (0)
+* **Bits 1 & 2** - Graphics Mode
+  * Value 0 - All graphics modes disabled
+  * Value 1 - 64 x 32 Color Tilemap mode ON
+  * Value 2 - 320 x 200 Bitmap mode ON
+  * Value 3 - Currently unused
+* **Bit 3** - Sprites enabled ON (1) or OFF (0)
+* **Bit 4** - Text is in FRONT (1) of graphics layer or BEHIND (0)
+
+If it's been a while since you've worked with binary math, let's look at the **VCTRL** register another way...
+<table>
+    <tr>
+        <th>Bit&nbsp;7</th>
+        <th>Bit&nbsp;6</th>
+        <th>Bit&nbsp;5</th>
+        <th>Bit&nbsp;4</th>
+        <th>Bit&nbsp;3</th>
+        <th>Bit&nbsp;2</th>
+        <th>Bit&nbsp;1</th>
+        <th>Bit&nbsp;0</th>
+    </tr>
+    <tr>
+        <td colspan="3" align="center">Unused</td>
+        <td colspan="1" align="center">Text Priority</td>
+        <td colspan="1" align="center">Sprites Enable</td>
+        <td colspan="2" align="center">Graphics Mode</td>
+        <td colspan="1" align="center">Text Mode</td>
+    </tr>
+    <tr>
+        <td colspan="1" align="center">0</td>
+        <td colspan="1" align="center">0</td>
+        <td colspan="1" align="center">0</td>
+        <td colspan="1" align="center">0</td>
+        <td colspan="1" align="center">0</td>
+        <td colspan="1" align="center"><b>1</b></td>
+        <td colspan="1" align="center">0</td>
+        <td colspan="1" align="center"><b>1</b></td>
+    </tr>
+    <tr>
+        <td colspan="1" align="center">128</td>
+        <td colspan="1" align="center">64</td>
+        <td colspan="1" align="center">32</td>
+        <td colspan="1" align="center">16</td>
+        <td colspan="1" align="center">8</td>
+        <td colspan="1" align="center"><b>4</b></td>
+        <td colspan="1" align="center">2</td>
+        <td colspan="1" align="center"><b>1</b></td>
+    </tr>
+    <tr>
+       <td colspan="8" align="center"><b>4 + 1 = 5</b> ⏩ Bitmap mode ON & Text mode ON & Text priority OFF (behind)</td>
+    </tr>
+</table>
+
+And yes, you can also **read** the current value in the **VCTRL** register by using the `IN (224)` command, but since it returns a numeric value you'll have to process it to make use of it.
 
 **More to come...***
