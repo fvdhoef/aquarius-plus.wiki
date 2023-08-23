@@ -173,4 +173,4 @@ Now that you've explored a bit with the **Aquarius<sup>+</sup>**, you can also b
 * Connect your **Aquarius<sup>+</sup>** to a [Bluetooth](Bluetooth) controller for a more comfortable gaming experience.
 
 ## Conclusion
-There are many more commands and parameters that can be used to work with files on the **Aquarius<sup>+</sup>** SD card. The [PlusBASIC](PlusVASIC) guide offers more BASIC programming tips and tricks to unlock the features of the **Aquarius<sup>+</sup>**, or you can explore the [Developer Guide](Software%20Development%20Kit), a fully featured programming guide for the **Aquarius<sup>+</sup>**.
+There are many more commands and parameters that can be used to work with files on the **Aquarius<sup>+</sup>** SD card. The [PlusBASIC](PlusBASIC) guide offers more BASIC programming tips and tricks to unlock the features of the **Aquarius<sup>+</sup>**, or you can explore the [Developer Guide](Software%20Development%20Kit), a fully featured programming guide for the **Aquarius<sup>+</sup>**.
