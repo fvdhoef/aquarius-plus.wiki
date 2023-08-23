@@ -36,7 +36,7 @@ If the content above sounds interesting, there are a two environments in which y
 While getting your hands on an **Aquarius<sup>+</sup>** is the first order of business, the next question to consider is *"How will I be using and interacting with the **Aquarius<sup>+</sup>** now that I have an environment in which to work with it?"*
 
 There are four pathways to explore:
-* **User** - Continue reviewing the [Aquarius<sup>+</sup> User Guide](User%20Guide) (this document) to see all of the ways you can play with legacy Aquarius software, program and save applications in BASIC, and try out new titles that are specifically designed for the platform.
+* **User** - Continue on to the [Aquarius<sup>+</sup> Quick Start](Quick%20Start) guide to the hardware, as well as how to program and save applications in BASIC, and try out new titles that are specifically designed for the platform.
 * **Developer** - Level up your **Aquarius<sup>+</sup>** skills by delving into the [Aquarius<sup>+</sup> Developer Guide](Software%20Development%20Kit), which goes into the details of BASIC programming, but also expands into the high-performance tools such as the C and Assembly languages for optimum performance and flexibility.
 * **Maker** - Put your own mark on the **Aquarius<sup>+</sup>** by reading the [Aquarius<sup>+</sup> Maker Guide](Maker%20Guide), a step-by-step set of instructions on how to make (and sell!) your own **Aquarius<sup>+</sup>** systems.
 * **Designer** - Peek behind the curtains of how the **Aquarius<sup>+</sup>** works under the hood by reviewing the [Aquarius<sup>+</sup> Designer Guide](Technical%20Reference%20Manual), offering insight as to where the platform is headed, and how you can be a part of the ever-evolving story behind the platform.
