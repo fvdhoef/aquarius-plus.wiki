@@ -52,9 +52,9 @@ Interestingly, on the **Aquarius<sup>+</sup>**, the "bloxel" mode and bitmap mod
 ```
 plus-BASIC-line-demo-3.png
 
-This draws a coarse "bloxel" line from upper right to lower left and then a fine line from the upper right on top of it. The problem is that for the most part, the "bloxel" line obscures the finer bitmap line. The "bloxels" used are actually combinations of sixty four **Aquarius<sup>+</sup>** character graphics that have been designed to represent a 2x3 grid of elements (2<sup>2x3</sup> = 64). Since they are characters, if you repeatedly hit the `RETURN` key in **immediate mode** the "bloxel" line will eventually scroll up the screen and disappear. The finer, bitmapped line will remain.
+This draws a coarse "bloxel" line from upper right to lower left and then a fine line on top of it. The problem is that for the most part, the "bloxel" line obscures the finer bitmap line. The "bloxels" used are actually combinations of sixty four **Aquarius<sup>+</sup>** character graphics that have been designed to represent a 2x3 grid of elements (2<sup>2x3</sup> = 64). Since they are characters, if you repeatedly hit the `RETURN` key in **immediate mode** the "bloxel" line will eventually scroll up the screen and disappear. The finer, bitmapped line will remain. But let's address the color issue...
 
-Just as the **bitmap mode** pixels are stored separately from those within the CHARACTER RAM, the underlying COLOR RAM settings are also separated. Both the `LINE` and `LINEB` commands have an optional color parameter after the x-y parameters which indicates the foreground (ink) color for the line. In our new cross-line demo, let's draw a fine line in `GREEN` (value 2) over a coarse line in `RED`.
+Just as the **bitmap mode** pixels are stored separately from those within the CHARACTER RAM, the COLOR RAM settings for characters are also separated from bitmaps. Both the `LINE` and `LINEB` commands have an optional color parameter (after the x-y parameters) which indicates the foreground (ink) color for the line. In our new cross-line demo, let's draw a fine line in `GREEN` (value 2) over a coarse line in `RED`.
 
 **PlusBASIC Color Line Combination Demo**
 ```
