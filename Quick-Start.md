@@ -73,16 +73,16 @@ Now that we know where all the ports are and what they do, it's time to plug eve
 3. **Power** - To power the **Aquarius<sup>+</sup>**, a USB Micro B power source of at least 1.4 amps is needed.
     - Before plugging in this cord, make sure that the power switch is off (to the LEFT when facing the FRONT of the **Aquarius<sup>+</sup>**).
     - Take care in plugging and unplugging the USB power. While a fortified USB Micro B port is used, excessive stress on the port can cause the solder lugs to fail.
-    - Wait until instructed to below before turning on the **Aquarius<sup>+</sup>**.
+    - Wait until instructed (below) before turning on the **Aquarius<sup>+</sup>**.
 4. **USB Keyboard** - Connect your wired [USB Keyboard](Keyboard) (or dongle-based wireless keyboard).
     - Note that keyboards with internal USB hubs will not work at this time.
     - Devices other than keyboards (mice, controllers, etc.) are not currently supported.
-5. **SD Card** - Typically, your **Aquarius<sup>+</sup>** will ship with a pre-formatted SD card that contains starter files from the [**sdcard**](https://github.com/fvdhoef/aquarius-plus/tree/master/EndUser/sdcard) section of this repository. Make sure it is inserted AT STARTUP or you will get an error when trying to access the disk.
+5. **SD Card** - Typically, your **Aquarius<sup>+</sup>** will ship with a pre-formatted SD card that contains starter files from the [**sdcard**](https://github.com/fvdhoef/aquarius-plus/tree/master/EndUser/sdcard) section of this repository.
     - The SD card port features a click-in/click-out port that more carefully "ejects" the media.
     - Make sure the SD card LOCK is not turned on, otherwise you will not be able to `SAVE` files.
-    - A feature is in the works to allow hot-swapping of SD cards without generating the error.
+    - SD cards are hot-swappable, so you can change cards even while the **Aquarius<sup>+</sup>** is turned on.
 6. **Hand Controllers** - If you have legacy Aquarius Hand Controllers you want to use with the system, plug them in now to the ports on the front of the **Aquarius<sup>+</sup>**... left is controller 1 and right is controller 2.
-    - Note that at this time, non-Aquarius controllers are not supported.
+    - Note that at this time, non-Aquarius controllers with DB9 plugs are not supported (i.e. Atari-style or Sega joysticks, Intellivision II control pads, Amiga mouse, etc.).
     - If you don't have legacy Aquarius Hand Controllers, you can pair some [Bluetooth](Bluetooth) controllers instead.
 7. **Data Recorder** - If you have a legacy Aquarius Data Recorder, you can connect it to the **Aquarius<sup>+</sup>** using a pair of 1/8" / 3mm audio cables.
     - The OUT to Cassette Port goes into the "mic" or "in" port on the recorder.
