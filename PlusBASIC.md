@@ -6,7 +6,7 @@ The **Aquarius<sup>+</sup>** uses a modern implementation of the original Aquari
 ## Immediate vs. Program Modes ##
 When interacting with a command-line based system like the **Aquarius<sup>+</sup>**, there are tasks that need to be done quickly, without writing a program to execute them. This is known as **Immediate Mode**, where commands are entered in a single line with no line numbers preceeding them. To begin we'll perform two tasks. The first is the `FRE(0)` command, which returns the amount of **FREe** RAM available for a BASIC program. It is just a number, so to show it on the screen, we have to tell the system to show it by using the `PRINT` command in front of it. Next is the command to list the contents of the current **DIRrectory** on the SD card, `DIR`. It already prints out the contents to the screen, so we don't have to add the `PRINT` command in front of it (in fact, the **Aquarius<sup>+</sup>** will complain if we do!). So, here are our two **immediate mode** commands:
 
-** Immediate Mode Example **
+**Immediate Mode Example**
 ```
 PRINT FRE(0)
 -32280
@@ -20,7 +20,7 @@ Ok
 ``` 
 We could even string the two **immediate mode** commands together by using the `:` joining command...
 
-** Immediate Mode Compound Statement Example **
+**Immediate Mode Compound Statement Example**
 ```
 PRINT FRE(0):DIR
 -32274
@@ -34,7 +34,7 @@ This allows a small amount of sequential processing to be done in a single **imm
 
 Sometimes more logic or user interaction is needed, so a series of commands need to be chained together to complete the task along with looping, branching, or user input. This is known as **Program Mode**. In **program mode** commands are entered as a series of lines, each preceeded by a sequence of line numbers:
 
-** Program Mode Example **
+**Program Mode Example**
 ```
 10 print fre(0)
 20 dir
