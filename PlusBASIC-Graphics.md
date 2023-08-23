@@ -69,10 +69,10 @@ plus-BASIC-line-demo-4.png
 Let's go back and look at that `0UT 224, 5` command we've been using. This tells the **Aquarius<sup>+</sup>** to go into Bitmap + Text mode (with text BEHIND the bitmap). The command `OUT 224, 5` sets the **VCTRL** (Video Control) register at port **224** to a value of **5**. Each of the bits in this register control the mode in which the **Aquarius<sup>+</sup>** operates:
 * **Bit 0** - Text Mode ON (1) or OFF (0)
 * **Bits 1 & 2** - Graphics Mode
-  * Value 0 - All graphics modes disabled
-  * Value 1 - 64 x 32 Color Tilemap mode ON
-  * Value 2 - 320 x 200 Bitmap mode ON
-  * Value 3 - Currently unused
+  * **00** - All graphics modes disabled
+  * **01** - 64 x 32 Color Tilemap mode ON
+  * **10** - 320 x 200 Bitmap mode ON
+  * **11** - Currently unused
 * **Bit 3** - Sprites enabled ON (1) or OFF (0)
 * **Bit 4** - Text is in FRONT (1) of graphics layer or BEHIND (0)
 
