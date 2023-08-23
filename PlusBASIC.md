@@ -4,9 +4,9 @@
 The **Aquarius<sup>+</sup>** uses a modern implementation of the original Aquarius BASIC called **PlusBASIC** with features from a variety of sources, including Extended BASIC, USB BASIC, MX BASIC, and GW-BASIC. The goal is to allow programs written for the original Aquarius to run, as-is, so that the legacy software will continue to function. Software that has been released for the Micro Expander / Aquarius MX should also run, as most of the commands are structured in the same way.
 
 ## Immediate vs. Program Modes ##
-When interacting with a command-line based system like the **Aquarius<sup>+</sup>**, there are tasks that need to be done quickly, without writing a program to execute them. This is known as **Immediate Mode**. **Immediate mode** commands are entered in a single line, with no line numbers preceeding them. We'll perform two tasks. The first is the `FRE(0)` command, which returns the amount of **FREe** RAM available for a BASIC program. It is just a number, so to show it on the screen, we have to tell the system to show it by using the `PRINT` command in front of it. Next is the command to list the contents of the current **DIRrectory** on the SD card, `DIR`. It already prints out the contents to the screen, so we don't have to add the `PRINT` command in front of it (in fact, the **Aquarius<sup>+</sup>** will complain if we do!). So, here are our two **immediate mode** commands:
+When interacting with a command-line based system like the **Aquarius<sup>+</sup>**, there are tasks that need to be done quickly, without writing a program to execute them. This is known as **Immediate Mode** where commands are entered in a single line, with no line numbers preceeding them. To begine, we'll perform two tasks. The first is the `FRE(0)` command, which returns the amount of **FREe** RAM available for a BASIC program. It is just a number, so to show it on the screen, we have to tell the system to show it by using the `PRINT` command in front of it. Next is the command to list the contents of the current **DIRrectory** on the SD card, `DIR`. It already prints out the contents to the screen, so we don't have to add the `PRINT` command in front of it (in fact, the **Aquarius<sup>+</sup>** will complain if we do!). So, here are our two **immediate mode** commands:
 
-** Immediate Mode Examples **
+** Immediate Mode Example **
 ```
 PRINT FRE(0)
 -32280
@@ -20,7 +20,7 @@ Ok
 ``` 
 We could even string the two **immediate mode** commands together by using the `:` joining command...
 
-** Immediate Mode Compound Statements **
+** Immediate Mode Compound Statement Example **
 ```
 PRINT FRE(0):DIR
 -32274
