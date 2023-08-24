@@ -18,9 +18,9 @@
 
 # TIME$
 
-**TYPE:** System function 
+**TYPE:** _plusBASIC_ System function 
 
-**FORMAT: TIME$ ** 
+**FORMAT:** TIME$
 
 **Action:** Returns a string containing the current time.
  - The returned string is in the format "HHmmss" (two digit hour in the range 0 - 23, two digit minute, and two digit second).
@@ -36,9 +36,9 @@
 
 # DATETIME$
 
-**TYPE:** System function 
+**TYPE:** _plusBASIC_ System function 
 
-**FORMAT: DATETIME$ ** 
+**FORMAT:** DATETIME$ 
 
 **Action:** Returns a string containing the current date and time.
  - The returned string is in the format "YYYYMMDDHHmmss".
@@ -48,4 +48,3 @@
 
 ` PRINT DATETIME$ `
 > Prints the current date and time.
-
