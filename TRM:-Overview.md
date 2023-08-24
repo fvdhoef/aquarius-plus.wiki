@@ -37,16 +37,19 @@ When setting the **_Overlay RAM_** bit of the **BANK**x registers, the memory at
 
 Video RAM used by tile / bitmap / sprite engine.
 
-| Offset        | Description                       |
-| ------------- | --------------------------------- |
-| $0000 - $1F3F | 8KB Bitmap RAM                    |
-| $2000 - $23E7 | 1KB Bitmap color RAM (40x25)      |
-| $0000 - $0FFF | 4KB Tile map 64x32                |
-| $0000 - $3FFF | 16KB Tile data (max 512 patterns) |
+| Offset        | Description                         |
+| ------------- | ----------------------------------- |
+| $0000 - $1F3F | 8KB Bitmap (1bpp) RAM               |
+| $2000 - $23E7 | 1KB Bitmap (1bpp) Color RAM (40x25) |
+| $0000 - $3E7F | 16KB Bitmap (4bpp) RAM              |
+| $0000 - $0FFF | 4KB Tile map 64x32                  |
+| $0000 - $3FFF | 16KB Tile data (max 512 patterns)   |
 
 As seen in above table, the address ranges overlap. Since bitmap mode and tile mode are mutual exclusive, this doesn't pose a problem. The amount of available tile data that can be used for sprites is dependent on the selected mode.
 
-**_Bitmap mode_** uses the _bitmap RAM_ (@ $0000). It uses 1 bit per pixel to determine if a pixel is set or clear. The actual color index is determined by the _bitmap color RAM_ (@ $2000), which specifies the foreground/background color index per 8x8 pixels (similar to text color RAM). This color index is used to lookup the actual color in the tile/bitmap palette.
+**_Bitmap mode (1bpp)_** uses the _bitmap RAM_ (@ $0000). It uses 1 bit per pixel to determine if a pixel is set or clear. The actual color index is determined by the _bitmap color RAM_ (@ $2000), which specifies the foreground/background color index per 8x8 pixels (similar to text color RAM). This color index is used to lookup the actual color in the tile/bitmap palette.
+
+**_Bitmap mode (4bpp)_** uses the _bitmap RAM_ (@ $0000). It uses 4 bits per pixel to determine the pixel color index. This color index is used to lookup the actual color in the tile/bitmap palette.
 
 **_Tile mode_** uses the _tile map_ (@ $3000) to determine which 8x8 pattern to display. This pattern is identified by an index which specifies a base address in video RAM: `vram_address = tile_idx * 32`. Each tile pattern uses 4 bits per pixel to specify the color index for each pixel. This color index is used to lookup the actual color in the tile/bitmap palette.
 
@@ -76,12 +79,12 @@ The **_tile map scroll registers_** determine which part of the **_tile map_** i
 
 ### Graphics mode
 
-| Value | Description       |
-| ----: | ----------------- |
-|     0 | Disabled          |
-|     1 | 64x32 tilemap     |
-|     2 | 320x200 bitmapped |
-|     3 | -                 |
+| Value | Description                                                      |
+| ----: | ---------------------------------------------------------------- |
+|     0 | Disabled                                                         |
+|     1 | 64x32 tilemap                                                    |
+|     2 | 320x200 bitmapped (1bpp - fg/bg color selectable per 8x8 pixels) |
+|     3 | 160x200 bitmapped (4bpp)                                         |
 
 # Video RAM data
 
