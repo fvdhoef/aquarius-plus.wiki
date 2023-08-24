@@ -1,6 +1,6 @@
 # PEEK
 
-**TYPE:** System Integer Function
+**TYPE:** _BASIC_ System Function
 
 ***
 
@@ -19,6 +19,7 @@ Action: The PEEK function is used to read a one-byte (8-bit) binary value from a
 
 ## _Coming soon:_
 
+_plusBASIC enhancement_
 
 **FORMAT:** PEEK! ( _address_ )
 
@@ -32,6 +33,7 @@ Action: As above, but reads a two-byte (16-bit) value.
 > Returns address of BASIC variable table
 
 ***
+_plusBASIC enhancement_
 
 **FORMAT:** PEEK ( @ _page_ , _address_ )
 
@@ -42,6 +44,7 @@ Action: This syntax reads a one-byte (8-bit) binary value from a given memory lo
  - An _?Illegal Quantity_ error occurs if any argument is out of its respective range.
 
 ***
+_plusBASIC enhancement_
 
 **FORMAT:** PEEK! ( @ _page_ , _address_ )
 
