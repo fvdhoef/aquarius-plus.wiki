@@ -1,8 +1,8 @@
 # DATE$
 
-**TYPE:** System function 
+**TYPE:** _plusBASIC_ System function 
 
-**FORMAT: DATE$ ** 
+**FORMAT:** DATE$
 
 **Action:** Returns a string containing the current date.
  - The returned string is in the format "YYYYMMDD" (four digit year, two digit month, and two digit day of month).
