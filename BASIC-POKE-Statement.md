@@ -1,6 +1,6 @@
 # POKE
 
-**TYPE:** System Statement
+**TYPE:** _BASIC_ System statement
 
 ***
 
@@ -21,6 +21,7 @@
 ***
 
 ## _Coming soon:_
+_plusBASIC enhancement_
 
 **FORMAT:** POKE! _address_ , _word_
 
@@ -30,6 +31,7 @@
  - An _?Illegal Quantity_ error occurs if either argument is out of its respective range.
 
 ***
+_plusBASIC enhancement_
 
 **FORMAT:** POKE @ _page_ , _address_, _byte_
 
@@ -43,6 +45,7 @@
  - An _?Illegal Quantity_ error occurs if any argument is out of its respective range.
 
 ***
+_plusBASIC enhancement_
 
 **FORMAT:** POKE! @ _page_ , _address_, _word_
 
