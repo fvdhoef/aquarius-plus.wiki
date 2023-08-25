@@ -14,7 +14,7 @@
 ` PRINT IN(252) `
 > Prints cassette port input status
 
-` S=IN($FE) `
+` S=IN(254) `
 > Set variable S to Printer Ready status
 
 ***
