@@ -15,13 +15,13 @@
 > Prints cassette port input status
 
 ` S=IN(254) `
-> Set variable S to Printer Ready status
+> Sets variable S to Printer Ready status
 
 ***
 
 **FORMAT:** IN ( _address_ )
 
-**Action:** Reads a byte from the I/O port specified by east significant byte of *address*.
+**Action:** Reads a byte from the I/O port specified by the least significant byte of *address*.
   - _address_ is an expression that reduces to in integer in the range -32768 to 32767.
   - Advanced: During the read, _address_ is put on the Z80 address bus.
 
