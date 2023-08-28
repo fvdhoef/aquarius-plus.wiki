@@ -1,3 +1,4 @@
 # BASIC Programming
 
-- **[Basic Statements and Functions](BASIC-Statements-and-Functions)** 
+- **[Constants and Variables](Constants-and-Variables)** 
+- **[Statements and Functions](BASIC-Statements-and-Functions)** 
