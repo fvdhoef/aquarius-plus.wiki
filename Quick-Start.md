@@ -63,13 +63,13 @@ Also on the bottom are the four screws which hold the case together. Note that t
 
 ## **Plugging In Peripherals**
 Now that we know where all the ports are and what they do, it's time to plug everything into your **Aquarius<sup>+</sup>**. Here's the recommended order and settings of the equipment:
-1. **VGA Monitor** - Since the VGA connector is on the back and the VGA cable is typically the bulkiest, it's recommended that you start with it.
-    - Most modern multisync monitors will work fine with the **Aquarius<sup>+</sup>**, but it's recommended that widescreen monitors be set to 4:3 aspect ratio rather than 16:9/Wide. This displays the **Aquarius<sup>+</sup>** content in the way it was designed.
-    - If you prefer to use an HDMI monitor, there are many inexpensive options to convert VGA to HDMI, some of which even allow patching in the **Aquarius<sup>+</sup>** audio signal, but make sure that your monitor actually HAS speakers before driving yourself nuts trying to figure out why sound doesn't work.
-2. **Audio Out** - While we're in the back, working with the monitor, it's best to plug in the audio as well.
+1. **Audio Out** - The audio plug is the most noisy when plugging in because the signals are each touched as the plug is inserted, including ground. This can cause issues on some speakers (buzzing, clicks, pops, etc.) so we plug this cable in first BEFORE there are other grounded cables connected that could make an audio loop to ground (humming noise).
     - If you're attaching to a set of powered speakers, a common 1/8" / 3mm STEREO cable is plugged into the back of the **Aquarius<sup>+</sup>**. Sometimes these are pre-attached to the speakers. Sometimes an additional cable is needed, but most people who have used computers in the past will have at least one of these cables in their "tech drawer".
     - If you're planning on using a set of headphones, note that the audio level coming from the back of the **Aquarius<sup>+</sup>** can be louder in some headphones, so use caution.
     - If you're planning on patching the **Aquarius<sup>+</sup>** audio into a VGA to HDMI converter (with audio injection), an 1/8" / 3mm STEREO cable will be needed.
+2. **VGA Monitor** - Since the VGA connector is also on the back and the VGA cable is typically the bulkiest, it's recommended that you connect it next.
+    - Most modern multisync monitors will work fine with the **Aquarius<sup>+</sup>**, but it's recommended that widescreen monitors be set to 4:3 aspect ratio rather than 16:9/Wide. This displays the **Aquarius<sup>+</sup>** content in the way it was designed.
+    - If you prefer to use an HDMI monitor, there are many inexpensive options to convert VGA to HDMI, some of which even allow patching in the **Aquarius<sup>+</sup>** audio signal, but make sure that your monitor actually HAS speakers before driving yourself nuts trying to figure out why sound doesn't work.
 3. **Power** - To power the **Aquarius<sup>+</sup>**, a USB Micro B power source of at least 1.4 amps is needed.
     - Before plugging in this cord, make sure that the power switch is off (to the LEFT when facing the FRONT of the **Aquarius<sup>+</sup>**).
     - Take care in plugging and unplugging the USB power. While a fortified USB Micro B port is used, excessive stress on the port can cause the solder lugs to fail.
