@@ -1,4 +1,4 @@
-# KEYWORD
+# LOAD
 
 **TYPE:** _USB BASIC_ typeof [statement|function]
 
@@ -34,16 +34,26 @@
      - A file containing too much array data will be truncated to fit in the array.
  - `?Bad file` results if file is not array data in CAQ format.
  
-***Examples:***
+***Example:***
 ```
 DIM A[99]
 LOAD "data.caq",*A
 ```
 > Loads contents of array file `data.caq` into array A[].
 
+**FORMAT:** LOAD *filespec* , *address*
+
+**Action:** Loads contents of binary file *filespec* on SD card into memory.
+ - *filespec* is a string expression containing an optional path and the full file name.
+ - *address* is the starting location in memory to that the file will be loaded to.
+
+***Example:***
+` LOAD "capture.scr",12288 `
+> Loads the file "capture.scr" into SCREEN RAM.
+
 ***
 _plusBASIC enhancement_
 
-**FORMAT:** 
+**FORMAT:** LOAD *filespec* , @ *page*, *address*
 
 
