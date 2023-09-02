@@ -15,8 +15,7 @@ Some examples of integer constants are:
   
 **_NOTE: Do NOT put commas inside any number. For example, always type 32,000 as 32000. If you put a comma in the middle of a number you will get the BASIC error message ?SYNTAX ERROR._**
 
-**_Advanced:_** Integers are stored in memory as floating-point numbers
-(see below).
+**_Advanced:_** Integers are stored in memory as [Floating-Point Numbers](Floating-Point-Constants).
 
 ***
 ## _plusBASIC enhancements_
