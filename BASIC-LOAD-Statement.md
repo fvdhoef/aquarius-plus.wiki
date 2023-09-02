@@ -43,17 +43,28 @@ LOAD "data.caq",*A
 
 **FORMAT:** LOAD *filespec* , *address*
 
-**Action:** Loads contents of binary file *filespec* on SD card into memory.
+**Action:** Loads contents of binary file on SD card into memory.
  - *filespec* is a string expression containing an optional path and the full file name.
- - *address* is the starting location in memory to that the file will be loaded to.
+ - *address* is the starting location in memory that the file will be loaded to.
 
 ***Example:***
 ` LOAD "capture.scr",12288 `
-> Loads the file "capture.scr" into SCREEN RAM.
+> Loads the file `capture.scr` into SCREEN RAM.
 
 ***
 _plusBASIC enhancement_
 
 **FORMAT:** LOAD *filespec* , @ *page*, *address*
 
+**Action:** Loads contents of binary file on SD card into memory in specified RAM page.
+ - *filespec* is a string expression containing an optional path and the full file name.
+ - *page* is the RAM page to load the file contents into.
+   - Valid pages are 20 (Video RAM), 21 (Character RAM), and 32 through 63.
+   - Pages 32 through 39 are reserved for use by BASIC and should not be loaded into.
+ - *address* is the starting location in memory that the file will be loaded to.
+ - If the loaded data extends beyond the end of a page, the load will rollover to the beginning of the following page.
+   - `Overflow` results if the data extends beyond the end of page 20, 21, or 63.
 
+***Example:***
+` LOAD "bitmap.bin",@20,0 `
+> Loads the file `bitmap.bmp1` into the Video RAM page.
