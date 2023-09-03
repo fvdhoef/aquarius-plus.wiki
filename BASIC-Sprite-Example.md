@@ -37,7 +37,7 @@ is made up of three 8x8 tiles.
   F444444F  ...1111.  .1111...
 ```
 
-and the third tile is the second one horizontally flipped0
+and the third tile is the second one horizontally flipped.
 
 ## Defining the tiles
 
