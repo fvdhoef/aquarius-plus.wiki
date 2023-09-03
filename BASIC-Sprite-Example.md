@@ -45,7 +45,7 @@ and the third tile is the second one horizontally flipped.
 
 ` SET TILE 1 TO $"000F488400F488880F488888F4444444F4444444F44FFFF4FFF0110F00011110" `
 
-## Defining amd creating the Sprite
+## Defining and creating the Sprite
 
 The sprite is made up of spritles 0 at offset 0,4, 1 at offset 0,8, and 2 at offset 8,8.
 
