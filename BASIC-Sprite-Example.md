@@ -40,25 +40,29 @@ is made up of three 8x8 tiles.
 and the third tile is the second one horizontally flipped.
 
 ## Defining the tiles
-
-` SET TILE 0 TO $"000FF00000F44F0000F44F0000F44F000F4444F00F4444F0F044440FF444444F" `
-
-` SET TILE 1 TO $"000F488400F488880F488888F4444444F4444444F44FFFF4FFF0110F00011110" `
-
+```
+SET TILE 0 TO $"000FF00000F44F0000F44F0000F44F000F4444F00F4444F0F044440FF444444F" `
+SET TILE 1 TO $"000F488400F488880F488888F4444444F4444444F44FFFF4FFF0110F00011110" `
+```
 ## Defining and creating the Sprite
-
 The sprite is made up of spritles 0 at offset 0,4, 1 at offset 0,8, and 2 at offset 8,8.
-
-` SPRITEDEF S$ = 0,4,0 ; 1,0,8 ; 2,8,8 `
-
+```
+SPRITEDEF S$ = 0,4,0 ; 1,0,8 ; 2,8,8
+```
 The spritles will use tiles 0, 1, and 1, repectively.
-
-` TILEDEF T$ = 0,1,1 `
-
+```
+TILEDEF T$ = 0,1,1
+```
 The spritles all use the default attributes, exept the third one, which is flipped horizontally.
-
-` ATTRDEF A$ = 0,0,2 `
-
-Now the sprite can be created and displayed.
-
-` SPRITE S$ TILE T$ ATTR A$ POS 20,20 ON `
+```
+ATTRDEF A$ = 0,0,2
+```
+The sprite is then created.
+```
+SPRITE S$ TILE T$ ATTR A$
+```
+Then sprites are enabled, and the sprite is displayed.
+```
+SCREEN 4 
+SPRITE ON POS 20,20
+```
