@@ -22,21 +22,78 @@ This module contains routines to access and manipulate the string buffer.
 ***
 ## sbuff_get_len
 
- |            |      |
- | ---------- | ---- |
- | *Output*   | _A_,_C: String length | 
- | *Clobbers* | _DE_: | 
+ |            |                        |
+ | ---------- | ---------------------- |
+ | *Output*   | _A_,_BC: String length | 
+ | *Clobbers* | _DE_:                  | 
  
-*Action:* Gets the current length of the string being built in the buffer.
+*Action:* Returns the current length of the string being built in the buffer.
+ - The length is returned in registers _A_ and _C_.
 
 ***Examples:***
 
 ```
  call sbufgetlen
+ ld   (binlen),bc
 ```
-> Length of string is returned in _A_ and _C_.
+> Gets the length of the string and stores it in main memory.
 
 ***
+## sbuff_read_byte
+
+ |            |                    |
+ | ---------- | ------------------ |
+ | *Input*    | _E_: Buffer offset | 
+ | *Output*   | _A_,_C_: Byte read | 
+ | *Clobbers* | _DE_               | 
+ 
+*Action:* Reads a byte from the string buffer.
+- Register
+- 
+
+***Examples:***
+
+` code `
+> Explanation
+
+## routine_name
+
+ |            |      |
+ | ---------- | ---- |
+ | *Input*    | _R_: | 
+ |            | _R_: | 
+ | *Output*   | _R_: | 
+ |            | _R_: | 
+ | *Clobbers* | _R_: | 
+ 
+*Action:* 
+- 
+- 
+
+***Examples:***
+
+` code `
+> Explanation
+
+## routine_name
+
+ |            |      |
+ | ---------- | ---- |
+ | *Input*    | _R_: | 
+ |            | _R_: | 
+ | *Output*   | _R_: | 
+ |            | _R_: | 
+ | *Clobbers* | _R_: | 
+ 
+*Action:* 
+- 
+- 
+
+***Examples:***
+
+` code `
+> Explanation
+
 ## routine_name
 
  |            |      |
