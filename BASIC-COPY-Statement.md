@@ -43,7 +43,7 @@ _plusBASIC enhancements_
    - 20 for Video RAM
    - 21 for Character RAM
    - 32 to 63 for main RAM
- - *destination* is the starting address to in the page to copy to.
+ - *destination* is the starting address in the page to copy to.
    - It is a numeric expression which must be in the range of 0 to 16383..
  - If the copy extends beyond the end of a page, it will roll over to the next page.
    - An _Overflow error_ occurs on an attempt rollover from pages 20, 21, and 63.
@@ -59,7 +59,7 @@ _plusBASIC enhancements_
 
 **Action:** As above but copies from paged memory to main memory.
  - *page* is the page to copy from. It is an expression which can be reduced to an 8-bit integer in the range 0 - 63.
- - *source* is the starting address to in the page to copy from.
+ - *source* is the starting address in the page to copy from.
    - It is a numeric expression which must be in the range of 0 to 16383..
  - If the copy extends beyond the end of a page, it will roll over to the next page.
    - An _Overflow error_ occurs on an attempt to rollover from pages 20, 21, and 63.
@@ -69,4 +69,23 @@ _plusBASIC enhancements_
 ` COPY 36,$F800,2048 TO $3000 `
 
 > Copies the text screen buffer to screen and color RAM.
+
+***
+**FORMAT:** COPY @ *src_page* , *source* , *length* TO @ *dest_page* , *destination*
+
+**Action:** As above but copies from paged memory to paged memory.
+ - *src_page* is the page to copy from and must be in the range 0 through 63.
+ - *source* is the starting address in the page to copy from and must be in the range 0 to 16383.
+ - *dst_page* is the page to copy from and must be either 20, 21, or in the range 0 through 63.
+ - *destination* is the starting address in the page to copy to and must be in the range 0 to 16383.
+ - If the copy extends beyond the end of either page, it will roll over to the next page.
+   - An _Overflow error_ occurs on an attempt to rollover from pages 20, 21, and 63.
+ - An _Illegal Quantity_ error occurs if any argument is out of its respective range.
+
+***Examples***
+` COPY 20,$2000,1000 TO 37,$2000 `
+
+> Copies the 1bpp bitmap color RAM to the video RAM buffer.
+
+
 
