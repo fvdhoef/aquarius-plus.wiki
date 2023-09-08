@@ -15,21 +15,22 @@
 > Prints a copy of the current text screen.
 
 
-**FORMAT:** KEYWORD *address*
+***
+_plusBASIC enhancements_
 
-**Action:** descriptive text
- - 
- - 
- - 
+**FORMAT:** COPY *source* , *length* TO *destination*
+
+**Action:** Copies bytes from one part of main memory to another.
+ - *source* is the starting address to copy from.
+ - *length* is the number of bytes to copy.
+ - *destination* is the starting address to copy to.
+ - If the two *source* through *length* and *destination* through *length* overlap, COPY will handle it correctly.
+
+**Advanced:** Main memory copy uses the LDIR or LDDR machine language instruction, making it faster than paged memory address to address copies.
 
 ***Examples:***
+` COPY $3000,1000 TO $8000 `
+> Copies screen RAM to main memory addresses 32768 through 33667.
 
-` code `
-> Explanation
-
-***
-
-_plusBASIC enhancement_
-
-**FORMAT:** KEYWORD [args]
-
+` COPY $3000,2048 TO $8000 `
+> Copies screen and color RAM to main memory addresses 32768 through 34815.
