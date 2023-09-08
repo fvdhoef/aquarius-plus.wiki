@@ -87,5 +87,21 @@ _plusBASIC enhancements_
 
 > Copies the 1bpp bitmap color RAM to the video RAM buffer.
 
+***
+**FORMAT:** COPY @ *src_page* TO @ *dest_page*
 
+**Action:** Copies an entire page of memory to another page of memory.
+ - *src_page* is the page to copy from and must be in the range 0 through 63.
+ - *source* is the starting address in the page to copy from and must be in the range 0 to 16383.
+ - An _Illegal Quantity_ error occurs if any argument is out of its respective range.
 
+**Advanced:** Whole page copy uses the LDIR machine language instruction, making it faster than paged memory address to address copies.
+
+***Examples***
+` COPY 20 TO 37 `
+
+> Copies video RAM to the video RAM buffer.
+
+` COPY 37 TO 20 `
+
+> Copies the video RAM buffer to video.
