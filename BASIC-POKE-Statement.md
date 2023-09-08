@@ -9,7 +9,7 @@
 **Action:** The POKE statement is used to write a one-byte (8-bits) binary value into a given memory location. 
  - _address_ is an expression which can be reduced to an integer in the range of -65535 to 65535. 
  - _byte_ is an expression which can be reduced to an integer in the range 0 to 255. 
- - An _?Illegal Quantity_ error occurs if either argument is out of its respective range.
+ - An _Illegal Quantity_ error occurs if either argument is out of its respective range.
 
 ***Examples of POKE Statement:***
 
@@ -28,7 +28,7 @@ _plusBASIC enhancement_
 **Action:** Same as above, but writes a two-byte (16-bits) binary value.
  - _word_ is an expression which can be reduced to an integer in the range -65535 to 65535.    
    - The low byte of _value_ is written to the specified address and the high byte is written to the following address.
- - An _?Illegal Quantity_ error occurs if either argument is out of its respective range.
+ - An _Illegal Quantity_ error occurs if either argument is out of its respective range.
 
 ***
 _plusBASIC enhancement_
@@ -42,7 +42,7 @@ _plusBASIC enhancement_
    * 32 to 63 for main RAM
  - _address_ is a numeric expression which must be in the range of 0 to 16383. 
  - _byte_ is an expression which can be reduced to an integer value of 0 to 255. 
- - An _?Illegal Quantity_ error occurs if any argument is out of its respective range.
+ - An _Illegal Quantity_ error occurs if any argument is out of its respective range.
 
 ***
 _plusBASIC enhancement_
@@ -53,6 +53,6 @@ _plusBASIC enhancement_
  - _word_ is an expression which can be reduced to an integer in the range -65535 to 65535.    
    - The low byte of _word_ is written to the specified address and the high byte is written to the following address.
    - If _address_ is 16383 (the last byte of the page), the high byte is written to address 0 of the following page. 
-     - An _?Overflow_ error occurs on an attempt to write to the last byte of pages 20, 21, and 63.
- - An _?Illegal Quantity_ error occurs if any argument is out of its respective range.
+     - An _Overflow_ error occurs on an attempt to write to the last byte of pages 20, 21, and 63.
+ - An _Illegal Quantity_ error occurs if any argument is out of its respective range.
 
