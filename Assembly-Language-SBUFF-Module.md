@@ -14,11 +14,27 @@ This module contains routines to access and manipulate the string buffer.
  
 *Action:* Creates a BASIC temporary string from the contents of the string buffer.
 - Leaves pointer to string descriptor in FAC. 
--
 
 ***Examples:***
-` code `
-> Explanation
+` call sbuff_create_string `
+> Creates temporary string.
+
+***
+## sbuff_get_len
+
+ |            |      |
+ | ---------- | ---- |
+ | *Output*   | _A_,_C: String length | 
+ | *Clobbers* | _DE_: | 
+ 
+*Action:* Gets the current length of the string being built in the buffer.
+
+***Examples:***
+
+```
+ call sbufgetlen
+```
+> Length of string is returned in _A_ and _C_.
 
 ***
 ## routine_name
@@ -31,29 +47,9 @@ This module contains routines to access and manipulate the string buffer.
  |            | _R_: | 
  | *Clobbers* | _R_: | 
  
-*Action:* Creates a BASIC temporary string from the contents of the string buffer.
-- Leaves pointer to string descriptor in FAC. 
--
-
-***Examples:***
-
-` code `
-> Explanation
-
-***
-## routine_name
-
- |            |      |
- | ---------- | ---- |
- | *Input*    | _R_: | 
- |            | _R_: | 
- | *Output*   | _R_: | 
- |            | _R_: | 
- | *Clobbers* | _R_: | 
- 
-*Action:* Creates a BASIC temporary string from the contents of the string buffer.
-- Leaves pointer to string descriptor in FAC. 
--
+*Action:* 
+- 
+- 
 
 ***Examples:***
 
