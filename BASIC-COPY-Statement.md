@@ -35,10 +35,11 @@ _plusBASIC enhancements_
 ` COPY $3000,2048 TO $8000 `
 > Copies screen and color RAM to main memory addresses 32768 through 34815.
 
+***
 **FORMAT:** COPY *source* , *length* TO @ *page* , *destination*
 
 **Action:** As above but copies from main memory to paged memory.
- - *page* is the page to copy to. The allowed pages are:
+ - *page* is the page to copy to. It is an expression which can be reduced to an 8-bit integer. Allowed values are:
    - 20 for Video RAM
    - 21 for Character RAM
    - 32 to 63 for main RAM
@@ -52,3 +53,20 @@ _plusBASIC enhancements_
 ` COPY $3000,2048 TO @36,$F800 `
 
 > Copies screen and color RAM to the text screen buffer.
+
+***
+**FORMAT:** COPY @ *page* , *source* , *length* TO *destination*
+
+**Action:** As above but copies from paged memory to main memory.
+ - *page* is the page to copy from. It is an expression which can be reduced to an 8-bit integer in the range 0 - 63.
+ - *source* is the starting address to in the page to copy from.
+   - It is a numeric expression which must be in the range of 0 to 16383..
+ - If the copy extends beyond the end of a page, it will roll over to the next page.
+   - An _Overflow error_ occurs on an attempt to rollover from pages 20, 21, and 63.
+ - An _Illegal Quantity_ error occurs if any argument is out of its respective range.
+
+***Examples***
+` COPY 36,$F800,2048 TO $3000 `
+
+> Copies the text screen buffer to screen and color RAM.
+
