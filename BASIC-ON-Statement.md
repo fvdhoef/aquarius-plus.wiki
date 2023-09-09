@@ -1,40 +1,31 @@
+# ON ... GOTO
 
-
-
-
-
-
-
-
-
-## ON ... GOTO
+**TYPE:** _BASIC_ flow control statement
 
 ***
-## ON ... GOSUB
+
+**FORMAT:** ON _expression_ GOTO _lineref_list_
+
+**Action:** Branches to one of several specified lines depending on the result of _expression_.
+ - _lineref_list_ is list of line numbers and/or labels separated by commas.
+ - The value of <expression> determines which line number in the list will be used for branching.
+   - _expression_ is rounded down to an integer
+   - If _expression_ evaluates to 1, the first line number or label is branched to. If _expression_ evaluates to 2, the second line number or label is branched to, and so on.
+   - If the value of <expression> is zero or greater than the number of items in the list (but less than or equal to 255), BASIC continues with the
+next executable statement. 
+   - `Illegal quantity` results if the value of<expression> is negative or greater than 255.
+***Examples:***
+
+` 100 ON L GOTO 150,_sub2,_sub3,390 `
+> Branches to line 150 if L is 1, to line _sub2 if L is 2, line _sub3 if L is 3, or line 390 if L is 390.
+
+***
+# ON ... GOSUB
 
 
-Format: ON <expression> GOTO <list of line nuinbers>
-ON <expression> GOSUB <list of line number s>
-Versions: 8K, Extended, Disk
-Purpose: To branch to one of several specified line
-numbers , depending on the value returned when an
-expression is evaluated.
-Remarks: The value of <expression> determines which line
-number in the list will be used for branching.
-For example, if the value ife three, the third
-line number in the list will be the destination
-of the branch. (If the value is a non-integer,
-the fractional portion is rounded.)
 In the ON.. ,00506 statement, each line number in
 the list must be the first line number of a
 subroutine.
-If the value of <expression> is zero or greater
-than the number of items in the list (but less
-than or equal to 255) , BASIC continues with the
-next executable statement. If the value of
-<expression> is negative or greater than 255, an
-"Illegal function call" error occurs.
-Example: 100 ON L-1 GOTO 150,300,320,390
 
 
 Enable or Disable error trapping.
