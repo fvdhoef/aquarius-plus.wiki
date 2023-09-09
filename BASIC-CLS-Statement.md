@@ -7,8 +7,17 @@
 **FORMAT:** CLS
 
 **Action:** Clears the screen and moves the cursor to the top left position of the screen.
+ - Fills screen RAM with spaces and color RAM with foreground and background colors 0 and 6, respectively.
 
 ***Examples of keyword type:***
 
 ` CLS `
-> Clear screen with default colors
+> Clears screen with default colors.
+
+***
+_plusBASIC enhancement_
+
+**FORMAT:** CLS _fgcolor_ , _bgcolor_
+**Action:** Clears the screen with the specified colors and moves the cursor to the top left position of the screen.
+ - Fills screen RAM with spaces and color RAM with foreground and background colors _fgcolor_ and _bgcolor_, respectively.
+
