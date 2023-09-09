@@ -22,11 +22,14 @@ next executable statement.
 ***
 # ON ... GOSUB
 
+**TYPE:** _BASIC_ flow control statement
 
-In the ON.. ,00506 statement, each line number in
-the list must be the first line number of a
-subroutine.
+**Action:** As above but the BASIC program returns to the statement following the `ON ... GOSUB` when the first `RETURN` is executed.
+  - Each line number or label should correspond to the first line of a subroutine.
 
+# ON ERROR GOTO
+
+**TYPE:** _BASIC_ flow control statement
 
 Enable or Disable error trapping.
 ### FORMAT:
