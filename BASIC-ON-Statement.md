@@ -12,7 +12,8 @@
    - If the value of <expression> is zero or greater than the number of items in the list (but less than or equal to 255), BASIC continues with the
 next executable statement. 
    - `Illegal quantity` results if the value of<expression> is negative or greater than 255.
-***Examples:***
+
+***Example:***
 
 ` 100 ON L GOTO 150,_sub2,_sub3,390 `
 > Branches to line 150 if L is 1, to line _sub2 if L is 2, line _sub3 if L is 3, or line 390 if L is 390.
@@ -51,7 +52,7 @@ _plusBASIC enhancement_
     - To prevent this, use RESUM or RESUME *line number* before the ON ERROR GOTO 0.
     - It is recommended that all error trapping subroutines execute an ON ERROR GOTO 0 if an error is encountered for which there is no recovery action.
 
-### EXAMPLE:
+***Example:***
 ```
 10 ON ERROR GOTO 100
 20 NEXT
