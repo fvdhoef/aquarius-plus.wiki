@@ -17,7 +17,7 @@
 > Send a value of 14 to the Cassette sound port
 
 ***
-**FORMAT:**  OUT _port_ , _byte_
+**FORMAT:**  OUT _address_ , _byte_
 
 **Action:** Writes _byte_ to the I/O port specified by the least significant byte of _address_.
   - _address_ is an expression that reduces to in integer in the range -32768 to 32767.
