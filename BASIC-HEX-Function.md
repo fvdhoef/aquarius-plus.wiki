@@ -1,4 +1,4 @@
-# HEX
+# HEX$
 
 **TYPE:** _USB BASIC_ string function
 
