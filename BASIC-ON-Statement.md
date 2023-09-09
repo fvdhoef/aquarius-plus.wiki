@@ -2,8 +2,6 @@
 
 **TYPE:** _BASIC_ flow control statement
 
-***
-
 **FORMAT:** ON _expression_ GOTO _lineref_list_
 
 **Action:** Branches to one of several specified lines depending on the result of _expression_.
@@ -27,24 +25,32 @@ next executable statement.
 **Action:** As above but the BASIC program returns to the statement following the `ON ... GOSUB` when the first `RETURN` is executed.
   - Each line number or label should correspond to the first line of a subroutine.
 
+***
+_plusBASIC enhancement_
+
 # ON ERROR GOTO
 
 **TYPE:** _BASIC_ flow control statement
 
-Enable or Disable error trapping.
-### FORMAT:
-  - ON ERROR GOTO *line number*
+**Action:** Enable or Disable error trapping.
+
+### FORMAT: ON ERROR GOTO _lineref_
+  - 
     - Action: Enables error trapping and specifies the first line of the error handling subroutine.
-      - Once error trapping has been enabled all errors detected, including direct mode errors , will cause a jump to the specified error handling subroutine
-      - If **line number* does not exist, an UL error results.
+      - _lineref_ is a line number or label specifying the first line of an error handling routine.
+      - Once error trapping has been enabled all errors detected, including direct mode errors, will cause a jump to the specified error handling subroutine
+      - `Undefined line number` results if a line number that does not exist is specified.
+      - `Undefined line label` results if a line label that does not exist is specified.
       - If an error occurs during execution of an error handling subroutine, the BASIC error message is printed and execution terminates.
         - Error trapping does not occur within the error handling subroutine.
-  - ON ERROR GOTO 0
-    - Action: Disables error trapping.
-      - Subsequent errors will print an error message and halt execution.
-      - An ON ERROR GOTO statement that appears in an error trapping subroutine causes MX BASIC to stop and print the error message for the error that caused the trap.
-        - To prevent this, use CLEAR ERR or RESUME *line number* before the ON ERROR GOTO 0.
-      - It is recommended that all error trapping subroutines execute an ON ERROR GOTO 0 if an error is encountered for which there is no recovery action.
+
+### FORMAT: ON ERROR GOTO 0
+*Action* Disables error trapping.
+  - Subsequent errors will print an error message and halt execution.
+  - An ON ERROR GOTO statement that appears in an error trapping subroutine causes MX BASIC to stop and print the error message for the error that caused the trap.
+    - To prevent this, use RESUM or RESUME *line number* before the ON ERROR GOTO 0.
+    - It is recommended that all error trapping subroutines execute an ON ERROR GOTO 0 if an error is encountered for which there is no recovery action.
+
 ### EXAMPLE:
 ```
 10 ON ERROR GOTO 100
