@@ -1,0 +1,35 @@
+# BASIC graphics overview
+
+## Statements and Functions
+
+- SCREEN mode
+  - Controls video mode
+***
+- LIST DEF list$ = integer, integer, ...
+  - Creates list of two byte numbers
+***
+- SET COLOR palette# [, index] TO rgb, rgb, ...
+- SET COLOR palette# [, index] TO list$
+  - Writes to color palettes
+- COLORGET$(palette#) 
+  - Returns palette data
+- COLOR DEF colorlist$ = color#, color#, ...
+  - Creates list of color indexes
+***
+- SET TILE tile# TO color, color, ...
+- SET TILE tile# TO colorlist$
+  - Sets tile data
+- TILEGET$(tile#) 
+  - Returns tile data
+- TILE DEF tilelist$ = tile#, tile#, ...
+  - Creates list of tile numbers
+***
+- ATTR DEF attrlist$ = attr, attr, ...
+  - Creates list of sprite or tilempap attributes
+***
+- SPRITE DEF sprite$ = spritle#, x-offset, y-offset; spritle#, x-offset, y-offset; ...
+  - Creates sprite structure
+- SET SPRITE sprite$ [ON/OFF] [POS x,y] [TILE tilelist$] COLOR [colorlist$] [ATTR attrlist$]
+  - Populates sprite data
+- SET SPRITE spritle# [TILE tiledata$] [ATTR attr]
+
