@@ -11,7 +11,7 @@
 - SET COLOR palette# [, index] TO rgb, rgb, ...
 - SET COLOR palette# [, index] TO list$
   - Writes to color palettes
-- COLORGET$(palette#) 
+- GETCOLOR$(palette#) 
   - Returns palette data
 - DEF COLORLIST colorlist$ = color#, color#, ...
   - Creates list of color indexes
@@ -19,7 +19,7 @@
 - SET TILE tile# TO color, color, ...
 - SET TILE tile# TO colorlist$
   - Sets tile data
-- TILEGET$(tile#) 
+- GETTILE$(tile#) 
   - Returns tile data
 - DEF TILELIST tilelist$ = tile#, tile#, ...
   - Creates list of tile numbers
