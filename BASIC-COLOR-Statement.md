@@ -43,16 +43,3 @@
 
 ` COLOR 1,8;$000,$00F,$0F0,$0FF,$F00,$F0F,$FF0,$FFF `
 > Sets the last eight bitmap colors to black, blue, green, cyan, red, magenta, yellow, and white.
-
-***
-
-
-` COLOR 0;0 `
-> Sets the first index of palette 0 to black, changing text screen color 0 back to black.
-
-` COLOR 1;$000,$00F,$0F0,$0FF,$F00,$F0F,$FF0,$FFF `
-> Sets the first eight bitmap colors to black, blue, green, cyan, red, magenta, yellow, and white.
-
-` COLOR 0;$000,$111,$222,$333,$444,$555,$666,$777,$888,$999,$AAA,$BBB,$CCC,$DDD,$EEE,$FFF `
-> Sets the text screen colors to shades of gray.
-
