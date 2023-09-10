@@ -45,11 +45,11 @@
 
 ***
 
-**FORMAT:** SETCOLOR *palette* TO *colordef*
+**FORMAT:** SETCOLOR *palette* TO *colordata*
 
-**FORMAT:** SETCOLOR *palette* , *index* TO *colorde$*
+**FORMAT:** SETCOLOR *palette* , *index* TO *colordata*
 
 **Action:** As above, but the entries are passed in a string.
-- *colordef* is a string of palette entries create using the COLORDEF statement.
+- *colordata* is a string of two byte palette entries.
 
 
