@@ -9,7 +9,7 @@
     - [Wi-Fi](Wi%E2%80%90Fi)
     - [Bluetooth](Bluetooth)
 ### [Developer Guide](Software%20Development%20Kit)
-  - [plusBASIC Reference Guide](BASIC-Ref-Guide)
+  - [plusBASIC Reference Guide](plusBASIC-Reference-Guide)
     - [Statements and Functions](BASIC-Statements-and-Functions)
   - [Resource File Types](Resource%20File%20Types)
 ### [Maker Guide](Maker%20Guide)
