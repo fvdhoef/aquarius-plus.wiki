@@ -1,9 +1,9 @@
 # *Note: This page documents features that may not yet be available in your **Aquarius<sup>+</sup>** hardware or emulator. Please be patient as we try to get ahead of the documentation curve.* #
 
 # Introduction #
-This page will introduce you to the **Aquarius<sup>+</sup>** graphics capabilities through the PlusBASIC programming environment. Since the PlusBASIC is an amalgamation of legacy Aquarius BASIC enviroments, we'll have to discuss the differences between the various graphics modes on the **Aquarius<sup>+</sup>**.
+This page will introduce you to the **Aquarius<sup>+</sup>** graphics capabilities through the **plusBASIC** programming environment. Since the **plusBASIC** is an amalgamation of legacy Aquarius BASIC enviroments, we'll have to discuss the differences between the various graphics modes on the **Aquarius<sup>+</sup>**.
 
-## Comparing Legacy BASIC Graphics Commands to PlusBASIC ##
+## Comparing Legacy BASIC Graphics Commands to plusBASIC ##
 To fully unlock the capabilities of the **Aquarius<sup>+</sup>**, particularly those dealing with the advanced graphics and sound capabilities, commands from the earlier BASIC environments have to either be extended or new commands have to be added. For example, in the original stock Aquarius, there was no `LINE` command. Lines had to be drawn using a succession of `PSET` (pixel set) commands to draw individual pixels.
 
 However, in Aquarius Extended BASIC and MX BASIC, a `LINE (x1,y1)-(y1,y2)` command exists. To draw a line diagonally from the upper right corner to the lower left corner of the screen, type in and run the following short program:
@@ -17,7 +17,7 @@ However, in Aquarius Extended BASIC and MX BASIC, a `LINE (x1,y1)-(y1,y2)` comma
 
 On the **Aquarius<sup>+</sup>**, it should behave exactly the same way: a "bloxel" line (chunky pixels) is drawn from the upper right to the lower left corner of the screen. But the **Aquarius<sup>+</sup>** also has a high resolution bitmap mode, so we can draw a much finer line. To differentiate a bitmapped graphics routine from a "bloxel" routine, we use the extended command `LINEB (x1,y1)-(x2,y2)`... think of it as LINE BITMAP...
 
-**PlusBASIC**
+**plusBASIC**
 ```
 10 CLS
 20 OUT 224, 5
@@ -31,7 +31,7 @@ But wait, it only drew a small line in the upper left corner, not across the ful
 
 So, to do the same thing on the **Aquarius<sup>+</sup>** at the fine resolution, you have to expand the x and y values to the full range of pixels:
 
-**PlusBASIC LineB Demo**
+**plusBASIC LineB Demo**
 ```
 10 CLS
 20 OUT 224, 5
@@ -43,7 +43,7 @@ Now we've fixed it!
 
 Interestingly, on the **Aquarius<sup>+</sup>**, the "bloxel" mode and bitmap modes can work at the same time, so we could write a program that draws one line in "bloxel" mode and the other line in bitmap mode:
 
-**PlusBASIC Line Combination Demo**
+**plusBASIC Line Combination Demo**
 ```
 10 CLS
 20 OUT 224, 5
@@ -56,7 +56,7 @@ This draws a coarse "bloxel" line from upper right to lower left and then a fine
 
 Just as the **bitmap mode** pixels are stored separately from those within the CHARACTER RAM, the COLOR RAM settings for characters are also separated from bitmaps. Both the `LINE` and `LINEB` commands have an optional color parameter (after the x-y parameters) which indicates the foreground (ink) color for the line. In our new cross-line demo, let's draw a fine line in `GREEN` (value 2) over a coarse line in `RED`.
 
-**PlusBASIC Color Line Combination Demo**
+**plusBASIC Color Line Combination Demo**
 ```
 10 CLS
 20 OUT 224, 5
