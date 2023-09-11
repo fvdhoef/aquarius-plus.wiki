@@ -3,7 +3,7 @@
   - [Introduction](User%20Guide)
   - [Quick Start](Quick-Start)
   - [Intro to plusBASIC Programming](plusBASIC)
-  - [plusBASIC Graphics Programming](PlusBASIC%20Graphics)
+  - [plusBASIC Graphics Programming](plusBASIC%20Graphics)
   - Hardware
     - [Keyboard](Keyboard)
     - [Wi-Fi](Wi%E2%80%90Fi)
