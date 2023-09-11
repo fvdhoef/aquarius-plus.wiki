@@ -2,7 +2,7 @@
 ### User Guide
   - [Introduction](User%20Guide)
   - [Quick Start](Quick-Start)
-  - [Intro to plusBASIC Programming](PlusBASIC)
+  - [Intro to plusBASIC Programming](plusBASIC)
   - [plusBASIC Graphics Programming](PlusBASIC%20Graphics)
   - Hardware
     - [Keyboard](Keyboard)
