@@ -14,7 +14,7 @@ Below is a list of the common resource filetypes used on the Aquarius+ :
 
 All other file suffixes are treated as raw binary data.
 
-## Suggested File Extensions
+## Possible File Extensions
 
 These are unlikely to conflict with any existing applications on a PC.
 
