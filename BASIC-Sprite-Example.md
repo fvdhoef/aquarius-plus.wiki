@@ -47,22 +47,22 @@ SET TILE 1 TO $"000F488400F488880F488888F4444444F4444444F44FFFF4FFF0110F00011110
 ## Defining and creating the Sprite
 The sprite is made up of spritles 0 at offset 0,4, 1 at offset 0,8, and 2 at offset 8,8.
 ```
-SPRITEDEF S$ = 0,4,0 ; 1,0,8 ; 2,8,8
+DEF SPRITE S$ = 0,4,0 ; 1,0,8 ; 2,8,8
 ```
-The spritles will use tiles 0, 1, and 1, repectively.
+The spritles will use tiles 0, 1, and 1, respectively.
 ```
-TILEDEF T$ = 0,1,1
+DEF TILELIST T$ = 0,1,1
 ```
-The spritles all use the default attributes, exept the third one, which is flipped horizontally.
+The spritles all use the default attributes, except the third one, which is flipped horizontally.
 ```
-ATTRDEF A$ = 0,0,2
+DEF ATTRLIST A$ = 0,0,2
 ```
 The sprite is then created.
 ```
-SPRITE S$ TILE T$ ATTR A$
+SPRITE S$ TILE T$ ATTR A$ 
 ```
 Then sprites are enabled, and the sprite is displayed.
 ```
 SCREEN 4 
-SPRITE ON POS 20,20
+SPRITE POS 152,92 ON
 ```
