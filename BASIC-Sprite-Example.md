@@ -41,8 +41,8 @@ and the third tile is the second one horizontally flipped.
 
 ## Defining the tiles
 ```
-SET TILE 0 TO $"000FF00000F44F0000F44F0000F44F000F4444F00F4444F0F044440FF444444F" `
-SET TILE 1 TO $"000F488400F488880F488888F4444444F4444444F44FFFF4FFF0110F00011110" `
+SET TILE 0 TO $"000FF00000F44F0000F44F0000F44F000F4444F00F4444F0F044440FF444444F" 
+SET TILE 1 TO $"000F488400F488880F488888F4444444F4444444F44FFFF4FFF0110F00011110" 
 ```
 ## Defining and creating the Sprite
 The sprite is made up of spritles 0 at offset 0,4, 1 at offset 0,8, and 2 at offset 8,8.
@@ -59,10 +59,10 @@ DEF ATTRLIST A$ = 0,0,2
 ```
 The sprite is then created.
 ```
-SPRITE S$ TILE T$ ATTR A$ 
+SET SPRITE S$ TILE T$ ATTR A$ 
 ```
 Then sprites are enabled, and the sprite is displayed.
 ```
 SCREEN 4 
-SPRITE POS 152,92 ON
+SET SPRITES S$ POS 152,92 ON
 ```
