@@ -13,3 +13,23 @@ Below is a list of the common resource filetypes used on the Aquarius+ :
 * **TIL**, Tile Data file - This 16k files stores 8x8 tiles in 2-pixel pairs, with the upper 4 bits referencing the palette entry of the left pixel, and the lower 4 bits referencing the palette entry of the right pixel, four bytes per row top to bottom, for each tile entry proceeding through all 512 tiles.
 
 All other file suffixes are treated as raw binary data.
+
+## Suggested File Extensions
+
+These are unlikely to conflict with any existing applications on a PC.
+
+| Extension | Description                           |
+|    :-:    | ------------------------------------- |
+|   .BAQ    | plusBASIC program in CAQ format       |
+|   .BTQ    | plusBASIC program in Text format      |
+|   .CPQ    | Color Palette                         |
+|   .CSQ    | Character Set                         |
+|   .DAQ    | Saved array (Data)                    |
+|   .EXQ    | Executable binary                     |
+|   .HBQ    | HiRes (320x200) Bitmap                |
+|   .MBQ    | MediumRes/Multicolor (160x200) Bitmap |
+|   .RMQ    | Cartridge image (ROM)                 |
+|   .SCQ    | Screen Save (text/color)              |
+|   .SDQ    | Sprite Definitions                    |
+|   .TDQ    | Tile Data                             |
+|   .TMQ    | TileMap                               |
