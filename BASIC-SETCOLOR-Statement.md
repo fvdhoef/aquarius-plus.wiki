@@ -1,7 +1,5 @@
 # SETCOLOR
 
-***Coming soon!***
-
 **TYPE:** _plusBASIC_ graphics statement
 
 ***
