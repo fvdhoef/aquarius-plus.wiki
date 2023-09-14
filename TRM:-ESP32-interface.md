@@ -14,6 +14,7 @@ Writing a 1 to _Transmit break_ will transmit a BREAK condition to indicate the 
 |   $02 | VERSION     | Get version string                           | General                     |
 |   $03 | GETDATETIME | Get current date/time                        | General                     |
 |   $08 | KEYMODE     | Set keyboard buffer mode _(not implemented)_ | Keyboard                    |
+|   $0C | GETMOUSE    | Get mouse state _(not implemented)_          | Mouse                       |
 |   $10 | OPEN        | Open / create file                           | File                        |
 |   $11 | CLOSE       | Close open file                              | File                        |
 |   $12 | READ        | Read from file                               | File                        |
@@ -92,6 +93,23 @@ TODO: WiFi management commands
 | 1      | Keyboard buffer mode flags |
 
 See the [section](#keyboard-buffer) on the keyboard buffer for more info.
+
+### GETMOUSE
+
+#### Request
+
+| Offset | Value |
+| ------ | ----- |
+| 0      | $0C   |
+
+#### Response
+
+| Offset | Value                                              |
+| ------ | -------------------------------------------------- |
+| 0      | 0 on success / ERR_NOT_FOUND if no mouse           |
+| 1-2    | X position (0-319)                                 |
+| 3      | Y position (0-199)                                 |
+| 4      | Buttons (bit 0: left, bit 1: right, bit 2: middle) |
 
 ### OPEN
 
