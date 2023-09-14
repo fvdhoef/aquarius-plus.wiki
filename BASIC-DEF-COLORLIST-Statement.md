@@ -4,7 +4,7 @@
 
 ***
 
-**FORMAT:** COLORDEF _var$_ = _color_list_
+**FORMAT:** DEF COLORLIST _var$_ = _color_list_
 
 **Action:** Creates a color index list.
  - _var$_ is a simple string variable.
@@ -13,5 +13,5 @@
 
 ***Example:***
 
-` COLORDEF C$ = 15 `
+` DEF COLORLIST C$ = 15 `
 > Creates a color index list consisting of color index 15. 
