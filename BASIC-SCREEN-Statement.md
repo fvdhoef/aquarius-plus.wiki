@@ -13,8 +13,9 @@
    - 2 - High resolution bitmap
    - 3 - Multicolor bitmap
  - Add 4 to *mode* to enable sprites.
- - Add 8 to the *mode* to display the text screen behind a tilemap or bitmap screen.
- - Add 16 to the *mode* to display the text screen in front of a tilemap or bitmap screen.
+ - Add 8 to *mode* to display the text screen behind a tilemap or bitmap screen.
+ - Add 16 to *mode* to display the text screen in front of a tilemap or bitmap screen.
+-  Add 24 to change border text and color control bytes from 12288 and 13312 to 13311 and 14335, respectively.
 
 ***Examples:***
 
