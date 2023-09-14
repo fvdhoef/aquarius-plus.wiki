@@ -1,4 +1,4 @@
-# COLORDEF
+# DEF COLORLIST
 
 **TYPE:** _plusBASIC_ graphics statement
 
