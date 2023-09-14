@@ -6,7 +6,7 @@
 
   - **[CALL](BASIC-CALL-Statement)** - Executes machine code.
   - **[CLS](BASIC-CLS-Statement)** - Clears the screen.
-  - **[COLOR](BASIC-COLOR-Statement)** - Sets the color in a color palette.
+  - **[SET COLOR](BASIC-SETCOLOR-Statement)** - Sets the color in a color palette.
   - **[COPY](BASIC-COPY-Statement)** - Copies the text screen to the printer, or memory from one address to another.
   - **[DATE$](BASIC-DATE-and-TIME-Functions)** - Returns the current date.
   - **[DATETIME$](BASIC-DATE-and-TIME-Functions)** - Returns the current date and time.
