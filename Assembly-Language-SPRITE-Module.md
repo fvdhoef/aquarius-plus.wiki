@@ -9,10 +9,10 @@ A sprite is made up of individual 8x8 pixel spritles.
 
  |            |   |
  | --------   | - |
- | *Input*    | _C_: AttrCount | 
- |            | _DE_: AttrList Address | 
- |            | _HL_: SpriteDef Address | 
- | *Output*   | Flags: NZ if tile count <> spritle count | 
+ | *Input*    | _C_: Attribute Count | 
+ |            | _DE_: Attribute List Address | 
+ |            | _HL_: Sprite Definiton Address | 
+ | *Output*   | Flags: NZ if attribute count <> spritle count | 
  | *Clobbers* | _A,_BC_,_DE_ | 
  
 **Action:** Sets the attributes of the individual spritles in a sprite.
@@ -22,15 +22,15 @@ A sprite is made up of individual 8x8 pixel spritles.
 
 ***Example:***
 ``` 
-SPACESHIP_ATTRS: BYTE O,O,SPR_HFLIP
-SPACESHIP_ATTRCOUNT EQU $ - SPACESHIP_ATTRS
-LD C,SPACESHIP_ATTRCOUNT
-LD DE,SPACESHIP_ATTRS
-LD HL,SPACESHIP_SPRITE
+ATTR_LIST: BYTE O,O,SPR_HFLIP
+ATTR_COUNT EQU $ - SPACESHIP_ATTRS
+LD C,ATTR_COUNT
+LD DE,ATTR_LIST
+LD HL,SPRITE_DEF
 LD IX,GFX_SPRITE_ATTRS
 CALL EXEC_GFX_ROUTINE
 ```
-> Sets the horizontal flip attribute of the third spritle in sprite SPACESHIP.
+> Sets the horizontal flip attribute of the third spritle in sprite SPRITE_DEF.
  
 ***
 ## routine_name
