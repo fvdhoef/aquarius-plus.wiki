@@ -139,17 +139,17 @@ Spend some time navigating the folders on the SD drive. Here are some basic navi
 
 The **Aquarius<sup>+</sup>** can `RUN` a few filetypes automatically (it LOADs and RUNs them). Search for some of these filetypes in the folders and experiment with them.
 
-    RUN "run-me.bas"   <- Loads and runs this BASIC program
+    RUN "run-me.baq"   <- Loads and runs this **plusBASIC** program
 
-    RUN "tiledemo.caq" <- Loads and runs this Aquarius Cassette file program
+    RUN "tiledemo.caq" <- Loads and runs this legacy Aquarius Cassette file program
 
     RUN "Utopia.rom"   <- Loads and runs this Aquarius ROM cartridge image
 
 Some BASIC and CAQ files can be ended by pressing CTRL + C, but not always. Sometimes the `CTRL + ESC` reset sequence must be typed to reset the system.
 
-**Aquarius<sup>+</sup>** can `LOAD` both CAQ and BASIC files/programs without running them.
+**Aquarius<sup>+</sup>** can `LOAD` BAQ (plusBASIC) files/programs without running them.
 
-    LOAD "run-me.bas"  <- Loads the BASIC program without running it
+    LOAD "run-me.baq"  <- Loads the **plusBASIC** program without running it
     OK
     LIST               <- Lists the lines of BASIC code
     10 REM HELLO
@@ -159,13 +159,13 @@ Some BASIC and CAQ files can be ended by pressing CTRL + C, but not always. Some
 
 The program can then be `RUN` once loaded.
 
-BASIC programs can also be saved to SD card using the `SAVE` command. The file is saved in the current directory, so make sure you're in the correct path to save your file.
+**plusBASIC** programs can also be saved to SD card using the `SAVE` command. The file is saved in the current directory, so make sure you're in the correct path to save your file.
 
-    SAVE "MyProgram.bas"   <- This will save your BASIC program
+    SAVE "MyProgram.baq"   <- This will save your **plusBASIC** program
 
 You can also delete files on the SD card using the `DEL` command.
 
-    DEL "MyProgram.bas"    <- This will delete your previously saved program
+    DEL "MyProgram.baq"    <- This will delete your previously saved program
 
 ## Going Wireless
 Now that you've explored a bit with the **Aquarius<sup>+</sup>**, you can also bring it into the 21st century...
@@ -173,4 +173,4 @@ Now that you've explored a bit with the **Aquarius<sup>+</sup>**, you can also b
 * Connect your **Aquarius<sup>+</sup>** to a [Bluetooth](Bluetooth) controller for a more comfortable gaming experience.
 
 ## Conclusion
-There are many more commands and parameters that can be used to work with files on the **Aquarius<sup>+</sup>** SD card. The [PlusBASIC](PlusBASIC) guide offers more BASIC programming tips and tricks to unlock the features of the **Aquarius<sup>+</sup>**, or you can explore the [Developer Guide](Software%20Development%20Kit), a fully featured programming guide for the **Aquarius<sup>+</sup>**.
+There are many more commands and parameters that can be used to work with files on the **Aquarius<sup>+</sup>** SD card. The [PlusBASIC](PlusBASIC) guide offers more **plusBASIC** programming tips and tricks to unlock the features of the **Aquarius<sup>+</sup>**, or you can explore the [Developer Guide](Software%20Development%20Kit), a fully featured programming guide for the **Aquarius<sup>+</sup>**.
