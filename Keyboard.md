@@ -24,7 +24,7 @@ The `GUI` key is the same as the Windows logo key on most PC keyboards or the Ap
 ## Verified Compatible Keyboards ##
 | Wired/Wireless       | Make & Model                                    | Verified by                |
 | -------------------- | ----------------------------------------------- | -------------------------- |
+| Wired                | DELL Keyboard, RT7D50                           | Templeman                  |
 | Wired                | ViewSonic KeyMate KBM-KU-306 VSACC27936-2M      | Harrington                 |
 | Wireless, USB Dongle | Logitech MK235 Wireless Keyboard & Mouse        | van den Hoef               |
 | Wireless, USB Dongle | XBox s/x Keyboard (no ESC or modifier keys)     | Harrington                 |
-| Wires                | DELL Keyboard, RT7D50                           | Templeman                  |
