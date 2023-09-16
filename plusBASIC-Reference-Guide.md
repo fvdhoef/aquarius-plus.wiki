@@ -17,6 +17,7 @@
   - **[OUT](BASIC-OUT-Statement)** - Writes to a a Z80 I/O port.
   - **[PEEK](BASIC-PEEK-Function)** - Reads from a location in memory.
   - **[POKE](BASIC-POKE-Statement)** - Writes to a location in memory.
-  - **[SET COLOR](BASIC-SETCOLOR-Statement)** - Sets the color in a color palette.
   - **[SCREEN](BASIC-SCREEN-Statement)** - Sets which screen(s) are displayed.
+  - **[SET COLOR](BASIC-SETCOLOR-Statement)** - Sets the color in a color palette.
+  - **[SET SPRITE](BASIC-SETSPRITE-Statement)** - Sets sprite attributes.
   - **[TIME$](BASIC-DATE-and-TIME-Functions)** - Returns the current time.
