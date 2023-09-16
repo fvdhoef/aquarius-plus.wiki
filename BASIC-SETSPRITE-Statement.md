@@ -23,6 +23,10 @@
 
 ***Examples:***
 
-` code `
-> Explanation
+` SET SPRITE S$ TILE T$ ATTR$ A$ POS X,Y ON`
+> Sets tile and attributes for the individual spritles, positions the sprite at coordinates _X_,_Y_ and enables the sprite.
+
+` SET SPRITE S1$ POS X1,Y1; S2$ X2,Y2; S3$ X3,Y3 `
+> Moves sprites _S1$_, _S2$_, and _S3$_ to coordinates (_X1_,_Y1_), (_X2_,_Y2_), and (_X3_,_Y3_), respectively.
+
 
