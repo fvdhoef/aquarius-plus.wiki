@@ -4,14 +4,14 @@
 
 ***
 
-**FORMAT:** DEF COLORLIST _var$_ = _color_list_
+**FORMAT:** DEF COLORLIST _var$_ = _palette_list_
 
-**Action:** Creates a color index list.
+**Action:** Creates a color palette list.
  - _var$_ is a simple string variable.
- - color_list is a comma-separated list of color index.
-   - Each color index is an integer in the range 0 through 15 corresponding to a palette index.
+ - palette_list is a comma-separated list of palette numbers.
+   - Each palette number is an integer in the range 0 through.
 
 ***Example:***
 
-` DEF COLORLIST C$ = 15 `
-> Creates a color index list consisting of color index 15. 
+` DEF COLORLIST C$ = 2,2,3 `
+> Creates a color palette list consisting of palette numbers 2, 2, and 3. 
