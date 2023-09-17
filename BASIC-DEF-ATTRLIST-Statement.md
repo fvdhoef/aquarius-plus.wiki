@@ -1,0 +1,20 @@
+# DEF ATTRLIST
+
+**TYPE:** _plusBASIC_ graphics statement
+
+***
+
+**FORMAT:** DEF ATTRLIST _var$_ = _attribute_list_
+
+**Action:** Creates a color index list.
+ - _var$_ is a simple string variable.
+ - attribute_list is a comma-separated list of tile or sprite attribute values.
+   - Each attribute values is calculated by adding the following numbers for each attribute to be set:
+      - 64 - Priority (Sprite only)
+      - 8 - Double Height (sprite only)
+      - 2 - Vertical Flip
+      - 1 = Horizontal Flip
+***Example:***
+
+` DEF ATTRLIST A$ = 64, 64, 65 `
+> Creates an attribute list setting priority, priority, and priority + horizontal flip.
