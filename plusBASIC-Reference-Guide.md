@@ -9,6 +9,8 @@
   - **[COPY](BASIC-COPY-Statement)** - Copies the text screen to the printer, or memory from one address to another.
   - **[DATE$](BASIC-DATE-and-TIME-Functions)** - Returns the current date.
   - **[DATETIME$](BASIC-DATE-and-TIME-Functions)** - Returns the current date and time.
+  - **[DEF ATTRLIST](BASIC-DEF-ATTRLIST-Statement)** - Creates an attribute list.
+  - **[DEF COLORLIST](BASIC-DEF-COLORLIST-Statement)** - Creates a color palette list.
   - **[HEX$](BASIC-HEX-Function)** - Converts an integer to a hexadecimal string.
   - **[IN](BASIC-IN-Function)** - Reads from a Z80 I/O port.
   - **[LOAD](BASIC-LOAD-Statement)** - Loads a file from the SD card into memory.
@@ -19,5 +21,6 @@
   - **[POKE](BASIC-POKE-Statement)** - Writes to a location in memory.
   - **[SCREEN](BASIC-SCREEN-Statement)** - Sets which screen(s) are displayed.
   - **[SETCOLOR](BASIC-SETCOLOR-Statement)** - Sets the color in a color palette.
-  - **[SETSPRITE](BASIC-SETSPRITE-Statement)** - Sets sprite attributes.
+  - **[SETSPRITE](BASIC-SETSPRITE-Statement)** - Sets sprite properties.
+  - **[SETTILE](BASIC-SETTILE-Statement)** - Sets tile pixel data.
   - **[TIME$](BASIC-DATE-and-TIME-Functions)** - Returns the current time.
