@@ -12,7 +12,7 @@ You can also use keyboards that include a USB wireless receiver such as a Logite
 | Key combo        | Description                                                                                      |
 | ---------------- | ------------------------------------------------------------------------------------------------ |
 | `ESC`            | Equivalent of pressing CTRL-C, for example used to stop a BASIC program                          |
-| `CTRL+ESC`       | Reset the Aquarius<sup>+</sup> (Z80 bus reset)                                                              |
+| `CTRL+ESC`       | Reset the Aquarius<sup>+</sup> (Z80 bus reset)                                                   |
 | `CTRL+SHIFT+ESC` | Reset the ESP32 + FPGA + Z80, somewhat equivalent to turning the system off and on again         |
 | `ScrollLock`     | When scroll lock (LED) is on, the cursor keys and F1-F6 will function as a hand controller connected to port 1. |
 | `NumLock`        | When num lock (LED) is on, the numbers of the keypad will type numbers on your Aquarius<sup>+</sup>. |
@@ -26,5 +26,7 @@ The `GUI` key is the same as the Windows logo key on most PC keyboards or the Ap
 | -------------------- | ----------------------------------------------- | -------------------------- |
 | Wired                | DELL Keyboard, RT7D50                           | Templeman                  |
 | Wired                | ViewSonic KeyMate KBM-KU-306 VSACC27936-2M      | Harrington                 |
+| Wireless, USB Dongle | Logitech K400+ Wireless Keyboard with Touchpad  | Kaylor                     |
 | Wireless, USB Dongle | Logitech MK235 Wireless Keyboard & Mouse        | van den Hoef               |
 | Wireless, USB Dongle | XBox s/x Keyboard (no ESC or modifier keys)     | Harrington                 |
+
