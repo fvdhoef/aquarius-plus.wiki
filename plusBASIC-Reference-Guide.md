@@ -13,6 +13,7 @@
   - **[DEF COLORLIST](BASIC-DEF-COLORLIST-Statement)** - Creates a string containing list of color palette numbers.
   - **[DEF TILELIST](BASIC-DEF-TILELIST-Statement)** - Creates a string containing list of tile numbers.
   - **[GETCOLOR$](BASIC-GETCOLOR-Function)** - Returns a string containing the RGB values of a color palette.
+  - **[GETSPRITE$](BASIC-GETSPRITE-Function)** - Returns a string containing the properties of each of the spritles in a sprite.
   - **[GETTILE$](BASIC-GETTILE-Function)** - Returns a string containing the pixel data of a tile.
   - **[HEX$](BASIC-HEX-Function)** - Converts an integer to a hexadecimal string.
   - **[IN](BASIC-IN-Function)** - Reads from a Z80 I/O port.
