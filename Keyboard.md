@@ -24,6 +24,7 @@ The `GUI` key is the same as the Windows logo key on most PC keyboards or the Ap
 ## Verified Compatible Keyboards ##
 | Connection           | Make & Model                                    | Verified by                |
 | -------------------- | ----------------------------------------------- | -------------------------- |
+| Wired                | DELL Keyboard, KB216t                           | Kaylor                     |
 | Wired                | DELL Keyboard, RT7D50                           | Templeman                  |
 | Wired                | ViewSonic KeyMate KBM-KU-306 VSACC27936-2M      | Harrington                 |
 | Wireless, USB Dongle | Logitech K400+ Wireless Keyboard with Touchpad  | Kaylor                     |
