@@ -15,6 +15,9 @@
   - **[IN](BASIC-IN-Function)** - Reads from a Z80 I/O port.
   - **[LOAD](BASIC-LOAD-Statement)** - Loads a file from the SD card into memory.
   - **[LOCATE](BASIC-LOCATE-Statement)** - Moves the text screen cursor,
+  - **[MOUSEB](BASIC-MOUSE-Functions)** - Returns current state of mouse buttons.
+  - **[MOUSEX](BASIC-MOUSE-Functions)** - Returns current horizontal position of the mouse.
+  - **[MOUSEY](BASIC-MOUSE-Functions)** - Returns current vertical position of the mouse.
   - **[ON](BASIC-ON-Statement)** - Branches based on an expression or when an error occurs.
   - **[OUT](BASIC-OUT-Statement)** - Writes to a a Z80 I/O port.
   - **[PEEK](BASIC-PEEK-Function)** - Reads from a location in memory.
