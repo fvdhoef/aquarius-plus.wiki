@@ -2,6 +2,10 @@
 
 - **[Constants and Variables](Constants-and-Variables)** 
 
+## Tutorials ##
+
+  - **[plusBASIC Sprite Tutorial](BASIC-Sprite-Tutorial)**
+
 ## Statements and Functions ##
 
   - **[CALL](BASIC-CALL-Statement)** - Executes machine code.
