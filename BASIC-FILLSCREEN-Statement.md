@@ -15,5 +15,6 @@
   - Illegal Quantity results from any of the following conditions:
     - _startcol_ or _endcol_ are not in the range 0 through 39.
     - _startrow_ or _endrow_ are not in the range 0 through 24.
+    - _endcol_ is less than _startcol_ or _endrow_ is less than _startrow_.
     - _character_ is string with length zero, a number not in the range 0 through 255.
     - _forecolor_ or _backcolor_ are not in the range 0 through 15.
