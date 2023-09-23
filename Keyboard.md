@@ -27,6 +27,8 @@ The `GUI` key is the same as the Windows logo key on most PC keyboards or the Ap
 | Wired                | DELL Keyboard, KB216t                           | Kaylor                     |
 | Wired                | DELL Keyboard, RT7D50                           | Templeman                  |
 | Wired                | ViewSonic KeyMate KBM-KU-306 VSACC27936-2M      | Harrington                 |
+| Wired                | Kinesis Advantage 2                             | Konrath                    |
+| Wired                | CHERRY Stream Keyboard TKL Wired                | Konrath                    |
 | Wireless, USB Dongle | Logitech K400+ Wireless Keyboard with Touchpad  | Kaylor                     |
 | Wireless, USB Dongle | Logitech MK235 Wireless Keyboard & Mouse        | van den Hoef               |
 | Wireless, USB Dongle | XBox s/x Keyboard (no ESC or modifier keys)     | Harrington                 |
