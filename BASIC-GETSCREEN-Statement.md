@@ -5,7 +5,7 @@
 ***
 **FORMAT:** GET ( _startcol_ , _startrow_ ) - ( _endcol_ , _endrow_ ) , _arrayname_
 
-**Action:** Copies a rectangle section of text screen characters and colors to numeric array _arrayname_.
+**Action:** Copies a rectangle section of text screen characters and colors to a numeric array.
   - _startcol_ and _startrow_ specifies the upper-left corner of the rectangle.
   - _endcol_ and _endrow_ specifies the lower-right corner of the rectangle.
   - _arrayname_ is the name of the array to copy the screen data into.
