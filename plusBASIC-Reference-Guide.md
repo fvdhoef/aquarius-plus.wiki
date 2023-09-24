@@ -8,6 +8,7 @@
 
 ## Statements and Functions ##
 
+  - **[ASC and ASC$](BASIC-ASC-Function)** - Converts string to ASCII code or hexadecimal string to binary string.
   - **[CALL](BASIC-CALL-Statement)** - Executes machine code.
   - **[CLS](BASIC-CLS-Statement)** - Clears the screen.
   - **[COPY](BASIC-COPY-Statement)** - Copies the text screen to the printer, or memory from one address to another.
@@ -27,7 +28,7 @@
   - **[ON](BASIC-ON-Statement)** - Branches based on an expression or when an error occurs.
   - **[OUT](BASIC-OUT-Statement)** - Writes to a a Z80 I/O port.
   - **[PEEK, PEEK!, and PEEK$](BASIC-PEEK-Function)** - Reads from a location in memory.
-  - **[POKE and POKE](BASIC-POKE-Statement)** - Writes to a location in memory.
+  - **[POKE and POKE!](BASIC-POKE-Statement)** - Writes to a location in memory.
   - **[PUT SCREEN](BASIC-PUTSCREEN-Statement)** - Copies screen data from an array to a rectangular section of the text screen.
   - **[SCREEN](BASIC-SCREEN-Statement)** - Sets which screen(s) are displayed.
   - **[SET COLOR](BASIC-SETCOLOR-Statement)** - Sets the color in a color palette.
