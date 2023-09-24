@@ -17,7 +17,7 @@
   - **[DEF COLORLIST](BASIC-DEF-COLORLIST-Statement)** - Creates a string containing list of color palette numbers.
   - **[DEF TILELIST](BASIC-DEF-TILELIST-Statement)** - Creates a string containing list of tile numbers.
   - **[GETCOLOR$](BASIC-GETCOLOR-Function)** - Returns a string containing the RGB values of a color palette.
-  - **[GETSCREEN](BASIC-GETSCREEN-Statement)** - Copies rectangular section of text screen data to an array.
+  - **[GET SCREEN](BASIC-GETSCREEN-Statement)** - Copies rectangular section of text screen data to an array.
   - **[GETSPRITE$](BASIC-GETSPRITE-Function)** - Returns a string containing the properties of each of the spritles in a sprite.
   - **[GETTILE$](BASIC-GETTILE-Function)** - Returns a string containing the pixel data of a tile.
   - **[HEX$](BASIC-HEX-Function)** - Converts an integer to a hexadecimal string.
@@ -26,11 +26,11 @@
   - **[LOCATE](BASIC-LOCATE-Statement)** - Moves the text screen cursor,
   - **[ON](BASIC-ON-Statement)** - Branches based on an expression or when an error occurs.
   - **[OUT](BASIC-OUT-Statement)** - Writes to a a Z80 I/O port.
-  - **[PEEK](BASIC-PEEK-Function)** - Reads from a location in memory.
-  - **[POKE](BASIC-POKE-Statement)** - Writes to a location in memory.
-  - **[PUTSCREEN](BASIC-PUTSCREEN-Statement)** - Copies screen data from an array to a rectangular section of the text screen.
+  - **[PEEK, PEEK!, and PEEK$](BASIC-PEEK-Function)** - Reads from a location in memory.
+  - **[POKE and POKE](BASIC-POKE-Statement)** - Writes to a location in memory.
+  - **[PUT SCREEN](BASIC-PUTSCREEN-Statement)** - Copies screen data from an array to a rectangular section of the text screen.
   - **[SCREEN](BASIC-SCREEN-Statement)** - Sets which screen(s) are displayed.
-  - **[SETCOLOR](BASIC-SETCOLOR-Statement)** - Sets the color in a color palette.
-  - **[SETSPRITE](BASIC-SETSPRITE-Statement)** - Sets sprite properties.
-  - **[SETTILE](BASIC-SETTILE-Statement)** - Sets tile pixel data.
+  - **[SET COLOR](BASIC-SETCOLOR-Statement)** - Sets the color in a color palette.
+  - **[SET SPRITE](BASIC-SETSPRITE-Statement)** - Sets sprite properties.
+  - **[SET TILE](BASIC-SETTILE-Statement)** - Sets tile pixel data.
   - **[TIME$](BASIC-DATE-and-TIME-Functions)** - Returns the current time.
