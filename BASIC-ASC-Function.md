@@ -35,3 +35,10 @@ _plusBASIC enhancement_
 
 ` PRINT ASC("30313233") `
 > Prints `0123`
+
+``` 
+10 READ H$ 
+20 A$=ASC$(H$)
+30 DATA FF
+```
+> Sets A$ to a ASCII character 255.
