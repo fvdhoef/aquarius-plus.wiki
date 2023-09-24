@@ -1,5 +1,11 @@
 # Bluetooth
 
+## General information
+
+Your **Aquarius<sup>+</sup>** has built-in Bluetooth 4 support, also known as Bluetooth LE. Devices using older Bluetooth technology (eg. version 3) are not able to connect to the **Aquarius<sup>+</sup>**. Keep this in mind when selecting peripherals for your **Aquarius<sup>+</sup>**. For instance, many Bluetooth keyboards only support version 3 and as such are not compatible with the **Aquarius<sup>+</sup>**.
+
+At this moment the **Aquarius<sup>+</sup>** can only connect to Xbox controllers, but in a future update, support for other peripherals will be implemented.
+
 ## Using an Xbox Series S/X controller with the **Aquarius<sup>+</sup>**
 
 Your **Aquarius<sup>+</sup>** has built-in Bluetooth support, which enables it to connect to a Xbox controller. The Xbox controller can only be used wirelessly and will act as if connected to **Aquarius<sup>+</sup>** Control Pad Port 1.
