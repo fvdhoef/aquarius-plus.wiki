@@ -26,4 +26,4 @@ Only Xbox Series S/X controllers support Bluetooth LE out of the box. The older 
 To update your firmware, please follow the guide on:
 https://support.xbox.com/en-US/help/hardware-network/controller/update-xbox-wireless-controller
 
-After updating your controller, the controller should be able to pair in the same way as the Xbox Series S/X.
+After updating your controller, the controller should be able to pair in the same way as an Xbox Series S/X controller.
