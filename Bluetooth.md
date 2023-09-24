@@ -18,3 +18,12 @@ To turn off the Xbox controller, press and hold the Xbox button for about 6 seco
 Next time you want to use the controller you don't have to pair it again. It will automatically connect to your **Aquarius<sup>+</sup>** when turned on.
 
 If you've used your Xbox controller with another system, you will need to use the pairing function again.
+
+## Using an Xbox One controller
+
+Only Xbox Series S/X controllers support Bluetooth LE out of the box. The older Xbox One controllers only support Bluetooth LE after updating its firmware.
+
+To update your firmware, please follow the guide on:
+https://support.xbox.com/en-US/help/hardware-network/controller/update-xbox-wireless-controller
+
+After updating your controller, the controller should be able to pair in the same way as the Xbox Series S/X.
