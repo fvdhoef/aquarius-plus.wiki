@@ -32,6 +32,20 @@ Action: As above, but reads a two-byte (16-bit) value.
 ***
 _plusBASIC enhancement_
 
+**FORMAT:** PEEK$ ( _address_ , _length_ )
+
+Action: As above, but reads a series of bytes and returns a string.
+ - _address_ is the starting address to read from.
+ - _length_ is the number of bytes to read.
+
+***Example of PEEK$ Function:***
+
+` C$=PEEK$($16C,22) `
+> Sets C$ to the text "1982 by Microsoft Inc."
+
+***
+_plusBASIC enhancement_
+
 **FORMAT:** PEEK ( @ _page_ , _address_ )
 
 Action: This syntax reads a one-byte (8-bit) binary value from a given memory location in a specified page. 
@@ -54,14 +68,6 @@ Action: Same as above, but writes a two-byte (16-bits) binary value.
 ***
 _plusBASIC enhancement_
 
-**FORMAT:** PEEK$ ( _address_ , _length_ )
+**FORMAT:** PEEK$ ( @ _page , _address_ , _length_ )
 
-Action: As above, but reads a series of bytes and returns a string.
- - _address_ is the starting address to read from.
- - _length_ is the number of bytes to read.
-
-***Example of PEEK! Function:***
-
-` C$=PEEK$($16C,22) `
-> Sets C$ to the text "1982 by Microsoft Inc."
-
+Action: As above, but reads a series of bytes from the specified page and returns a string.
