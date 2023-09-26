@@ -3,7 +3,7 @@
 This module contains routines for reading, writing to paged memory, copying between pages, and copying between main memory and paged memory.
 
 ***
-## page_copy
+## page_fast_copy
 
  |              |   |
  | ------------ | - |
@@ -15,17 +15,17 @@ This module contains routines for reading, writing to paged memory, copying betw
 **Action:** Copies an entire page to another page.
 
 ***
-## page_copy_bytes_from
+## page_fast_read_bytes
 
 **Action:** Copies from paged memory to main memory with no page rollover.
 
 ***
-## page_copy_bytes_to 
+## page_fast_write_bytes
 
 **Action:** Copies from main memory to paged memory with no page rollover.
 
 ***
-## page_swap_bytes_with
+## page_fast_swap_bytes
 
 **Action:** Swaps between main memory and paged memory with no page rollover.
 
