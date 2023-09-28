@@ -360,7 +360,7 @@ The **_IRQSTAT_** indicates pending interrupts when read. When writing a 1 to a 
     <tr>
         <td>$FA/250</td>
         <td>KEYBUF</td>
-        <td colspan="1">Keyboard buffer mode</td>
+        <td colspan="1">Keyboard buffer</td>
         <td align="center" colspan="8">Keyboard data <i>(To be implemented)</i></td>
     </tr>
     <tr>
