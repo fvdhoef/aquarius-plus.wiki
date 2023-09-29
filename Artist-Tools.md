@@ -1,4 +1,4 @@
-# Tools for the **Aquarius<sup>+</sup>** Artist#
+# Tools for the **Aquarius<sup>+</sup>** Artist #
 While the **Aquarius<sup>+</sup>** is a flexible system to develop for, it is more typical that assets like graphics, fonts, and music are developed on more modern systems. Below is a list of tools and websites our team frequently use to develop applications for the **Aquarius<sup>+</sup>**:
 
 ## Graphics Editors ##
