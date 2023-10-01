@@ -361,7 +361,7 @@ The **_IRQSTAT_** indicates pending interrupts when read. When writing a 1 to a 
         <td>$FA/250</td>
         <td>KEYBUF</td>
         <td colspan="1">Keyboard buffer</td>
-        <td align="center" colspan="8">Keyboard data <i>(To be implemented)</i></td>
+        <td align="center" colspan="8">Keyboard data</td>
     </tr>
     <tr>
         <td>$FB/251</td>
@@ -417,8 +417,7 @@ The **_IRQSTAT_** indicates pending interrupts when read. When writing a 1 to a 
         <td>$FF/255 R</td>
         <td>KEYBOARD</td>
         <td colspan="1">Keyboard</td>
-        <td align="center" colspan="2">-</td>
-        <td align="center" colspan="6">Keyboard</td>
+        <td align="center" colspan="8">Keyboard</td>
     </tr>
     <tr>
         <td>$FF/255 W</td>
