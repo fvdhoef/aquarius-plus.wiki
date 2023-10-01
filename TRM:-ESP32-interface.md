@@ -84,6 +84,8 @@ TODO: WiFi management commands
 | 1-n    | Zero-terminated datetime string of format YYYYMMDDHHmmss |
 
 ### KEYMODE
+ 
+See the page on the [keyboard buffer](TRM%3A-Keyboard-buffer) for more info.
 
 #### Request
 
@@ -91,8 +93,6 @@ TODO: WiFi management commands
 | ------ | -------------------------- |
 | 0      | $08                        |
 | 1      | Keyboard buffer mode flags |
- 
-See the page on the [keyboard buffer](TRM%3A-Keyboard-buffer) for more info.
 
 #### Response
 
