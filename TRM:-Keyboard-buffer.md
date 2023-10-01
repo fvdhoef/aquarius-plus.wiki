@@ -2,7 +2,7 @@
 
 The keyboard buffer is available as an alternative to the legacy keyboard interface present on IO port $FF/255. In contrary to the legacy port it supports the full set of keys on the (USB) keyboard.
 
-The keyboard buffer can be accessed via the **KEYBUF** register at IO port $FA/250. It has a 16-entry FIFO to buffer keystrokes.
+The keyboard buffer can be accessed via the **KEYBUF** register at IO port $FA/250. It has a 16-entry FIFO to buffer keystrokes. The FIFO can be cleared by writing any value to the IO port.
 
 The keyboard buffer can be operated in 2 different modes: **scancode mode** or **ASCII mode**.
 The mode is configured via the **KEYMODE** command via the ESP32 interface. The keyboard buffer mode flags are as follows:
@@ -15,7 +15,7 @@ The mode is configured via the **KEYMODE** command via the ESP32 interface. The 
 | 3   | Scancode mode:<br>0:Send modifier keys combined as left-modifier keys, 1:Send modifier keys separately |
 | 4-7 | Unused                                                                                                 |
 
-When bit 0 is disabled, no new keys will be added to the keyboard buffer. Any keys still in the keyboard buffer will remain and have to be manually cleared by reading the **KEYBUF** register repeatedly until 0 is returned.
+When bit 0 is disabled, no new keys will be added to the keyboard buffer. Any keys still in the keyboard buffer will remain and have to be manually cleared by resetting the FIFO or by reading the **KEYBUF** register repeatedly until 0 is returned.
 When the auto-repeat bit is set, the pressed key is repeated after an initial delay (250ms) at 30 characters per second.
 
 ## Scancode mode
