@@ -416,7 +416,7 @@ The **_IRQSTAT_** indicates pending interrupts when read. When writing a 1 to a 
     <tr>
         <td>$FF/255 R</td>
         <td>KEYBOARD</td>
-        <td colspan="1">Keyboard</td>
+        <td colspan="1">Keyboard matrix</td>
         <td align="center" colspan="8">Keyboard</td>
     </tr>
     <tr>
