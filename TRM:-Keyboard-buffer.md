@@ -15,7 +15,7 @@ The mode is configured via the **KEYMODE** command via the ESP32 interface. The 
 | 3   | Scancode mode:<br>0:Send modifier keys combined as left-modifier keys, 1:Send modifier keys separately |
 | 4-7 | Unused                                                                                                 |
 
-When bit 0 is disabled, no new keys will be added to the keyboard buffer. Any keys still in the keyboard buffer will remain and have to be manually cleared by resetting the FIFO or by reading the **KEYBUF** register repeatedly until 0 is returned.
+When bit 0 is disabled, no new keys will be added to the keyboard buffer. Any keys still in the keyboard buffer will remain and have to be manually cleared by clearing the FIFO by writing any value to the **KEYBUF** register or by reading the **KEYBUF** register repeatedly until 0 is returned.
 When the auto-repeat bit is set, the pressed key is repeated after an initial delay (250ms) at 30 characters per second.
 
 ## Scancode mode
