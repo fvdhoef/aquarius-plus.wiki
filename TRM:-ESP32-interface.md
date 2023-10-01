@@ -13,8 +13,8 @@ Writing a 1 to _Transmit break_ will transmit a BREAK condition to indicate the 
 |   $01 | RESET       | Indicate to ESP that system has been reset   | General                     |
 |   $02 | VERSION     | Get version string                           | General                     |
 |   $03 | GETDATETIME | Get current date/time                        | General                     |
-|   $08 | KEYMODE     | Set keyboard buffer mode _(not implemented)_ | Keyboard                    |
-|   $0C | GETMOUSE    | Get mouse state _(not implemented)_          | Mouse                       |
+|   $08 | KEYMODE     | Set keyboard buffer mode                     | Keyboard                    |
+|   $0C | GETMOUSE    | Get mouse state                              | Mouse                       |
 |   $10 | OPEN        | Open / create file                           | File                        |
 |   $11 | CLOSE       | Close open file                              | File                        |
 |   $12 | READ        | Read from file                               | File                        |
@@ -44,15 +44,16 @@ TODO: WiFi management commands
 |    -4 | ERR_EOF           | End of file / directory           |
 |    -5 | ERR_EXISTS        | File already exists               |
 |    -6 | ERR_OTHER         | Other error                       |
-|    -7 | ERR_NO_DISK       | No disk                           |
+|    -7 | ERR_NO_DISK       | No SD-card                        |
 |    -8 | ERR_NOT_EMPTY     | Not empty                         |
+|    -9 | ERR_WRITE_PROTECT | Write protected SD-card           |
 
 ### RESET
 
 | Offset | Value |
 | ------ | ----- |
 | 0      | $01   |
-
+ 
 ### VERSION
 
 #### Request
