@@ -91,8 +91,8 @@ TODO: WiFi management commands
 | ------ | -------------------------- |
 | 0      | $08                        |
 | 1      | Keyboard buffer mode flags |
-
-See the [section](#keyboard-buffer) on the keyboard buffer for more info.
+ 
+See the page on the [keyboard buffer](TRM%3A-Keyboard-buffer) for more info.
 
 ### GETMOUSE
 
