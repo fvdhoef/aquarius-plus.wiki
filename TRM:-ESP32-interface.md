@@ -94,6 +94,12 @@ TODO: WiFi management commands
  
 See the page on the [keyboard buffer](TRM%3A-Keyboard-buffer) for more info.
 
+#### Response
+
+| Offset | Value                          |
+| ------ | ------------------------------ |
+| 0      | 0 on success / error code (<0) |
+
 ### GETMOUSE
 
 #### Request
