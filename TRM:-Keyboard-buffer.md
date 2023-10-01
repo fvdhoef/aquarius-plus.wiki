@@ -38,7 +38,7 @@ The following scancode are defined:
 | 7x  | LCtrl | LShift |   LAlt    | LGui  |    RCtrl    | RShift | RAlt  | RGui  |         |        |      |      |       |     |      |     |
 
 Scancodes 0x04-0x6F (4-111) are identical to the USB HID scancodes.
-Scancodes for the modifier keys are remapped to fit in the 7-bit scancode space. Left / Right modifier keys are combined and don't have separate scancodes.
+Scancodes for the modifier keys are remapped to fit in the 7-bit scancode space.
 
 When auto-repeat is on, only the pressed state (bit 7=1) is repeated. Modifier keys don't have auto-repeat.
 
