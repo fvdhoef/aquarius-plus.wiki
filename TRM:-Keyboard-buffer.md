@@ -1,4 +1,4 @@
-# Keyboard buffer <i>(To be implemented)</i>
+# Keyboard buffer
 
 The keyboard buffer is available as an alternative to the legacy keyboard interface present on IO port $FF/255. In contrary to the legacy port it supports the full set of keys on the (USB) keyboard.
 
