@@ -3,9 +3,9 @@
 ## Connecting a Keyboard to the Aquarius<sup>+</sup>
 Currently, only USB keyboards connected to the USB port of the Aquarius<sup>+</sup> are supported. At this time, wireless keyboards are not supported, although the Bluetooth feature will be an option explored later by the development team.
 
-Please not that USB hubs are not supported. As such, keyboards with a built-in USB HUB will not work (such as most wired Apple USB keyboards).
+Please not that USB hubs are note supported. As such, keyboards with a built-in USB HUB will not work (such as most wired Apple USB keyboards).
 
-You can also use keyboards that include a USB wireless receiver such as a Logitech MK235 Mouse+Keyboard combination. This has the additional benefit of being able to use the mouse in the future, once this feature is implemented.
+You can also use keyboards that include a USB wireless receiver such as a Logitech MK235 Mouse+Keyboard combination. This has the additional benefit of being able to use the mouse.
 
 ## Keyboard Shortcuts
 
@@ -33,3 +33,23 @@ The `GUI` key is the same as the Windows logo key on most PC keyboards or the Ap
 | Wireless, USB Dongle | Logitech MK235 Wireless Keyboard & Mouse        | van den Hoef               |
 | Wireless, USB Dongle | XBox s/x Keyboard (no ESC or modifier keys)     | Harrington                 |
 
+## Compose keys
+
+|     |               |   |             |   |       |   |      |   |       |   |         |
+| --- | ------------- | - | ------------| - | ----- | - | ---- | - | ----- | - | ------- |     
+|  €  | *=c =C =E*    | ° | *oo*        | À | *`A*  | Ð | *DH* | à | *`a*  | ð | *dh*    |
+|  ¡  | *!!*          | ± | *+-*        | Á | *'A*  | Ñ | *~N* | á | *'a*  | ñ | *~n*    |
+|  ¢  | *|c c| c/ /c* | ² | *^2*        | Â | *^A*  | Ò | *`O* | â | *^a*  | ò | *`o*    |
+|  £  | *L- -L*       | ³ | *^3*        | Ã | *~A*  | Ó | *'O* | ã | *~a*  | ó | *'o*    |
+|  ¤  | *ox xo*       | ´ | *''*        | Ä | *"A*  | Ô | *^O* | ä | *"a*  | ô | *^o*    |
+|  ¥  | *Y= =Y*       | µ | *mu*        | Å | *oA*  | Õ | *~O* | å | *oa*  | õ | *~o*    |
+|  ¦  | *!^*          | ¶ | *p! P! PP*  | Æ | *AE*  | Ö | *"O* | æ | *ae*  | ö | *"o*    |
+|  §  | *so*          | · | *..*        | Ç | *,C*  | × | *xx* | ç | *,c*  | ÷ | *:- -:* |
+|  §  | *os*          | ¸ | *,spc spc,* | È | *`E*  | Ø | */O* | è | *`e*  | ø | */o*    |
+|  ©  | *oc oC*       | ¹ | *^1*        | É | *'E*  | Ù | *`U* | é | *'e*  | ù | *`u*    |
+|  ª  | *aa*          | º | *^0*        | Ê | *^E*  | Ú | *'U* | ê | *^e*  | ú | *'u*    |
+|  «  | *<<*          | » | *>>*        | Ë | *"E*  | Û | *^U* | ë | *"e*  | û | *^u*    |
+|  ¬  | *,- -,*       | ¼ | *14*        | Ì | *`I*  | Ü | *"U* | ì | *`i*  | ü | *"u*    |
+| (-) | *--*          | ½ | *12*        | Í | *'I*  | Ý | *'Y* | í | *'i*  | ý | *'y*    |
+|  ®  | *or oR Or OR* | ¾ | *34*        | Î | *^I*  | Þ | *TH* | î | *^i*  | þ | *th*    |
+|  ¯  | *^-*          | ¿ | *??*        | Ï | *"I*  | ß | *ss* | ï | *"i*  | ÿ | *"y*    |
