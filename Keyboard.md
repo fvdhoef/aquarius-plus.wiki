@@ -43,6 +43,7 @@ For example, to type the copyright © character within a print statement like `P
 * Hold down the `LeftAlt` key and press the `o` key and then the `c` key, then release the `LeftAlt` key.
 * The © character should appear. If it looks like two pixel blocks, type `CTRL+N` to switch to the extended character set.
 * Continue typing ` 1982` followed by the RETURN key (note SPACE before '1982').
+* System should display `Copyright © 1982` followed by `Ok` on the next line.
 
 | Char | LeftAlt       | | Char | LeftAlt      | | Char | LeftAlt | | Char | LeftAlt |
 | ---- | ------------- |-| ---- | ------------ |-| ---- | ------- |-| ---- | ------- |     
@@ -53,27 +54,21 @@ For example, to type the copyright © character within a print statement like `P
 |  ¤   | *ox xo*       | |  ´   | *''*         | |  Ä   | *"A*    | |  ä   | *"a*    |
 |  ¥   | *Y= =Y*       | |  µ   | *mu*         | |  Å   | *oA*    | |  å   | *oa*    |
 |  ¦   | *!^*          | |  ¶   | *p! P! PP*   | |  Æ   | *AE*    | |  æ   | *ae*    |
-|  §   | *so*          | |  ·   | *..*         | |  Ç   | *,C*    | |  ç   | *,c*    |
-|  §   | *os*          | |  ¸   | *,spc spc,*  | |  È   | *`E*    | |  è   | *`e*    |
-|  ©   | *oc oC*       | |  ¹   | *^1*         | |  É   | *'E*    | |  é   | *'e*    |
-|  ª   | *aa*          | |  º   | *^0*         | |  Ê   | *^E*    | |  ê   | *^e*    |
-|  «   | *<<*          | |  »   | *>>*         | |  Ë   | *"E*    | |  ë   | *"e*    |
-|  ¬   | *,- -,*       | |  ¼   | *14*         | |  Ì   | *`I*    | |  ì   | *`i*    |
-| (-)  | *--*          | |  ½   | *12*         | |  Í   | *'I*    | |  í   | *'i*    |
-|  ®   | *or oR Or OR* | |  ¾   | *34*         | |  Î   | *^I*    | |  î   | *^i*    |
-|  ¯   | *^-*          | |  ¿   | *??*         | |  Ï   | *"I*    | |  ï   | *"i*    |
-|  ×   | *xx*          | |  ÷   | *:- -:*      | |  Ð   | *DH*    | |  ð   | *dh*    |
-|      |               | |      |              | |  Ñ   | *~N*    | |  ñ   | *~n*    |
-|      |               | |      |              | |  Ò   | *`O*    | |  ò   | *`o*    |
-|      |               | |      |              | |  Ó   | *'O*    | |  ó   | *'o*    |
-|      |               | |      |              | |  Ô   | *^O*    | |  ô   | *^o*    |
-|      |               | |      |              | |  Õ   | *~O*    | |  õ   | *~o     |
-|      |               | |      |              | |  Ö   | *"O*    | |  ö   | *"o     |
-|      |               | |      |              | |  Ø   | */O*    | |  ø   | */o*    |
-|      |               | |      |              | |  Ù   | *`U*    | |  ù   | *`u*    |
-|      |               | |      |              | |  Ú   | *'U*    | |  ú   | *'u*    |
+|  §   | *so*          | |  ·   | *..*         | |  È   | *`E*    | |  è   | *`e*    |
+|  §   | *os*          | |  ¸   | *,spc spc,*  | |  É   | *'E*    | |  é   | *'e*    |
+|  ©   | *oc oC*       | |  ¹   | *^1*         | |  Ê   | *^E*    | |  ê   | *^e*    |
+|  ª   | *aa*          | |  º   | *^0*         | |  Ë   | *"E*    | |  ë   | *"e*    |
+|  «   | *<<*          | |  »   | *>>*         | |  Ì   | *`I*    | |  ì   | *`i*    |
+|  ¬   | *,- -,*       | |  ¼   | *14*         | |  Í   | *'I*    | |  í   | *'i*    |
+| (-)  | *--*          | |  ½   | *12*         | |  Î   | *^I*    | |  î   | *^i*    |
+|  ®   | *or oR Or OR* | |  ¾   | *34*         | |  Ï   | *"I*    | |  ï   | *"i*    |
+|  ¯   | *^-*          | |  ¿   | *??*         | |  Ò   | *`O*    | |  ò   | *`o*    |
+|  ×   | *xx*          | |  ÷   | *:- -:*      | |  Ó   | *'O*    | |  ó   | *'o*    |
+|  Ç   | *,C*          | |  ç   | *,c*         | |  Ô   | *^O*    | |  ô   | *^o*    |
+|  Ð   | *DH*          | |  ð   | *dh*         | |  Õ   | *~O*    | |  õ   | *~o     |
+|  Ñ   | *~N*          | |  ñ   | *~n*         | |  Ö   | *"O*    | |  ö   | *"o     |
+|  Ý   | *'Y*          | |  ý   | *'y*         | |  Ø   | */O*    | |  ø   | */o*    |
+|  Þ   | *TH*          | |  þ   | *th*         | |  Ù   | *`U*    | |  ù   | *`u*    |
+|  ß   | *ss*          | |  ÿ   | *"y*         | |  Ú   | *'U*    | |  ú   | *'u*    |
 |      |               | |      |              | |  Û   | *^U*    | |  û   | *^u*    |
 |      |               | |      |              | |  Ü   | *"U*    | |  ü   | *"u*    |
-|      |               | |      |              | |  Ý   | *'Y*    | |  ý   | *'y*    |
-|      |               | |      |              | |  Þ   | *TH*    | |  þ   | *th*    |
-|      |               | |      |              | |  ß   | *ss*    | |  ÿ   | *"y*    |
