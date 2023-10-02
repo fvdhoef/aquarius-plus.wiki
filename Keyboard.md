@@ -36,10 +36,10 @@ The `GUI` key is the same as the Windows logo key on most PC keyboards or the Ap
 | Wireless, USB Dongle | XBox s/x Keyboard (no ESC or modifier keys)     | Harrington                 |
 
 ## Key Repeat
-With the introduction of Release V0.18d, the keyboard now repeats when a letter is held down. This is true in **Direct Mode**. Key repeat is not turned on by default when a program is running, as it is generally undesirable due to the way the KEY and INKEY$ commands scan for keypresses. Programmers can use the `SET KEY` command.
+With the introduction of Release V0.18a, the keyboard now repeats when a letter is held down. This is true in **Direct Mode**. Key repeat is not turned on by default when a program is running, as it is generally undesirable due to the way the KEY and INKEY$ commands scan for keypresses. Programmers can use the `SET KEY` command.
 
 ## Compose Keys
-With the introduction of Release V0.18d, the **Aquarius<sup>+</sup>** can support typing extended characters. For the characters to be visible, the user must first enable the Latin-1 character set by typing `CTRL+N` (the Aquarius character set can be re-enabled by typing `CTRL+O`).
+With the introduction of Release V0.18a, the **Aquarius<sup>+</sup>** can support typing extended characters. For the characters to be visible, the user must first enable the Latin-1 character set by typing `CTRL+N` (the Aquarius character set can be re-enabled by typing `CTRL+O`).
 
 For example, to type the copyright © character within a print statement like `PRINT "Copyright © 1982"` a user would have to type the following:
 * Type in `PRINT "Copyright ` (note a SPACE after 't' in Copyright).
