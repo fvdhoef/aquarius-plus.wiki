@@ -18,6 +18,8 @@ You can also use keyboards that include a USB wireless receiver such as a Logite
 | `NumLock`        | When num lock (LED) is on, the numbers of the keypad will type numbers on your Aquarius<sup>+</sup>. |
 | `PrintScreen`    | Take screenshot (text mode only). Saved as `screenshot01.scr`. Filename will increment every time the key is pressed, but will revert to 1 when the ESP32 is rebooted.|
 | `GUI+F12`        | Dump the contents of a cartridge connected to the cartridge port to a file called `dumpfile.rom` |
+| `CTRL+N`         | Enable the "New" (Latin-1) character set                                                         |
+| `CTRL+O`         | Enable the "Old/Original" Aquarius character set                                                 |
 
 The `GUI` key is the same as the Windows logo key on most PC keyboards or the Apple icon on Mac keyboards.
 
