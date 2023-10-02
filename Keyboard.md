@@ -36,7 +36,7 @@ The `GUI` key is the same as the Windows logo key on most PC keyboards or the Ap
 | Wireless, USB Dongle | XBox s/x Keyboard (no ESC or modifier keys)     | Harrington                 |
 
 ## Key Repeat
-With the introduction of Release V0.18a, the keyboard now repeats typing the letter when a key is held down. This is true in **Direct Mode**. Key repeat is not turned on by default when a program is running, as it is generally undesirable due to the way the KEY and INKEY$ commands scan for keypresses. Programmers can use the `SET KEY` command to turn key repeat on within a **plusBASIC** program.
+With the introduction of Release V0.18a, the keyboard now repeats typing the letter when a key is held down in **Direct Mode**. Key repeat is turned **OFF** by default when a **plusBASIC** program is running, as it is generally undesirable due to the way the KEY, GETKEY, GETKEY$, and INKEY$ commands scan for keys. Within a **plusBASIC** program, you can use the `SET KEY 7` command to turn key repeat **ON**  and `SET KEY 3` to turn key repeat **OFF**.
 
 ## Compose Keys
 With the introduction of Release V0.18a, the **Aquarius<sup>+</sup>** can support typing extended characters. For the characters to be visible, the user must first enable the Latin-1 character set by typing `CTRL+N` (the Aquarius character set can be re-enabled by typing `CTRL+O`).
