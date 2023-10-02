@@ -36,23 +36,29 @@ The `GUI` key is the same as the Windows logo key on most PC keyboards or the Ap
 | Wireless, USB Dongle | XBox s/x Keyboard (no ESC or modifier keys)     | Harrington                 |
 
 ## Compose Keys
-With the introduction of Release V0.18d, the **Aquarius<sup>+</sup>** can support typing extended characters. 
+With the introduction of Release V0.18d, the **Aquarius<sup>+</sup>** can support typing extended characters. For the characters to be visible, the user must first enable the Latin-1 character set by typing `CTRL+N` (the Aquarius character set can be re-enabled by typing `CTRL+O`).
 
-| Char | Alt Seq       | Char |              | Char |       | Char |      | Char |       | Char |         |
-| ---- | ------------- | ---- | ------------ | ---- | ----- | ---- | ---- | ---- | ----- | ---- | ------- |     
-|  €   | *=c =C =E*    |  °   | *oo*         |  À   | *`A*  |  Ð   | *DH* |  à   | *`a*  |  ð   | *dh*    |
-|  ¡   | *!!*          |  ±   | *+-*         |  Á   | *'A*  |  Ñ   | *~N* |  á   | *'a*  |  ñ   | *~n*    |
-|  ¢   | *|c c| c/ /c* |  ²   | *^2*         |  Â   | *^A*  |  Ò   | *`O* |  â   | *^a*  |  ò   | *`o*    |
-|  £   | *L- -L*       |  ³   | *^3*         |  Ã   | *~A*  |  Ó   | *'O* |  ã   | *~a*  |  ó   | *'o*    |
-|  ¤   | *ox xo*       |  ´   | *''*         |  Ä   | *"A*  |  Ô   | *^O* |  ä   | *"a*  |  ô   | *^o*    |
-|  ¥   | *Y= =Y*       |  µ   | *mu*         |  Å   | *oA*  |  Õ   | *~O* |  å   | *oa*  |  õ   | *~o*    |
-|  ¦   | *!^*          |  ¶   | *p! P! PP*   |  Æ   | *AE*  |  Ö   | *"O* |  æ   | *ae*  |  ö   | *"o*    |
-|  §   | *so*          |  ·   | *..*         |  Ç   | *,C*  |  ×   | *xx* |  ç   | *,c*  |  ÷   | *:- -:* |
-|  §   | *os*          |  ¸   | *,spc spc,*  |  È   | *`E*  |  Ø   | */O* |  è   | *`e*  |  ø   | */o*    |
-|  ©   | *oc oC*       |  ¹   | *^1*         |  É   | *'E*  |  Ù   | *`U* |  é   | *'e*  |  ù   | *`u*    |
-|  ª   | *aa*          |  º   | *^0*         |  Ê   | *^E*  |  Ú   | *'U* |  ê   | *^e*  |  ú   | *'u*    |
-|  «   | *<<*          |  »   | *>>*         |  Ë   | *"E*  |  Û   | *^U* |  ë   | *"e*  |  û   | *^u*    |
-|  ¬   | *,- -,*       |  ¼   | *14*         |  Ì   | *`I*  |  Ü   | *"U* |  ì   | *`i*  |  ü   | *"u*    |
-| (-)  | *--*          |  ½   | *12*         |  Í   | *'I*  |  Ý   | *'Y* |  í   | *'i*  |  ý   | *'y*    |
-|  ®   | *or oR Or OR* |  ¾   | *34*         |  Î   | *^I*  |  Þ   | *TH* |  î   | *^i*  |  þ   | *th*    |
-|  ¯   | *^-*          |  ¿   | *??*         |  Ï   | *"I*  |  ß   | *ss* |  ï   | *"i*  |  ÿ   | *"y*    |
+For example, to type the copyright © character within a print statement like `PRINT "Copyright © 1982"` a user would have to type the following:
+* Type in `PRINT "Copyright ` (note a SPACE after 't' in Copyright).
+* Hold down the `LeftAlt` key and press the `o` key and then the `c` key, then release the `LeftAlt` key.
+* The © character should appear. If it looks like two pixel blocks, type `CTRL+N` to switch to the extended character set.
+* Continue typing ` 1982` followed by the RETURN key (note SPACE before '1982').
+
+| Char | LeftAlt       | | Char | LeftAlt      | | Char | LeftAlt | | Char | LeftAlt | | Char | LeftAlt | | Char | LeftAlt   |
+| ---- | ------------- |-| ---- | ------------ |-| ---- | ------- |-| ---- | ------- |-| ---- | ------- |-| ---- | --------- |     
+|  €   | *=c =C =E*    | |  °   | *oo*         | |  À   | *`A*    | |  Ð   | *DH*    | |  à   | *`a*    | |  ð   | *dh*      |
+|  ¡   | *!!*          | |  ±   | *+-*         | |  Á   | *'A*    | |  Ñ   | *~N*    | |  á   | *'a*    | |  ñ   | *~n*      |
+|  ¢   | *\|c c\| c/ /c* | |  ²   | *^2*         | |  Â   | *^A*    | |  Ò   | *`O*    | |  â   | *^a*    | |  ò   | *`o*      |
+|  £   | *L- -L*       | |  ³   | *^3*         | |  Ã   | *~A*    | |  Ó   | *'O*    | |  ã   | *~a*    | |  ó   | *'o*      |
+|  ¤   | *ox xo*       | |  ´   | *''*         | |  Ä   | *"A*    | |  Ô   | *^O*    | |  ä   | *"a*    | |  ô   | *^o*      |
+|  ¥   | *Y= =Y*       | |  µ   | *mu*         | |  Å   | *oA*    | |  Õ   | *~O*    | |  å   | *oa*    | |  õ   | *~o*      |
+|  ¦   | *!^*          | |  ¶   | *p! P! PP*   | |  Æ   | *AE*    | |  Ö   | *"O*    | |  æ   | *ae*    | |  ö   | *"o*      |
+|  §   | *so*          | |  ·   | *..*         | |  Ç   | *,C*    | |  ×   | *xx*    | |  ç   | *,c*    | |  ÷   | *:- -:*   |
+|  §   | *os*          | |  ¸   | *,spc spc,*  | |  È   | *`E*    | |  Ø   | */O*    | |  è   | *`e*    | |  ø   | */o*      |
+|  ©   | *oc oC*       | |  ¹   | *^1*         | |  É   | *'E*    | |  Ù   | *`U*    | |  é   | *'e*    | |  ù   | *`u*      |
+|  ª   | *aa*          | |  º   | *^0*         | |  Ê   | *^E*    | |  Ú   | *'U*    | |  ê   | *^e*    | |  ú   | *'u*      |
+|  «   | *<<*          | |  »   | *>>*         | |  Ë   | *"E*    | |  Û   | *^U*    | |  ë   | *"e*    | |  û   | *^u*      |
+|  ¬   | *,- -,*       | |  ¼   | *14*         | |  Ì   | *`I*    | |  Ü   | *"U*    | |  ì   | *`i*    | |  ü   | *"u*      |
+| (-)  | *--*          | |  ½   | *12*         | |  Í   | *'I*    | |  Ý   | *'Y*    | |  í   | *'i*    | |  ý   | *'y*      |
+|  ®   | *or oR Or OR* | |  ¾   | *34*         | |  Î   | *^I*    | |  Þ   | *TH*    | |  î   | *^i*    | |  þ   | *th*      |
+|  ¯   | *^-*          | |  ¿   | *??*         | |  Ï   | *"I*    | |  ß   | *ss*    | |  ï   | *"i*    | |  ÿ   | *"y*      |
