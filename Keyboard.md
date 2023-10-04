@@ -22,7 +22,7 @@ You can also use keyboards that include a USB wireless receiver such as a Logite
 The `GUI` key is the same as the Windows logo key on most PC keyboards or the Apple icon on Mac keyboards.
 
 ## plusBASIC Control Keys
-The use of modern, international USB keyboards on the Aquarius+, combined with the need to rework and expand the full command set within **plusBASIC** led to the removal of the legacy CTRL key "quick type" commands from the original Aquarius. These shortcuts were only marginally useful, and few people used them in entering BASIC programs. By abandoning and removing these old shortcuts, a set of new, more useful system shortcuts has been added.
+The use of modern, international USB keyboards on the **Aquarius<sup>+</sup>**, combined with the need to rework and expand the full command set within **plusBASIC** led to the removal of the legacy CTRL key "quick type" commands from the original Aquarius. These shortcuts were only marginally useful, and few people used them in entering BASIC programs. By abandoning and removing these old shortcuts, a set of new, more useful system shortcuts has been added.
 
 | Ctrl-Key combo   | Description                                                                                      |
 | ---------------- | ------------------------------------------------------------------------------------------------ |
