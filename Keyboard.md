@@ -18,10 +18,26 @@ You can also use keyboards that include a USB wireless receiver such as a Logite
 | `NumLock`        | When num lock (LED) is on, the numbers of the keypad will type numbers on your Aquarius<sup>+</sup>. |
 | `PrintScreen`    | Take screenshot (text mode only). Saved as `screenshot01.scr`. Filename will increment every time the key is pressed, but will revert to 1 when the ESP32 is rebooted.|
 | `GUI+F12`        | Dump the contents of a cartridge connected to the cartridge port to a file called `dumpfile.rom` |
-| `CTRL+N`         | Enable the "New" (Latin-1) character set                                                         |
-| `CTRL+O`         | Enable the "Old/Original" Aquarius character set                                                 |
 
 The `GUI` key is the same as the Windows logo key on most PC keyboards or the Apple icon on Mac keyboards.
+
+## plusBASIC Control Keys
+
+| Ctrl-Key combo   | Description                                                                                      |
+| ---------------- | ------------------------------------------------------------------------------------------------ |
+| `CTRL+C`         | Breaks out of running program, DIR, or LIST, cancels line entry in Direct Mode                   |
+| `CTRL+G`         | Causes a beep to sound (Direct Mode and INPUT)                                                   |
+| `CTRL+H`         | Same as the Backspace key                                                                        | 
+| `CTRL+J`         | Turns key repeat on (Direct Mode and INPUT)                                                      |
+| `CTRL+K`         | Turns key repeat off (Direct Mode and INPUT)                                                     |
+| `CTRL+M`         | Same as the ENTER key                                                                            |
+| `CTRL+N`         | Enable the "New" (Latin-1) character set (Direct Mode and INPUT)                                 |
+| `CTRL+O`         | Enable the "Old/Original" Aquarius character set (Direct Mode and INPUT)                         |
+| `CTRL+P`         | Enable previously loaded Custom character set (Direct Mode and INPUT)                            |
+| `CTRL+R`         | Retypes current line (Direct Mode and INPUT)                                                     |
+| `CTRL+S`         | Pauses running program, DIR, or LIST, cancels line entry in Direct Mode                          |
+| `CTRL+U`         | Clears input buffer and starts over (Direct Mode and INPUT)                                      |
+| `CTRL+X`         | Clears input buffer and starts over (Direct Mode and INPUT)                                      |
 
 ## Verified Compatible Keyboards ##
 | Connection           | Make & Model                                    | Verified by                |
