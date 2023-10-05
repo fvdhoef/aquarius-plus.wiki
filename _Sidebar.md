@@ -11,6 +11,7 @@
     - [Fixes](Fixes)
 ### Artist Guide
   - [Introduction](Artist%20Guide)
+  - [Tools](Artist%20Tools)
 ### [Developer Guide](Software%20Development%20Kit)
   - [plusBASIC Reference Guide](plusBASIC-Reference-Guide)
     - [Statements and Functions](plusBASIC-Reference-Guide#statements-and-functions)
