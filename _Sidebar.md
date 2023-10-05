@@ -8,6 +8,7 @@
     - [Keyboard](Keyboard)
     - [Wi-Fi](Wi%E2%80%90Fi)
     - [Bluetooth](Bluetooth)
+    - [Fixes](Fixes)
 ### [Developer Guide](Software%20Development%20Kit)
   - [plusBASIC Reference Guide](plusBASIC-Reference-Guide)
     - [Statements and Functions](plusBASIC-Reference-Guide#statements-and-functions)
