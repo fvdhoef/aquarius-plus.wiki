@@ -7,7 +7,7 @@ OUTFILE      = hello.caq
 INC_DIRS    += .
 SRC_DIRS    += .
 
-include $(AQPLUS_SDK)/lib/Makefile.common
+include $(AQPLUS_SDK)/c/lib/Makefile.common
 ```
 
 The Makefile can be so simple because it includes a common Makefile that is part of the Aquarius+ SDK, which contain the actual rules.
