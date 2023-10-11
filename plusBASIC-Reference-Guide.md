@@ -15,7 +15,7 @@
   - **[DATE$](BASIC-DATE-and-TIME-Functions)** - Returns the current date.
   - **[DATETIME$](BASIC-DATE-and-TIME-Functions)** - Returns the current date and time.
   - **[DEF ATTRLIST](BASIC-DEF-ATTRLIST-Statement)** - Creates a string containing a list of sprite or tile attributes.
-  - **[DEF COLORLIST](BASIC-DEF-COLORLIST-Statement)** - Creates a string containing list of color palette numbers.
+  - **[DEF PALETTELIST](BASIC-DEF-PALETTELIST-Statement)** - Creates a string containing list of color palette numbers.
   - **[DEF TILELIST](BASIC-DEF-TILELIST-Statement)** - Creates a string containing list of tile numbers.
   - **[GETCOLOR$](BASIC-GETCOLOR-Function)** - Returns a string containing the RGB values of a color palette.
   - **[GET SCREEN](BASIC-GETSCREEN-Statement)** - Copies rectangular section of text screen data to an array.
