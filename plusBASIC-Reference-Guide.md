@@ -17,7 +17,7 @@
   - **[DEF ATTRLIST](BASIC-DEF-ATTRLIST-Statement)** - Creates a string containing a list of sprite or tile attributes.
   - **[DEF PALETTELIST](BASIC-DEF-PALETTELIST-Statement)** - Creates a string containing list of color palette numbers.
   - **[DEF TILELIST](BASIC-DEF-TILELIST-Statement)** - Creates a string containing list of tile numbers.
-  - **[GETCOLOR$](BASIC-GETCOLOR-Function)** - Returns a string containing the RGB values of a color palette.
+  - **[GETPALETTE$](BASIC-GETPALETTE-Function)** - Returns a string containing the RGB values of a color palette.
   - **[GET SCREEN](BASIC-GETSCREEN-Statement)** - Copies rectangular section of text screen data to an array.
   - **[GETSPRITE$](BASIC-GETSPRITE-Function)** - Returns a string containing the properties of each of the spritles in a sprite.
   - **[GETTILE$](BASIC-GETTILE-Function)** - Returns a string containing the pixel data of a tile.
