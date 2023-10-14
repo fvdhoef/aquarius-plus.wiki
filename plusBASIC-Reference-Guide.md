@@ -18,6 +18,8 @@
   - **[DEF PALETTELIST](BASIC-DEF-PALETTELIST-Statement)** - Creates a string containing a list of color palette numbers.
   - **[DEF RGBLIST](BASIC-DEF-RGBLIST-Statement)** - Creates a string containing a list of RGB values.
   - **[DEF TILELIST](BASIC-DEF-TILELIST-Statement)** - Creates a string containing a list of tile numbers.
+  - **[FILL SCREEN](BASIC-FILL-SCREEN-Statement)** - Fill part of or entire tilemap with a single tile and attributes.
+  - **[FILL TILEMAP](BASIC-FILL-TILEMAP-Statement)** - Fill part of or entire entire with a single character and color.
   - **[GETPALETTE$](BASIC-GETPALETTE-Function)** - Returns a string containing the RGB values of a color palette.
   - **[GET SCREEN](BASIC-GETSCREEN-Statement)** - Copies rectangular section of text screen data to an array.
   - **[GETSPRITE$](BASIC-GETSPRITE-Function)** - Returns a string containing the properties of each of the spritles in a sprite.
