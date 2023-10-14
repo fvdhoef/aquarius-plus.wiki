@@ -3,7 +3,7 @@
 **TYPE:** _plusBASIC_ graphics statement
 
 ***
-**FORMAT:** FILL TILEMAP ( _startcol_ , _startrow_ ) - ( _endcol_ , _endrow_ ) TILE _tile_ ATTR _attrs_ COLOR _palette_
+**FORMAT:** FILL TILEMAP ( _startcol_ , _startrow_ ) - ( _endcol_ , _endrow_ ) TILE _tile_ ATTR _attrs_ PALETTE _palette_
 
 **Action:** Fills a rectangular section of the tilemap with the specified tile, attributes and color palette.
   - _startcol_ and _startrow_ specifies the upper-left corner of the rectangle.
@@ -19,3 +19,7 @@
     - _attrs_ is not in the range 0 through 255.
     - _palette_ is not in the range 0 through 3.
 
+***
+**FORMAT:** FILL TILEMAP TILE _tile_ ATTR _attrs_ PALETTE _palette_
+
+**Action:** As above, but fills entire tilemap.
