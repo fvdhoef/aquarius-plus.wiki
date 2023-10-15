@@ -120,6 +120,18 @@ See the page on the [keyboard buffer](TRM%3A-Keyboard-buffer) for more info.
 
 ### OPEN
 
+#### Flags
+
+| Bit     | Name   |  Description                 |
+| ------- | ------ | ---------------------------- |
+| 1:0 = 0 | RDONLY | Open for reading only        |
+| 1:0 = 1 | WRONLY | Open for writing only        |
+| 1:0 = 2 | RDWR   | Open for reading and writing |
+| 2 ($04) | APPEND | Append mode                  |
+| 3 ($08) | CREATE | Create if non-existant       |
+| 4 ($10) | TRUNC  | Truncate to zero length      |
+| 5 ($20) | EXCL   | Error if already exists      |
+
 #### Request
 
 | Offset | Value                |
