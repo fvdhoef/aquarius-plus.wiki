@@ -18,15 +18,15 @@ Action: The PEEK function is used to read a one-byte (8-bit) binary value from a
 ***
 _plusBASIC enhancement_
 
-**FORMAT:** PEEK! ( _address_ )
+**FORMAT:** PEEKINT ( _address_ )
 
 Action: As above, but reads a two-byte (16-bit) value.
  - The low byte of the returned value is read from _address_ and the high 8 byte is read from _address_ + 1.
- - `PEEK!(_address_)` is equivalent to 'PEEK(_address_)+256*PEEK(_address_+1)`.
+ - `PEEKINT(_address_)` is equivalent to 'PEEK(_address_)+256*PEEK(_address_+1)`.
 
-***Example of PEEK! Function:***
+***Example of PEEKINT Function:***
 
-` A=PEEK!(14550) `
+` A=PEEKINT(14550) `
 > Sets A to the address of BASIC variable table
 
 ***
@@ -57,7 +57,7 @@ Action: This syntax reads a one-byte (8-bit) binary value from a given memory lo
 ***
 _plusBASIC enhancement_
 
-**FORMAT:** PEEK! ( @ _page_ , _address_ )
+**FORMAT:** PEEKINT ( @ _page_ , _address_ )
 
 Action: Same as above, but writes a two-byte (16-bits) binary value.
  - The low byte of value is read from the specified address and the high byte is read from the following address.
