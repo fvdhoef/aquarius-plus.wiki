@@ -36,7 +36,7 @@ _plusBASIC enhancements_
 > Copies screen and color RAM to main memory addresses 32768 through 34815.
 
 ***
-**FORMAT:** COPY *source* , *length* TO @ *page* , *destination*
+**FORMAT:** COPY *source* , *length* TO @ *page* , *destination* _[FAST]_
 
 **Action:** As above but copies from main memory to paged memory.
  - *page* is the page to copy to. It is an expression which can be reduced to an 8-bit integer. Allowed values are:
@@ -47,6 +47,7 @@ _plusBASIC enhancements_
    - It is a numeric expression which must be in the range of 0 to 16383..
  - If the copy extends beyond the end of a page, it will roll over to the next page.
    - An _Overflow error_ occurs on an attempt rollover from pages 20, 21, and 63.
+ - The optional argument _FAST_ causes a fast copy with no rollover to be executed.
  - An _Illegal Quantity_ error occurs if any argument is out of its respective range.
 
 ***Examples***
@@ -55,7 +56,7 @@ _plusBASIC enhancements_
 > Copies screen and color RAM to the text screen buffer.
 
 ***
-**FORMAT:** COPY @ *page* , *source* , *length* TO *destination*
+**FORMAT:** COPY @ *page* , *source* , *length* TO *destination* _[FAST]_
 
 **Action:** As above but copies from paged memory to main memory.
  - *page* is the page to copy from. It is an expression which can be reduced to an 8-bit integer in the range 0 - 63.
@@ -63,6 +64,7 @@ _plusBASIC enhancements_
    - It is a numeric expression which must be in the range of 0 to 16383..
  - If the copy extends beyond the end of a page, it will roll over to the next page.
    - An _Overflow error_ occurs on an attempt to rollover from pages 20, 21, and 63.
+ - The optional argument _FAST_ causes a fast copy with no rollover to be executed.
  - An _Illegal Quantity_ error occurs if any argument is out of its respective range.
 
 ***Examples***
@@ -71,7 +73,7 @@ _plusBASIC enhancements_
 > Copies the text screen buffer to screen and color RAM.
 
 ***
-**FORMAT:** COPY @ *src_page* , *source* , *length* TO @ *dest_page* , *destination*
+**FORMAT:** COPY @ *src_page* , *source* , *length* TO @ *dest_page* , *destination* _[FAST]_
 
 **Action:** As above but copies from paged memory to paged memory.
  - *src_page* is the page to copy from and must be in the range 0 through 63.
@@ -80,6 +82,7 @@ _plusBASIC enhancements_
  - *destination* is the starting address in the page to copy to and must be in the range 0 to 16383.
  - If the copy extends beyond the end of either page, it will roll over to the next page.
    - An _Overflow error_ occurs on an attempt to rollover from pages 20, 21, and 63.
+ - The optional argument _FAST_ causes a fast copy with no rollover to be executed.
  - An _Illegal Quantity_ error occurs if any argument is out of its respective range.
 
 ***Examples***
