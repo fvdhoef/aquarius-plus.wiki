@@ -33,8 +33,9 @@
   - **[PEEK, PEEK!, and PEEK$](BASIC-PEEK-Function)** - Reads from a location in memory.
   - **[POKE and POKE!](BASIC-POKE-Statement)** - Writes to a location in memory.
   - **[PUT SCREEN](BASIC-PUTSCREEN-Statement)** - Copies screen data from an array to a rectangular section of the text screen.
+  - **[RGB$](BASIC-RGB-Function)** - Returns a string containing an color palette entry.
   - **[SCREEN](BASIC-SCREEN-Statement)** - Sets which screen(s) are displayed.
-  - **[SET PALETTE](BASIC-SETPALETTE-Statement)** - Sets the color in a color palette.
+  - **[SET PALETTE](BASIC-SETPALETTE-Statement)** - Sets the colors in a color palette.
   - **[SET SPRITE](BASIC-SETSPRITE-Statement)** - Sets sprite properties.
   - **[SET TILE](BASIC-SETTILE-Statement)** - Sets tile pixel data.
   - **[TIME$](BASIC-DATE-and-TIME-Functions)** - Returns the current time.
