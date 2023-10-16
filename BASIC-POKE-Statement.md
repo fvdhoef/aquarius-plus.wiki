@@ -23,7 +23,7 @@
 ## _Coming soon:_
 _plusBASIC enhancement_
 
-**FORMAT:** POKE! _address_ , _word_
+**FORMAT:** POKEINT _address_ , _word_
 
 **Action:** Same as above, but writes a two-byte (16-bits) binary value.
  - _word_ is an expression which can be reduced to an integer in the range -65535 to 65535.    
@@ -47,7 +47,7 @@ _plusBASIC enhancement_
 ***
 _plusBASIC enhancement_
 
-**FORMAT:** POKE! @ _page_ , _address_, _word_
+**FORMAT:** POKEINT @ _page_ , _address_, _word_
 
 **Action:** Same as above, but writes a two-byte (16-bits) binary value.
  - _word_ is an expression which can be reduced to an integer in the range -65535 to 65535.    
