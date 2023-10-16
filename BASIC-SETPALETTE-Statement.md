@@ -40,14 +40,13 @@ SET PALETTE 0 TO G$
 
 ***
 
-**FORMAT:** SET PALETTE *palette* , *index* TO *rgb_values*
+**FORMAT:** SET PALETTE *palette* INDEX *index* TO *rgb_values*
 
 **Action:** As above, but entries are set starting at the specified index.
 
 ***Examples:***
 ```
-DEF RGBLIST W$ = 15,15,15
-SET PALETTE 0,6 TO W$ 
+SET PALETTE 0,6 TO RGB$(15,15,15)
 ```
 > Sets color entry 6 of palette 0 to white, changing text color 6 from cyan to white.
 
