@@ -31,6 +31,7 @@ Writing a 1 to _Transmit break_ will transmit a BREAK condition to indicate the 
 |   $1D | STAT        | Get file status                              | File / Directory management |
 |   $1E | GETCWD      | Get current working directory                | File / Directory management |
 |   $1F | CLOSEALL    | Close any open file/directory descriptor     | File / Directory            |
+|   $20 | OPENDIR83   | Open directory in 8.3 filename mode          | Directory                   |
 
 TODO: WiFi management commands
 
