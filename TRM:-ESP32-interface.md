@@ -230,13 +230,13 @@ See the page on the [keyboard buffer](TRM%3A-Keyboard-buffer) for more info.
 | 0      | 0 on success / error code (<0) |
 | 1-4    | Current offset                 |
 
-### OPENDIR
+### OPENDIR / OPENDIR83
 
 #### Request
 
 | Offset | Value                |
 | ------ | -------------------- |
-| 0      | $16                  |
+| 0      | $16 / $20            |
 | 1-n    | Zero-terminated path |
 
 #### Response
