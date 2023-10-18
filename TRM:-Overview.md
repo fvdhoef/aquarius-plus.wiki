@@ -30,8 +30,10 @@ When setting the **_Overlay RAM_** bit of the **BANK**x registers, the memory at
 |          16-19 | Cartridge port (data via scrambling register) |
 | [20](#page-20) | [Video RAM](#page-20)                         |
 | [21](#page-21) | [Character RAM](#page-21)                     |
-|          22-31 | -                                             |
-|          32-63 | RAM (512KB)                                   |
+|          22-31 | Reserved                                      |
+|          32-39 | plusBASIC Reserved RAM (128KB)                |
+|          40-63 | Available User RAM (384KB)                    |
+jf
 
 ### Page 20
 
