@@ -33,7 +33,6 @@ When setting the **_Overlay RAM_** bit of the **BANK**x registers, the memory at
 |          22-31 | Reserved                                      |
 |          32-39 | plusBASIC Reserved RAM (128KB)                |
 |          40-63 | Available User RAM (384KB)                    |
-jf
 
 ### Page 20
 
