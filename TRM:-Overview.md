@@ -368,7 +368,8 @@ The **_IRQSTAT_** indicates pending interrupts when read. When writing a 1 to a 
         <td>$FB/251</td>
         <td>SYSCTRL</td>
         <td colspan="1">System control register</td>
-        <td align="center" colspan="6">-</td>
+        <td align="center" colspan="5">-</td>
+        <td align="center" colspan="1">Turbo mode</td>
         <td align="center" colspan="1">Disable PSGs</td>
         <td align="center" colspan="1">Disable regs $E0-$F5, $F8-$F9</td>
     </tr>
