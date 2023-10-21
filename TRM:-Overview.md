@@ -74,7 +74,7 @@ The **_IRQSTAT_** indicates pending interrupts when read. When writing a 1 to a 
 
 **_Text mode_** and **_sprites_** can be enabled simultaneously with either **_tile map mode_** or **_bitmap mode_**.
 
-Normally the character and color in the border is determined by the value at address offset 0 of CHARRAM and COLRAM respectively. Setting the **_Remap border character_** in the **_VCTRL_** register will change this address to offset 1023. This will allow using the full 40x25 text buffer without influencing the border.
+Normally the character and color in the border is determined by the value at address offset 0 of CHARRAM and COLRAM respectively. Setting the **_Remap border character_** in the **_VCTRL_** register will change this address to offset 1023 (offset 2047 in 80-columns mode). This will allow using the full 40x25 (or 80x25) text buffer without influencing the border.
 
 The **_tile map scroll registers_** determine which part of the **_tile map_** is visible on the screen. They determine the offset within the tile map for the upper left corner of the screen.
 
@@ -161,7 +161,8 @@ The **_IRQSTAT_** indicates pending interrupts when read. When writing a 1 to a 
         <td>$E0/224</td>
         <td>VCTRL</td>
         <td colspan="1">Video control register</td>
-        <td colspan="2" align="center">-</td>
+        <td colspan="1" align="center">2nd text page</td>
+        <td colspan="1" align="center">80-columns mode</td>
         <td colspan="1" align="center">Remap border character</td>
         <td colspan="1" align="center">Text priority</td>
         <td colspan="1" align="center">Sprites enable</td>
