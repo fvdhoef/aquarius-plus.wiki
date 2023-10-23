@@ -27,6 +27,8 @@ The use of modern, international USB keyboards on the **Aquarius<sup>+</sup>**, 
 | Ctrl-Key combo   | Description                                                                                      |
 | ---------------- | ------------------------------------------------------------------------------------------------ |
 | `CTRL+C`         | Breaks out of running program, DIR, or LIST, cancels line entry in Direct Mode                   |
+| `CTRL+D`         | Disables turbo mode (while a program is running)                                                 |
+| `CTRL+F`         | Enables turbo mode (while a program is running)                                                  |
 | `CTRL+G`         | Causes a beep to sound (Direct Mode and INPUT)                                                   |
 | `CTRL+H`         | Same as the Backspace key                                                                        | 
 | `CTRL+J`         | Turns key repeat on (Direct Mode and INPUT)                                                      |
