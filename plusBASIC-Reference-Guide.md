@@ -27,6 +27,7 @@
   - **[HEX$](BASIC-HEX-Function)** - Converts an integer to a hexadecimal string.
   - **[IN](BASIC-IN-Function)** - Reads from a Z80 I/O port.
   - **[LOAD](BASIC-LOAD-Statement)** - Loads a file from the SD card into memory.
+  - **[LOAD CHRSET](BASIC-LOAD-CHRSET-Statement)** - Loads character set file.
   - **[LOCATE](BASIC-LOCATE-Statement)** - Moves the text screen cursor,
   - **[ON](BASIC-ON-Statement)** - Branches based on an expression or when an error occurs.
   - **[OUT](BASIC-OUT-Statement)** - Writes to a a Z80 I/O port.
