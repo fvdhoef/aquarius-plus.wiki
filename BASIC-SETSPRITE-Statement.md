@@ -1,4 +1,4 @@
-# SETSPRITE
+# SET SPRITE
 
 **TYPE:** _plusBASIC_ graphics statement
 
