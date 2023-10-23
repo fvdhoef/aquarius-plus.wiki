@@ -1,6 +1,6 @@
 # LOAD
 
-**TYPE:** _USB BASIC_ typeof [statement|function]
+**TYPE:** _USB BASIC_ disk statement
 
 ***
 
@@ -51,20 +51,3 @@ LOAD "data.caq",*A
 ` LOAD "capture.scr",12288 `
 > Loads the file `capture.scr` into SCREEN RAM.
 
-***
-_plusBASIC enhancement_
-
-**FORMAT:** LOAD CHARSET *filespec*
-
-**Action:** Loads a binary character ROM file into the character RAM buffer.
- - *filespec* is a string expression containing an optional path and the full file name.
- - The character ROM file must be exactly 2 kilobytes (2048 bytes) long.
- - The buffered character set can be copied into character RAM with `USE CHRSET 2`.
-
-***Example:***
-
-``` 
-LOAD "custchars.chr" 
-USE CHRSET 2
-```
-> Loads the character ROM file `custchars.chr` into the character RAM buffer and copies it to character RAM.
