@@ -40,3 +40,4 @@
   - **[SET SPRITE](BASIC-SETSPRITE-Statement)** - Sets sprite properties.
   - **[SET TILE](BASIC-SETTILE-Statement)** - Sets tile pixel data.
   - **[TIME$](BASIC-DATE-and-TIME-Functions)** - Returns the current time.
+  - **[USE CHRSET](BASIC-USE-CHRSET-Statement)** - Switches between built in and custom character ROMs.
