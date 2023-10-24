@@ -8,6 +8,7 @@
 
 ## Statements and Functions ##
 
+### Working ###
   - **[ASC and ASC$](BASIC-ASC-Function)** - Converts string to ASCII code or hexadecimal string to binary string.
   - **[CALL](BASIC-CALL-Statement)** - Executes machine code.
   - **[CLS](BASIC-CLS-Statement)** - Clears the screen.
@@ -21,7 +22,6 @@
   - **[FILL SCREEN](BASIC-FILL-SCREEN-Statement)** - Fill part of or entire tilemap with a single tile and attributes.
   - **[FILL TILEMAP](BASIC-FILL-TILEMAP-Statement)** - Fill part of or entire entire with a single character and color.
   - **[GETPALETTE$](BASIC-GETPALETTE-Function)** - Returns a string containing the RGB values of a color palette.
-  - **[GET SCREEN](BASIC-GETSCREEN-Statement)** - Copies rectangular section of text screen data to an array.
   - **[GETSPRITE$](BASIC-GETSPRITE-Function)** - Returns a string containing the properties of each of the spritles in a sprite.
   - **[GETTILE$](BASIC-GETTILE-Function)** - Returns a string containing the pixel data of a tile.
   - **[HEX$](BASIC-HEX-Function)** - Converts an integer to a hexadecimal string.
@@ -36,9 +36,12 @@
   - **[PUT SCREEN](BASIC-PUTSCREEN-Statement)** - Copies screen data from an array to a rectangular section of the text screen.
   - **[RGB$](BASIC-RGB-Function)** - Returns a string containing an color palette entry.
   - **[SCREEN](BASIC-SCREEN-Statement)** - Sets which screen(s) are displayed.
-  - **[SET FAST](BASIC-SET-FAST-Statement)** - Enables or disables turbo mode.
   - **[SET PALETTE](BASIC-SETPALETTE-Statement)** - Sets the colors in a color palette.
   - **[SET SPRITE](BASIC-SETSPRITE-Statement)** - Sets sprite properties.
   - **[SET TILE](BASIC-SETTILE-Statement)** - Sets tile pixel data.
   - **[TIME$](BASIC-DATE-and-TIME-Functions)** - Returns the current time.
   - **[USE CHRSET](BASIC-USE-CHRSET-Statement)** - Switches between built in and custom character ROMs.
+
+### In Development ###
+  - **[GET SCREEN](BASIC-GETSCREEN-Statement)** - Copies rectangular section of text screen data to an array.
+  - **[SET FAST](BASIC-SET-FAST-Statement)** - Enables or disables turbo mode.
