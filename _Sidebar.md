@@ -8,9 +8,6 @@
     - [Wi-Fi](Wi%E2%80%90Fi)
     - [Bluetooth](Bluetooth)
     - [Fixes](Fixes)
-### Artist Guide
-  - [Introduction](Artist%20Guide)
-  - [Tools](Artist%20Tools)
 ### [Developer Guide](Developer%20Guide)
   - [Artist](Artist-Tools)
   - [BASIC](plusBASIC-Overview)
