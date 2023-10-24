@@ -11,7 +11,7 @@
 ### Artist Guide
   - [Introduction](Artist%20Guide)
   - [Tools](Artist%20Tools)
-### [Developer Guide](Software%20Development%20Kit)
+### [Developer Guide](Developer%20Guide)
   - [plusBASIC Reference Guide](plusBASIC-Reference-Guide)
     - [Statements and Functions](plusBASIC-Reference-Guide#statements-and-functions)
   - [Resource File Types](Resource%20File%20Types)
