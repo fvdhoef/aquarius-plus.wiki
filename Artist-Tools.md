@@ -2,11 +2,11 @@
 While the **Aquarius<sup>+</sup>** is a flexible system to develop for, it is more typical that assets like graphics, fonts, and music are developed on more modern systems. Below is a list of tools and websites our team frequently use to develop applications for the **Aquarius<sup>+</sup>**:
 
 ## Screen Editors ##
-* **[Aquarius Draw](https://aquarius.mattpilz.com/draw/)** - **Aquarius Draw** is a screen (CHARRAM + COLRAM) editor, developed by Matt Pilz for the **Aquarius** and **Aquarius<sup>+</sup>** platforms. Screens can be saved as BASIC or ASM (TASM or zmac), or can be exported to 2k SCR format. Future enhancements for CHARROM and palette editing are in development.
+* **[Aquarius Draw](https://aquarius.mattpilz.com/draw/)** is a screen (CHARRAM + COLRAM) editor, developed by Matt Pilz for the **Aquarius** and **Aquarius<sup>+</sup>** platforms. Screens can be saved as BASIC or ASM (TASM or zmac), or can be exported to 2k SCR format. Future enhancements for CHARROM and palette editing are in development.
 
 ## Graphics Editors ##
-* **[Aseprite](https://www.aseprite.org/)** - **Aseprite** is an sprite, tile, and pixel-based artwork and animation tool. It is reasonably priced and runs on Windows, macOS, and Linux.
-* **[Tiled](https://www.mapeditor.org/)** - **Tiled** is a tilemap editor that allows you to make scrolling graphics fields. It is donor-ware and runs on Windows, macOS, and Linux.
+* **[Aseprite](https://www.aseprite.org/)** is an sprite, tile, and pixel-based artwork and animation tool. It is reasonably priced and runs on Windows, macOS, and Linux.
+* **[Tiled](https://www.mapeditor.org/)** is a tilemap editor that allows you to make scrolling graphics fields. It is donor-ware and runs on Windows, macOS, and Linux.
 
 ## Music ##
-* **[Vortex Tracker II](https://bulba.untergrund.net/vortex_e.htm)** - **Vortex Tracker II** is a music sequencer program which creates music that can be played on the AY-3-89xx virtual sound chips in the **Aquarius** and **Aquarius<sup>+</sup>**, typically saved as PT3 files. This software runs on Windows.
+* **[Vortex Tracker II](https://bulba.untergrund.net/vortex_e.htm)** is a music sequencer program which creates music that can be played on the AY-3-89xx virtual sound chips in the **Aquarius** and **Aquarius<sup>+</sup>**, typically saved as PT3 files. This software runs on Windows.
