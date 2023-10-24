@@ -5,7 +5,7 @@ While the **Aquarius<sup>+</sup>** is a flexible system to develop for, it is mo
 * **[Aquarius Draw](https://aquarius.mattpilz.com/draw/)** is a screen (CHARRAM + COLRAM) editor, developed by Matt Pilz for the **Aquarius** and **Aquarius<sup>+</sup>** platforms. Screens can be saved as BASIC or ASM (TASM or zmac), or can be exported to 2k SCR format. Future enhancements for CHARROM and palette editing are in development.
 
 ## Graphics Editors ##
-* **[Aseprite](https://www.aseprite.org/)** is an sprite, tile, and pixel-based artwork and animation tool. It is reasonably priced and runs on Windows, macOS, and Linux.
+* **[Aseprite](https://www.aseprite.org/)** is a pixel-based artwork and animation tool for sprites and tiles. It is reasonably priced and runs on Windows, macOS, and Linux.
 * **[Tiled](https://www.mapeditor.org/)** is a tilemap editor that allows you to make scrolling graphics fields. It is donor-ware and runs on Windows, macOS, and Linux.
 
 ## Music ##
