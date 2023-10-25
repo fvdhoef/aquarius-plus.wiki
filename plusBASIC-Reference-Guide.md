@@ -26,7 +26,7 @@ Constants are the data values that you put in your BASIC statements. BASIC uses 
   - **[FILL SCREEN](BASIC-FILL-SCREEN-Statement)** - Fill part of or entire tilemap with a single tile and attributes.
   - **[FILL TILEMAP](BASIC-FILL-TILEMAP-Statement)** - Fill part of or entire entire with a single character and color.
   - **[GETPALETTE$](BASIC-GETPALETTE-Function)** - Returns a string containing the RGB values of a color palette.
-  - **[GETSCREEN](BASIC-GETSCREEN-Statement)** - Copies rectangular section of text screen data to an array.
+  - **[GET SCREEN](BASIC-GET-SCREEN-Statement)** - Copies rectangular section of text screen data to an array.
   - **[GETSPRITE$](BASIC-GETSPRITE-Function)** - Returns a string containing the properties of each of the spritles in a sprite.
   - **[GETTILE$](BASIC-GETTILE-Function)** - Returns a string containing the pixel data of a tile.
   - **[HEX$](BASIC-HEX-Function)** - Converts an integer to a hexadecimal string.
