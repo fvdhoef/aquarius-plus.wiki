@@ -137,7 +137,7 @@ The **_IRQSTAT_** indicates pending interrupts when read. When writing a 1 to a 
 
 # IO map
 
-<table>
+<table "width=1600">
     <tr>
         <th>IO reg</th>
         <th>Name</th>
