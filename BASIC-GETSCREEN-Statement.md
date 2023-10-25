@@ -1,4 +1,4 @@
-# GET SCREEN
+# GETSCREEN
 
 **TYPE:** _plusBASIC_ graphics statement
 
