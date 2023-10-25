@@ -1,9 +1,9 @@
-# GETSCREEN
+# GET SCREEN
 
 **TYPE:** _plusBASIC_ graphics statement
 
 ***
-**FORMAT:** GETSCREEN ( _startcol_ , _startrow_ ) - ( _endcol_ , _endrow_ ) , _arrayname_
+**FORMAT:** GET SCREEN ( _startcol_ , _startrow_ ) - ( _endcol_ , _endrow_ ) , _arrayname_
 
 **Action:** Copies a rectangle section of text screen characters and colors to a numeric array.
   - _startcol_ and _startrow_ specifies the upper-left corner of the rectangle.
@@ -22,6 +22,6 @@
 ***Examples:***
 ```
 10 DIM A(13)
-20 GET (2,3)-(7,8),A
+20 GET SCREEN (2,3)-(7,8),*A
 ```
 > Copies text screen contents from column 2, line 3 to column 7, line 8 into array A().
