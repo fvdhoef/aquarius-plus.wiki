@@ -4,18 +4,25 @@
 
 ***
 
-**FORMAT:** SCREEN *mode*
+**FORMAT:** SCREEN  *[text_screemn]* , *[text_page]* , *[graphic_mode]* , *[sprites]* , *[wide_screen]* , *[text_priority]* , *[remap_border]* 
 
 **Action:** Sets the video output mode.
- - *mode* is one of the following:
-   - 0 - Text
-   - 1 - Tilemap
-   - 2 - High resolution bitmap
-   - 3 - Multicolor bitmap
- - Add 4 to *mode* to enable sprites.
- - Add 8 to *mode* to display the text screen behind a tilemap or bitmap screen.
- - Add 16 to *mode* to display the text screen in front of a tilemap or bitmap screen.
--  Add 24 to change border text and color control bytes from 12288 and 13312 to 13311 and 14335, respectively.
+  -  The parameters are positional, but are all optional. If a parameter is not specified, that setting is not changed.
+  - *text_screen* enables the text screen if `1`, and disables it if `0`.
+  - *text_page* selects which pages of screen memory to used.
+    - In 40 column mode:
+      - `0` selects the default text screen.
+      - `1` selects the secondary text screen.
+    - In 80 column mode:
+      - `0` selects the 2Kb screen RAM.
+      - `1` selects the 2Kb color RAM.
+  - *graphics_mode* specifies which graphics mode to use.
+      - `0` disables graphics mode.
+      - `1` selects Tilemap mode.
+      - `2` selects 1bpp Bitmap mode.
+      - `3` selects 4bpp Bitmap mode.
+
+
 
 ***Examples:***
 
