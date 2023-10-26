@@ -30,11 +30,19 @@
 
 ***Examples:***
 
-` SCREEN 2 `
-> Displays hi resolution bitmap screen only.
+SCREEN [text],[textpage],[graphics],[sprites],[wide],[priority],[remap]
 
-` SCREEN 4 `
-> Displays text screen with sprites enabled.
+` SCREEN 0,2,0 `
+> Displays the only the 1bpp bitmap screen.
 
-` SCREEN 19 `
-> Displays multicolor bitmap with text screen in front of it.
+` SCREEN 1,0,0,1,0 `
+> Displays the default 40 column text screen and sprites, with the graphics screen disabled.
+
+` SCREEN 1,,3,,0,1 `
+> Displays the 40 column text screen in front of the 4bpp bitmap screen.
+
+` SCREEN ,1 `
+> Selects the secondary screen RAM page.
+
+` SCREEN ,,,,1 `
+> Sets the text screen to 80 column mode.
