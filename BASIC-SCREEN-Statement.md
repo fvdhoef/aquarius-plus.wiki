@@ -27,10 +27,9 @@
   - *remap_border* - maps the bytes the set the screen character and color
     - '0' maps the screen character and color to the first bytes of screen and color RAM, respectively
     - '1' maps the screen character and color to the last bytes of screen and color RAM, respectively
+  - In direct mode, the screen is set to 40 column text mode with all other options disabled.
 
 ***Examples:***
-
-SCREEN [text],[textpage],[graphics],[sprites],[wide],[priority],[remap]
 
 ` SCREEN 0,2,0 `
 > Displays the only the 1bpp bitmap screen.
