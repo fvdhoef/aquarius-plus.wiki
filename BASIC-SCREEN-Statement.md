@@ -25,7 +25,7 @@
       - *sprites* - enables sprite display if `1`, and disables it if `0`.
       - *wide_screen* - sets the screen to 80 column mode if 1, and 40 column mode if `0`.
       - *text_priority* - displays the text screen in front of the graphics screen if `1`, and behind it if `0`.
-      - *remap_border* - maps the bytes the set the screen character and color
+      - *remap_border* - maps the bytes that set the screen character and color
         - '0' maps the screen character and color to the first bytes of screen and color RAM, respectively
         - '1' maps the screen character and color to the last bytes of screen and color RAM, respectively
 - In direct mode, the screen is set to 40 column text mode with all other options disabled.
