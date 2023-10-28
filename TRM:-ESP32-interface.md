@@ -276,7 +276,7 @@ See the page on the [keyboard buffer](TRM%3A-Keyboard-buffer) for more info.
 | 0      | 0 on success / error code (<0) |
 | 1-2    | Date                           |
 | 3-4    | Time                           |
-| 5      | Attribute                      |
+| 5      | Attribute (bit 0:DIR)          |
 | 6-9    | File size                      |
 | 10-n   | Zero terminated filename       |
 
@@ -357,7 +357,7 @@ See the page on the [keyboard buffer](TRM%3A-Keyboard-buffer) for more info.
 | 0      | 0 on success / error code (<0) |
 | 1-2    | Date                           |
 | 3-4    | Time                           |
-| 5      | Attribute                      |
+| 5      | Attribute (bit 0:DIR)          |
 | 6-9    | File size                      |
 
 ### GETCWD
