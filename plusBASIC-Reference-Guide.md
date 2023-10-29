@@ -36,7 +36,7 @@ Constants are the data values that you put in your BASIC statements. BASIC uses 
   - **[LOCATE](BASIC-LOCATE-Statement)** - Moves the text screen cursor,
   - **[ON](BASIC-ON-Statement)** - Branches based on an expression or when an error occurs.
   - **[OUT](BASIC-OUT-Statement)** - Writes to a a Z80 I/O port.
-  - **[PEEK, PEEKINT, and PEEK$](BASIC-PEEK-Function)** - Reads from a location in memory.
+  - **[PEEK, PEEK$, and DEEK$](BASIC-PEEK-and-DEEK-Functions)** - Reads from a location in memory.
   - **[POKE and POKEINT](BASIC-POKE-Statement)** - Writes to a location in memory.
   - **[PUT SCREEN](BASIC-PUTSCREEN-Statement)** - Copies screen data from an array to a rectangular section of the text screen.
   - **[RGB$](BASIC-RGB-Function)** - Returns a string containing an color palette entry.
