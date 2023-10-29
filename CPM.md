@@ -2,7 +2,7 @@
 
 The **Aquarius<sup>+</sup>** now includes CP/M 2.2.
 
-You can find the documentation on CP/M 2.2 here: http://www.gaby.de/cpm/manuals/archive/cpm22htm/index.htm
+You can find the documentation on CP/M 2.2 here: http://www.gaby.de/cpm/manuals/archive/cpm22htm/index.htm  
 To get additional software for CP/M, take a look at: http://cpmarchives.classiccmp.org
 
 ## CP/M functionality
