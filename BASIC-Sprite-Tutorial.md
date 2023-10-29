@@ -1,5 +1,7 @@
 # BASIC Sprite Example
 
+## _** This tutorial is out of date**_
+
 ## The sprite
 
 This starfighter sprite using default text screen palette (1 = Red, 4 = Blue, 8 = Light Gray, F = Dark Gray)
