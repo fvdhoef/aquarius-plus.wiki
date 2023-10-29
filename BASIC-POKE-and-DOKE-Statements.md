@@ -1,7 +1,5 @@
 # POKE
-
 **TYPE:** _BASIC_ System statement
-
 ***
 
 **FORMAT:** POKE _address_ , _byte_
@@ -19,16 +17,11 @@
 > Puts 8 into memory location 36879
 
 ***
-
-## _Coming soon:_
 _plusBASIC enhancement_
 
-**FORMAT:** POKEINT _address_ , _word_
+**FORMAT:** POKE _address_ , _string_
 
-**Action:** Same as above, but writes a two-byte (16-bits) binary value.
- - _word_ is an expression which can be reduced to an integer in the range -65535 to 65535.    
-   - The low byte of _value_ is written to the specified address and the high byte is written to the following address.
- - An _Illegal Quantity_ error occurs if either argument is out of its respective range.
+**Action:** As above but writes string expression _string_ to memory starting at _address_.
 
 ***
 _plusBASIC enhancement_
@@ -47,7 +40,23 @@ _plusBASIC enhancement_
 ***
 _plusBASIC enhancement_
 
-**FORMAT:** POKEINT @ _page_ , _address_, _word_
+**FORMAT:** POKE @ _page_ , _address_ , _string_
+
+**Action:** As above but writes string expression _string_ to memory starting at _address_.
+
+# DOKE
+**TYPE:** _BASIC_ System statement
+***
+
+**FORMAT:** DOKE _address_ , _word_
+
+**Action:** Same as above, but writes a two-byte (16-bits) binary value.
+ - _word_ is an expression which can be reduced to an integer in the range -65535 to 65535.    
+   - The low byte of _value_ is written to the specified address and the high byte is written to the following address.
+ - An _Illegal Quantity_ error occurs if either argument is out of its respective range.
+
+***
+**FORMAT:** DOKE @ _page_ , _address_, _word_
 
 **Action:** Same as above, but writes a two-byte (16-bits) binary value.
  - _word_ is an expression which can be reduced to an integer in the range -65535 to 65535.    
@@ -55,4 +64,3 @@ _plusBASIC enhancement_
    - If _address_ is 16383 (the last byte of the page), the high byte is written to address 0 of the following page. 
      - An _Overflow_ error occurs on an attempt to write to the last byte of pages 20, 21, and 63.
  - An _Illegal Quantity_ error occurs if any argument is out of its respective range.
-
