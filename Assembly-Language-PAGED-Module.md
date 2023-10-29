@@ -73,13 +73,6 @@ This module contains routines for reading, writing to paged memory, copying betw
 </details>
 
 ***
-## page_swap_two
-
-<details><summary>Sets up temporary stack and maps pages into banks 1 and 2.</summary>
-
-</details>
-
-***
 ## page_restore_two
 
 <details><summary>Restores pages that were in banks 1 and 2 prior to _page_swap_two_.</summary>
@@ -90,6 +83,19 @@ This module contains routines for reading, writing to paged memory, copying betw
 ## page_read_byte 
 
 <details><summary>Reads a byte from paged memory.</summary>
+
+</details>
+
+***
+## page_swap_two
+
+<details><summary>Disable interrupts, set up temporary stack, and swap pages into Banks 2 and 3.</summary>
+
+ |              |   |
+ | ------------ | - |
+ | **Input**    | **A**: _Page to Swap into Bank 3_ | 
+ |              | **A'**: _Page to Swap into Bank 2_ | 
+ | **Clobbers** | **AF**,**AF'**,**HL'**,**IX** |
 
 </details>
 
