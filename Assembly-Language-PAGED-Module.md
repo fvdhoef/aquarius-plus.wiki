@@ -75,7 +75,12 @@ This module contains routines for reading, writing to paged memory, copying betw
 ***
 ## page_restore_two
 
-<details><summary>Restores pages that were in banks 1 and 2 prior to _page_swap_two_.</summary>
+<details><summary>Restore pages that were in banks 1 and 2 prior to  page_swap_two call.</summary>
+
+ |              |   |
+ | ------------ | - |
+ | **Reads**    | **BANK2PAGE**, **BANK3PAGE**, **PLUSTCK** |
+ | **Clobbers** | **AF'**,**IX**             |
 
 </details>
 
@@ -93,9 +98,12 @@ This module contains routines for reading, writing to paged memory, copying betw
 
  |              |   |
  | ------------ | - |
- | **Input**    | **A**: _Page to Swap into Bank 3_ | 
- |              | **A'**: _Page to Swap into Bank 2_ | 
- | **Clobbers** | **AF**,**AF'**,**HL'**,**IX** |
+ | **Input**    | **A**: _Page to Swap into Bank 3_         | 
+ |              | **A'**: _Page to Swap into Bank 2_        | 
+ | **Writes**   | **BANK2PAGE**, **BANK3PAGE**, **PLUSTCK** |
+ | **Clobbers** | **AF**,**AF'**,**HL'**,**IX**             |
+
+Call **page_restore_two** to restore original pages.
 
 </details>
 
