@@ -3,16 +3,31 @@
 This module contains routines for reading, writing to paged memory, copying between pages, and copying between main memory and paged memory.
 
 ***
+## page_check_read_write
+
+<details><summary>Verifies that source and destination pages are valid for read and write..</summary>
+
+ |              |   |
+ | ------------ | - |
+ | **Input**    | **IYL**: _Destination Page_ | 
+ |              | **IYH**: _Source Page_ | 
+ | **Output**   | **Zero Flag**: _Clear if both pages are valid, Set if not_ | 
+ | **Clobbers** | **A** |
+
+</details>
+
+***
+
 ## page_full_copy
 
 <details><summary>Copies an entire page to another page.</summary>
 
  |              |   |
  | ------------ | - |
- | **Input**    | **A**: _Destination Page_ | 
- |              | **A'**: _Source Page_ | 
+ | **Input**    | **IYL**: _Destination Page_ | 
+ |              | **IYH**: _Source Page_ | 
  | **Output**   | **Zero Flag**: _Clear if both pages are valid, Set if not_ | 
- | **Clobbers** | **A**,**BC**,**DE**,**AF'**,**HL'**,**IX** |
+ | **Clobbers** | **A**,**BC**,**DE**,**HL**,**BC'**,**HL'** |
 
 </details>
 
@@ -163,10 +178,6 @@ Call **page_restore_two** to restore original pages.
 
 ***
 ## page_set_for_read
-
-
-***
-## page_check_read_write
 
 ***
 ## page_check_write
