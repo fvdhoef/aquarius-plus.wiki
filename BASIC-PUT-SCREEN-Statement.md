@@ -17,7 +17,7 @@
 ***Examples:***
 ```
 10 DIM A(13)
-20 GET (2,3)-(7,8),A
-30 PUT (10,5),A
+20 GET SCREEN (2,3)-(7,8),*A
+30 PUT SCREEN (10,5),*A
 ```
 > Copies text screen contents from column 2, line 3 through column 7, line 8 to column 10, line 5 through column 15, line 10.
