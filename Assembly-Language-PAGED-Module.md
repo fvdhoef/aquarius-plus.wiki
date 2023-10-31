@@ -13,11 +13,30 @@ This module contains routines for reading, writing to paged memory, copying betw
  |              | **IYH**: _Source Page_ | 
  | **Output**   | **Zero Flag**: _Clear if both pages are valid, Set if not_ | 
  | **Clobbers** | **A** |
+ |              | ** **: _ _ | 
 
 </details>
 
 ***
+## page_copy_bytes
 
+<details><summary>Copies from one memory page to another.</summary>
+
+ |              |   |
+ | ------------ | - |
+ | **Input**    | **BC**: _Byte Count_ | 
+ |              | **DE**: _Destination Address _ | 
+ |              | **HL**: _Source Address_ | 
+ |              | **IYL**: _Destination Page_ | 
+ |              | **IYH**: _Source Page_ | 
+ | **Output**   | **Zero Flag**: _Set if either page is invalid_ | 
+ |              | **Carry Flag**: _Set if overflow_ |
+ | **Clobbers** | **A**,**BC**,**DE**,**HL**,**AF'**,**HL'**,**IX** |
+
+
+</details>
+
+***
 ## page_full_copy
 
 <details><summary>Copies an entire page to another page.</summary>
@@ -49,13 +68,6 @@ This module contains routines for reading, writing to paged memory, copying betw
 ## page_mem_swap_bytes
 
 <details><summary>Swaps between main memory and paged memory with no page rollover.</summary>
-
-</details>
-
-***
-## page_copy_bytes
-
-<details><summary>Copies from one memory page to another.</summary>
 
 </details>
 
