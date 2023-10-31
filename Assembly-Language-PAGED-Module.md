@@ -37,6 +37,23 @@ This module contains routines for reading, writing to paged memory, copying betw
 </details>
 
 ***
+## page_fast_copy
+
+<details><summary>Copies an entire page to another page with no rollover.</summary>
+
+ |              |   |
+ | ------------ | - |
+ | **Input**    | **BC**: _Byte Count_ | 
+ |              | **DE**: _Destination Address _ | 
+ |              | **HL**: _Source Address_ | 
+ |              | **IYL**: _Destination Page_ | 
+ |              | **IYH**: _Source Page_ | 
+ | **Output**   | **Zero Flag**: _Clear if both pages are valid, Set if not_ | 
+ | **Clobbers** | **A**,**BC**,**DE**,**HL**,**BC'**,**HL'** |
+
+</details>
+
+***
 ## page_full_copy
 
 <details><summary>Copies an entire page to another page.</summary>
