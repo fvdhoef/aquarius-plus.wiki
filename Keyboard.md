@@ -17,6 +17,8 @@ You can also use keyboards that include a USB wireless receiver such as a Logite
 | `ScrollLock`     | When scroll lock (LED) is on, the cursor keys and F1-F6 will function as a hand controller connected to port 1. |
 | `NumLock`        | When num lock (LED) is on, the numbers of the keypad will type numbers on your Aquarius<sup>+</sup>. |
 | `PrintScreen`    | Take screenshot (text mode only). Saved as `screenshot01.scr`. Filename will increment every time the key is pressed, but will revert to 1 when the ESP32 is rebooted.|
+| `GUI+F10         | Enable bordered (original Aquarius) mode                                                         |
+| `GUI+F11         | Enable borderless mode... better for 80 column mode on panel displays                            |
 | `GUI+F12`        | Dump the contents of a cartridge connected to the cartridge port to a file called `dumpfile.rom` |
 
 The `GUI` key is the same as the Windows logo key on most PC keyboards or the Apple icon on Mac keyboards.
