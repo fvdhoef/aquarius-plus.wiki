@@ -7,7 +7,7 @@ Please not that USB hubs are not currently supported. As such, keyboards with a 
 
 You can also use keyboards that include a USB wireless receiver such as a Logitech MK235 Mouse+Keyboard combination. This has the additional benefit of being able to use the mouse.
 
-## Keyboard Shortcuts
+## Keyboard Shortcuts (Hardware)
 
 | Key combo        | Description                                                                                      |
 | ---------------- | ------------------------------------------------------------------------------------------------ |
@@ -21,7 +21,9 @@ You can also use keyboards that include a USB wireless receiver such as a Logite
 | `GUI+F11`        | Enable borderless mode... better for 80 column mode on panel displays [640 x 480]                |
 | `GUI+F12`        | Dump the contents of a cartridge connected to the cartridge port to a file called `dumpfile.rom` |
 
-The `GUI` key is the same as the Windows logo key on most PC keyboards or the Apple icon on Mac keyboards.
+*The `GUI` key is the same as the Windows logo key on most PC keyboards or the Apple icon on Mac keyboards.*
+
+*While these are shortcuts for HARDWARE, most of this functionality is available as menu options within the emulator.*
 
 ## plusBASIC Control Keys
 The use of modern, international USB keyboards on the **Aquarius<sup>+</sup>**, combined with the need to rework and expand the full command set within **plusBASIC** led to the removal of the legacy CTRL key "quick type" commands from the original Aquarius. These shortcuts were only marginally useful, and few people used them in entering BASIC programs. By abandoning and removing these old shortcuts, a set of new, more useful system shortcuts has been added.
