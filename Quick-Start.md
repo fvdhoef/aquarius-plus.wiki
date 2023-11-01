@@ -21,8 +21,8 @@ Below are images of each of the four sides of the **Aquarius<sup>+</sup>**, iden
 ![Left of Case](https://github.com/fvdhoef/aquarius-plus/blob/master/EndUser/images/aqp_left.jpg)
 **Ports (Left to Right):**
 
-- **OUT to Cassette Port (Mono)**\* - Use a standard 3mm / 1/8" audio connector and connect this port to the "mic" or "in" port on a Data Recorder.
-- **IN from Cassette Port (Mono)**\* - Use a standard 3mm / 1/8" audio connector and connect this port to the "speaker" or "out" port on a Data Recorder.
+- **OUT to Cassette Port (Mono)**\* - Use a standard 3.5mm / 1/8" audio connector and connect this port to the "mic" or "in" port on a Data Recorder.
+- **IN from Cassette Port (Mono)**\* - Use a standard 3.5mm / 1/8" audio connector and connect this port to the "speaker" or "out" port on a Data Recorder.
 - **Printer Port (TRS) **\* - Use an Aquarius Printer cable and connect this port to the Aquarius Thermal or Pen printers.
 
 \*_Note that on early versions of rev2 PCB, these jacks are surface-mounted to the PCB, and can be very delicate. They have since been changed to a through-hole mount for better stability, but care should be taken._
@@ -43,7 +43,7 @@ Below are images of each of the four sides of the **Aquarius<sup>+</sup>**, iden
 
 - **Power Switch** - This allows 5v from the USB Micro Power Port to power the system. When looking at the BACK of the case, RIGHT is OFF, and LEFT is ON.
 - **VGA Port** - Plug your standard VGA monitor into this port for video output.
-- **Audio Out Port (Stereo)**\* - This 3mm / 1/8" stereo audio out jack can be connected to powered speakers to output the **Aquarius<sup>+</sup>** sound.
+- **Audio Out Port (Stereo)**\* - This 3.5mm / 1/8" stereo audio out jack can be connected to powered speakers to output the **Aquarius<sup>+</sup>** sound.
 - **USB Keyboard Input** = Connect a USB keyboard to this port for text input. For more details go to the [Keyboard](Keyboard) page for details.
 - **Micro USB Power In** - This is the power input for the **Aquarius<sup>+</sup>**. A USB power supply with an output current rating of at least 2.1A is recommended.
 
