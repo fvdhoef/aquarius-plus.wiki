@@ -54,6 +54,7 @@ The use of modern, international USB keyboards on the **Aquarius<sup>+</sup>**, 
 | Wired                | ViewSonic KeyMate KBM-KU-306 VSACC27936-2M      | Harrington                 |
 | Wired                | Kinesis Advantage 2                             | Konrath                    |
 | Wired                | CHERRY Stream Keyboard TKL Wired                | Konrath                    |
+| Wired                | perixx PERIBOARD-409WU                          | Wharton                    |
 | Wireless, USB Dongle | Logitech K400+ Wireless Keyboard with Touchpad  | Kaylor                     |
 | Wireless, USB Dongle | Logitech MK235 Wireless Keyboard & Mouse        | van den Hoef               |
 | Wireless, USB Dongle | XBox s/x Keyboard (no ESC or modifier keys)     | Harrington                 |
