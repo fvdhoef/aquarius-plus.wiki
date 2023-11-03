@@ -85,10 +85,10 @@ Now that we know where all the ports are and what they do, it's time to plug eve
     - Note that at this time, non-Aquarius controllers with DB9 plugs are not supported (i.e. Atari-style or Sega joysticks, Intellivision II control pads, Amiga mouse, etc.).
     - If you don't have legacy Aquarius Hand Controllers, you can pair some [Bluetooth](Bluetooth) controllers instead.
 7. **Data Recorder** - If you have a legacy Aquarius Data Recorder, you can connect it to the **Aquarius<sup>+</sup>** using a pair of 1/8" / 3mm audio cables.
-    - The OUT to Cassette Port goes into the "mic" or "in" port on the recorder.
-    - The IN from Cassette Port goes into the "ear" or "out" port on the recorder.
-    - The legacy Aquarius Data Recorder Cable will not work on the **Aquarius<sup>+</sup>**.
-8. **Aquarius Printer** - If you have a legacy Aquarius Thermal or Color/Pen Printer, you can connect it using the legacy Aquarius Printer Cable.
+    - The OUT to Cassette Port (left jack) goes into the "mic" or "in" port on the recorder.
+    - The IN from Cassette Port (middle jack) goes into the "ear" or "out" port on the recorder.
+    - The legacy Aquarius Data Recorder Cable will not work on the **Aquarius<sup>+</sup>** because the round DIN plug has been deprecated.
+8. **Aquarius Printer** - If you have a legacy Aquarius Thermal or Color/Pen Printer, you can connect it (right jack) using the legacy Aquarius Printer Cable.
 9. **Cartridge** - If you want to use a legacy Aquarius cartridge ROM, plug it into the **Aquarius<sup>+</sup>** cartridge port.
     - Aquarius RAM cartridges or expanders like the Micro Expander / Aquarius MX with RAM in them will not work.
     - ROM cartridges or expanders like the Micro Expander / Aquarius MX which have IO devices (sound chip) that interfere with those of the **Aquarius<sup>+</sup>** will not work.
