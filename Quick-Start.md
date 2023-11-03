@@ -167,6 +167,8 @@ You can also delete files on the SD card using the `DEL` command.
 
     DEL "MyProgram.baq"    <- This will delete your previously saved program
 
+***Note:*** *Later versions of ***plusBASIC*** remove the need for quotation marks around filenames when using some commands. For consistency, these quotation marks have been left in the examples above.*
+
 ## Going Wireless
 Now that you've explored a bit with the **Aquarius<sup>+</sup>**, you can also bring it into the 21st century...
 * Connect your **Aquarius<sup>+</sup>** to [Wi-Fi](Wi%E2%80%90Fi) for online updates and to set the system clock.
