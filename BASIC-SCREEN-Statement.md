@@ -34,7 +34,7 @@
 ` SCREEN 1,0,1
 > Displays the default 40 column text screen and sprites, with the graphics screen disabled.
 
-` SCREEN 1,,3,,0,1 `
+` SCREEN 1,3,,1 `
 > Displays the 40 column text screen in front of the 4bpp bitmap screen.
 
 ` SCREEN 2 `
