@@ -23,7 +23,7 @@ Below are images of each of the four sides of the **Aquarius<sup>+</sup>**, iden
 
 - **OUT to Cassette Port (Mono)**\* - Use a standard 3.5mm / 1/8" audio connector and connect this port to the "mic" or "in" port on a Data Recorder.
 - **IN from Cassette Port (Mono)**\* - Use a standard 3.5mm / 1/8" audio connector and connect this port to the "speaker" or "out" port on a Data Recorder.
-- **Printer Port (TRS) **\* - Use an Aquarius Printer cable and connect this port to the Aquarius Thermal or Pen printers.
+- **Printer Port (TRS)**\* - Use an Aquarius Printer cable and connect this port to the Aquarius Thermal or Pen printers.
 
 \*_Note that on early versions of rev2 PCB, these jacks are surface-mounted to the PCB, and can be very delicate. They have since been changed to a through-hole mount for better stability, but care should be taken._
 
