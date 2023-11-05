@@ -2,6 +2,9 @@
 
 This module contains routines for reading, writing to paged memory, copying between pages, and copying between main memory and paged memory.
 
+
+_**Note:** The following documentation is incorrect._
+
 ***
 ## page_check_read_write
 
