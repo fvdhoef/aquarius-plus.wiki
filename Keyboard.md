@@ -56,6 +56,7 @@ The use of modern, international USB keyboards on the **Aquarius<sup>+</sup>**, 
 | Wired                | CHERRY Stream Keyboard TKL Wired                | Konrath                    |
 | Wired                | HP SK-2120                                      | Templeman                  |
 | Wired                | perixx PERIBOARD-409WU                          | Wharton                    |
+| Wired                | Rii Rk100+                                      | Kaylor                     |
 | Wireless, USB Dongle | Logitech K400+ Wireless Keyboard with Touchpad  | Kaylor                     |
 | Wireless, USB Dongle | Logitech MK235 Wireless Keyboard & Mouse        | van den Hoef               |
 | Wireless, USB Dongle | XBox s/x Keyboard (no ESC or modifier keys)     | Harrington                 |
