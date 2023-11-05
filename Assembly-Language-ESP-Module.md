@@ -24,7 +24,19 @@ This module contains routines for sending commands to, reading from, and writing
  | **Input**    | **DE**: _Starting address_ | 
  |              | **BC**: _Number of bytes to write_ | 
  | **Output**   | **BC**: _Number of bytes written_ | 
- | **Clobbers** | **A**,**DE** |
+ | **Clobbered** | **A**,**DE** |
+ 
+</details>
+
+***
+
+## esp__send_strdesc
+<details><summary>Send string pointed to by string descriptor.</summary>
+
+ |              |   |
+ | ------------ | - |
+ | **Input**    | **HL**: _String descriptor address_ | 
+ | **Clobbered** | **AF'**,**BC'**,**DE'**,**HL'** |
  
 </details>
 
@@ -38,15 +50,15 @@ This module contains routines for sending commands to, reading from, and writing
  | **Input**    | **DE**: _String address_ | 
  |              | **BC**: _String length_ | 
  | **Output**   | **BC**: _Number of bytes written_ | 
- | **Clobbers** | **A**,**DE**,**HL** |
+ | **Clobbered* | **A**,**DE**,**HL** |
 
 </details>
 
 
 <!--
 ***
-## routine_name
 
+## routine_name
 <details><summary>.</summary>
 
  |              |   |
@@ -55,7 +67,7 @@ This module contains routines for sending commands to, reading from, and writing
  |              | ****: __ | 
  | **Output**   | ****: __ | 
  |              | ****: __ | 
- | **Clobbers** | ****,****,**** |
+ | **Clobbered** | ****,****,**** |
  
 </details>
 
