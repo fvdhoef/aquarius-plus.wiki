@@ -5,11 +5,10 @@
 ## Tutorials ##
 - **[plusBASIC Sprite Tutorial](BASIC-Sprite-Tutorial)**
 
-## Constants and Variables ##
-Constants are the data values that you put in your BASIC statements. BASIC uses these values to represent data during statement execution. **plusBASIC** can recognize and manipulate three types of constants:
-- **[Integer Numbers](Integer-Constants)**
-- **[Floating-Point Numbers](Floating-Point-Constants)**
-- **[Strings](String-Constants)**
+## BASIC Programming Guide ##
+
+- **[Numeric and String Literals](BASIC-Numeric-and-String-Literals)**
+- **[Variable and Arrays](BASIC-Variable-and-Arrays)**
 
 ## Statements and Functions ##
 
