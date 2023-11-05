@@ -21,16 +21,77 @@ The characters used to form variable names are the alphabet and the numbers 0-9.
 A dollar sign `$` at the end of a variable name declares a string variable, otherwise the variable type is floating-point. 
 
 ***Examples:***
- - Legal variable names
-   + `A$="GROSS SALES"`
-   + `MTH$="JAN"+A$`
-   + `FP=12.5     `
-   + `SUM=FP*CNT% `
- - Illegal variable names
-   + `FORT`
-   + `BAND`
+Legal variable names
+ + `A$="GROSS SALES"`
+ + `MTH$="JAN"+A$`
+ + `FP=12.5     `
+ + `SUM=FP*CNT% `
+Illegal variable names
+ + `FORT`
+ + `BAND`
   
 ### _plusBASIC enhancement_
 
 A one or two character variable name may be followed with a tilde `~` followed by a series of letters, digits or tildes (and optional `$`).
 This series can include keywords, so space is required between a numeric tilde variable and following `AND` or `OR` operator.
+
+## Floating-point and String Arrays
+
+An array is a table (or list) of associated data items referred to by a single variable name. 
+In other words, an array is a sequence of related variables. 
+
+A table of numbers can be seen as an array, for example.
+
+The individual numbers within the table become "elements" of the array.
+
+Arrays are a useful shorthand way of describing a large number of
+related variables. Take a table of numbers for instance. Let's say that
+the table has 10 rows of numbers with 20 numbers in each row. That makes
+total of 200 numbers in the table. Without a single array name to call
+on you would have to assign a unique name to each value in the table. But
+because you can use arrays you only need one name for the array and all
+the elements in the array are identified by their individual locations
+within the array.
+
+Array names can be floating-point or string data types and all elements in the array have the same data type as the array name.
+Arrays can have a single dimension (as in a simple list) or they can have multiple dimensions (such as a grid marked in rows and columns).
+Each element of an array is uniquely identified and referred to by a subscript (or index variable) following the array name enclosed within parentheses.
+
+The maximum number of dimensions an array can have in theory is 255 and the number of elements in each dimension is limited to 32767, 
+but for practical purposes array sizes are limited by the memory space available to hold their data and/or the 72 character  length.
+If an array has only one dimension and its subscript value will never exceed 11 items (indexes 0 thru 10), then the array will be created by the
+Interpreter and filled with zeros (or nulls if string type) the first time any element of the array is referred to, otherwise the BASIC DIM
+statement must be used to define the shape and size of the array. 
+
+> **_Advanced:_** 
+>
+> The amount of memory required to store an array can be determined as follows:
+>
+> -   2 bytes for the array name
+> - + 2 bytes for the length of the array data in bytes
+> - + 1 byte for the number of dimensions
+> - + 2 bytes for each dimension of the array
+> - + 4 bytes per element
+
+Subscripts can be integer constants, variables, or an arithmetic expression which gives an integer result. 
+Separate subscripts, with commas between them, are required for each dimension of an array. 
+Subscripts can have values from zero up to the number of elements in the respective dimensions of the array. 
+Values outside that range will cause the BASIC error message **Bad subscript**. Some examples of array names,
+value assignments and data types are:
+
+***Examples:***
+
+ - `A$(0)="GROSS SALES"`
+ - `MTH$(K)="JAN"     `
+ - `FP(12*K)=24.8    `
+ - `SUM(CNT(1))=FP^K%`
+
+`A$(5)="Text"`
+> Sets the 5th element in the 1 dimensional string array `A` to the the string `TEXT`.)
+
+`B(5,6)=99`
+> Sets the element in row position 5 and column position 6 in the 2 dimensional array `B` equal to 99)
+
+`C(1,2,3)=N`
+> Sets the element in row position 1, column position 2, and depth position 3 in the 3 dimensional array `C` to the value of variable `N`).
+
