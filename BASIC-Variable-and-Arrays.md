@@ -30,7 +30,7 @@ Illegal variable names
  + `FORT`
  + `BAND`
   
-### _plusBASIC enhancement_
+### _plusBASIC enhancement (v0.17)_
 
 A one or two character variable name may be followed with a tilde `~` followed by a series of letters, digits or tildes (and optional `$`).
 This series can include keywords, so space is required between a numeric tilde variable and following `AND` or `OR` operator.
@@ -40,18 +40,12 @@ This series can include keywords, so space is required between a numeric tilde v
 An array is a table (or list) of associated data items referred to by a single variable name. 
 In other words, an array is a sequence of related variables. 
 
-A table of numbers can be seen as an array, for example.
+A table of numbers can be seen as an array, with the individual numbers within the table being _elements_ of the array.
 
-The individual numbers within the table become "elements" of the array.
-
-Arrays are a useful shorthand way of describing a large number of
-related variables. Take a table of numbers for instance. Let's say that
-the table has 10 rows of numbers with 20 numbers in each row. That makes
-total of 200 numbers in the table. Without a single array name to call
-on you would have to assign a unique name to each value in the table. But
-because you can use arrays you only need one name for the array and all
-the elements in the array are identified by their individual locations
-within the array.
+Arrays are a useful shorthand way of describing a large number of related variables. 
+For example. table with 10 rows with 20 numbers in each row would total 200 different numbers. 
+Without a single array name to call on you would have to assign a unique name to each value in the table. 
+But because you can use arrays you only need one name for the array and all the elements in the array are identified by their individual locations within the array.
 
 Array names can be floating-point or string data types and all elements in the array have the same data type as the array name.
 Arrays can have a single dimension (as in a simple list) or they can have multiple dimensions (such as a grid marked in rows and columns).
