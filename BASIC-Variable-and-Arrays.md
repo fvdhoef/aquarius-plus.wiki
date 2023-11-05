@@ -1,6 +1,5 @@
 # Variable and Arrays
 
-
 ## Floating-point and String Variables
 
 Variables are names that represent data values used in your BASIC statements. 
@@ -22,14 +21,16 @@ The characters used to form variable names are the alphabet and the numbers 0-9.
 A dollar sign `$` at the end of a variable name declares a string variable, otherwise the variable type is floating-point. 
 
 ***Examples:***
- + `A$="GROSS SALES"`
- + `MTH$="JAN"+A$`
- + `FP=12.5     `
- + `SUM=FP*CNT% `
+ - Legal variable names
+   + `A$="GROSS SALES"`
+   + `MTH$="JAN"+A$`
+   + `FP=12.5     `
+   + `SUM=FP*CNT% `
+ - Illegal variable names
+   + `FORT`
+   + `BAND`
   
-***
-## _plusBASIC enhancements_
+### _plusBASIC enhancement_
 
-### Subtitle
-
-paragraph
+A one or two character variable name may be followed with a tilde `~` followed by a series of letters, digits or tildes (and optional `$`).
+This series can include keywords, so space is required between a numeric tilde variable and following `AND` or `OR` operator.
