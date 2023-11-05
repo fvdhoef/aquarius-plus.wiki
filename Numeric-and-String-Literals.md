@@ -1,0 +1,47 @@
+# Numeric and String Literals
+
+## Integer literals
+
+Integer literals are whole numbers (numbers without decimal points). Integer literals must be between -65535  and +65535. Integer literals
+do not have decimal points or commas between digits. If the plus (+) sign is left out, the literal is assumed to be a positive number. Zeros
+coming before a literal are ignored and shouldn't be used since they waste memory and slow down your program. However, they won't cause an
+error. Integers are stored in memory as two-byte binary numbers. 
+
+Some examples of integer literals are:
+ + `   -12`
+ + `  8765`
+ + `-32768`
+ + `   +44`
+ + `     0`
+ + `-32767`
+  
+**_NOTE: Do NOT put commas inside any number. For example, always type 32,000 as 32000. If you put a comma in the middle of a number you will get the BASIC error message ?SYNTAX ERROR._**
+
+**_Advanced:_** Integers are stored in memory as [Floating-Point Numbers](Floating-Point-literals).
+
+***
+### _plusBASIC enhancements_
+
+#### Hexadecimal literals
+Hexadecimal literals evaluate to an integer between 0 and 65525. The syntax is a dollar sign followed a series of hexadecimal digits. The hexadecimal number must be between $0 and $FFFF. Any number of zero is allowed directly after the dollar sign, but they will slow down your program.
+
+Some examples of Hexadecimal integer literals are:
+ + `  $42`
+ + ` $00A`
+ + `$8123`
+ + `$C002`
+ + `$FFFF`
+
+#### ASCII literals
+ASCII literals evaluate to the ASCII value of a character. The syntax is a single quote, a single character, and another single quote. Both the start and end quote must be there, and must be one and only one character between them. Any printable character is allowed, even a single quote.
+
+Some examples of ASCII literals are:
+ + `' '`
+ + `'0'`
+ + `'''`
+ + `'@'`
+ + `'z'`
+
+**Note:** '_x_' is functionally identical to ASC("_x_").
+
+***
