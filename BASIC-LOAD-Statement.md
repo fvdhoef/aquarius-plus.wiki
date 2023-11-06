@@ -41,13 +41,25 @@ LOAD "data.caq",*A
 ```
 > Loads contents of array file `data.caq` into array A[].
 
+***
 **FORMAT:** LOAD *filespec* , *address*
 
 **Action:** Loads contents of binary file on SD card into memory.
  - *filespec* is a string expression containing an optional path and the full file name.
  - *address* is the starting location in memory that the file will be loaded to.
+ - Error 50, `File not found` results if the file does not exist. (as of v0.17f)
 
 ***Example:***
 ` LOAD "capture.scr",12288 `
 > Loads the file `capture.scr` into SCREEN RAM.
 
+***
+**FORMAT:** LOAD *filespec* , @*page* , *address*
+
+**Action:** As above, but loads the file into paged memory.
+ - *page* is a number in the range 0 through 255 that specified the memory page to load the file into.
+ - *address* is a number in the range 0 through 16383 that specified the starting address in the page.
+ - The load rolls over to the next page(s) as needed. 
+ - Error 5, `Illegal quantity` results if either *page* or *address* is not within it's respective range, or if the specified range is not RAM.
+ - Error 6, `Overflow` results if the file overflows the end of page 20, 21, or 63.
+ - Error 50, `File not found` results if the file does not exist. (as of v0.17f)
