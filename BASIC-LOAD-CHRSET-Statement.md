@@ -10,6 +10,7 @@
  - *filespec* is a string expression containing an optional path and the full file name.
  - The character ROM file must be exactly 2 kilobytes (2048 bytes) long.
  - The loaded character set is first loaded into the character set buffer, then copied to character RAM.
+ - Error 50, `File not found error` results if the file does not exist. _(as of v0.17f)_
 
 ***Example:***
 
