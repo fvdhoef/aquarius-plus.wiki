@@ -28,5 +28,5 @@ Here are some sample algebraic expressions and their plusBASIC counterparts:
 |  $\frac{XY}{Z}$      | `X*Y/Z`   |
 |  $\frac{X+Y}{Z}$     | `(X+Y)/Z` |
 |  $(X^2)^Y$           | `(X^2)^Y` |
-|  $X^{Y^Z}$           | `X^(Y^Z)  |
-|  $X(-Y)$             | X*-Y      |
+|  $X^{Y^Z}$           | `X^(Y^Z)` |
+|  $X(-Y)$             | `X*-Y`    |
