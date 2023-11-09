@@ -6,6 +6,7 @@ Operators perform mathematical or logical operations on values. The operators pr
   - Arithmetic
   - Relational
   - Logical
+  - String
 
 ## Arithmetic Operators
 
@@ -131,3 +132,51 @@ Thus, it is possible to use logical operators to test bytes for a particular bit
 
 The following examples will help demonstrate how the logical operators work.
 
+| Expression  |  Result  | Explanation |
+| :---------: | :------: | - |
+| `63 AND 16` | $16$     | 63 = binary 111111 and 16 = binary 10000, so 63 AND 16 = 16 |
+| `I5 AND 14` | $14$     | 15 = binary 1111 and 14 = binary 1110, so 15 AND 14 = 14 (binary 1110) |
+| `-1 AND 8`  | $8$      | -1 = binary 1111111111111111 and 8 = binary 1000, so -1 AND 8=8 |
+| `4 OR 2`    | $6$      | 4 = binary 100 and 2 = binary 10, so 4 OR 2 = 6 (binary 110) |
+| `10 OR 10`  | $10$     | 10 = binary 1010, so 1010 OR 1010 = 1010 (10) |
+| `-1 OR -2`  | $-1$     | -1 = binary llllllllllllllll and -2 = binary 1111111111111110, so -1 OR -2 = -1. The bit complement of sixteen zeros is sixteen ones, which is the two's complement representation of -1) |
+| `NOT X`     | $-(X+1)$ | The two's complement of any integer is the bit complement plus one |
+
+##  String Operations
+
+Strings may be concatenated using `+`. 
+
+For example:
+```
+10- AS^'-FILE" : B$ = "NAME"
+20 PRINT A$ + B$
+30 PRINT "NEW " + A$ + B$
+
+RUN
+FILENAME
+NEW FILENAME
+```
+Strings may be compared using the same relational operators that are used with numbers. String comparisons are made by taking one character at a
+time from each string and comparing the ASCII codes. 
+ - If all the ASCII codes are the same, the strings are equal. 
+ - If the ASCII codes differ, the lower code number precedes the higher.
+ - If, during string comparison, the end of one string is reached, the shorter string is said to be smaller.
+ - Leading and trailing blanks are significant.
+
+Examples:
+
+`"AA"` < `"AB"`
+
+`"FILENAME"` = `"FILENAME"`
+
+`"X&"` > `"X#"`
+
+`"CL "` > `"CL"`
+
+`"kg"` > `"KG"`
+
+`"SMYTH"` < "SMYTHE"`
+
+`B$` < `"9/12/78"` where `B$` = `"8/12/78"`
+
+Thus, string comparisons can be used to test string values or to alphabetize strings. All string constants used in comparison expressions must be enclosed in quotation marks.
