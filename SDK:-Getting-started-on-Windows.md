@@ -24,7 +24,7 @@ By default, the installer will install the compiler to C:\Program Files\SDCC.
 
 In this step we're going to install an environment called MSYS2. This will provide the necessary tools to be able to build projects.
 
-Download the latest version from https://www.msys2.org/, at the time of writing this guide that is https://github.com/msys2/msys2-installer/releases/download/2023-07-18/msys2-x86_64-20230718.exe.
+Download the latest version from https://www.msys2.org/, at the time of writing this guide that is https://github.com/msys2/msys2-installer/releases/download/2023-10-26/msys2-x86_64-20231026.exe.
 
 Once downloaded, locate the file in your downloads folder and double click it. This will start the setup process. Use the default installation location. At the last step of the installer, it will run MSYS2. If you skipped this step, open the MSYS2 from your Start menu by running MSYS2 UCRT64. This will open a MSYS2 terminal window.
 
