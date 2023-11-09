@@ -2,7 +2,7 @@
 
 An expression may be simply a string or numeric constant, or a variable, or it may combine constants and variables with operators to produce a single value.
 
-Operators perform mathematical or logical operations on values. The the three categories of operators provided by plusBASIC are, in order of precedence:
+Operators perform mathematical or logical operations on values. The operators provided by plusBASIC are grouped into three categories:
   - Arithmetic
   - Relational
   - Logical
