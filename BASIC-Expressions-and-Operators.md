@@ -21,3 +21,12 @@ To change the order in which the operations are performed, use parentheses- Oper
 
 Here are some sample algebraic expressions and their plusBASIC counterparts:
 
+| Algebraic Expression | plusBASIC Expression |
+| :------------------: | :------------------: |
+|  $X+2Y$              | `X+2*Y`   | 
+|  $X-\frac{Y}{Z}$     | `X-Y/Z`   |
+|  $\frac{XY}{Z}$      | `X*Y/Z`   |
+|  $\frac{X+Y}{Z}$     | `(X+Y)/Z` |
+|  $(X^2)^Y$           | `(X^2)^Y` |
+|  $X^{Y^Z}$           | `X^(Y^Z)  |
+|  $X(-Y)$             | X*-Y      |
