@@ -37,5 +37,5 @@ A `Division by zero error` occurs if:
  - during the evaluation of an expression, a division by zero is encountered
  - the evaluation of an exponentiation results in zero being raised to a negative power
 
-An `Overflow error` results if the absolute value of an expression evaluates to a number greater than $1.70141*10^{38}$
+An `Overflow error` results if the absolute value of an expression evaluates to a number greater than $`1.70141*10^{38}`$ or less than $`5.87747*10^{-39}`$
 
