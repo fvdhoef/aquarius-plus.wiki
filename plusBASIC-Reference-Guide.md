@@ -9,6 +9,7 @@
 
 - **[Numeric and String Literals](BASIC-Numeric-and-String-Literals)**
 - **[Variable and Arrays](BASIC-Variable-and-Arrays)**
+- **[Expressions and Operators](BASIC-Expressions-and-Operators)**
 
 ## Statements and Functions ##
 
