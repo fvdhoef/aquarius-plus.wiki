@@ -68,12 +68,18 @@ IF I MOD J <> 0 THEN K=K+1
 
 Logical operators perform tests on multiple relations, bit manipulation, or Boolean operations. The logical operator returns a bitwise result which is either **true** (not zero) or **false** (zero). In an expression, logical operations are performed after arithmetic and relational operations. 
 
-The outcome of a logical operation is determined as shown in the following table. The operators are listed in order of precedence.
+The outcome of a logical operation is determined as shown in the following tableS. The operators are listed in order of precedence.
+
+<details><summary>NOT</summary>
 
  | X | NOT X |
  | - | :---: | 
  | 1 |   0   |
  | 0 |   1   |
+
+</details>
+
+<details><summary>AND</summary>
 
  | X | Y | X AND Y |
  | - | - | :-----: |
@@ -82,6 +88,10 @@ The outcome of a logical operation is determined as shown in the following table
  | 0 | 1 |    0    |
  | 0 | 0 |    0    |
 
+</details>
+
+<details><summary>OR</summary>
+
  | X | Y | X OR Y |
  | - | - | :----: |
  | 1 | 1 |   1    |
@@ -89,10 +99,35 @@ The outcome of a logical operation is determined as shown in the following table
  | 0 | 1 |   1    |
  | 0 | 0 |   0    |
 
+</details>
+
+<details><summary>XOR</summary>
+
  | X | Y | X XOR Y |
  | - | - | :-----: |
  | 1 | 1 |    0    |
  | 1 | 0 |    1    |
  | 0 | 1 |    1    |
  | 0 | 0 |    0    |
+
+</details>
+
+Just as the relational operators can be used to make decisions regarding program flow, logical operators can connect two or more relations and return a true or false value to be used in a decision (see **IF**). 
+
+For example:
+```
+IF D<200 AND F<4 THEN 80
+IF I>10 OR K<0 THEN 50
+IF NOT P THEN 100
+```
+
+Logical operators work by converting their operands to sixteen bit, signed, two's complement integers in the range
+-65536 to +65535. (If the operands are not in this range, an error results.) If both operands are supplied as or -1,
+logical operators return or -1, 
+
+The given operation is performed on these integers in bitwise fashion. That is, each bit of the result is determined by the corresponding bits in the two operands.
+
+Thus, it is possible to use logical operators to test bytes for a particular bit pattern. For instance, the AND operator may be used to "mask" all but one of the bits of a status byte at a machine I/O port, while the OR operator may be used to merge two bytes to create a particular binary value. 
+
+The following examples will help demonstrate how the logical operators work.
 
