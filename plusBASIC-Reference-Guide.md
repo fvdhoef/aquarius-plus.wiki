@@ -16,6 +16,7 @@
   - **[ASC and ASC$](BASIC-ASC-Function)** - Converts string to ASCII code or hexadecimal string to binary string.
   - **[CALL](BASIC-CALL-Statement)** - Executes machine code.
   - **[CLS](BASIC-CLS-Statement)** - Clears the screen.
+  - **[COMPARE](BASIC-COMPARE-Function)** - Compares two arrays or sections of memory,
   - **[COPY](BASIC-COPY-Statement)** - Copies the text screen to the printer, or memory from one address to another.
   - **[DATE$](BASIC-DATE-and-TIME-Functions)** - Returns the current date.
   - **[DATETIME$](BASIC-DATE-and-TIME-Functions)** - Returns the current date and time.
