@@ -32,6 +32,7 @@ Writing a 1 to _Transmit break_ will transmit a BREAK condition to indicate the 
 |   $1E | GETCWD      | Get current working directory                | File / Directory management |
 |   $1F | CLOSEALL    | Close any open file/directory descriptor     | File / Directory            |
 |   $20 | OPENDIR83   | Open directory in 8.3 filename mode          | Directory                   |
+|   $40 | LOADFPGA    | Load FPGA bitstream                          | FPGA                        |
 
 TODO: WiFi management commands
 
@@ -382,6 +383,21 @@ See the page on the [keyboard buffer](TRM%3A-Keyboard-buffer) for more info.
 | Offset | Value |
 | ------ | ----- |
 | 0      | $1F   |
+
+#### Response
+
+| Offset | Value                          |
+| ------ | ------------------------------ |
+| 0      | 0 on success / error code (<0) |
+
+### LOADFPGA
+
+#### Request
+
+| Offset | Value                |
+| ------ | -------------------- |
+| 0      | $1D                  |
+| 1-n    | Zero-terminated path |
 
 #### Response
 
