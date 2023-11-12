@@ -396,7 +396,7 @@ See the page on the [keyboard buffer](TRM%3A-Keyboard-buffer) for more info.
 
 | Offset | Value                |
 | ------ | -------------------- |
-| 0      | $1D                  |
+| 0      | $40                  |
 | 1-n    | Zero-terminated path |
 
 #### Response
