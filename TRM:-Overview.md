@@ -257,9 +257,15 @@ The **_IRQSTAT_** indicates pending interrupts when read. When writing a 1 to a 
     </tr>
     <tr>
         <td>$EC/236</td>
-        <td>VLINE</td>
+        <td>VLINE (R)</td>
         <td colspan="1">Current video line</td>
         <td align="center" colspan="8">Current line number</td>
+    </tr>
+    <tr>
+        <td>$EC/236</td>
+        <td>PCMDAC (W)</td>
+        <td colspan="1">Audio DAC</td>
+        <td align="center" colspan="8">Audio sample (8-bit unsigned)</td>
     </tr>
     <tr>
         <td>$ED/237</td>

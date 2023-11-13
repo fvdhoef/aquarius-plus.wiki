@@ -7,12 +7,12 @@ The keyboard buffer can be accessed via the **KEYBUF** register at IO port $FA/2
 The keyboard buffer can be operated in 2 different modes: **scancode mode** or **ASCII mode**.
 The mode is configured via the **KEYMODE** command via the ESP32 interface. The keyboard buffer mode flags are as follows:
 
-| Bit | Description                                                                                            |
-| --- | ------------------------------------------------------------------------------------------------------ |
-| 0   | Enable keyboard buffer                                                                                 |
-| 1   | 0:Scancode mode, 1:ASCII mode                                                                          |
-| 2   | Auto-repeat                                                                                            |
-| 3-7 | Unused                                                                                                 |
+| Bit | Description                   |
+| --- | ----------------------------- |
+| 0   | Enable keyboard buffer        |
+| 1   | 0:Scancode mode, 1:ASCII mode |
+| 2   | Auto-repeat                   |
+| 3-7 | Unused                        |
 
 When bit 0 is disabled, no new keys will be added to the keyboard buffer. Any keys still in the keyboard buffer will remain and have to be manually cleared by clearing the FIFO by writing any value to the **KEYBUF** register or by reading the **KEYBUF** register repeatedly until 0 is returned.
 When the auto-repeat bit is set, the pressed key is repeated after an initial delay (250ms) at 30 characters per second.

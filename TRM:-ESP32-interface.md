@@ -8,31 +8,31 @@ Writing a 1 to _Transmit break_ will transmit a BREAK condition to indicate the 
 
 ## Commands
 
-| Value | Function    | Description                                  | Category                    |
-| ----: | ----------- | -------------------------------------------- | --------------------------- |
-|   $01 | RESET       | Indicate to ESP that system has been reset   | General                     |
-|   $02 | VERSION     | Get version string                           | General                     |
-|   $03 | GETDATETIME | Get current date/time                        | General                     |
-|   $08 | KEYMODE     | Set keyboard buffer mode                     | Keyboard                    |
-|   $0C | GETMOUSE    | Get mouse state                              | Mouse                       |
-|   $10 | OPEN        | Open / create file                           | File                        |
-|   $11 | CLOSE       | Close open file                              | File                        |
-|   $12 | READ        | Read from file                               | File                        |
-|   $13 | WRITE       | Write to file                                | File                        |
-|   $14 | SEEK        | Move read/write pointer                      | File                        |
-|   $15 | TELL        | Get current read/write                       | File                        |
-|   $16 | OPENDIR     | Open directory                               | Directory                   |
-|   $17 | CLOSEDIR    | Close open directory                         | Directory                   |
-|   $18 | READDIR     | Read from directory                          | Directory                   |
-|   $19 | DELETE      | Remove file or directory                     | File / Directory management |
-|   $1A | RENAME      | Rename / move file or directory              | File / Directory management |
-|   $1B | MKDIR       | Create directory                             | File / Directory management |
-|   $1C | CHDIR       | Change directory                             | File / Directory management |
-|   $1D | STAT        | Get file status                              | File / Directory management |
-|   $1E | GETCWD      | Get current working directory                | File / Directory management |
-|   $1F | CLOSEALL    | Close any open file/directory descriptor     | File / Directory            |
-|   $20 | OPENDIR83   | Open directory in 8.3 filename mode          | Directory                   |
-|   $40 | LOADFPGA    | Load FPGA bitstream                          | FPGA                        |
+| Value | Function    | Description                                | Category                    |
+| ----: | ----------- | ------------------------------------------ | --------------------------- |
+|   $01 | RESET       | Indicate to ESP that system has been reset | General                     |
+|   $02 | VERSION     | Get version string                         | General                     |
+|   $03 | GETDATETIME | Get current date/time                      | General                     |
+|   $08 | KEYMODE     | Set keyboard buffer mode                   | Keyboard                    |
+|   $0C | GETMOUSE    | Get mouse state                            | Mouse                       |
+|   $10 | OPEN        | Open / create file                         | File                        |
+|   $11 | CLOSE       | Close open file                            | File                        |
+|   $12 | READ        | Read from file                             | File                        |
+|   $13 | WRITE       | Write to file                              | File                        |
+|   $14 | SEEK        | Move read/write pointer                    | File                        |
+|   $15 | TELL        | Get current read/write                     | File                        |
+|   $16 | OPENDIR     | Open directory                             | Directory                   |
+|   $17 | CLOSEDIR    | Close open directory                       | Directory                   |
+|   $18 | READDIR     | Read from directory                        | Directory                   |
+|   $19 | DELETE      | Remove file or directory                   | File / Directory management |
+|   $1A | RENAME      | Rename / move file or directory            | File / Directory management |
+|   $1B | MKDIR       | Create directory                           | File / Directory management |
+|   $1C | CHDIR       | Change directory                           | File / Directory management |
+|   $1D | STAT        | Get file status                            | File / Directory management |
+|   $1E | GETCWD      | Get current working directory              | File / Directory management |
+|   $1F | CLOSEALL    | Close any open file/directory descriptor   | File / Directory            |
+|   $20 | OPENDIR83   | Open directory in 8.3 filename mode        | Directory                   |
+|   $40 | LOADFPGA    | Load FPGA bitstream                        | FPGA                        |
 
 TODO: WiFi management commands
 
@@ -55,7 +55,7 @@ TODO: WiFi management commands
 | Offset | Value |
 | ------ | ----- |
 | 0      | $01   |
- 
+
 ### VERSION
 
 #### Request
@@ -87,7 +87,7 @@ TODO: WiFi management commands
 | 1-n    | Zero-terminated datetime string of format YYYYMMDDHHmmss |
 
 ### KEYMODE
- 
+
 See the page on the [keyboard buffer](TRM%3A-Keyboard-buffer) for more info.
 
 #### Request
@@ -124,7 +124,7 @@ See the page on the [keyboard buffer](TRM%3A-Keyboard-buffer) for more info.
 
 #### Flags
 
-| Bit     | Name   |  Description                 |
+| Bit     | Name   | Description                  |
 | ------- | ------ | ---------------------------- |
 | 1:0 = 0 | RDONLY | Open for reading only        |
 | 1:0 = 1 | WRONLY | Open for writing only        |
