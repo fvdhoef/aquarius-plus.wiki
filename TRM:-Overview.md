@@ -354,13 +354,13 @@ The **_IRQSTAT_** indicates pending interrupts when read. When writing a 1 to a 
     </tr>
     <tr>
         <td>$F8/248</td>
-        <td>PSG1DATA</td>
+        <td>PSG2DATA</td>
         <td colspan="1">PSG2: AY-3-8910</td>
         <td colspan="8" align="center">Data</td>
     </tr>
     <tr>
         <td>$F9/249 W</td>
-        <td>PSG1ADDR</td>
+        <td>PSG2ADDR</td>
         <td colspan="1">PSG2: AY-3-8910</td>
         <td colspan="4" align="center">-</td>
         <td colspan="4" align="center">Address</td>
