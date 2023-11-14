@@ -13,5 +13,6 @@
   - [BASIC](plusBASIC-Overview)
   - [C (SDCC)](Software%20Development%20Kit)
   - [Assembly](Assembly%20Language%20Programming)
+  - [Technical Reference Manual](Technical-Reference-Manual)
 ### [Maker Guide](Maker%20Guide)
 ### [Designer Guide](Technical%20Reference%20Manual)
