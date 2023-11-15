@@ -42,6 +42,7 @@
   - **[PUT SCREEN](BASIC-PUTSCREEN-Statement)** - Copies screen data from an array to a rectangular section of the text screen.
   - **[RGB$](BASIC-RGB-Function)** - Returns a string containing an color palette entry.
   - **[SCREEN](BASIC-SCREEN-Statement)** - Sets which screen(s) are displayed.
+  - **[SET COLOR](BASIC-SET-COLOR-Statement)** - Enables color printing mode and selects colors.
   - **[SET FAST](BASIC-SET-FAST-Statement)** - Enables or disables turbo mode.
   - **[SET PALETTE](BASIC-SETPALETTE-Statement)** - Sets the colors in a color palette.
   - **[SET SPRITE](BASIC-SETSPRITE-Statement)** - Sets sprite properties.
