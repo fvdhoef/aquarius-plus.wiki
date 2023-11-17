@@ -42,6 +42,8 @@
   - **[PAUSE](BASIC-PAUSE-Statement)** - Suspends program execution.
   - **[PEEK and PEEK$](BASIC-PEEK-and-DEEK-Functions)** - Reads a byte or string from memory.
   - **[POKE](BASIC-POKE-and-DOKE-Statements)** - Writes a byte or string to memory.
+  - **[POKE COLOR](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements)** - Writes a byte or string to Color RAM.
+  - **[POKE SCREEN](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements)** - Writes a byte or string to Screen RAM.
   - **[PUT SCREEN](BASIC-PUTSCREEN-Statement)** - Copies screen data from an array to a rectangular section of the text screen.
   - **[RGB$](BASIC-RGB-Function)** - Returns a string containing an color palette entry.
   - **[SCREEN](BASIC-SCREEN-Statement)** - Sets which screen(s) are displayed.
