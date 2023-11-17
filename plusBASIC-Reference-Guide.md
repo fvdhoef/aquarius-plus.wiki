@@ -21,44 +21,49 @@
   - **[DATE$](BASIC-DATE-and-TIME-Functions)** - Returns the current date.
   - **[DATETIME$](BASIC-DATE-and-TIME-Functions)** - Returns the current date and time.
   - **[DEEK](BASIC-PEEK-and-DEEK-Functions)** - Reads an integer from memory.
-  - **[DEF ATTRLIST](BASIC-DEF-ATTRLIST-Statement)** - Creates a string containing a list of sprite or tile attributes.
-  - **[DEF PALETTELIST](BASIC-DEF-PALETTELIST-Statement)** - Creates a string containing a list of color palette numbers.
-  - **[DEF RGBLIST](BASIC-DEF-RGBLIST-Statement)** - Creates a string containing a list of RGB values.
-  - **[DEF TILELIST](BASIC-DEF-TILELIST-Statement)** - Creates a string containing a list of tile numbers.
+  - **_DEF Statements_**
+    - **[DEF ATTRLIST](BASIC-DEF-ATTRLIST-Statement)** - Creates a string containing a list of sprite or tile attributes.
+    - **[DEF PALETTELIST](BASIC-DEF-PALETTELIST-Statement)** - Creates a string containing a list of color palette numbers.
+    - **[DEF RGBLIST](BASIC-DEF-RGBLIST-Statement)** - Creates a string containing a list of RGB values.
+    - **[DEF TILELIST](BASIC-DEF-TILELIST-Statement)** - Creates a string containing a list of tile numbers.
   - **[DOKE](BASIC-POKE-and-DOKE-Statements)** - Writes an integer to memory.
-  - **[FILL SCREEN](BASIC-FILL-SCREEN-Statement)** - Fill part of or entire tilemap with a single tile and attributes.
-  - **[FILL TILEMAP](BASIC-FILL-TILEMAP-Statement)** - Fill part of or entire entire with a single character and color.
-  - **[GETPALETTE$](BASIC-GETPALETTE-Function)** - Returns a string containing the RGB values of a color palette.
+  - **_FILL Statements_**
+    - **[FILL SCREEN](BASIC-FILL-SCREEN-Statement)** - Fill part of or entire tilemap with a single tile and attributes.
+    - **[FILL TILEMAP](BASIC-FILL-TILEMAP-Statement)** - Fill part of or entire entire with a single character and color.
   - **[GET SCREEN](BASIC-GET-SCREEN-Statement)** - Copies rectangular section of text screen data to an array.
+  - **[GETPALETTE$](BASIC-GETPALETTE-Function)** - Returns a string containing the RGB values of a color palette.
   - **[GETSPRITE$](BASIC-GETSPRITE-Function)** - Returns a string containing the properties of each of the spritles in a sprite.
   - **[GETTILE$](BASIC-GETTILE-Function)** - Returns a string containing the pixel data of a tile.
   - **[HEX$](BASIC-HEX-Function)** - Converts an integer to a hexadecimal string.
   - **[IN](BASIC-IN-Function)** - Reads from a Z80 I/O port.
   - **[LOAD](BASIC-LOAD-Statement)** - Loads a file from the SD card into memory.
-  - **[LOAD CHRSET](BASIC-LOAD-CHRSET-Statement)** - Loads character ROM from disk.
-  - **LOAD FNKEYS** - Loads function key definitions from the SD card.
-  - **LOAD SCREEN** - Loads text screen from the SD card.
+    - **[LOAD CHRSET](BASIC-LOAD-CHRSET-Statement)** - Loads character ROM from disk.
+    - **LOAD FNKEYS** - Loads function key definitions from the SD card.
+    - **LOAD SCREEN** - Loads text screen from the SD card.
   - **[LOCATE](BASIC-LOCATE-Statement)** - Moves the text screen cursor,
   - **[ON](BASIC-ON-Statement)** - Branches based on an expression or when an error occurs.
   - **[OUT](BASIC-OUT-Statement)** - Writes to a a Z80 I/O port.
   - **[PAUSE](BASIC-PAUSE-Statement)** - Suspends program execution.
   - **[PEEK and PEEK$](BASIC-PEEK-and-DEEK-Functions)** - Reads a byte or string from memory.
-  - **POKE COLOR** - Writes a byte or string to Color RAM.
-  - **POKE SCREEN** - Writes a byte or string to Screen RAM.
+    - **PEEKCOLOR** - Reads a byte from Color RAM.
+    - **PEEKCOLOR$** - Reads a string from Color RAM.
+    - **PEEKSCREEN** - Reads a byte from Screen RAM.
+    - **PEEKSCREEN$** - Reads a string from Screen RAM.
   - **[POKE](BASIC-POKE-and-DOKE-Statements)** - Writes a byte or string to memory.
-  - **[POKE COLOR](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements)** - Writes a byte or string to Color RAM.
-  - **[POKE SCREEN](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements)** - Writes a byte or string to Screen RAM.
+    - **[POKE COLOR](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements)** - Writes a byte or string to Color RAM.
+    - **[POKE SCREEN](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements)** - Writes a byte or string to Screen RAM.
   - **[PUT SCREEN](BASIC-PUTSCREEN-Statement)** - Copies screen data from an array to a rectangular section of the text screen.
   - **[RGB$](BASIC-RGB-Function)** - Returns a string containing an color palette entry.
   - **SAVE** - Saves a file from memory to the SD card.
-  - **SAVE FNKEYS** - Saves function key definitions to the SD card.
-  - **SAVE SCREEN** - Saves text screen to the SD card.
+    - **SAVE FNKEYS** - Saves function key definitions to the SD card.
+    - **SAVE SCREEN** - Saves text screen to the SD card.
   - **[SCREEN](BASIC-SCREEN-Statement)** - Sets which screen(s) are displayed.
-  - **[SET COLOR](BASIC-SET-COLOR-Statement)** - Enables color printing mode and selects colors.
-  - **[SET FAST](BASIC-SET-FAST-Statement)** - Enables or disables turbo mode.
-  - **[SET PALETTE](BASIC-SETPALETTE-Statement)** - Sets the colors in a color palette.
-  - **[SET SPRITE](BASIC-SETSPRITE-Statement)** - Sets sprite properties.
-  - **[SET TILE](BASIC-SETTILE-Statement)** - Sets tile pixel data.
+  - **_SET Statements_**
+    - **[SET COLOR](BASIC-SET-COLOR-Statement)** - Enables color printing mode and selects colors.
+    - **[SET FAST](BASIC-SET-FAST-Statement)** - Enables or disables turbo mode.
+    - **[SET PALETTE](BASIC-SETPALETTE-Statement)** - Sets the colors in a color palette.
+    - **[SET SPRITE](BASIC-SETSPRITE-Statement)** - Sets sprite properties.
+    - **[SET TILE](BASIC-SETTILE-Statement)** - Sets tile pixel data.
   - **[TIME$](BASIC-DATE-and-TIME-Functions)** - Returns the current time.
   - **[USE CHRSET](BASIC-USE-CHRSET-Statement)** - Switches between built in and custom character ROMs.
 
