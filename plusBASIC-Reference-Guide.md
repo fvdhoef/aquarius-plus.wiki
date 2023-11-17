@@ -35,17 +35,24 @@
   - **[HEX$](BASIC-HEX-Function)** - Converts an integer to a hexadecimal string.
   - **[IN](BASIC-IN-Function)** - Reads from a Z80 I/O port.
   - **[LOAD](BASIC-LOAD-Statement)** - Loads a file from the SD card into memory.
-  - **[LOAD CHRSET](BASIC-LOAD-CHRSET-Statement)** - Loads character set file.
+  - **[LOAD CHRSET](BASIC-LOAD-CHRSET-Statement)** - Loads character ROM from disk.
+  - **LOAD FNKEYS** - Loads function key definitions from the SD card.
+  - **LOAD SCREEN** - Loads text screen from the SD card.
   - **[LOCATE](BASIC-LOCATE-Statement)** - Moves the text screen cursor,
   - **[ON](BASIC-ON-Statement)** - Branches based on an expression or when an error occurs.
   - **[OUT](BASIC-OUT-Statement)** - Writes to a a Z80 I/O port.
   - **[PAUSE](BASIC-PAUSE-Statement)** - Suspends program execution.
   - **[PEEK and PEEK$](BASIC-PEEK-and-DEEK-Functions)** - Reads a byte or string from memory.
+  - **POKE COLOR** - Writes a byte or string to Color RAM.
+  - **POKE SCREEN** - Writes a byte or string to Screen RAM.
   - **[POKE](BASIC-POKE-and-DOKE-Statements)** - Writes a byte or string to memory.
   - **[POKE COLOR](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements)** - Writes a byte or string to Color RAM.
   - **[POKE SCREEN](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements)** - Writes a byte or string to Screen RAM.
   - **[PUT SCREEN](BASIC-PUTSCREEN-Statement)** - Copies screen data from an array to a rectangular section of the text screen.
   - **[RGB$](BASIC-RGB-Function)** - Returns a string containing an color palette entry.
+  - **SAVE** - Saves a file from memory to the SD card.
+  - **SAVE FNKEYS** - Saves function key definitions to the SD card.
+  - **SAVE SCREEN** - Saves text screen to the SD card.
   - **[SCREEN](BASIC-SCREEN-Statement)** - Sets which screen(s) are displayed.
   - **[SET COLOR](BASIC-SET-COLOR-Statement)** - Enables color printing mode and selects colors.
   - **[SET FAST](BASIC-SET-FAST-Statement)** - Enables or disables turbo mode.
