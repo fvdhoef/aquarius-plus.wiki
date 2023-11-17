@@ -1,6 +1,6 @@
 # PAUSE
 
-**TYPE:** _plusBASIC_ typeof [statement|function]
+**TYPE:** _plusBASIC_ system statement
 
 ***
 
