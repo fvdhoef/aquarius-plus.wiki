@@ -20,10 +20,12 @@
   - **[COPY](BASIC-COPY-Statement)** - Copies the text screen to the printer, or memory from one address to another.
   - **[DATE$](BASIC-DATE-and-TIME-Functions)** - Returns the current date.
   - **[DATETIME$](BASIC-DATE-and-TIME-Functions)** - Returns the current date and time.
+  - **[DEEK](BASIC-PEEK-and-DEEK-Functions)** - Reads an integer from memory.
   - **[DEF ATTRLIST](BASIC-DEF-ATTRLIST-Statement)** - Creates a string containing a list of sprite or tile attributes.
   - **[DEF PALETTELIST](BASIC-DEF-PALETTELIST-Statement)** - Creates a string containing a list of color palette numbers.
   - **[DEF RGBLIST](BASIC-DEF-RGBLIST-Statement)** - Creates a string containing a list of RGB values.
   - **[DEF TILELIST](BASIC-DEF-TILELIST-Statement)** - Creates a string containing a list of tile numbers.
+  - **[DOKE](BASIC-POKE-and-DOKE-Statements)** - Writes an integer to memory.
   - **[FILL SCREEN](BASIC-FILL-SCREEN-Statement)** - Fill part of or entire tilemap with a single tile and attributes.
   - **[FILL TILEMAP](BASIC-FILL-TILEMAP-Statement)** - Fill part of or entire entire with a single character and color.
   - **[GETPALETTE$](BASIC-GETPALETTE-Function)** - Returns a string containing the RGB values of a color palette.
@@ -38,8 +40,8 @@
   - **[ON](BASIC-ON-Statement)** - Branches based on an expression or when an error occurs.
   - **[OUT](BASIC-OUT-Statement)** - Writes to a a Z80 I/O port.
   - **[PAUSE](BASIC-PAUSE-Statement)** - Suspends program execution.
-  - **[PEEK, PEEK$, and DEEK$](BASIC-PEEK-and-DEEK-Functions)** - Reads from a location in memory.
-  - **[POKE and POKEINT](BASIC-POKE-and-DOKE-Statements)** - Writes to a location in memory.
+  - **[PEEK and PEEK$](BASIC-PEEK-and-DEEK-Functions)** - Reads a byte or string from memory.
+  - **[POKE](BASIC-POKE-and-DOKE-Statements)** - Writes a byte or string to memory.
   - **[PUT SCREEN](BASIC-PUTSCREEN-Statement)** - Copies screen data from an array to a rectangular section of the text screen.
   - **[RGB$](BASIC-RGB-Function)** - Returns a string containing an color palette entry.
   - **[SCREEN](BASIC-SCREEN-Statement)** - Sets which screen(s) are displayed.
