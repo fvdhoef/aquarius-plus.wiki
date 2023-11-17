@@ -39,7 +39,7 @@
   - **[OUT](BASIC-OUT-Statement)** - Writes to a a Z80 I/O port.
   - **[PAUSE](BASIC-PAUSE-Statement)** - Suspends program execution.
   - **[PEEK, PEEK$, and DEEK$](BASIC-PEEK-and-DEEK-Functions)** - Reads from a location in memory.
-  - **[POKE and POKEINT](BASIC-POKE-Statement)** - Writes to a location in memory.
+  - **[POKE and POKEINT](BASIC-POKE-and-DOKE-Statements)** - Writes to a location in memory.
   - **[PUT SCREEN](BASIC-PUTSCREEN-Statement)** - Copies screen data from an array to a rectangular section of the text screen.
   - **[RGB$](BASIC-RGB-Function)** - Returns a string containing an color palette entry.
   - **[SCREEN](BASIC-SCREEN-Statement)** - Sets which screen(s) are displayed.
