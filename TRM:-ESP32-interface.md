@@ -33,6 +33,7 @@ Writing a 1 to _Transmit break_ will transmit a BREAK condition to indicate the 
 |   $1F | CLOSEALL    | Close any open file/directory descriptor   | File / Directory            |
 |   $20 | OPENDIR83   | Open directory in 8.3 filename mode        | Directory                   |
 |   $21 | READLINE    | Read line from file                        | File                        |
+|   $22 | OPENDIREXT  | Open directory with extended options       | Directory                   |
 |   $40 | LOADFPGA    | Load FPGA bitstream                        | FPGA                        |
 
 TODO: WiFi management commands
@@ -257,6 +258,32 @@ See the page on the [keyboard buffer](TRM%3A-Keyboard-buffer) for more info.
 | ------ | -------------------- |
 | 0      | $16 / $20            |
 | 1-n    | Zero-terminated path |
+
+#### Response
+
+| Offset | Value                                  |
+| ------ | -------------------------------------- |
+| 0      | Directory descriptor / error code (<0) |
+
+### OPENDIREXT
+
+#### Flags
+
+| Bit | Description                                                               |
+| --- | ------------------------------------------------------------------------- |
+| 0   | Always include directories (even when filter doesn't match)               |
+| 1   | Include hidden files (system/hidden attribute set or starting with a '.') |
+| 2   | Include '..' entry for non-root directory                                 |
+| 3   | Return 8.3 entries                                                        |
+
+#### Request
+
+| Offset | Value                                       |
+| ------ | ------------------------------------------- |
+| 0      | $22                                         |
+| 1      | Flags                                       |
+| 2-3    | Number of entries to skip (after filtering) |
+| 4-n    | Zero-terminated path                        |
 
 #### Response
 
