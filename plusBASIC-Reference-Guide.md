@@ -39,8 +39,8 @@
   - **[LOAD](BASIC-LOAD-Statement)** - Loads a file from the SD card into memory.
     - **[LOAD CHRSET](BASIC-LOAD-CHRSET-Statement)** - Loads character ROM from disk.
     - **LOAD FNKEYS** - Loads function key definitions from the SD card.
-    - **LOAD PT3** - Loads PT3Player file from the SD card.
-    - **LOAD SAMPLE** - Loads digitized audio sample from SD card.
+    - _LOAD PT3_ - Loads PT3Player file from the SD card.
+    - _LOAD SAMPLE_ - Loads digitized audio sample from SD card.
     - **LOAD SCREEN** - Loads text screen from the SD card.
   - **[LOCATE](BASIC-LOCATE-Statement)** - Moves the text screen cursor,
   - **[ON](BASIC-ON-Statement)** - Branches based on an expression or when an error occurs.
