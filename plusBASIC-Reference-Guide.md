@@ -39,6 +39,8 @@
   - **[LOAD](BASIC-LOAD-Statement)** - Loads a file from the SD card into memory.
     - **[LOAD CHRSET](BASIC-LOAD-CHRSET-Statement)** - Loads character ROM from disk.
     - **LOAD FNKEYS** - Loads function key definitions from the SD card.
+    - **LOAD PT3** - Loads PT3Player file from the SD card.
+    - **LOAD SAMPLE** - Loads digitized audio sample from SD card.
     - **LOAD SCREEN** - Loads text screen from the SD card.
   - **[LOCATE](BASIC-LOCATE-Statement)** - Moves the text screen cursor,
   - **[ON](BASIC-ON-Statement)** - Branches based on an expression or when an error occurs.
@@ -49,6 +51,8 @@
     - **PEEKCOLOR$** - Reads a string from Color RAM.
     - **PEEKSCREEN** - Reads a byte from Screen RAM.
     - **PEEKSCREEN$** - Reads a string from Screen RAM.
+  - **PLAY** - Plays sounds or music.
+    - **PLAY SAMPLE** - Saves text screen to the SD card.
   - **[POKE](BASIC-POKE-and-DOKE-Statements)** - Writes a byte or string to memory.
     - **[POKE COLOR](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements)** - Writes a byte or string to Color RAM.
     - **[POKE SCREEN](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements)** - Writes a byte or string to Screen RAM.
@@ -65,5 +69,6 @@
     - **[SET SPRITE](BASIC-SETSPRITE-Statement)** - Sets sprite properties.
     - **[SET TILE](BASIC-SETTILE-Statement)** - Sets tile pixel data.
   - **[TIME$](BASIC-DATE-and-TIME-Functions)** - Returns the current time.
+  - **[TIMER](BASIC-TIMER-Pseudovariable)** - Sets or returns countdown timer value.
   - **[USE CHRSET](BASIC-USE-CHRSET-Statement)** - Switches between built in and custom character ROMs.
 
