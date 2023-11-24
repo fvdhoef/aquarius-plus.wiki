@@ -59,7 +59,7 @@
     - **[POKE SCREEN](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements)** - Writes a byte or string to Screen RAM.
   - **[PUT SCREEN](BASIC-PUTSCREEN-Statement)** - Copies screen data from an array to a rectangular section of the text screen.
   - **[RGB$](BASIC-RGB-Function)** - Returns a string containing an color palette entry.
-  - **SAVE** - Saves a file from memory to the SD card.
+  - **[SAVE](BASIC-SAVE-Statement)** - Saves a file from memory to the SD card.
     - **SAVE FNKEYS** - Saves function key definitions to the SD card.
     - **SAVE SCREEN** - Saves text screen to the SD card.
   - **[SCREEN](BASIC-SCREEN-Statement)** - Sets which screen(s) are displayed.
