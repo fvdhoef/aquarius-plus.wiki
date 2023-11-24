@@ -36,6 +36,7 @@
   - **[GETTILE$](BASIC-GETTILE-Function)** - Returns a string containing the pixel data of a tile.
   - **[HEX$](BASIC-HEX-Function)** - Converts an integer to a hexadecimal string.
   - **[IN](BASIC-IN-Function)** - Reads from a Z80 I/O port.
+  - **LIST$** - Returns untokenized BASIC line.
   - **[LOAD](BASIC-LOAD-Statement)** - Loads a file from the SD card into memory.
     - **[LOAD CHRSET](BASIC-LOAD-CHRSET-Statement)** - Loads character ROM from disk.
     - **LOAD FNKEYS** - Loads function key definitions from the SD card.
