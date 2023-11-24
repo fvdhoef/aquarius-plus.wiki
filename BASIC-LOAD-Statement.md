@@ -8,8 +8,14 @@
 
 **Action:** Loads tokenized BASIC program in CAQ format from SD card.
  - *filespec* is a string expression containing an optional path and the full file name.
- - `?Bad file` results if file is not a BASIC program in CAQ format.
- 
+ - plusBASIC will attempt to auto-detect the program file format.
+   - If CAQ format is detected, **Bad file error** will result if the file does not contain a valid CAQ header.
+   - If CAQ format is not detected, the file is assumed to be ASCII.
+     - If the file is not in ASCII format, the results will be unpredictable.
+     - Any blank lines (empty or all spaces) in the file will be ignored.
+     - **Undefined line number error** will result if a line with no line number or a line number less than or equal to the previous line number is encountered.
+   - **Input past end error** will result if the file is empty (a size of 0 bytes)
+
 ***Examples:***
 
 ` LOAD "demo.baq" `
@@ -20,19 +26,6 @@
 
 ` LOAD "/main.baq" `
 > Loads BASIC program file `main.baq` in root directory into memory.
-
-***
-
-**FORMAT:** LOAD *filespec* , ASC
-
-**Action:** Reads and tokenizes BASIC program from ASCII file on SD card.
- - *filespec* is a string expression containing an optional path and the full file name.
- - The file must be a text file containing a BASIC program in ASCII format.
-   - Blank lines are allowed.
-   - All non-blank lines must start with a line number.
-   - Line numbers must be in consecutive order, and no duplicate line numbers are allowed.
- 
-***Examples***
 
 ` LOAD "source.bas",ASC `
 > Tokenizes ASCII file `source.bas` in current directory into BASIC program in memory.
