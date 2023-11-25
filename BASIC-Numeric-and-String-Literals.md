@@ -26,7 +26,8 @@ Some examples of integer literals are:
 ### _plusBASIC enhancements_
 
 #### Hexadecimal literals
-<details><summary>Hexadecimal literals consist of syntax is a dollar sign followed a series of hexadecimal digits</summary>
+
+<details><summary>Hexadecimal literals consist of a dollar sign followed a series of hexadecimal digits</summary>
 
 The hexadecimal number must be between $0 and $FFFF (0 through 65525).
 Any number of zero is allowed directly after the dollar sign, but they will slow down your program.
@@ -38,8 +39,13 @@ Some examples of Hexadecimal integer literals are:
  + `$C002`
  + `$FFFF`
 
+</details>
+
 #### ASCII literals
-ASCII literals evaluate to the ASCII value of a character. The syntax is a single quote, a single character, and another single quote. Both the start and end quote must be there, and must be one and only one character between them. Any printable character is allowed, even a single quote.
+
+<details><summary>ASCII literals evaluate to the ASCII value of a single character.</summary>
+
+An ASCII literal consists of a single quote, a single character, and another single quote. Both the start and end quote must be there, and must be one and only one character between them. Any printable character is allowed, even a single quote.
 
 Some examples of ASCII literals are:
  + `' '`
@@ -53,9 +59,11 @@ Some examples of ASCII literals are:
 </details>
 
 ## String literals
-String literals are groups of alphanumeric information like letters,  numbers and symbols. 
-When you enter a string from the keyboard, it can have any length up to the space available in a 72-character line
-(that is, any character spaces NOT taken up by the line number and other   required parts of the statement).
+
+<details><summary>String literals are groups of alphanumeric information like letters, numbers, and symbols.</summary>
+
+A string literal can have any length up to the space available in a 72-character line
+(that is, any character spaces **not** taken up by the line number and other required parts of the statement).
 
 A string literal can contain blanks, letters, numbers, and punctuation. 
 The double quote mark (") character cannot be included in a string because it is used to define the beginning and end of the string.
@@ -68,12 +76,14 @@ Some examples of string constants are:
   + ` "$25,000.00" `
   + ` "NUMBER OF EMPLOYEES" `
 
-***
+</details>
+
 ### _plusBASIC enhancements_
 
 #### Hexadecimal string literals
 
-A hexadecimal string literal consists of a series of hexadecimal numbers corresponding to the ASCII values of the characters in the string.
+<details><summary>A hexadecimal string is a series of hexadecimal numbers representing the ASCII characters in the string.</summary>
 
 Each character in the string is represented by two consecutive hexadecimal digits.
 
+</details>
