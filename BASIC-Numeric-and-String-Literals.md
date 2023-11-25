@@ -45,3 +45,20 @@ Some examples of ASCII literals are:
 **Note:** '_x_' is functionally identical to ASC("_x_").
 
 ***
+
+## String literals
+String literals are groups of alphanumeric information like letters,  numbers and symbols. 
+When you enter a string from the keyboard, it can have any length up to the space available in a 72-character line
+(that is, any character spaces NOT taken up by the line number and other   required parts of the statement).
+
+A string literal can contain blanks, letters, numbers, and punctuation. 
+The double quote mark (") character cannot be included in a string because it is used to define the beginning and end of the string.
+A string can also have a null value-which means that it can contain no character data. 
+You can leave the ending quote mark off of a string if it's the last item on a line.
+
+Some examples of string constants are:
+  + ` "" ` _(a null string)_
+  + ` "HELLO" `
+  + ` "$25,000.00" `
+  + ` "NUMBER OF EMPLOYEES" `
+
