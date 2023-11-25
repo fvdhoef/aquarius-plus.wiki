@@ -113,7 +113,7 @@ Escape sequences consisting of a backslash `\` followed by a special character a
 |    `\b`      | Backspace | 8    | Move cursor left |
 |    `\n`      | Newline | 13 and 10 | Move cursor to beginning of next line |
 |    `\v`      | Vertical Tab | 11 | Clear the screen |
-|   `\xHH      | Hex Code | special | A character with ASCII code equal to the two following hex digits |
+|   `\xHH`     | Hex Code | special | A character with ASCII code equal to the two hex digits after the `x` |
 |    `\"`      | Quotes | 34 | The quotation mark character `"` |
 |    `\\`      | Backlash | 92 | The backslash character `\` |
 
