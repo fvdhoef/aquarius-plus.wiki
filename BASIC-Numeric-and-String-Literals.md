@@ -70,8 +70,8 @@ The double quote mark (") character cannot be included in a string because it is
 A string can also have a null value-which means that it can contain no character data. 
 You can leave the ending quote mark off of a string if it's the last item on a line.
 
-Some examples of string constants are:
-  + ` "" ` _(a null string)_
+Some examples of string literals are:
+  + ` "" ` _a null string_
   + ` "HELLO" `
   + ` "$25,000.00" `
   + ` "NUMBER OF EMPLOYEES" `
@@ -84,6 +84,15 @@ Some examples of string constants are:
 
 <details><summary>A hexadecimal string is a series of hexadecimal numbers representing the ASCII characters in the string.</summary>
 
-Each character in the string is represented by two consecutive hexadecimal digits.
+A hexadecimal string literal consists of a dollar sign `$`, an opening quotation mark `"`, an even number of hexadecimal digits, and a closing quotation mark `"`.
+
+Each pair of hexadecimal digits corresponds to a single ASCII character of the resulting string.
+
+Some examples of hexadecimal string literals are:
+  + ` $"" ` - _a null string_
+  + ` $"07" ` _Ctrl-G, which cause a beep when printed_
+  + ` $"00" ` - _ASCII code 0, the pound sterling_ **£**
+  + ` $"05" ` - _ASCII code 5, the copyright symbol_ **©**
+  + ` $"9E8e" ` - _Left pointing and right pointing triangles,_ **◂** _and_ **▸**
 
 </details>
