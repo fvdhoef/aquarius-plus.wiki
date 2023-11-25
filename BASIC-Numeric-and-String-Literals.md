@@ -2,10 +2,12 @@
 
 ## Integer literals
 
-Integer literals are whole numbers (numbers without decimal points). Integer literals must be between -65535  and +65535. Integer literals
-do not have decimal points or commas between digits. If the plus (+) sign is left out, the literal is assumed to be a positive number. Zeros
-coming before a literal are ignored and shouldn't be used since they waste memory and slow down your program. However, they won't cause an
-error. Integers are stored in memory as two-byte binary numbers. 
+<details><summary>Integer literals are whole numbers (numbers without decimal points).</summary> 
+
+Integer literals must be between -65535  and +65535. Integer literals do not have decimal points or commas between digits. 
+If the plus (+) sign is left out, the literal is assumed to be a positive number. 
+Zeros coming before a literal are ignored and shouldn't be used since they waste memory and slow down your program, but won't cause an error. 
+Integers are stored in memory as two-byte binary numbers. 
 
 Some examples of integer literals are:
  + `   -12`
@@ -19,11 +21,15 @@ Some examples of integer literals are:
 
 **_Advanced:_** Integers are stored in memory as [Floating-Point Numbers](Floating-Point-literals).
 
-***
+</details>
+
 ### _plusBASIC enhancements_
 
 #### Hexadecimal literals
-Hexadecimal literals evaluate to an integer between 0 and 65525. The syntax is a dollar sign followed a series of hexadecimal digits. The hexadecimal number must be between $0 and $FFFF. Any number of zero is allowed directly after the dollar sign, but they will slow down your program.
+<details><summary>Hexadecimal literals consist of syntax is a dollar sign followed a series of hexadecimal digits</summary>
+
+The hexadecimal number must be between $0 and $FFFF (0 through 65525).
+Any number of zero is allowed directly after the dollar sign, but they will slow down your program.
 
 Some examples of Hexadecimal integer literals are:
  + `  $42`
@@ -44,7 +50,7 @@ Some examples of ASCII literals are:
 
 **Note:** '_x_' is functionally identical to ASC("_x_").
 
-***
+</details>
 
 ## String literals
 String literals are groups of alphanumeric information like letters,  numbers and symbols. 
@@ -61,4 +67,13 @@ Some examples of string constants are:
   + ` "HELLO" `
   + ` "$25,000.00" `
   + ` "NUMBER OF EMPLOYEES" `
+
+***
+### _plusBASIC enhancements_
+
+#### Hexadecimal string literals
+
+A hexadecimal string literal consists of a series of hexadecimal numbers corresponding to the ASCII values of the characters in the string.
+
+Each character in the string is represented by two consecutive hexadecimal digits.
 
