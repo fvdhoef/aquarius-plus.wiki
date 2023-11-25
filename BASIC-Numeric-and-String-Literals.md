@@ -95,4 +95,35 @@ Some examples of hexadecimal string literals are:
   + ` $"05" ` - _ASCII code 5, the copyright symbol_ **©**
   + ` $"9E8e" ` - _Left pointing and right pointing triangles,_ **◂** _and_ **▸**
 
+_**NOTE:** Hexadecimal string literals are the only string literals that may contain embedded ASCII 0 characters_
+
+</details>
+
+#### Escaped string literals
+
+<details><summary>An escaped string literal contains one or more escape sequences representing specific ASCII characters.</summary>
+
+An escaped string literal consists of a backslash `\`, opening quotes `"`, a series of typeable characters, and closing quotes `"`.
+
+Escape sequences consisting of a backslash `\` followed by a special character are used to represent special ASCII characters in the string.
+
+| -- Sequence -- | Name | -- ASCII -- | Action |
+| ------------ | ---- | --------- | ------ |
+|    `\a`      | Bell |     7     | Beep   |
+|    `\b`      | Backspace | 8    | Move cursor left |
+|    `\n`      | Newline | 13 and 10 | Move cursor to beginning of next line |
+|    `\v`      | Vertical Tab | 11 | Clear the screen |
+|   `\xHH      | Hex Code | special | A character with ASCII code equal to the two following hex digits |
+|    `\"`      | Quotes | 34 | The quotation mark character `"` |
+|    `\\`      | Backlash | 92 | The backslash character `\` |
+
+A backslash followed by any other character resolves to that character.
+
+Some examples of escaped string literals are:
+  + ` \"Beep\aBeep\a" ` - _Displays as_ `BeepBeep` _and makes the computer beep twice_ 
+  + ` \"Backs\bSpace" ` _Displays as_ `BackSpace`
+  + ` \"Back\\Slash" ` - _Displays as_ `Back\Slash`
+  + ` \"\"quoted\""` - _Displays as_ `"quoted"`
+  + ` \"1\x01" ` - _Displays as_ `1½`
+
 </details>
