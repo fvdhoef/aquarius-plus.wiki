@@ -66,6 +66,7 @@
   - **_SET Statements_**
     - **[SET COLOR](BASIC-SET-COLOR-Statement)** - Enables color printing mode and selects colors.
     - **[SET FAST](BASIC-SET-FAST-Statement)** - Enables or disables turbo mode.
+    - **[SET FNKEY](BASIC-SET-FNKEY-Statement)** - Sets function key autotype text.
     - **[SET PALETTE](BASIC-SETPALETTE-Statement)** - Sets the colors in a color palette.
     - **[SET SPRITE](BASIC-SETSPRITE-Statement)** - Sets sprite properties.
     - **[SET TILE](BASIC-SETTILE-Statement)** - Sets tile pixel data.
