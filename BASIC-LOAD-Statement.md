@@ -13,7 +13,10 @@
    - If CAQ format is not detected, the file is assumed to be ASCII.
      - If the file is not in ASCII format, the results will be unpredictable.
      - Any blank lines (empty or all spaces) in the file will be ignored.
-     - **Undefined line number error** will result if a line with no line number or a line number less than or equal to the previous line number is encountered.
+     - **Undefined line number error** will result if a line
+       - has no line number
+       - has a line number less than or equal to the previous line number
+       - is longer than 255 characters
    - **Input past end error** will result if the file is empty (a size of 0 bytes)
 
 ***Examples:***
