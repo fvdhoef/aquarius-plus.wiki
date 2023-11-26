@@ -9,7 +9,8 @@
 **Action:** Loads tokenized BASIC program in CAQ format from SD card.
  - *filespec* is a string expression containing an optional path and the full file name.
  - plusBASIC will attempt to auto-detect the program file format.
-   - If CAQ format is detected, **Bad file error** will result if the file does not contain a valid CAQ header.
+   - If CAQ format is detected, the program will be loaded accordingly.
+     - **Bad file error** will result if the file does not contain a valid CAQ header.
    - If CAQ format is not detected, the file is assumed to be ASCII.
      - If the file is not in ASCII format, the results will be unpredictable.
      - Any blank lines (empty or all spaces) in the file will be ignored.
