@@ -15,5 +15,5 @@
 ` SET FNKEY 1 TO "LIST " `
 > Causes the F1 key to autotype `LIST `
 
-` SET FNKEY 5 TO "RUN\0D" `
+` SET FNKEY 5 TO \"RUN\0D" `
 > Causes the F5 key to autotype `RUN` and the **Enter** key
