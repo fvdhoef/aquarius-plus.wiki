@@ -28,6 +28,8 @@ To create a file in .SAQ (Sample for AQuarius) format:
 ***Example of PLAY SAMPLE Statement:***
 
 ` LOAD "file.saq",@40,0 `
+
 ` PLAY SAMPLE @40,0 `
+
 > Plays the audio sample "file.saq" stored on page @40, starting at address 0.
 
