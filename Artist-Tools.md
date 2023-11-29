@@ -8,5 +8,8 @@ While the **Aquarius<sup>+</sup>** is a flexible system to develop for, it is mo
 * **[Aseprite](https://www.aseprite.org/)** is a pixel-based artwork and animation tool for sprites and tiles. It is reasonably priced and runs on Windows, macOS, and Linux.
 * **[Tiled](https://www.mapeditor.org/)** is a tilemap editor that allows you to make scrolling graphics fields. It is donor-ware and runs on Windows, macOS, and Linux.
 
+## Digital Audio ###
+* **[Audacity](https://www.audacityteam.org/)** is a digital audio editing tool for creating digital samples. It is free and runs on Windows, macOS, and Linux.
+
 ## Music ##
 * **[Vortex Tracker II](https://bulba.untergrund.net/vortex_e.htm)** is a music sequencer program which creates music that can be played on the AY-3-89xx virtual sound chips in the **Aquarius** and **Aquarius<sup>+</sup>**, typically saved as PT3 files. This software runs on Windows.
