@@ -10,6 +10,7 @@
 - **[Numeric and String Literals](BASIC-Numeric-and-String-Literals)**
 - **[Variable and Arrays](BASIC-Variable-and-Arrays)**
 - **[Expressions and Operators](BASIC-Expressions-and-Operators)**
+- **[Line Numbers and Labels](Line-Numbers-and-Labels)**
 
 ## Statements and Functions ##
 
