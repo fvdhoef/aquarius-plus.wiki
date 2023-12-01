@@ -106,16 +106,16 @@ Full expression parsing is supported. Expressions follow the same rules as the C
 
 The table below shows the operators in descending precedence
 
-| Operator          | Description                                                                    |
-| ----------------- | ------------------------------------------------------------------------------ |
-| `-` `+` `~`       | Unary negate, Unary plus , Unary bitwise-not                                   |
-| `*` `/` `%`       | Multiplication, division, and remainder                                        |
-| `+` `-`           | Addition and subtraction                                                       |
-| `<<` `>>`         | Bitwise left shift and right shift                                             |
-| `<=` `>=` `<` `>` | Relational operators: less-or-equal, greater-or-equal, less-than, greater-than |
-| `==` `=` `!=`     | Equal (==/=), Not equal                                                        |
-| `&`               | Bitwise AND                                                                    |
-| `^`               | Bitwise XOR                                                                    |
-| `\|`              | Bitwise OR                                                                     |
-| `&&`              | Logical AND                                                                    |
-| `\|\|`            | Logical OR                                                                     |
+| Operator                                   | Description                                                                          |
+| ------------------------------------------ | ------------------------------------------------------------------------------------ |
+| `-` `+` `~` `low` (or `<`) `high` (or `>`) | Unary negate, Unary plus , Unary bitwise-not, low 8 bits (& $FF), high 8 bits (>> 8) |
+| `*` `/` `%`                                | Multiplication, division, and remainder                                              |
+| `+` `-`                                    | Addition and subtraction                                                             |
+| `<<` `>>`                                  | Bitwise left shift and right shift                                                   |
+| `<=` `>=` `<` `>`                          | Relational operators: less-or-equal, greater-or-equal, less-than, greater-than       |
+| `==` `=` `!=`                              | Equal (==/=), Not equal                                                              |
+| `&`                                        | Bitwise AND                                                                          |
+| `^`                                        | Bitwise XOR                                                                          |
+| `\|`                                       | Bitwise OR                                                                           |
+| `&&`                                       | Logical AND                                                                          |
+| `\|\|`                                     | Logical OR                                                                           |
