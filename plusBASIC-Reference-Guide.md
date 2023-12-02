@@ -69,6 +69,7 @@
     - **[SET FAST](BASIC-SET-FAST-Statement)** - Enables or disables turbo mode.
     - **[SET FNKEY](BASIC-SET-FNKEY-Statement)** - Sets function key autotype text.
     - **[SET PALETTE](BASIC-SETPALETTE-Statement)** - Sets the colors in a color palette.
+    - **[SET SAVE](BASIC-SET-SAVE-Statement)** - Sets default BASIC Program SAVE mode.
     - **[SET SPRITE](BASIC-SETSPRITE-Statement)** - Sets sprite properties.
     - **[SET TILE](BASIC-SETTILE-Statement)** - Sets tile pixel data.
   - **[TIME$](BASIC-DATE-and-TIME-Functions)** - Returns the current time.
