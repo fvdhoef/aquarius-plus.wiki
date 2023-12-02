@@ -75,4 +75,5 @@
   - **[TIME$](BASIC-DATE-and-TIME-Functions)** - Returns the current time.
   - **[TIMER](BASIC-TIMER-Pseudovariable)** - Sets or returns countdown timer value.
   - **[USE CHRSET](BASIC-USE-CHRSET-Statement)** - Switches between built in and custom character ROMs.
+  - **VER() and VER$()** - Returns system or plusBASIC version.
 
