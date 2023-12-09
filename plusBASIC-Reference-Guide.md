@@ -41,6 +41,7 @@
   - **[LOAD](BASIC-LOAD-Statement)** - Loads a file from the SD card into memory.
     - **[LOAD CHRSET](BASIC-LOAD-CHRSET-Statement)** - Loads character ROM from disk.
     - **[LOAD FNKEYS](BASIC-LOAD-FNKEYS-Statement)** - Loads function key definitions from the SD card.
+    - **[LOAD PALETTE](BASIC-LOAD-PALETTE-Statement)** - Reads palette from the SD card.
     - _LOAD PT3_ - Loads PT3Player file from the SD card.
     - _LOAD SAMPLE_ - Loads digitized audio sample from SD card.
     - **LOAD SCREEN** - Loads text screen from the SD card.
@@ -62,6 +63,7 @@
   - **[RGB$](BASIC-RGB-Function)** - Returns a string containing an color palette entry.
   - **[SAVE](BASIC-SAVE-Statement)** - Saves a file from memory to the SD card.
     - **SAVE FNKEYS** - Saves function key definitions to the SD card.
+    - **[SAVE PALETTE](BASIC-SAVE-PALETTE-Statement)** - Writes palette to the SD card.
     - **SAVE SCREEN** - Saves text screen to the SD card.
   - **[SCREEN](BASIC-SCREEN-Statement)** - Sets which screen(s) are displayed.
   - **_SET Statements_**
