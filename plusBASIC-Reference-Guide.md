@@ -55,6 +55,7 @@
     - **PEEKSCREEN** - Reads a byte from Screen RAM.
     - **PEEKSCREEN$** - Reads a string from Screen RAM.
   - **PLAY** - Plays sounds or music.
+    - **[PLAY PT3](BASIC-PLAY-PT3-Statement)** - Asynchronously plays a PT3 music file.
     - **[PLAY SAMPLE](BASIC-PLAY-SAMPLE-Statement)** - Plays 8-bit digital audio stored at a specific page/memory address.
   - **[POKE](BASIC-POKE-and-DOKE-Statements)** - Writes a byte or string to memory.
     - **[POKE COLOR](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements)** - Writes a byte or string to Color RAM.
