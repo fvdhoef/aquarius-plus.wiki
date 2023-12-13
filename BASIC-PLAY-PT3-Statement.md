@@ -1,0 +1,22 @@
+# PLAY PT3
+**TYPE:** _BASIC_ System statement
+***
+
+**FORMAT:** PLAY PT3
+
+**Action:** The PLAY PT3 statement is used to play PT3 music files in the background while other plusBASIC commands continue to execute (asynchronously). 
+ - _@page_ is a number in the range 0 through 255 that specified the memory page on which the sample data resides.
+ - _address_ is a number in the range 0 through 16383 that specified the starting address of the sample data.
+
+**Notes:**
+* Due to the interrupt management needed, the PLAY PT3 command only supports 3-voice songs.
+* Music is played on the FIRST virtual AY-3-8910 (PSG1). PSG2 is still available for additional AY calls, but performance will be heavily degraded.
+
+***Example of PLAY PT3 Statement:***
+
+` LOAD PT3 "songfile.pt3" `
+
+` PLAY PT3 `
+
+> Plays the PT3 "songfile.pt3" in the background as other plusBASIC commands are processed.
+
