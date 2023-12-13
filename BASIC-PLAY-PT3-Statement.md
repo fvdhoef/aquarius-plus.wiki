@@ -12,11 +12,24 @@
 * Due to the interrupt management needed, the PLAY PT3 command only supports 3-voice songs.
 * Music is played on the FIRST virtual AY-3-8910 (PSG1). PSG2 is still available for additional AY calls, but performance will be heavily degraded.
 
-***Example of PLAY PT3 Statement:***
+***Examples of PLAY PT3 Statements:***
 
 ` LOAD PT3 "songfile.pt3" `
 
 ` PLAY PT3 `
 
 > Plays the PT3 "songfile.pt3" in the background as other plusBASIC commands are processed.
+
+` STOP PT3 `
+
+> Stops and "rewinds" the currently loaded and playing PT3 file to the beginning.
+
+` PAUSE PT3 `
+
+> Pauses the currently loaded and playing PT3 file.
+
+` RESUME PT3 `
+
+> Resumes playing of the currently loaded PT3 file from the point at which is was previously paused.
+
 
