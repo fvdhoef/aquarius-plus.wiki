@@ -18,7 +18,7 @@
 
 ` PLAY PT3 `
 
-> Plays the currently loaded PT3 song file asynchronously (in the background) as other plusBASIC commands are processed.
+> Plays the currently loaded PT3 song file asynchronously (in the background) as other plusBASIC commands are processed. Issuing another `PLAY PT3` command while it is playing causes it to start over from the beginning.
 
 ` STOP PT3 `
 
