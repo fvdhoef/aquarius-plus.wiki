@@ -16,9 +16,11 @@
 
 ` LOAD PT3 "songfile.pt3" `
 
+> Stops the currently playing PT3 (if applicable), and loads the file "songfile.pt3" into memory.
+
 ` PLAY PT3 `
 
-> Plays the PT3 "songfile.pt3" in the background as other plusBASIC commands are processed.
+> Plays the currently loaded PT3 song file asynchronously (in the background) as other plusBASIC commands are processed.
 
 ` STOP PT3 `
 
