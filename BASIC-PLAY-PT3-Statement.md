@@ -22,7 +22,7 @@
 
 ` STOP PT3 `
 
-> Stops and "rewinds" the currently loaded and playing PT3 file to the beginning.
+> Stops and "rewinds" the currently loaded and playing PT3 file to the beginning, but does not play the song.
 
 ` PAUSE PT3 `
 
