@@ -7,7 +7,7 @@
 **Action:** The PLAY PT3 statement is used to play PT3 music files in the background while other plusBASIC commands continue to execute (asynchronously). 
 
 **Notes:**
-* Due to the complexities of system interrupts, the PLAY PT3 command only supports 3-voice songs.
+* Due to the complexities of system interrupts, the PLAY PT3 command only supports 3-voice songs (or the first three voices from a multi-part song).
 * Music is played on the FIRST virtual AY-3-8910 (PSG1). PSG2 is still available for additional AY calls, but performance may be degraded.
 
 ***Examples of PLAY PT3 Statements:***
