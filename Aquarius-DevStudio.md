@@ -2,14 +2,16 @@
 
 Aquarius DevStudio provides a number of useful tools:
 
-- File manager
-- Text editor
+- [File manager](#file-manager)
+- [Text editor](#text-editor)
 - [Assembler](Aquarius%20DevStudio%20Assembler)
 - [Cb Compiler](Aquarius%20DevStudio%20Cb%20Compiler)
 
 Other tools will follow in the future.
 
-## How to run
+## File manager
+
+### How to run
 
 In BASIC type:
 

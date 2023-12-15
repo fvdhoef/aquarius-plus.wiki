@@ -1,6 +1,6 @@
 # Aquarius DevStudio - Assembler
 
-The assembler is uses 2-passes to assemble source code into machine code.
+The assembler is using 2-passes to assemble source code into machine code.
 All Z80 instructions are supported included almost all of the undocumented ones.
 
 The assembler will create a directory `out` in the same directory as the file that is being assembled. In this directory the output and listing are placed. The name of these files are determined by replacing the `.asm` extension with `.aqx` and `.lst` for the output and listing respectively.
