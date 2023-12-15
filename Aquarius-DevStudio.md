@@ -49,5 +49,3 @@ Copied / cut text is written to a hidden file `/.editor-clipboard`. This way tex
 ### Text selection
 
 Text can be selected by holding shift and moving the cursor.
-
-## Assembler

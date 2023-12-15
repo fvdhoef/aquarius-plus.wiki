@@ -59,7 +59,7 @@ The table below shows the operators in descending precedence
 
 | Operator                                   | Description                                                                          |
 | ------------------------------------------ | ------------------------------------------------------------------------------------ |
-| `-` `+` `~` `low` (or `<`) `high` (or `>`) | Unary negate, Unary plus , Unary bitwise-not, low 8 bits (& $FF), high 8 bits (>> 8) |
+| `-` `+` `~` `low` (or `<`) `high` (or `>`) | Unary negate, Unary plus, Unary bitwise-not, low 8 bits (& $FF), high 8 bits (>> 8) |
 | `*` `/` `%`                                | Multiplication, division, and remainder                                              |
 | `+` `-`                                    | Addition and subtraction                                                             |
 | `<<` `>>`                                  | Bitwise left shift and right shift                                                   |
