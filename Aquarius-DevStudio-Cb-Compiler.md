@@ -53,6 +53,8 @@ const int h = 1234;         // Const variables don't consume any RAM, but can on
 
 ioport IO_VCTRL = 0xE0;     // IO-port variables will emit a OUT or IN instruction with the given
                             // value as IO port (0xE0 in this case)
+
+extern char mydata[];       // Useful to use data provided by assembly files. In this case with the label _mydata.
 ```
 
 ## Constants
