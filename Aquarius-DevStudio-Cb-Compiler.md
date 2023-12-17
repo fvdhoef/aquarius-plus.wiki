@@ -7,7 +7,7 @@ The language is based on the C programming language, but is simplified to make i
 
 It is **not** the aim of the compiler to produce the most optimized code, but it will generate code that is much faster than programs coded in BASIC. Furthermore, it is possible to mix Cb and assembler code in the same file to allow speed-critical parts of a program to be optimized in assembly.
 
-The language is kept as simple as possible. There are no structs, unions, enums, for loops, do/while loops, etc.
+The language is kept as simple as possible. There are no structs, unions, enums, do/while loops, etc.
 
 The compiler will compile a `.cb` source file into a `.asm` file, which then can be compiled with the assembler. The output assembly file will also contain the lines from the source file as comment interleaved with the generated code, so that generated code can by easily inspected.
 
@@ -118,11 +118,22 @@ if (a < 10) {
 }
 ```
 
-### while / break / continue
+### for
 
-There is one loop statement available: `while`.
+For takes up to 3 expressions:
 
-While takes an expression that is evaluated. If the result is non-zero the code block is executed. Within a code block the `continue` statement can be used to directly go the next iteration of the loop and the `break` statement can be used to exit the loop.
+```
+int a = 0;
+for (a=0; a<10; a=a+1) {
+    // Do things
+}
+```
+
+Within a for loop, the `continue` statement can be used to directly go the next iteration of the loop and the `break` statement can be used to exit the loop.
+
+### while
+
+While takes an expression that is evaluated. If the result is non-zero the code block is executed. Within a while loop, the `continue` statement can be used to directly go the next iteration of the loop and the `break` statement can be used to exit the loop.
 
 ```
 int a = 0;
