@@ -46,13 +46,13 @@ SET PALETTE 0 TO G$
 
 ***Examples:***
 ```
-SET PALETTE 0,6 TO RGB$(15,15,15)
+SET PALETTE 0 INDEX 6 TO RGB$(15,15,15)
 ```
 > Sets color entry 6 of palette 0 to white, changing text color 6 from cyan to white.
 
 ```
 DEF RGBLIST P$ = 0,0,0; 0,0,$F; 0,$F,0; 0,$F,$F; $F,0,0; $F,0,$F; $F,$F,0; $F,$F,$F
-SET PALETTE 1,8 TO P$ 
+SET PALETTE 1 INDEX 8 TO P$ 
 ```
 > Sets the last eight bitmap colors to black, blue, green, cyan, red, magenta, yellow, and white.
 
