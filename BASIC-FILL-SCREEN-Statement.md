@@ -3,7 +3,7 @@
 **TYPE:** _plusBASIC_ graphics statement
 
 ***
-**FORMAT:** FILL SCREEN ( _startcol_ , _startrow_ ) - ( _endcol_ , _endrow_ ) , _character_ , _forecolor_ , _backcolor_
+**FORMAT:** FILL SCREEN ( _startcol_ , _startrow_ ) - ( _endcol_ , _endrow_ ) CHR _character_ COLOR _forecolor_ , _backcolor_
 
 **Action:** Fills a rectangular section of the text screen with the specified character and colors.
   - _startcol_ and _startrow_ specifies the upper-left corner of the rectangle.
@@ -20,7 +20,28 @@
     - _forecolor_ or _backcolor_ are not in the range 0 through 15.
 
 ***
+**FORMAT:** FILL SCREEN ( _startcol_ , _startrow_ ) - ( _endcol_ , _endrow_ ) CHR _character_
+
+**Action:** As above, but fills screen RAM without changing color RAM.
+
+***
+**FORMAT:** FILL SCREEN ( _startcol_ , _startrow_ ) - ( _endcol_ , _endrow_ ) CHR _COLOR _forecolor_ , _backcolor_
+
+**Action:** As above, but fills color RAM without changing screen RAM.
+
+***
+**FORMAT:** FILL SCREEN CHR _character_ COLOR _forecolor_ , _backcolor_
+
+**Action:** As above, but fills entire screen.
+
+***
+**FORMAT:** FILL SCREEN CHR _character_ 
+
+**Action:** As above, but fills entire screen.
+
+***
 **FORMAT:** FILL SCREEN COLOR _forecolor_ , _backcolor_
 
-**Action:** Fills the entire screen with foreground color _forecolor_ and background color _backcolor_.
-  - Illegal Quantity results if _forecolor_ or _backcolor_ are not in the range 0 through 15.
+**Action:** As above, but fills entire screen.
+
+
