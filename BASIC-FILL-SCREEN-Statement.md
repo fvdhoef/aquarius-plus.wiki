@@ -2,6 +2,8 @@
 
 **TYPE:** _plusBASIC_ graphics statement
 
+_**Note:** Syntax changed as of v0.20g._
+
 ***
 **FORMAT:** FILL SCREEN ( _startcol_ , _startrow_ ) - ( _endcol_ , _endrow_ ) CHR _character_ COLOR _forecolor_ , _backcolor_
 
