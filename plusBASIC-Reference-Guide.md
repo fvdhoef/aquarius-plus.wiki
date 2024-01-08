@@ -74,7 +74,8 @@
     - **[SET PALETTE](BASIC-SET-PALETTE-Statement)** - Sets the colors in a color palette.
     - **[SET SAVE](BASIC-SET-SAVE-Statement)** - Sets default BASIC Program SAVE mode.
     - **[SET SPRITE](BASIC-SETSPRITE-Statement)** - Sets sprite properties.
-    - **[SET TILE](BASIC-SETTILE-Statement)** - Sets tile pixel data.
+    - **[SET TILE](BASIC-SET-TILE-Statement)** - Sets tile pixel data.
+    - **[SET TILEMAP](BASIC-SET-TILEMAP-Statement)** - Sets tilemap scroll offset or tile within tilemap.
   - **[TIME$](BASIC-DATE-and-TIME-Functions)** - Returns the current time.
   - **[TIMER](BASIC-TIMER-Pseudovariable)** - Sets or returns countdown timer value.
   - **[USE CHRSET](BASIC-USE-CHRSET-Statement)** - Switches between built in and custom character ROMs.
