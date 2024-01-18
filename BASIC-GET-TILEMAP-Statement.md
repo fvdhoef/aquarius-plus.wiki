@@ -24,7 +24,7 @@
 10 DIM A(13)
 20 GET TILEMAP (2,3)-(7,8),*A
 ```
-> Copies text tilemap contents from column 2, line 3 to column 7, line 8 into array A().
+> Copies tilemap contents from column 2, line 3 to column 7, line 8 into array A().
 
 ***
 **FORMAT:** GET TILEMAP ( _startcol_ , _startrow_ ) - ( _endcol_ , _endrow_ ) , ^_stringvar_
