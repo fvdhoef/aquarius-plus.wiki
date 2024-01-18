@@ -32,6 +32,7 @@
     - **[FILL SCREEN](BASIC-FILL-SCREEN-Statement)** - Fill part of or entire tilemap with a single tile and attributes.
     - **[FILL TILEMAP](BASIC-FILL-TILEMAP-Statement)** - Fill part of or entire entire with a single character and color.
   - **[GET SCREEN](BASIC-GET-SCREEN-Statement)** - Copies rectangular section of text screen data to an array.
+  - **[GET TILEMAP](BASIC-GET-TILEMAP-Statement)** - Copies rectangular section of tilemap data to an array or string.
   - **[GETPALETTE$](BASIC-GETPALETTE-Function)** - Returns a string containing the RGB values of a color palette.
   - **[GETSPRITE$](BASIC-GETSPRITE-Function)** - Returns a string containing the properties of each of the spritles in a sprite.
   - **[GETTILE$](BASIC-GETTILE-Function)** - Returns a string containing the pixel data of a tile.
@@ -60,7 +61,8 @@
   - **[POKE](BASIC-POKE-and-DOKE-Statements)** - Writes a byte or string to memory.
     - **[POKE COLOR](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements)** - Writes a byte or string to Color RAM.
     - **[POKE SCREEN](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements)** - Writes a byte or string to Screen RAM.
-  - **[PUT SCREEN](BASIC-PUTSCREEN-Statement)** - Copies screen data from an array to a rectangular section of the text screen.
+  - **[PUT SCREEN](BASIC-PUT-SCREEN-Statement)** - Copies screen data from an array to a rectangular section of the text screen.
+  - **PUT TILEMAP** - Copies tilemap data from an array or strinf to a rectangular section of the tilemap.
   - **[RGB$](BASIC-RGB-Function)** - Returns a string containing an color palette entry.
   - **[SAVE](BASIC-SAVE-Statement)** - Saves a file from memory to the SD card.
     - **SAVE FNKEYS** - Saves function key definitions to the SD card.
