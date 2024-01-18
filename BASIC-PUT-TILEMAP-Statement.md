@@ -7,7 +7,6 @@
 
 **Action:** Copies a rectangle of tilemap data from a numeric array to the screen.
   - _column_ and _row_ specifies the screen position of the upper-left corner of the rectangle.
-  - _endcol_ and _endrow_ specifies the lower-right corner of the rectangle.
   - _arrayname_ is the name of the array to copy the screen data from.
   - The width and height of the rectangle is defined when the array is populated with a GET TILEMAP statement.
   - Illegal Quantity results from any of the following conditions:
@@ -26,9 +25,8 @@
 **FORMAT:** PUT TILEMAP ( _column_ , _row_ ) , ^_stringvar_
 
 **Action:** As above but copies the tilemap cells to string variable.
+  - _column_ and _row_ specifies the screen position of the upper-left corner of the rectangle.
   - _stringvar_ is the name of the array to copy the tilemap data into.
-    - The total number of cells in the rectangle must be less than 127.
-  - `String too long error` results if the rectangle contains more than 126 cells.
 
 ***Examples:***
 ```
