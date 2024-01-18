@@ -3,7 +3,7 @@
 **TYPE:** _plusBASIC_ graphics statement
 
 ***
-**FORMAT:** GET SCREEN ( _startcol_ , _startrow_ ) - ( _endcol_ , _endrow_ ) , _arrayname_
+**FORMAT:** GET SCREEN ( _startcol_ , _startrow_ ) - ( _endcol_ , _endrow_ ) , *_arrayname_
 
 **Action:** Copies a rectangle section of text screen characters and colors to a numeric array.
   - _startcol_ and _startrow_ specifies the upper-left corner of the rectangle.
