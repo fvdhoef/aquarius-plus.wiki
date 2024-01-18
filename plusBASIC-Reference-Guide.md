@@ -62,7 +62,7 @@
     - **[POKE COLOR](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements)** - Writes a byte or string to Color RAM.
     - **[POKE SCREEN](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements)** - Writes a byte or string to Screen RAM.
   - **[PUT SCREEN](BASIC-PUT-SCREEN-Statement)** - Copies screen data from an array to a rectangular section of the text screen.
-  - **[PUT TILEMAP][BASIC-PUT-TILEMAP-Statement)** - Copies tilemap data from an array or strinf to a rectangular section of the tilemap.
+  - **[PUT TILEMAP](BASIC-PUT-TILEMAP-Statement)** - Copies tilemap data from an array or strinf to a rectangular section of the tilemap.
   - **[RGB$](BASIC-RGB-Function)** - Returns a string containing an color palette entry.
   - **[SAVE](BASIC-SAVE-Statement)** - Saves a file from memory to the SD card.
     - **SAVE FNKEYS** - Saves function key definitions to the SD card.
