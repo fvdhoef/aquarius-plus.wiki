@@ -87,7 +87,7 @@ The **Aquarius<sup>+</sup>** has another endpoint called `http://aqplus/sysrom`.
 For example, too update the **Aquarius<sup>+</sup>** system ROM with a file on your PC called `my_new_sysrom.bin`:
 
 ```
-curl --data-binary @my_new_sysrom.bin http://aqplus/sysrom
+curl --data-binary @aquarius.rom http://aqplus/sysrom
 ```
 
 Note that this data will only stay in the system until the FPGA is reconfigured. The FPGA is reconfigured every time the ESP32 is booted (on power-on, or when using the `CTRL+SHIFT+ESC` key combination to request a reboot of the ESP32).
