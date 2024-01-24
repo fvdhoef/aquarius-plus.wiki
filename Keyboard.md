@@ -1,11 +1,24 @@
 # Keyboard
 
 ## Connecting a Keyboard to the Aquarius<sup>+</sup>
-Currently, only USB keyboards connected to the USB port of the Aquarius<sup>+</sup> are supported. Wireless Bluetooth keyboards are not currently supported, although it may explored as an option later by the development team.
+Your best option is to use a non-Bluetooth, USB dongle-based wireless keyboard + mouse combo (usually 2.4ghz). The mouse IS supported by the OS, and there are several demos that use it's functionality.
 
-Please not that USB hubs are not currently supported. As such, keyboards with a built-in USB HUB will not work (such as most wired Apple USB keyboards).
+Some wired USB keyboards work, as indicated by the list below, but keyboard with excessive power needs are problematic. USB hubs are not currently supported. As such, keyboards with a built-in USB HUB will not work (such as most wired Apple USB keyboards).
 
-You can also use keyboards that include a USB wireless receiver such as a Logitech MK235 Mouse+Keyboard combination. This has the additional benefit of being able to use the mouse.
+### Verified Compatible Keyboards ###
+| Connection           | Make & Model                                    | Verified by                |
+| -------------------- | ----------------------------------------------- | -------------------------- |
+| Wireless, USB Dongle | Logitech MK235 Wireless Keyboard & Mouse        | van den Hoef, Harrington   |
+| Wireless, USB Dongle | Logitech K400+ Wireless Keyboard with Touchpad  | Kaylor                     |
+| Wireless, USB Dongle | XBox s/x Keyboard (no ESC or modifier keys)     | Harrington                 |
+| Wired                | DELL Keyboard, KB216t                           | Kaylor                     |
+| Wired                | DELL Keyboard, RT7D50                           | Templeman                  |
+| Wired                | ViewSonic KeyMate KBM-KU-306 VSACC27936-2M      | Harrington                 |
+| Wired                | Kinesis Advantage 2                             | Konrath                    |
+| Wired                | CHERRY Stream Keyboard TKL Wired                | Konrath                    |
+| Wired                | HP SK-2120                                      | Templeman                  |
+| Wired                | perixx PERIBOARD-409WU                          | Wharton                    |
+| Wired                | Rii Rk100+                                      | Kaylor                     |
 
 ## Keyboard Shortcuts (Hardware)
 
@@ -48,21 +61,6 @@ The use of modern, international USB keyboards on the **Aquarius<sup>+</sup>**, 
 | `CTRL+W`         | Switches to the 80 column text screen (in Direct Mode)                                           |
 | `CTRL+X`         | Clears input buffer and starts over (Direct Mode and INPUT)                                      |
 | `CTRL+Y`         | Switches to the secondary 40 column text screen (in Direct Mode)                                 |
-
-## Verified Compatible Keyboards ##
-| Connection           | Make & Model                                    | Verified by                |
-| -------------------- | ----------------------------------------------- | -------------------------- |
-| Wired                | DELL Keyboard, KB216t                           | Kaylor                     |
-| Wired                | DELL Keyboard, RT7D50                           | Templeman                  |
-| Wired                | ViewSonic KeyMate KBM-KU-306 VSACC27936-2M      | Harrington                 |
-| Wired                | Kinesis Advantage 2                             | Konrath                    |
-| Wired                | CHERRY Stream Keyboard TKL Wired                | Konrath                    |
-| Wired                | HP SK-2120                                      | Templeman                  |
-| Wired                | perixx PERIBOARD-409WU                          | Wharton                    |
-| Wired                | Rii Rk100+                                      | Kaylor                     |
-| Wireless, USB Dongle | Logitech K400+ Wireless Keyboard with Touchpad  | Kaylor                     |
-| Wireless, USB Dongle | Logitech MK235 Wireless Keyboard & Mouse        | van den Hoef               |
-| Wireless, USB Dongle | XBox s/x Keyboard (no ESC or modifier keys)     | Harrington                 |
 
 ## Key Repeat
 With the introduction of Release V0.18a, the keyboard now repeats typing the letter when a key is held down in **Direct Mode**. Key repeat is turned **OFF** by default when a **plusBASIC** program is running, as it is generally undesirable due to the way the KEY, GETKEY, GETKEY$, and INKEY$ commands scan for keys. Within a **plusBASIC** program, you can use the `SET KEY 7` command to turn key repeat **ON**  and `SET KEY 3` to turn key repeat **OFF**.
