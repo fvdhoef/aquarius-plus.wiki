@@ -1,7 +1,7 @@
 # Keyboard
 
 ## Connecting a Keyboard to the Aquarius<sup>+</sup>
-Currently, only USB keyboards connected to the USB port of the Aquarius<sup>+</sup> are supported. At this time, wireless keyboards are not supported, although the Bluetooth feature will be an option explored later by the development team.
+Currently, only USB keyboards connected to the USB port of the Aquarius<sup>+</sup> are supported. Wireless Bluetooth keyboards are not currently supported, although it may explored as an option later by the development team.
 
 Please not that USB hubs are not currently supported. As such, keyboards with a built-in USB HUB will not work (such as most wired Apple USB keyboards).
 
