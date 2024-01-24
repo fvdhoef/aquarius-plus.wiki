@@ -1,7 +1,7 @@
 # Keyboard
 
 ## Connecting a Keyboard to the Aquarius<sup>+</sup>
-Your best option is to use a non-Bluetooth, USB dongle-based wireless keyboard + mouse combo (usually 2.4ghz). The mouse IS supported by the OS, and there are several demos that use it's functionality.
+Your best option is to use a non-Bluetooth, USB dongle-based wireless keyboard + mouse combo (usually 2.4Ghz). The mouse IS supported by the OS, and there are several demos that use it's functionality.
 
 Some wired USB keyboards work, as indicated by the list below, but keyboard with excessive power needs are problematic. USB hubs are not currently supported. As such, keyboards with a built-in USB HUB will not work (such as most wired Apple USB keyboards).
 
