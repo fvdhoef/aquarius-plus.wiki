@@ -41,10 +41,10 @@
 **Action:** Loads file from SD card into BASIC array.
  - *filespec* is a string expression containing an optional path and the full file name.
  - *arrayvar* is the array variable name with no subscripts.
-   - The array must be a numeric array. 
-     - `Type mismatch` results if a string array is specified/
+   - The array may be a numeric or string array. 
      - The array must be explicitly declared with a DIM statement before loading into it.
-     - An array contains binary data with a length of 4 times the total number of elements bytes.
+     - A numeric array contains binary data with a length of 4 times the total number of elements bytes.
+     - A string array contains pointers to each strings text.
      - A file containing too much array data will be truncated to fit in the array.
  - `?Bad file` results if file is not array data in CAQ format.
  
