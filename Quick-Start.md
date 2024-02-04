@@ -1,6 +1,6 @@
 # Aquarius<sup>+</sup> Quick Start
 
-This document shows you how to quickly get up and running on your **Aquarius<sup>+</sup>**.
+This document shows you how to quickly get up and running on your **Aquarius<sup>+</sup>** Signature Edition (or similar).
 
 ## The Case
 
