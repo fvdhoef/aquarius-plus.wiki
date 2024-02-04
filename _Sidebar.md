@@ -2,6 +2,8 @@
 ### User Guide
   - [Introduction](User%20Guide)
   - [Quick Start](Quick-Start)
+    - [Standard Edition](Quick-Start)
+    - [Mini Edition](Quick-Start-Mini)
   - [Intro to plusBASIC Programming](plusBASIC)
   - Hardware
     - [Keyboard](Keyboard)
