@@ -6,6 +6,12 @@ This document shows you how to quickly get up and running on your **Aquarius<sup
 
 Below are images of each of the four sides of the **Aquarius<sup>+</sup> Mini**, identifying the ports and what they're used for.
 
+### **Top**
+
+![Top of Case](https://github.com/fvdhoef/aquarius-plus/blob/master/EndUser/images/aqp_mini_top.jpg)
+
+The top of the **Aquarius<sup>+</sup> Mini** case features an inset logo and five "racing lines", reminiscent of the design of other Mattel Electronics devices from the late 1970's through early 1980's. The components inside the **Aquarius<sup>+</sup> Mini** don't usually get warm, but it's best if no other items or equipment are placed on top of the device while it's turned on.
+
 ### **Front**
 
 ![Front of Case](https://github.com/fvdhoef/aquarius-plus/blob/master/EndUser/images/aqp_mini_front.jpg)
@@ -31,11 +37,9 @@ There are no ports on either the left or right sides of the **Aquarius<sup>+</su
 - **USB Keyboard Input** = Connect a USB keyboard to this port for text input. For more details go to the [Keyboard](Keyboard) page for details.
 - **Micro USB Power In** - This is the power input for the **Aquarius<sup>+</sup> Mini**. A USB power supply with an output current rating of at least 2.1A is recommended.
 
-### **Top**
-
-The top of the **Aquarius<sup>+</sup> Mini** case features an inset logo and five "racing lines", reminiscent of the design of other Mattel Electronics devices from the late 1970's through early 1980's. The components inside the **Aquarius<sup>+</sup> Mini** don't usually get warm, but it's best if no other items or equipment are placed on top of the device while it's turned on.
-
 ### **Bottom**
+
+![Bottom of Case](https://github.com/fvdhoef/aquarius-plus/blob/master/EndUser/images/aqp_bottom_mini.jpg)
 
 The bottom of the case is the **Aquarius<sup>+</sup> Mini** label, indicating the model number, serial number, and manufacture date of the device. Some units may also indicate unique features of the device, such as if it is a prototype or other limited edition. The label is surrounded by four foam feet, cut into a custom "macaroni" shape. This allows users to open their **Aquarius<sup>+</sup> Mini** if they desire, although most users will never need to open the case. Note that the screw posts can be fragile and may wear out after repeated opening and reclosing of the case. Care should be taken to not strip these posts out, but hot glue or construction adhesive (cured 48 hours) can be used to "re-thread" these posts.
 
