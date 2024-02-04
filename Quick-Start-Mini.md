@@ -137,7 +137,7 @@ The program can then be `RUN` once loaded.
 
 You can also delete files on the SD card using the `DEL` command.
 
-    DEL "MyProgram.baq"    <- This will delete your previously saved program
+    DEL "MyProgram.bas"    <- This will delete your previously saved program
 
 ***Note:*** *Later versions of ***plusBASIC*** remove the need for quotation marks around filenames when using some commands. For consistency, these quotation marks have been left in the examples above.*
 
