@@ -41,7 +41,9 @@ There are no ports on either the left or right sides of the **Aquarius<sup>+</su
 
 ![Bottom of Case](https://github.com/fvdhoef/aquarius-plus/blob/master/EndUser/images/aqp_mini_bottom.jpg)
 
-The bottom of the case is the **Aquarius<sup>+</sup> Mini** label, indicating the model number, serial number, and manufacture date of the device. Some units may also indicate unique features of the device, such as if it is a prototype or other limited edition. The label is surrounded by four foam feet, cut into a custom "macaroni" shape. This allows users to open their **Aquarius<sup>+</sup> Mini** if they desire, although most users will never need to open the case. Note that the screw posts can be fragile and may wear out after repeated opening and reclosing of the case. Care should be taken to not strip these posts out, but hot glue or construction adhesive (cured 48 hours) can be used to "re-thread" these posts.
+The bottom of the case is the **Aquarius<sup>+</sup> Mini** label, indicating the model number, serial number, and manufacture date of the device. Some units may also indicate unique features of the device, such as if it is a prototype or other limited edition. ***Note that the label may be different from the one shown.*** 
+
+The label is surrounded by four foam feet, cut into a custom "macaroni" shape. This allows users to open their **Aquarius<sup>+</sup> Mini** if they desire, although most users will never need to open the case. Note that the screw posts can be fragile and may wear out after repeated opening and reclosing of the case. Care should be taken to not strip these posts out, but hot glue or construction adhesive (cured 48 hours) can be used to "re-thread" these posts.
 
 ## **Plugging In Peripherals**
 Now that we know where all the ports are and what they do, it's time to plug everything into your **Aquarius<sup>+</sup> Mini**. Here's the recommended order and settings of the equipment:
