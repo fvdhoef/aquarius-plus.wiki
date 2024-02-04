@@ -27,7 +27,7 @@ There are no ports on either the left or right sides of the **Aquarius<sup>+</su
 
 ### **Back**
 
-![Back of Case](https://github.com/fvdhoef/aquarius-plus/blob/master/EndUser/images/aqp_back_mini.jpg)
+![Back of Case](https://github.com/fvdhoef/aquarius-plus/blob/master/EndUser/images/aqp_mini_back.jpg)
 
 **Ports (Left to Right):**
 
