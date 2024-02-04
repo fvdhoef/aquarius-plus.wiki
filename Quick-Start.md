@@ -131,7 +131,7 @@ The Mini Diagnostic will go through the RAM and sound, and will also test the Aq
 - Only the first AY-3-8910 sound chip is tested, even though the Aquarius<sup>+</sup> has TWO virtual sound chips.
 - The USB keyboard can emulate SOME of the functions of the Aquarius Controller in Port 1. To test buttons 1-6, press F1-F6, and to test the control disc, press the CURSOR keys. If this is not working, press the Scroll Lock on your USB keyboard to toggle this feature.
 
-When you are done, to RESET the **Aquarius+**, you can either switch it off an on again, OR you can press `CTRL + ESC` to reset via the keyboard.
+When you are done, to RESET the **Aquarius<sup>+</sup>**, you can either switch it off an on again, OR you can press `CTRL + ESC` to reset via the keyboard.
 
 Spend some time navigating the folders on the SD drive. Here are some basic navigation functions using the `CD` command:
 
@@ -168,11 +168,11 @@ The program can then be `RUN` once loaded.
 
 **plusBASIC** programs can also be saved to SD card using the `SAVE` command. The file is saved in the current directory, so make sure you're in the correct path to save your file.
 
-    SAVE "MyProgram.baq"   <- This will save a plusBASIC program
+    SAVE "MyProgram.bas",ASC   <- This will save a plusBASIC program as an ASCII text file
 
 You can also delete files on the SD card using the `DEL` command.
 
-    DEL "MyProgram.baq"    <- This will delete your previously saved program
+    DEL "MyProgram.bas"    <- This will delete your previously saved program
 
 ***Note:*** *Later versions of ***plusBASIC*** remove the need for quotation marks around filenames when using some commands. For consistency, these quotation marks have been left in the examples above.*
 
