@@ -4,11 +4,18 @@ This document shows you how to quickly get up and running on your **Aquarius<sup
 
 ## The Case
 
-Below are images of each of the four sides of the **Aquarius<sup>+</sup>**, identifying the ports and what they're used for.
+Below are images of each of the sides of the **Aquarius<sup>+</sup>**, identifying the ports and what they're used for.
+
+### **Top**
+
+![Top of Case](https://github.com/fvdhoef/aquarius-plus/blob/master/EndUser/images/aqp_top.jpg)
+
+The top of the **Aquarius<sup>+</sup>** case features an inset logo and five "racing lines", reminiscent of the design of other Mattel Electronics devices from the late 1970's through early 1980's. The components inside the **Aquarius<sup>+</sup>** don't usually get warm, but it's best if no other items or equipment are placed on top of the device while it's turned on.
 
 ### **Front**
 
 ![Front of Case](https://github.com/fvdhoef/aquarius-plus/blob/master/EndUser/images/aqp_front.jpg)
+
 **Ports (Left to Right):**
 
 - **LED light** - When lit, indicates when the **Aquarius<sup>+</sup>** is functioning
@@ -19,6 +26,7 @@ Below are images of each of the four sides of the **Aquarius<sup>+</sup>**, iden
 ### **Left**
 
 ![Left of Case](https://github.com/fvdhoef/aquarius-plus/blob/master/EndUser/images/aqp_left.jpg)
+
 **Ports (Left to Right):**
 
 - **OUT to Cassette Port (Mono)**\* - Use a standard 3.5mm / 1/8" audio connector and connect this port to the "mic" or "in" port on a Data Recorder.
@@ -30,6 +38,7 @@ Below are images of each of the four sides of the **Aquarius<sup>+</sup>**, iden
 ### **Right**
 
 ![Right of Case](https://github.com/fvdhoef/aquarius-plus/blob/master/EndUser/images/aqp_right.jpg)
+
 **Port:**
 
 - **Expansion/Cartridge Port** - This port will accept Aquarius ROM software cartridges.
@@ -49,11 +58,9 @@ Below are images of each of the four sides of the **Aquarius<sup>+</sup>**, iden
 
 \*_Note that on early versions of rev2 PCB, the Audio Out Port jack is surface-mounted to the PCB, and can be very delicate. It has since been changed to a through-hole mount for better stability, but care should be taken._
 
-### **Top**
-
-The top of the **Aquarius<sup>+</sup>** case features an inset logo and five "racing lines", reminiscent of the design of other Mattel Electronics devices from the late 1970's through early 1980's. The components inside the **Aquarius<sup>+</sup>** don't usually get warm, but it's best if no other items or equipment are placed on top of the device while it's turned on.
-
 ### **Bottom**
+
+![Bottom of Case](https://github.com/fvdhoef/aquarius-plus/blob/master/EndUser/images/aqp_bottom.jpg)
 
 The bottom of the **Aquarius<sup>+</sup>** case has stylized ventilation grills that mimic those on the original Aquarius, surrounded by four rubber feet. While the **Aquarius<sup>+</sup>** does not usually get warm, it's best to leave the area around the unit open so that airflow can naturally cool the components as needed.
 
