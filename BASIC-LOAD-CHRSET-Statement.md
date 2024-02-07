@@ -9,14 +9,13 @@
 **Action:** Loads a binary character ROM file.
  - *filespec* is a string expression containing an optional path and the full file name.
  - The character ROM file must be exactly 2 kilobytes (2048 bytes) long.
- - The loaded character set is first loaded into the character set buffer, then copied to character RAM.
+   - It is loaded into the alternate character set buffer but not into character RAM.
  - Error 50, `File not found` results if the file does not exist. (as of v0.17f)
 
 ***Example:***
 
 ``` 
 LOAD "custchars.chr" 
-USE CHRSET 0
-USE CHRSET 2
+USE CHRSET 1
 ```
-> Loads the character ROM file `custchars.chr` into the character RAM buffer and copies it to character RAM, copies the ATASCII character set into character RAM, then copies the loaded character set back into character RAM. 
+> Loads the character ROM file `custchars.chr` into the alternate character set buffer, then copies the alternate character set buffer into character RAM.
