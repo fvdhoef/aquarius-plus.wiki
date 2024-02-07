@@ -40,7 +40,7 @@
   - **[IN](BASIC-IN-Function)** - Reads from a Z80 I/O port.
   - **LIST$** - Returns untokenized BASIC line.
   - **[LOAD](BASIC-LOAD-Statement)** - Loads a file from the SD card into memory.
-    - **[LOAD CHRSET](BASIC-LOAD-CHRSET-Statement)** - Loads character ROM from disk.
+    - **[LOAD CHRSET](BASIC-LOAD-CHRSET-Statement)** - Loads character ROM file into alternate character set buffer.
     - **[LOAD FNKEYS](BASIC-LOAD-FNKEYS-Statement)** - Loads function key definitions from the SD card.
     - **[LOAD PALETTE](BASIC-LOAD-PALETTE-Statement)** - Reads palette from the SD card.
     - _LOAD PT3_ - Loads PT3Player file from the SD card.
@@ -80,6 +80,6 @@
     - **[SET TILEMAP](BASIC-SET-TILEMAP-Statement)** - Sets tilemap scroll offset or tile within tilemap.
   - **[TIME$](BASIC-DATE-and-TIME-Functions)** - Returns the current time.
   - **[TIMER](BASIC-TIMER-Pseudovariable)** - Sets or returns countdown timer value.
-  - **[USE CHRSET](BASIC-USE-CHRSET-Statement)** - Switches between built in and custom character ROMs.
+  - **[USE CHRSET](BASIC-USE-CHRSET-Statement)** - Switches between standard and alternate character sets.
   - **VER() and VER$()** - Returns system or plusBASIC version.
 
