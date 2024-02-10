@@ -121,6 +121,7 @@ See the page on the [keyboard buffer](TRM%3A-Keyboard-buffer) for more info.
 | 1-2    | X position (0-319)                                 |
 | 3      | Y position (0-199)                                 |
 | 4      | Buttons (bit 0: left, bit 1: right, bit 2: middle) |
+| 5      | Mouse wheel delta (-128-127)                       |
 
 ### OPEN
 
