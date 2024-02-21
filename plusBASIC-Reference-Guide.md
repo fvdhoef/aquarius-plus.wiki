@@ -15,17 +15,6 @@
 ## Statements and Functions ##
 ***These items are being migrated to the new section below...***
 
-  - **[DOKE](BASIC-POKE-and-DOKE-Statements)** - Writes an integer to memory.
-  - **_FILL Statements_**
-    - **[FILL SCREEN](BASIC-FILL-SCREEN-Statement)** - Fill part of or entire tilemap with a single tile and attributes.
-    - **[FILL TILEMAP](BASIC-FILL-TILEMAP-Statement)** - Fill part of or entire entire with a single character and color.
-  - **[GET SCREEN](BASIC-GET-SCREEN-Statement)** - Copies rectangular section of text screen data to an array.
-  - **[GET TILEMAP](BASIC-GET-TILEMAP-Statement)** - Copies rectangular section of tilemap data to an array or string.
-  - **[GETPALETTE$](BASIC-GETPALETTE-Function)** - Returns a string containing the RGB values of a color palette.
-  - **[GETSPRITE$](BASIC-GETSPRITE-Function)** - Returns a string containing the properties of each of the spritles in a sprite.
-  - **[GETTILE$](BASIC-GETTILE-Function)** - Returns a string containing the pixel data of a tile.
-  - **[HEX$](BASIC-HEX-Function)** - Converts an integer to a hexadecimal string.
-  - **[IN](BASIC-IN-Function)** - Reads from a Z80 I/O port.
   - **LIST$** - Returns untokenized BASIC line.
   - **[LOAD](BASIC-LOAD-Statement)** - Loads a file from the SD card into memory.
     - **[LOAD CHRSET](BASIC-CHRSET-Statements#load-chrset)** - Loads character ROM file into alternate character set buffer.
@@ -111,7 +100,7 @@
  - **DEF USR=_address_** - _Not implemented_
  - **DIM _array_(_dim_{,...}){,...}** - Create and allocates one or more arrays.
  - **DIR {_dirspec_}** - Display disk directory.
- - **DOKE {@_page_,}_address_,_integer_** - Write integer to memory.
+ - **[DOKE {@_page_,}_address_,_integer_](BASIC-POKE-and-DOKE-Statements)** - Write integer to memory.
  - **EDIT {_lineref_}** - _Not implemented_
  - **END** - Terminate program execution.
  - **EVAL(_string_)** - Evaluate expression in string.
@@ -120,24 +109,24 @@
  - **FILEEXT$(_filespec_)** - Extract extension from filespec.
  - **FILL {@_page_},_address_,_oount_,_byte_** - Fill block of memory with byte.
  - **FILL {@_page_},_address_,_oount_,WORD _integer_** - Fill block of memory with integer.
- - **FILL SCREEN {(_x_,y_)-(_x_,_y_)} {CHR _character_} {COLOR fgcolor, bgcolor}** - Fill screen with character and/or colors.
- - **FILL TILEMAP {(_x_,y_)-(_x_,_y_)} TILE _tileno_ {ATTR _attrs_} {PALETTE _palette_}** - Fill tilemap with specified tile, attributes and palette.
+ - **[FILL SCREEN {(_x_,y_)-(_x_,_y_)} {CHR _character_} {COLOR fgcolor, bgcolor}](BASIC-FILL-SCREEN-Statement)** - Fill screen with character and/or colors.
+ - **[FILL TILEMAP {(_x_,y_)-(_x_,_y_)} TILE _tileno_ {ATTR _attrs_} {PALETTE _palette_}](BASIC-FILL-TILEMAP-Statement)** - Fill tilemap with specified tile, attributes and palette.
  - **FOR _var_=_expression_ TO _expression_ {STEP _expression_]** - Initiate a _FOR_ loop.
  - **FRE(_float_|_string_)** - Return amount of unused variable and array or string space (after forcing garage collection).
  - **GET ARGS _var_{,...}** - Read arguments from argument list after `GOSUB`.
- - **GET SCREEN (_x_,y_)-(_x_,_y_) {CHR|ATTR} \*_array_|^_strvar_** - Copy text screen clip to array or string variable.
- - **GET TILEMAP (_x_,y_)-(_x_,_y_) \*_array_|^_strvar_** - Copy tilemap clip to array or string variable.
+ - **[GET SCREEN (_x_,y_)-(_x_,_y_) {CHR|ATTR} \*_array_|^_strvar_](BASIC-GET-SCREEN-Statement)** - Copy text screen clip to array or string variable.
+ - **[GET TILEMAP (_x_,y_)-(_x_,_y_) \*_array_|^_strvar_](BASIC-GET-TILEMAP-Statement)** - Copy tilemap clip to array or string variable.
  - **GETKEY** - Wait for key an return ASCII code.
  - **GETKEY$**  - Wait for key and return as string.
- - **GETPALETTE$(_palette_)** - Return palette contents.
- - **GETSPRITE$(_spritedef_)** - Return attributes of each spritle in the spritedef.
- - **GETTILE$(_tileno_)** - Return tile pixels.
+ - **[GETPALETTE$(_palette_)](BASIC-GET-TILEMAP-Statement)** - Return palette contents.
+ - **[GETSPRITE$(_spritedef_)](BASIC-GETSPRITE-Function)** - Return attributes of each spritle in the spritedef.
+ - **[GETTILE$(_tileno_)](BASIC-GETTILE-Function)** - Return tile pixels.
  - **GOSUB _lineref_{:ARGS _expression_{,...} {RETURN _var_{,...}}** - Branch to subroutine with optional call and return arguments.
  - **GOTO _lineref_** - Branch to line specified by line number or label.
- - **HEX$(_number_)** - Convert byte or integer into hexadecimal string.
- - **HEX$(_string_)** - Convert ASCII string into hexadecimal string.
+ - **[HEX$(_number_)](BASIC-HEX-Function)** - Convert byte or integer into hexadecimal string.
+ - **[HEX$(_string_)](BASIC-HEX-Function)** - Convert ASCII string into hexadecimal string.
  - **IF _expression_ GOTO _linefref_|THEN _lineno_|_statement_** - Branch to line or execute statements if expression evaluates to true.
- - **IN(_port_)** - Read a Z80 I/O port.
+ - **[IN(_port_)](BASIC-IN-Function)** - Read a Z80 I/O port.
  - **INT(_expression_)** - Return expression rounded down to nearest integer.
  - **INKEY** - Return ASCII code of most recently pressed key.
  - **INKEY$** - Return most recently pressed key as string.
