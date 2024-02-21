@@ -15,15 +15,6 @@
 ## Statements and Functions ##
 ***These items are being migrated to the new section below...***
 
-  - **[PAUSE](BASIC-PAUSE-Statement)** - Suspends program execution.
-  - **[PEEK and PEEK$](BASIC-PEEK-and-DEEK-Functions)** - Reads a byte or string from memory.
-    - **PEEKCOLOR** - Reads a byte from Color RAM.
-    - **PEEKCOLOR$** - Reads a string from Color RAM.
-    - **PEEKSCREEN** - Reads a byte from Screen RAM.
-    - **PEEKSCREEN$** - Reads a string from Screen RAM.
-  - **PLAY** - Plays sounds or music.
-    - **[PLAY PT3](BASIC-PLAY-PT3-Statement)** - Asynchronously plays a PT3 music file.
-    - **[PLAY SAMPLE](BASIC-PLAY-SAMPLE-Statement)** - Plays 8-bit digital audio stored at a specific page/memory address.
   - **[POKE](BASIC-POKE-and-DOKE-Statements)** - Writes a byte or string to memory.
     - **[POKE COLOR](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements)** - Writes a byte or string to Color RAM.
     - **[POKE SCREEN](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements)** - Writes a byte or string to Screen RAM.
@@ -160,17 +151,17 @@
  - **[ON ERROR GOTO _lineref_](BASIC-ON-Statement)** - Enable or disable error trapping.
  - **OPEN** - _Not implemented_
  - **[OUT _port_,_byte_](BASIC-OUT-Statement)** - Write to a Z80 port.
- - **PAUSE** - Halt program execution until key is pressed.
- - **PAUSE _jiffies_** - _Not implemented_
+ - **[PAUSE](BASIC-PAUSE-Statement)** - Halt program execution until key is pressed.
+ - **[PAUSE _jiffies_](BASIC-PAUSE-Statement)** - _Not implemented_
  - **PAUSE PT3** - Pause currently playing PT3 track.
- - **PEEK({@_page_,}_address_)** - Read byte from memory.
- - **PEEK$({@_page_,}_address_,_length_)** - Read string from memory.
+ - **[PEEK({@_page_,}_address_)](BASIC-PEEK-and-DEEK-Functions)** - Read byte from memory.
+ - **[PEEK$({@_page_,}_address_,_length_)](BASIC-PEEK-and-DEEK-Functions)** - Read string from memory.
  - **PEEKCOLOR(_address_)** - Read byte from color RAM.
  - **PEEKCOLOR$(_address_,_length_)** - Read string from color RAM.
  - **PEEKSCREEN(_address_)** - Read byte from screen RAM.
  - **PEEKSCREEN$(_address_,_length_)** - Read string from screen RAM.
- - **PLAY PT3 {_filespec_}** - Play specified or previously loaded PT3 track.
- - **PLAY SAMPLE @_page_,_address_** - Play digital sample from previously loaded file.
+ - **[PLAY PT3 {_filespec_}](BASIC-PLAY-PT3-Statement)** - Play specified or previously loaded PT3 track.
+ - **[PLAY SAMPLE @_page_,_address_](BASIC-PLAY-SAMPLE-Statement)** - Play digital sample from previously loaded file.
  - **POKE {@_page_,}_address_,_byte_** - Write byte to memory.
  - **POKE {@_page_,}_address_,_string_** - Write string to memory.
  - **POKE COLOR _address_,_byte_** - Write byte to color RAM.
