@@ -15,16 +15,6 @@
 ## Statements and Functions ##
 ***These items are being migrated to the new section below...***
 
-  - **[POKE](BASIC-POKE-and-DOKE-Statements)** - Writes a byte or string to memory.
-    - **[POKE COLOR](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements)** - Writes a byte or string to Color RAM.
-    - **[POKE SCREEN](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements)** - Writes a byte or string to Screen RAM.
-  - **[PUT SCREEN](BASIC-PUT-SCREEN-Statement)** - Copies screen data from an array to a rectangular section of the text screen.
-  - **[PUT TILEMAP](BASIC-PUT-TILEMAP-Statement)** - Copies tilemap data from an array or strinf to a rectangular section of the tilemap.
-  - **[RGB$](BASIC-RGB-Function)** - Returns a string containing an color palette entry.
-  - **[SAVE](BASIC-SAVE-Statement)** - Saves a file from memory to the SD card.
-    - **SAVE FNKEYS** - Saves function key definitions to the SD card.
-    - **[SAVE PALETTE](BASIC-SAVE-PALETTE-Statement)** - Writes palette to the SD card.
-    - **SAVE SCREEN** - Saves text screen to the SD card.
   - **[SCREEN](BASIC-SCREEN-Statement)** - Sets the video mode.
   - **SCREEN** - Returns the current video mode.
   - **_SET Statements_**
@@ -162,12 +152,12 @@
  - **PEEKSCREEN$(_address_,_length_)** - Read string from screen RAM.
  - **[PLAY PT3 {_filespec_}](BASIC-PLAY-PT3-Statement)** - Play specified or previously loaded PT3 track.
  - **[PLAY SAMPLE @_page_,_address_](BASIC-PLAY-SAMPLE-Statement)** - Play digital sample from previously loaded file.
- - **POKE {@_page_,}_address_,_byte_** - Write byte to memory.
- - **POKE {@_page_,}_address_,_string_** - Write string to memory.
- - **POKE COLOR _address_,_byte_** - Write byte to color RAM.
- - **POKE COLOR _address_,_string_** - Write string to color RAM.
- - **POKE SCREEN _address_,_byte_** - Write byte to screen RAM.
- - **POKE SCREEN _address_,_string_** - Write string to screen RAM.
+ - **[POKE {@_page_,}_address_,_byte_](BASIC-POKE-and-DOKE-Statements)** - Write byte to memory.
+ - **[POKE {@_page_,}_address_,_string_](BASIC-POKE-and-DOKE-Statements)** - Write string to memory.
+ - **[POKE COLOR _address_,_byte_](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements)** - Write byte to color RAM.
+ - **[POKE COLOR _address_,_string_](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements)** - Write string to color RAM.
+ - **[POKE SCREEN _address_,_byte_](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements)** - Write byte to screen RAM.
+ - **[POKE SCREEN _address_,_string_](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements)** - Write string to screen RAM.
  - **POINT(_x_,_y_)** - Return status of bloxel.
  - **POS(_expression__)** - Return current cursor column on printer.
  - **PRESET (_x_,_y_)** - Erase bloxel from screen.
@@ -177,8 +167,8 @@
  - **PSG _register_,_byte_{;...}** - Not implemented
  - **PSET (_x_,_y_)** - Draw bloxel on screen.
  - **PSETB (_x_,_y_)** - _Not implemented_
- - **PUT SCREEN (_x_,y_) {CHR|ATTR} \*_array_|^_strvar_** - Copy clip from array or string variable to text screen.
- - **PUT TILEMAP (_x_,y_) \*_array_|^_strvar_** - Copy clip from array or string variable to tilemap.
+ - **[PUT SCREEN (_x_,y_) {CHR|ATTR} \*_array_|^_strvar_](BASIC-PUT-SCREEN-Statement)** - Copy clip from array or string variable to text screen.
+ - **[PUT TILEMAP (_x_,y_) \*_array_|^_strvar_](BASIC-PUT-TILEMAP-Statement)** - Copy clip from array or string variable to tilemap.
  - **READ _var_{,...}** - Read values from data statements into variables.
  - **REM _text_** - Denotes comment.
  - **RENAME _filespec_ TO _filespec_** - Rename file or directory
@@ -191,18 +181,18 @@
  - **RESTORE BITMAP|TILEMAP|PALETTE _palette_{,...}** - _Not implemented_
  - **RESTORE SCREEN** - Copy respective screen buffer to current text screen..
  - **RETURN {_expression_{,...}}** - Resume program execution after GOSUB, optionally returning results.
- - **RGB(_r_,_g_,_b_)** - _Not implemented_
- - **RGB$(_r_,_g_,_b_)** - Return string representing a single palette entry
+ - *[*RGB(_r_,_g_,_b_)](BASIC-RGB-Function)** - _Not implemented_
+ - **[RGB$(_r_,_g_,_b_)](BASIC-RGB-Function)** - Return string representing a single palette entry
  - **RIGHT$(_string_,_len_)** - Return the last up to _byte_ characters of string.
  _ **RND(_integer_)** - Return new or previous psuedo-random number or seeds the random number generator.
  - **RUN {_lineref_}** - Start program execution at first or specified line.
  - **RUN _filespec_** - Load and runs specified program, cartridge image, or FPGA core.
- - **SAVE _filespec_ {ASC}** - Save BASIC program to CAQ or ASCII file.
- - **SAVE _filespec_,{@_page_,}_address_,_length_** - Save memory to binary file.
- - **SAVE _filespec_,\*_array_** - Save numeric or string array data to file.
+ - **[SAVE _filespec_ {ASC}](BASIC-SAVE-Statement)** - Save BASIC program to CAQ or ASCII file.
+ - **[SAVE _filespec_,{@_page_,}_address_,_length_](BASIC-SAVE-Statement)** - Save memory to binary file.
+ - **[SAVE _filespec_,\*_array_](BASIC-SAVE-Statement)** - Save numeric or string array data to file.
  - **SAVE BITMAP** - _Not implemented_
  - **SAVE FNKEYS _filespec_** - Save function key definitions to file.
- - **SAVE PALETTE _p_,_filespec_** - Save palette contents to file.
+ - **[SAVE PALETTE _p_,_filespec_](BASIC-SAVE-PALETTE-Statement)** - Save palette contents to file.
  - **SAVE SCREEN** - _Not implemented_
  - **SAVE TILEMAP** - _Not implemented_
  - **SCREEN {_text_},{_graphics_},{_sprites_},{_priority_},{_remap_}** - Set screen mode.
