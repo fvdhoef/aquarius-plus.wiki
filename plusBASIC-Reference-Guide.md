@@ -15,17 +15,6 @@
 ## Statements and Functions ##
 ***These items are being migrated to the new section below...***
 
-  - **LIST$** - Returns untokenized BASIC line.
-  - **[LOAD](BASIC-LOAD-Statement)** - Loads a file from the SD card into memory.
-    - **[LOAD CHRSET](BASIC-CHRSET-Statements#load-chrset)** - Loads character ROM file into alternate character set buffer.
-    - **[LOAD FNKEYS](BASIC-LOAD-FNKEYS-Statement)** - Loads function key definitions from the SD card.
-    - **[LOAD PALETTE](BASIC-LOAD-PALETTE-Statement)** - Reads palette from the SD card.
-    - _LOAD PT3_ - Loads PT3Player file from the SD card.
-    - _LOAD SAMPLE_ - Loads digitized audio sample from SD card.
-    - **LOAD SCREEN** - Loads text screen from the SD card.
-  - **[LOCATE](BASIC-LOCATE-Statement)** - Moves the text screen cursor,
-  - **[ON](BASIC-ON-Statement)** - Branches based on an expression or when an error occurs.
-  - **[OUT](BASIC-OUT-Statement)** - Writes to a a Z80 I/O port.
   - **[PAUSE](BASIC-PAUSE-Statement)** - Suspends program execution.
   - **[PEEK and PEEK$](BASIC-PEEK-and-DEEK-Functions)** - Reads a byte or string from memory.
     - **PEEKCOLOR** - Reads a byte from Color RAM.
@@ -138,21 +127,21 @@
  - **LEN(_string_)** - Return length of string.
  - **\{LET} _var_=_expression_** - Define and assigns value to variable.
  - **LIST {_lineref_}** - Display program lines starting at beginning of program or specified line.
- - **LLIST {_lineref_}** - Outputs program lines to printer starting at beginning of program or specified line.
- - **LOAD _filespec_** - Load BASIC program into memory.
- - **LOAD _filespec_,{@_page_,}_address_** - Load binary file into memory.
- - **LOAD _filespec_,\*_array_** - Load binary file data into numeric or string array.
- - **LOAD _filespec_,\*_array_**,ASC - Load ASCII into string array.
+ - **LLIST {_lineref_}]** - Outputs program lines to printer starting at beginning of program or specified line.
+ - **[LOAD _filespec_](BASIC-LOAD-Statement)** - Load BASIC program into memory.
+ - **[LOAD _filespec_,{@_page_,}_address_](BASIC-LOAD-Statement)** - Load binary file into memory.
+ - **[LOAD _filespec_,\*_array_](BASIC-LOAD-Statement)** - Load binary file data into numeric or string array.
+ - **[LOAD _filespec_,\*_array_,ASC](BASIC-LOAD-Statement)** - Load ASCII into string array.
  - **LOAD BITMAP** - _Not implemented_
- - **LOAD CHRSET _filespec_** - Load character set into alternate character buffer.
+ - **[LOAD CHRSET _filespec_](BASIC-CHRSET-Statements#load-chrset)** - Load character set into alternate character buffer.
  - **LOAD DIR _filespec_,\*_array_** - Load disk directory into string array.
- - **LOAD FNKEYS _filespec_** - Load function key definitions from file.
- - **LOAD PALETTE _p_,_filespec_** - Load file data ino palette.
+ - **[LOAD FNKEYS _filespec_](BASIC-LOAD-FNKEYS-Statement)** - Load function key definitions from file.
+ - **[LOAD PALETTE _p_,_filespec_](BASIC-LOAD-PALETTE-Statement)** - Load file data ino palette.
  - **LOAD PT3 _filespec_** - Load PT3 track into PT player buffer.
  - **LOAD SCREEN _filespec_** - Load file data screen.
  - **LOAD STRING** - _Not implemented_
  - **LOAD TILEMAP** - _Not implemented_
- - **LOCATE _x_,_y_** - Move text cursor to specified position.
+ - **[LOCATE _x_,_y_](BASIC-LOCATE-Statement)** - Move text cursor to specified position.
  - **LOG(_float_)** - Return natural logarithm of argument.
  - **LOOP PT3 {_filespec_}** - Play specified or previously loaded PT3 track repeatedly.
  - **LPOS(_expression__)** - Return current column position of printer.
@@ -166,11 +155,11 @@
  - **NEXT {_var_,...}** - Terminate one or more _FOR_ loops.
  - **NEW** - Delete program and clears all variables.
  - **NOT _integer_** - Return bitwise NOT of _integer_**
- - **ON _integer_ GOSUB _lineref_,...** - `GOSUB` one of several line numbers based on _expression_.** - Return bitwise NOT o
- - **ON _integer_ GOTO _lineref_,...** - `GOTO` one of several line numbers based on _expression_.
- - **ON ERROR GOTO _lineref_** - Enable or disable error trapping.
+ - **[ON _integer_ GOSUB _lineref_,...](BASIC-ON-Statement)** - `GOSUB` one of several line numbers based on _expression_.** - Return bitwise NOT o
+ - **[ON _integer_ GOTO _lineref_,...](BASIC-ON-Statement)** - `GOTO` one of several line numbers based on _expression_.
+ - **[ON ERROR GOTO _lineref_](BASIC-ON-Statement)** - Enable or disable error trapping.
  - **OPEN** - _Not implemented_
- - **OUT _port_,_byte_** - Write to a Z80 port.
+ - **[OUT _port_,_byte_](BASIC-OUT-Statement)** - Write to a Z80 port.
  - **PAUSE** - Halt program execution until key is pressed.
  - **PAUSE _jiffies_** - _Not implemented_
  - **PAUSE PT3** - Pause currently playing PT3 track.
