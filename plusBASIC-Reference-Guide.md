@@ -13,25 +13,6 @@
 - **[Line Numbers and Labels](Line-Numbers-and-Labels)**
 
 ## Statements and Functions ##
-***These items are being migrated to the new section below...***
-
-  - **[SCREEN](BASIC-SCREEN-Statement)** - Sets the video mode.
-  - **SCREEN** - Returns the current video mode.
-  - **_SET Statements_**
-    - **[SET COLOR](BASIC-SET-COLOR-Statement)** - Enables color printing mode and selects colors.
-    - **[SET FAST](BASIC-SET-FAST-Statement)** - Enables or disables turbo mode.
-    - **[SET FNKEY](BASIC-SET-FNKEY-Statement)** - Sets function key autotype text.
-    - **[SET PALETTE](BASIC-SET-PALETTE-Statement)** - Sets the colors in a color palette.
-    - **[SET SAVE](BASIC-SET-SAVE-Statement)** - Sets default BASIC Program SAVE mode.
-    - **[SET SPRITE](BASIC-SETSPRITE-Statement)** - Sets sprite properties.
-    - **[SET TILE](BASIC-SET-TILE-Statement)** - Sets tile pixel data.
-    - **[SET TILEMAP](BASIC-SET-TILEMAP-Statement)** - Sets tilemap scroll offset or tile within tilemap.
-  - **[TIME$](BASIC-DATE-and-TIME-Functions)** - Returns the current time.
-  - **[TIMER](BASIC-TIMER-Pseudovariable)** - Sets or returns countdown timer value.
-  - **[USE CHRSET](BASIC-CHRSET-Statements#use-chrset)** - Switches between standard and alternate character sets.
-  - **VER() and VER$()** - Returns system or plusBASIC version.
-
-## NEW STATEMENTS & FUNCTIONS ##
 
  - **ABS(_expression_)** - Return absolute value of expression.
  - **ARGS(_index_)** - _Not implemented_
@@ -195,22 +176,22 @@
  - **[SAVE PALETTE _p_,_filespec_](BASIC-SAVE-PALETTE-Statement)** - Save palette contents to file.
  - **SAVE SCREEN** - _Not implemented_
  - **SAVE TILEMAP** - _Not implemented_
- - **SCREEN {_text_},{_graphics_},{_sprites_},{_priority_},{_remap_}** - Set screen mode.
- - **SET COLOR _fgcolor_,_bgcolor_** - Enable color printing mode
- - **SET COLOR OFF** - Disable color printing mode
- - **SET FAST ON|OFF** - Enable or disables turbo mode.
- - **SET FNKEY _key_ TO _string_** - Set auto-typed text when function key is pressed.
+ - **[SCREEN {_text_},{_graphics_},{_sprites_},{_priority_},{_remap_}](BASIC-SCREEN-Statement)** - Set screen mode.
+ - **[SET COLOR _fgcolor_,_bgcolor_](BASIC-SET-COLOR-Statement)** - Enable color printing mode
+ - **[SET COLOR OFF](BASIC-SET-COLOR-Statement)** - Disable color printing mode
+ - **[SET FAST ON|OFF](BASIC-SET-FAST-Statement)** - Enable or disables turbo mode.
+ - **[SET FNKEY _key_ TO _string_](BASIC-SET-FNKEY-Statement)** - Set auto-typed text when function key is pressed.
  - **SET KEY _mode_** - Set alternate keyboard port mode.
- - **SET PALETTE _palette_{,_index_} TO _rgblist_** - Set palette entries.
- - **SET SAVE ASC ON|OFF** - Enable or disable forced saving of BASIC programs in ASCII format.
- - **SET SPRITE _spritedef_ {ON|OFF} {POS _x_,_y_} {TILE _tilelist_} {PALETTE _palettelist_} {ATTR _attrlist_}** - Set sprite properties.
- - **SET SPRITE _spritedef_ TILECLIP \*_array_|^_strvar_** - Set sprite to tile indexes and properties in tilemap clip.
- - **SET SPRITE _spritedef_ TO _proplist_** - Set sprite properties from combined properties list.
- - **SET SPRITE \* OFF|CLEAR** - Disable or clears all sprites.
- - **SET TILE _tileno_ TO _tiledata_** - Write tile definition video RAM.
- - **SET TILEMAP (_x_,_y_) TO TILE _tileno_ {ATTR _attrs_} {PALETTE _palette_}** - Set tilemap cell to tile index, attributes, and palette.
- - **SET TILEMAP (_x_,_y_) TO _integer_** - Set tilemap cell to integer represeting combined tile index, attributes, and palette.
- - **SET TILEMAP OFFSET _x_,_y_** - Scroll tilemap to specified position.
+ - **[SET PALETTE _palette_{,_index_} TO _rgblist_](BASIC-SET-PALETTE-Statement)** - Set palette entries.
+ - **[SET SAVE ASC ON|OFF](BASIC-SET-SAVE-Statement)** - Enable or disable forced saving of BASIC programs in ASCII format.
+ - **[SET SPRITE _spritedef_ {ON|OFF} {POS _x_,_y_} {TILE _tilelist_} {PALETTE _palettelist_} {ATTR _attrlist_}](BASIC-SETSPRITE-Statement)** - Set sprite properties.
+ - **[SET SPRITE _spritedef_ TILECLIP \*_array_|^_strvar_](BASIC-SETSPRITE-Statement)** - Set sprite to tile indexes and properties in tilemap clip.
+ - **[SET SPRITE _spritedef_ TO _proplist_](BASIC-SETSPRITE-Statement)** - Set sprite properties from combined properties list.
+ - **[SET SPRITE \* OFF|CLEAR](BASIC-SETSPRITE-Statement)** - Disable or clears all sprites.
+ - **[SET TILE _tileno_ TO _tiledata_](BASIC-SET-TILE-Statement)** - Write tile definition video RAM.
+ - **[SET TILEMAP (_x_,_y_) TO TILE _tileno_ {ATTR _attrs_} {PALETTE _palette_}](BASIC-SET-TILEMAP-Statement)** - Set tilemap cell to tile index, attributes, and palette.
+ - **[SET TILEMAP (_x_,_y_) TO _integer_](BASIC-SET-TILEMAP-Statement)** - Set tilemap cell to integer represeting combined tile index, attributes, and palette.
+ - **[SET TILEMAP OFFSET _x_,_y_](BASIC-SET-TILEMAP-Statement)** - Scroll tilemap to specified position.
  - **SGN(_expression_)** - Return signum of expression.
  - **SIN(_float_)** - Return sine of argument.
  - **SOUND (_duration_,_frequency_)** - Generate a tone through the television speaker.
@@ -229,9 +210,9 @@
  - **TILEMAP(_x_,_y_)** - Return tile index and properties in tile cell.
  - **TILEMAPX** - Return X-offset of tilemap.
  - **TILEMAPY** - Return X-offset of tilemap.
- - **TIME$** - Return the current time.
- - **TIMER** - Return timer count.
- - **TIMER = _expression_** - Set and start jiffy timer.
+ - **[TIME$](BASIC-DATE-and-TIME-Functions)** - Return the current time.
+ - **[TIMER](BASIC-TIMER-Pseudovariable)** - Return timer count.
+ - **[TIMER = _expression_](BASIC-TIMER-Pseudovariable)** - Set and start jiffy timer.
  - **TRIM$(_string_)** - _Not implemented_
  - **TRIMDIR$(_filespec_)** - Remove path from filespec.
  - **TRIMEXT$(_filespec_)** - Remove extension from filespec.
@@ -239,11 +220,10 @@
  - **TRIMRIGHT$(_string_)** - _Not implemented_
  - **TRON** - Enable line tracing.
  - **TROFF** - Disable line tracing.
- - **USE CHRSET _0_|_1_|_filespec_** - Copy specified character set to character RAM.
+ - **[USE CHRSET _0_|_1_|_filespec_](BASIC-CHRSET-Statements#use-chrset)** - Copy specified character set to character RAM.
  - **USR(_expression_)** - Call user-defined machine language routine passing argument and returning result.
  - **VAL(_float_)** - Convert ASCII string to floating point number.
  - **VARPTR(_var{$}_|_var{$}(...)_|\*_array{$}_)** - Return address of variable, array element, or array
  - **VER(_expression_)** - Return System or plusBASIC version as integer.
  - **VER$(_expression_)** - Return System or plusBASIC version as printable string.
  - **WRITE** - _Not implemented_
-
