@@ -30,7 +30,7 @@
 ## Statements and Functions ##
 
  - **ABS(_expression_)** - Return absolute value of expression.
- - **ARGS(_index_)** - _Not implemented_
+ - :zzz: **ARGS(_index_)** - _Not implemented_
  - **[ASC(_string_)](BASIC-ASC-Function)** - Return ASCII value of the first character of _string_.
  - **[ASC$(_hexstring_)](BASIC-ASC-Function)** - Convert _hex_string_ to an ASCII string.
  - **ATN(_float_)** - Return arctangent of argument.
@@ -40,14 +40,14 @@
  - **CHR$(_byte_)** - Convert ASCII value to string.
  - **CLEAR {_integer_{,_address_}}** - Clear all variables, optionally allocating string text space and top of BASIC RAM.
  - **CLOAD {{?}_filename_}|\*_array_** - Load or verify program or load array data from cassette.
- - **CLOSE** - _Not implemented_
+ - :zzz: **CLOSE** - _Not implemented_
  - **[CLS {_fgcolor_,_bgcolor_}](BASIC-CLS-Statement)** - Clear the text screen.
  - **[COMPARE (*_array_,*_array_)](BASIC-COMPARE-Function)** - Compare the binary contents of two numeric arrays.
  - **[COMPARE ({@_page_,}_address_,{@_page_,}_address_,_length_)](BASIC-COMPARE-Function)** - Compare two blocks of memory.
- - **COMPARE (_filespec_,_filespec_)** - _Not implemented_
+ - :zzz: **COMPARE (_filespec_,_filespec_)** - _Not implemented_
  - **CONT** - Resume program execution after STOP, Ctrl-C/Escape, or error.
  - **[COPY](BASIC-COPY-Statement)** - Copy text screen to serial printer.
- - **COPY \*_array_ TO \*array** - _Not implemented_
+ - :zzz: **COPY \*_array_ TO \*array** - _Not implemented_
  - **[COPY {@_page_,}_address_,_length_ TO {@_page_,}_address_ {FAST}](BASIC-COPY-Statement)** - Copy bytes from one section of memory to another.
  - **[COPY _filespec_ TO _filespec_](BASIC-COPY-Statement)** - Copy file to another file.
  - **COS(_float_)** - Return cosine of argument.
@@ -63,11 +63,11 @@
  - **[DEF PALETTELIST _strvar_=_palette_,...](BASIC-DEF-PALETTELIST-Statement)** - Create a string list of palette numbers.
  - **[DEF RGBLIST _strvar_=_r_,_g_,_b_;...](BASIC-DEF-RGBLIST-Statement)** - Create a string list of RGB values.
  - **[DEF TILELIST _strvar_=_tileno_,...](BASIC-DEF-TILELIST-Statement)** - Create a string list of palatte indexes.
- - **DEF USR=_address_** - _Not implemented_
+ - :zzz: **DEF USR=_address_** - _Not implemented_
  - **DIM _array_(_dim_{,...}){,...}** - Create and allocates one or more arrays.
  - **DIR {_dirspec_}** - Display disk directory.
  - **[DOKE {@_page_,}_address_,_integer_](BASIC-POKE-and-DOKE-Statements)** - Write integer to memory.
- - **EDIT {_lineref_}** - _Not implemented_
+ - :zzz: **EDIT {_lineref_}** - _Not implemented_
  - **END** - Terminate program execution.
  - **EVAL(_string_)** - Evaluate expression in string.
  - **EXP(_float_)** - Return argument to the power of mathematical constant _e_.
@@ -109,15 +109,15 @@
  - **[LOAD _filespec_,{@_page_,}_address_](BASIC-LOAD-Statement)** - Load binary file into memory.
  - **[LOAD _filespec_,\*_array_](BASIC-LOAD-Statement)** - Load binary file data into numeric or string array.
  - **[LOAD _filespec_,\*_array_,ASC](BASIC-LOAD-Statement)** - Load ASCII into string array.
- - **LOAD BITMAP** - _Not implemented_
+ - :zzz: **LOAD BITMAP** - _Not implemented_
  - **[LOAD CHRSET _filespec_](BASIC-CHRSET-Statements#load-chrset)** - Load character set into alternate character buffer.
  - **LOAD DIR _filespec_,\*_array_** - Load disk directory into string array.
  - **[LOAD FNKEYS _filespec_](BASIC-LOAD-FNKEYS-Statement)** - Load function key definitions from file.
  - **[LOAD PALETTE _p_,_filespec_](BASIC-LOAD-PALETTE-Statement)** - Load file data ino palette.
  - **LOAD PT3 _filespec_** - Load PT3 track into PT player buffer.
  - **LOAD SCREEN _filespec_** - Load file data screen.
- - **LOAD STRING** - _Not implemented_
- - **LOAD TILEMAP** - _Not implemented_
+ - :zzz: **LOAD STRING** - _Not implemented_
+ - :zzz: **LOAD TILEMAP** - _Not implemented_
  - **[LOCATE _x_,_y_](BASIC-LOCATE-Statement)** - Move text cursor to specified position.
  - **LOG(_float_)** - Return natural logarithm of argument.
  - **LOOP PT3 {_filespec_}** - Play specified or previously loaded PT3 track repeatedly.
@@ -135,7 +135,7 @@
  - **[ON _integer_ GOSUB _lineref_,...](BASIC-ON-Statement)** - `GOSUB` one of several line numbers based on _expression_.** - Return bitwise NOT o
  - **[ON _integer_ GOTO _lineref_,...](BASIC-ON-Statement)** - `GOTO` one of several line numbers based on _expression_.
  - **[ON ERROR GOTO _lineref_](BASIC-ON-Statement)** - Enable or disable error trapping.
- - **OPEN** - _Not implemented_
+ - :zzz: **OPEN** - _Not implemented_
  - **[OUT _port_,_byte_](BASIC-OUT-Statement)** - Write to a Z80 port.
  - **[PAUSE](BASIC-PAUSE-Statement)** - Halt program execution until key is pressed.
  - **[PAUSE _jiffies_](BASIC-PAUSE-Statement)** - _Not implemented_
@@ -157,12 +157,12 @@
  - **POINT(_x_,_y_)** - Return status of bloxel.
  - **POS(_expression__)** - Return current cursor column on printer.
  - **PRESET (_x_,_y_)** - Erase bloxel from screen.
- - **PRESETB (_x_,_y_)** - _Not implemented_
+ - :zzz: **PRESETB (_x_,_y_)** - _Not implemented_
  - **PRINT TAB(_integer_)|SPC(_integer_)|_expression_|;|,{...}** - Display data on screen.
  - **PSG _register_,_byte_{,...}** - Write bytes to PSG register
- - **PSG _register_,_byte_{;...}** - Not implemented
+ - :zzz: **PSG _register_,_byte_{;...}** - Not implemented
  - **PSET (_x_,_y_)** - Draw bloxel on screen.
- - **PSETB (_x_,_y_)** - _Not implemented_
+ - :zzz: **PSETB (_x_,_y_)** - _Not implemented_
  - **[PUT SCREEN (_x_,y_) {CHR|ATTR} \*_array_|^_strvar_](BASIC-PUT-SCREEN-Statement)** - Copy clip from array or string variable to text screen.
  - **[PUT TILEMAP (_x_,y_) \*_array_|^_strvar_](BASIC-PUT-TILEMAP-Statement)** - Copy clip from array or string variable to tilemap.
  - **READ _var_{,...}** - Read values from data statements into variables.
@@ -174,10 +174,10 @@
  - **RESET PALETTE _palette_** - Reset palette to default RGB values.
  - **RESET SCREEN** - Reset current text screen to default settings.
  - **RESTORE {_lineref_}** - Reset READ/DATA pointer to beginning of program or specified line.
- - **RESTORE BITMAP|TILEMAP|PALETTE _palette_{,...}** - _Not implemented_
+ - :zzz: **RESTORE BITMAP|TILEMAP|PALETTE _palette_{,...}** - _Not implemented_
  - **RESTORE SCREEN** - Copy respective screen buffer to current text screen..
  - **RETURN {_expression_{,...}}** - Resume program execution after GOSUB, optionally returning results.
- - *[*RGB(_r_,_g_,_b_)](BASIC-RGB-Function)** - _Not implemented_
+ - :zzz: *[*RGB(_r_,_g_,_b_)](BASIC-RGB-Function)** - _Not implemented_
  - **[RGB$(_r_,_g_,_b_)](BASIC-RGB-Function)** - Return string representing a single palette entry
  - **RIGHT$(_string_,_len_)** - Return the last up to _byte_ characters of string.
  _ **RND(_integer_)** - Return new or previous psuedo-random number or seeds the random number generator.
@@ -186,11 +186,11 @@
  - **[SAVE _filespec_ {ASC}](BASIC-SAVE-Statement)** - Save BASIC program to CAQ or ASCII file.
  - **[SAVE _filespec_,{@_page_,}_address_,_length_](BASIC-SAVE-Statement)** - Save memory to binary file.
  - **[SAVE _filespec_,\*_array_](BASIC-SAVE-Statement)** - Save numeric or string array data to file.
- - **SAVE BITMAP** - _Not implemented_
+ - :zzz: **SAVE BITMAP** - _Not implemented_
  - **SAVE FNKEYS _filespec_** - Save function key definitions to file.
  - **[SAVE PALETTE _p_,_filespec_](BASIC-SAVE-PALETTE-Statement)** - Save palette contents to file.
- - **SAVE SCREEN** - _Not implemented_
- - **SAVE TILEMAP** - _Not implemented_
+ - :zzz: **SAVE SCREEN** - _Not implemented_
+ - :zzz: **SAVE TILEMAP** - _Not implemented_
  - **[SCREEN {_text_},{_graphics_},{_sprites_},{_priority_},{_remap_}](BASIC-SCREEN-Statement)** - Set screen mode.
  - **[SET COLOR _fgcolor_,_bgcolor_](BASIC-SET-COLOR-Statement)** - Enable color printing mode
  - **[SET COLOR OFF](BASIC-SET-COLOR-Statement)** - Disable color printing mode
@@ -211,7 +211,7 @@
  - **SIN(_float_)** - Return sine of argument.
  - **SOUND (_duration_,_frequency_)** - Generate a tone through the television speaker.
  - **SQR(_float)** - Return square root of argument.
- - **STASH BITMAP|TILEMAP|PALETTE _palette_{,...}** - _Not implemented_
+ - :zzz: **STASH BITMAP|TILEMAP|PALETTE _palette_{,...}** - _Not implemented_
  - **STASH SCREEN** - Copy current text screen to respective screen buffer.
  - **STOP** - Interrupt program execution.
  - **STOP PT3** - Stop currently playing PT3 track.
@@ -220,7 +220,7 @@
  - **STRPTR(_strvar_)** - Return address of text for string variable.
  - **SWAP BITMAP|TILEMAP|PALETTE _palette_{,...}** - _Not implemented_
  - **SWAP SCREEN** - Stop current text screen with respective screen buffer.
- - **SWAP VARS _var_,_var_** - _Not implemented_
+ - :zzz: **SWAP VARS _var_,_var_** - _Not implemented_
  - **TAN(_float_)** - Return tangent of argument.
  - **TILEMAP(_x_,_y_)** - Return tile index and properties in tile cell.
  - **TILEMAPX** - Return X-offset of tilemap.
@@ -228,11 +228,11 @@
  - **[TIME$](BASIC-DATE-and-TIME-Functions)** - Return the current time.
  - **[TIMER](BASIC-TIMER-Pseudovariable)** - Return timer count.
  - **[TIMER = _expression_](BASIC-TIMER-Pseudovariable)** - Set and start jiffy timer.
- - **TRIM$(_string_)** - _Not implemented_
+ - :zzz: **TRIM$(_string_)** - _Not implemented_
  - **TRIMDIR$(_filespec_)** - Remove path from filespec.
  - **TRIMEXT$(_filespec_)** - Remove extension from filespec.
- - **TRIMLEFT$(_string_)** - _Not implemented_
- - **TRIMRIGHT$(_string_)** - _Not implemented_
+ - :zzz: **TRIMLEFT$(_string_)** - _Not implemented_
+ - :zzz: **TRIMRIGHT$(_string_)** - _Not implemented_
  - **TRON** - Enable line tracing.
  - **TROFF** - Disable line tracing.
  - **[USE CHRSET _0_|_1_|_filespec_](BASIC-CHRSET-Statements#use-chrset)** - Copy specified character set to character RAM.
@@ -241,4 +241,4 @@
  - **VARPTR(_var{$}_|_var{$}(...)_|\*_array{$}_)** - Return address of variable, array element, or array
  - **VER(_expression_)** - Return System or plusBASIC version as integer.
  - **VER$(_expression_)** - Return System or plusBASIC version as printable string.
- - **WRITE** - _Not implemented_
+ - :zzz: **WRITE** - _Not implemented_
