@@ -68,7 +68,8 @@
     - **SAVE FNKEYS** - Saves function key definitions to the SD card.
     - **[SAVE PALETTE](BASIC-SAVE-PALETTE-Statement)** - Writes palette to the SD card.
     - **SAVE SCREEN** - Saves text screen to the SD card.
-  - **[SCREEN](BASIC-SCREEN-Statement)** - Sets which screen(s) are displayed.
+  - **[SCREEN](BASIC-SCREEN-Statement)** - Sets the video mode.
+  - **SCREEN** - Returns the current video mode.
   - **_SET Statements_**
     - **[SET COLOR](BASIC-SET-COLOR-Statement)** - Enables color printing mode and selects colors.
     - **[SET FAST](BASIC-SET-FAST-Statement)** - Enables or disables turbo mode.
