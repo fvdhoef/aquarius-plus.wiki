@@ -13,17 +13,8 @@
 - **[Line Numbers and Labels](Line-Numbers-and-Labels)**
 
 ## Statements and Functions ##
+***These items are being migrated to the new section below...***
 
-  - **[COMPARE](BASIC-COMPARE-Function)** - Compares two arrays or sections of memory,
-  - **[COPY](BASIC-COPY-Statement)** - Copies the text screen to the printer, or memory from one address to another.
-  - **[DATE$](BASIC-DATE-and-TIME-Functions)** - Returns the current date.
-  - **[DATETIME$](BASIC-DATE-and-TIME-Functions)** - Returns the current date and time.
-  - **[DEEK](BASIC-PEEK-and-DEEK-Functions)** - Reads an integer from memory.
-  - **_DEF Statements_**
-    - **[DEF ATTRLIST](BASIC-DEF-ATTRLIST-Statement)** - Creates a string containing a list of sprite or tile attributes.
-    - **[DEF PALETTELIST](BASIC-DEF-PALETTELIST-Statement)** - Creates a string containing a list of color palette numbers.
-    - **[DEF RGBLIST](BASIC-DEF-RGBLIST-Statement)** - Creates a string containing a list of RGB values.
-    - **[DEF TILELIST](BASIC-DEF-TILELIST-Statement)** - Creates a string containing a list of tile numbers.
   - **[DOKE](BASIC-POKE-and-DOKE-Statements)** - Writes an integer to memory.
   - **_FILL Statements_**
     - **[FILL SCREEN](BASIC-FILL-SCREEN-Statement)** - Fill part of or entire tilemap with a single tile and attributes.
@@ -96,27 +87,27 @@
  - **CLOAD {{?}_filename_}|\*_array_** - Load or verify program or load array data from cassette.
  - **CLOSE** - _Not implemented_
  - **[CLS {_fgcolor_,_bgcolor_}](BASIC-CLS-Statement)** - Clear the text screen.
- - **COMPARE (*_array_,*_array_)** - Compare the binary contents of two numeric arrays.
- - **COMPARE ({@_page_,}_address_,{@_page_,}_address_,_length_)** - Compare two blocks of memory.
+ - **[COMPARE (*_array_,*_array_)](BASIC-COMPARE-Function)** - Compare the binary contents of two numeric arrays.
+ - **[COMPARE ({@_page_,}_address_,{@_page_,}_address_,_length_)](BASIC-COMPARE-Function)** - Compare two blocks of memory.
  - **COMPARE (_filespec_,_filespec_)** - _Not implemented_
  - **CONT** - Resume program execution after STOP, Ctrl-C/Escape, or error.
- - **COPY** - Copy text screen to serial printer.
+ - **[COPY](BASIC-COPY-Statement)** - Copy text screen to serial printer.
  - **COPY \*_array_ TO \*array** - _Not implemented_
- - **COPY {@_page_,}_address_,_length_ TO {@_page_,}_address_ {FAST}** - Copy bytes from one section of memory to another.
-   **COPY _filespec_ TO _filespec_** - Copy file to another file.
+ - **[COPY {@_page_,}_address_,_length_ TO {@_page_,}_address_ {FAST}](BASIC-COPY-Statement)** - Copy bytes from one section of memory to another.
+ - **[COPY _filespec_ TO _filespec_](BASIC-COPY-Statement)** - Copy file to another file.
  - **COS(_float_)** - Return cosine of argument.
  - **CSAVE _filename_|\*_array_** - Save program or array data to cassette.
  - **DATA _literal_{,...}** - Define data for `READ` statement.
- - **DATE$** - Return the current date.
- - **DATETIME$** - Return the current date and time.
+ - **[DATE$](BASIC-DATE-and-TIME-Functions)** - Return the current date.
+ - **[DATETIME$](BASIC-DATE-and-TIME-Functions)** - Return the current date and time.
  - **DEC(_hexstring_)** - Convert hexadecimal string to integer.
- - **DEEK({@_page_,}_address_)** - Read integer from memory.
- - **DEF ATTRLIST _strvar_=_attr_,...** - Create a string list of sprite and/or tile attributes.
+ - **[DEEK({@_page_,}_address_)](BASIC-PEEK-and-DEEK-Functions)** - Read integer from memory.
+ - **[DEF ATTRLIST _strvar_=_attr_,...](BASIC-DEF-ATTRLIST-Statement)** - Create a string list of sprite and/or tile attributes.
  - **DEF FN _var_(_var_) = _expression_** - Define user-defined function.
  - **DEF INTLIST _strvar_=_integer_,...** - Create a string list of integers.
- - **DEF PALETTELIST _strvar_=_palette_,...** - Create a string list of palette numbers.
- - **DEF RGBLIST _strvar_=_r_,_g_,_b_;...** - Create a string list of RGB values.
- - **DEF TILELIST _strvar_=_tileno_,...** - Create a string list of palatte indexes.
+ - **[DEF PALETTELIST _strvar_=_palette_,...](BASIC-DEF-PALETTELIST-Statement)** - Create a string list of palette numbers.
+ - **[DEF RGBLIST _strvar_=_r_,_g_,_b_;...](BASIC-DEF-RGBLIST-Statement)** - Create a string list of RGB values.
+ - **[DEF TILELIST _strvar_=_tileno_,...](BASIC-DEF-TILELIST-Statement)** - Create a string list of palatte indexes.
  - **DEF USR=_address_** - _Not implemented_
  - **DIM _array_(_dim_{,...}){,...}** - Create and allocates one or more arrays.
  - **DIR {_dirspec_}** - Display disk directory.
