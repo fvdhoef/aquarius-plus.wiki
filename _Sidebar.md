@@ -12,7 +12,7 @@
     - [Fixes](Fixes)
 ### [Developer Guide](Developer%20Guide)
   - [Artist](Artist-Tools)
-  - [BASIC](plusBASIC-Overview)
+  - [plusBASIC](plusBASIC-Reference-Guide)
   - [C (SDCC)](Software%20Development%20Kit)
   - [Assembly](Assembly%20Language%20Programming)
   - [Technical Reference Manual](Technical-Reference-Manual)
