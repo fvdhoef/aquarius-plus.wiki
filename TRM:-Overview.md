@@ -1,6 +1,4 @@
-# Overview
-
-# Memory map
+## Memory map
 
 | Z80 Memory address | Description | Reg Hex/Int | Initial Register Value                                 |
 | ------------------ | ----------- | ----------- | ------------------------------------------------------ |
