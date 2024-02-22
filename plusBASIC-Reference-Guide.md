@@ -10,7 +10,7 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
 - **[Variable and Arrays](BASIC-Variable-and-Arrays)**
 - **[Line Numbers and Labels](Line-Numbers-and-Labels)**
 
-## Operators ##
+## plusBASIC Operators ##
  - **[- _expression_](BASIC-Expressions-and-Operators)** - Negate expression
  - **[_expression_ + _expression_](BASIC-Expressions-and-Operators)** - Add second expression to first expression
  - **[_expression_ - _expression_](BASIC-Expressions-and-Operators)** - Subtract second expression from first expression
@@ -29,7 +29,7 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - **[_integer_ XOR _integer_](BASIC-Expressions-and-Operators)** - 
  - **[_string_ %% (_expression_{,...})](BASIC-Expressions-and-Operators)** - Perform string substitution.
 
-## Statements and Functions ##
+## plusBASIC Statements and Functions ##
 
  - **ABS(_expression_)** - Return absolute value of expression.
  - :zzz: **ARGS(_index_)** - _Not implemented_
