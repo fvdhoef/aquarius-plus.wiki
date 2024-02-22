@@ -1,4 +1,3 @@
-# **plusBASIC** Programming #
 ***This PAGE is in ACTIVE development. Thank you for your patience as we balance coding with documentation.***
 ## Overview ##
 In many 8-bit systems like the **Aquarius<sup>+</sup>**, the default language for interacting with and programming is **BASIC**. Developed in 1963 by John Kemeney and Thomas Kurtz as a "**B**eginner's **A**ll-purpose **S**ymbolic **I**nstruction **C**ode", BASIC was originally designed as an interactive mainframe timesharing language. It's commands are English-like, and the simplicity of the loops and branching elements are easy for new programmers to grasp.
