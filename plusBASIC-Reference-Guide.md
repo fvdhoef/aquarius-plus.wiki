@@ -182,7 +182,7 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - :zzz: **RESTORE BITMAP|TILEMAP|PALETTE _palette_{,...}** - _Not implemented_
  - **RESTORE SCREEN** - Copy respective screen buffer to current text screen..
  - **RETURN {_expression_{,...}}** - Resume program execution after GOSUB, optionally returning results.
- - :zzz: *[*RGB(_r_,_g_,_b_)](BASIC-RGB-Function)** - _Not implemented_
+ - :zzz: **[RGB(_r_,_g_,_b_)](BASIC-RGB-Function)** - _Not implemented_
  - **[RGB$(_r_,_g_,_b_)](BASIC-RGB-Function)** - Return string representing a single palette entry
  - **RIGHT$(_string_,_len_)** - Return the last up to _byte_ characters of string.
  _ **RND(_integer_)** - Return new or previous psuedo-random number or seeds the random number generator.
