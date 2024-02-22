@@ -28,8 +28,9 @@ If the content above sounds interesting, there are a two environments in which y
   * The **Aquarius<sup>+</sup>** Emulator is actively in development, and new features are added regularly, so check back frequently to ensure that you have the most current version.
 * Physically, using actual [**Aquarius<sup>+</sup>** Hardware](Where-to-Buy)
   * The **Aquarius<sup>+</sup>** is an open-source project. Anyone can buy, sell, adapt, or modify one as they see fit.
-  * The **Aquarius<sup>+</sup> Signature Edition** is currently available to the [Facebook Aquarius<sup>+</sup> User Group](https://www.facebook.com/groups/aquariusplus) for US$250 + CA Sales Tax + Shipping.
-  * Additional resellers of the **Aquarius<sup>+</sup>** will be offering it for sale in September 2023.
+  * The **Aquarius<sup>+</sup> Signature Edition** is currently available on eBay.
+  * The **Aquarius<sup>+</sup> Mini Edition** is currently available on eBay.
+  * Additional resellers of the **Aquarius<sup>+</sup>** typically make their offers available either on eBay or the Facebook Aquarius+ Users Group.
   * Enterprising [**Aquarius<sup>+</sup> Makers**](Maker%20Guide) are encouraged to make and sell their own units.
 
 ## Interacting with the **Aquarius<sup>+</sup>**
