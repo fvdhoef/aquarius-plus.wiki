@@ -105,6 +105,9 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - **LEFT$(_string_,_len_)** - Return the first up to _len_ characters of string.
  - **LEN(_string_)** - Return length of string.
  - **\{LET} _var_=_expression_** - Define and assigns value to variable.
+ - :zzz: **LINE {(x1,y1)}-(x2,y2){,{color}{,B{F}}}}** - Not implemented
+ - :zzz: **LINEH x,y1,y2** - Not implemented
+ - :zzz: **LINEV x1,x2,y** - Not implemented
  - **LIST {_lineref_}** - Display program lines starting at beginning of program or specified line.
  - **LLIST {_lineref_}]** - Outputs program lines to printer starting at beginning of program or specified line.
  - **[LOAD _filespec_](BASIC-LOAD-Statement)** - Load BASIC program into memory.
