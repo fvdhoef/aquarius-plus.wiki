@@ -1,5 +1,3 @@
-# Line Numbers and Labels
-
 ## Line Numbers
 
 Every BASIC program line begins with a line number. Line numbers indicate the order in which the program lines are stored in memory and are also used as references for the `GOTO`, `GOSUB`, `LIST`, `RUN`, and `RESTORE` statements. Line numbers must be in the range 0 through 65529. 
