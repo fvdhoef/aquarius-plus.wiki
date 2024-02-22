@@ -238,8 +238,8 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - **TRIMEXT$(_filespec_)** - Remove extension from filespec.
  - :zzz: **TRIMLEFT$(_string_)** - _Not implemented_
  - :zzz: **TRIMRIGHT$(_string_)** - _Not implemented_
- - **TRON** - Enable line tracing.
- - **TROFF** - Disable line tracing.
+ - **TRON** - Enable line number tracing.
+ - **TROFF** - Disable line number tracing.
  - **[USE CHRSET _0_|_1_|_filespec_](BASIC-CHRSET-Statements#use-chrset)** - Copy specified character set to character RAM.
  - **USR(_expression_)** - Call user-defined machine language routine passing argument and returning result.
  - **VAL(_float_)** - Convert ASCII string to floating point number.
