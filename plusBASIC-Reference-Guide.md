@@ -34,7 +34,7 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - **ABS(_expression_)** - Return absolute value of expression.
  - :zzz: **ARGS(_index_)** - _Not implemented_
  - **[ASC(_string_)](BASIC-ASC-Function)** - Return ASCII value of the first character of _string_.
- - **[ASC$(_hexstring_)](BASIC-ASC-Function)** - Convert _hex_string_ to an ASCII string.
+ - **[ASC$(_hexstring_)](BASIC-ASC-Function)** - Convert _hexstring_ to an ASCII string.
  - **ATN(_float_)** - Return arctangent of argument.
  - **[CALL _address_ {ARGS _hl_,_de_,_bc_,_a_}](BASIC-CALL-Statement)** - Executes machine language routine at address, optionally passing arguments into the associated registers.
  - **CD {_dirname_}** - Display current path or change directory.
@@ -78,13 +78,13 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - **FILEEXT$(_filespec_)** - Extract extension from filespec.
  - **FILL {@_page_},_address_,_oount_,_byte_** - Fill block of memory with byte.
  - **FILL {@_page_},_address_,_oount_,WORD _integer_** - Fill block of memory with integer.
- - **[FILL SCREEN {(_x_,y_)-(_x_,_y_)} {CHR _character_} {COLOR fgcolor, bgcolor}](BASIC-FILL-SCREEN-Statement)** - Fill screen with character and/or colors.
- - **[FILL TILEMAP {(_x_,y_)-(_x_,_y_)} TILE _tileno_ {ATTR _attrs_} {PALETTE _palette_}](BASIC-FILL-TILEMAP-Statement)** - Fill tilemap with specified tile, attributes and palette.
+ - **[FILL SCREEN {(_x_,_y_)-(_x_,_y_)} {CHR _character_} {COLOR fgcolor, bgcolor}](BASIC-FILL-SCREEN-Statement)** - Fill screen with character and/or colors.
+ - **[FILL TILEMAP {(_x_,_y_)-(_x_,_y_)} TILE _tileno_ {ATTR _attrs_} {PALETTE _palette_}](BASIC-FILL-TILEMAP-Statement)** - Fill tilemap with specified tile, attributes and palette.
  - **FOR _var_=_expression_ TO _expression_ {STEP _expression_]** - Initiate a _FOR_ loop.
  - **FRE(_float_|_string_)** - Return amount of unused variable and array or string space (after forcing garage collection).
  - **GET ARGS _var_{,...}** - Read arguments from argument list after `GOSUB`.
- - **[GET SCREEN (_x_,y_)-(_x_,_y_) {CHR|ATTR} \*_array_|^_strvar_](BASIC-GET-SCREEN-Statement)** - Copy text screen clip to array or string variable.
- - **[GET TILEMAP (_x_,y_)-(_x_,_y_) \*_array_|^_strvar_](BASIC-GET-TILEMAP-Statement)** - Copy tilemap clip to array or string variable.
+ - **[GET SCREEN (_x_,_y_)-(_x_,_y_) {CHR|ATTR} \*_array_|^_strvar_](BASIC-GET-SCREEN-Statement)** - Copy text screen clip to array or string variable.
+ - **[GET TILEMAP (_x_,_y_)-(_x_,_y_) \*_array_|^_strvar_](BASIC-GET-TILEMAP-Statement)** - Copy tilemap clip to array or string variable.
  - **GETCHRSET** - Return character set currently in use.
  - **GETKEY** - Wait for key an return ASCII code.
  - **GETKEY$**  - Wait for key and return as string.
@@ -102,7 +102,7 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - **INKEY** - Return ASCII code of most recently pressed key.
  - **INKEY$** - Return most recently pressed key as string.
  - **INPUT {_stringliteral_;}_var_{,...}** - Prompt for keyboard input and assigns entries to variables.
- - **INSTR({_offset_,}_haystack_,_needle)** - Search for string _needle_ in string _haystack_.
+ - **INSTR({_offset_,}_haystack_,_needle_)** - Search for string _needle_ in string _haystack_.
  - **JOY(_stick_)** - Read one or both game controllers.
  - **[KEY(_keycode_)](BASIC-KEY-Function)** - Check if key is currently pressed.
  - **LEFT$(_string_,_len_)** - Return the first up to _len_ characters of string.
@@ -129,11 +129,11 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - **[LOCATE _x_,_y_](BASIC-LOCATE-Statement)** - Move text cursor to specified position.
  - **LOG(_float_)** - Return natural logarithm of argument.
  - **LOOP PT3 {_filespec_}** - Play specified or previously loaded PT3 track repeatedly.
- - **LPOS(_expression__)** - Return current column position of printer.
+ - **LPOS(_expression_)** - Return current column position of printer.
  - **LPRINT TAB(_integer_)|SPC(_integer_)|_expression_|;|,{...}** - Output data to printer.
  - :zzz:**MENU** - Not implemented
  - **MID$(string,start{,len})** - Return first up to len or all remaining characters starting at character start of string.
- - :zzz:**MID$(strvar,start_{,len})=string** - Not implemented
+ - :zzz:**MID$(_strvar_,_start_{,len})=string** - Not implemented
  - **MKDIR _dirname_** - Create directory.
  - **MOUSEB** - Return mouse button state
  - **MOUSEW** - Return mouse wheel delta
@@ -165,7 +165,7 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - **[POKE SCREEN _address_,_byte_](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements)** - Write byte to screen RAM.
  - **[POKE SCREEN _address_,_string_](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements)** - Write string to screen RAM.
  - **POINT(_x_,_y_)** - Return status of bloxel.
- - **POS(_expression__)** - Return current cursor column on printer.
+ - **POS(_expression_)** - Return current cursor column on printer.
  - **PRESET (_x_,_y_)** - Erase bloxel from screen.
  - :zzz: **PRESETB (_x_,_y_)** - _Not implemented_
  - **PRINT TAB(_integer_)|SPC(_integer_)|_expression_|;|,{...}** - Display data on screen.
@@ -173,8 +173,8 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - :zzz: **PSG _register_,_byte_{;...}** - Not implemented
  - **PSET (_x_,_y_)** - Draw bloxel on screen.
  - :zzz: **PSETB (_x_,_y_)** - _Not implemented_
- - **[PUT SCREEN (_x_,y_) {CHR|ATTR} \*_array_|^_strvar_](BASIC-PUT-SCREEN-Statement)** - Copy clip from array or string variable to text screen.
- - **[PUT TILEMAP (_x_,y_) \*_array_|^_strvar_](BASIC-PUT-TILEMAP-Statement)** - Copy clip from array or string variable to tilemap.
+ - **[PUT SCREEN (_x_,_y_) {CHR|ATTR} \*_array_|^_strvar_](BASIC-PUT-SCREEN-Statement)** - Copy clip from array or string variable to text screen.
+ - **[PUT TILEMAP (_x_,_y_) \*_array_|^_strvar_](BASIC-PUT-TILEMAP-Statement)** - Copy clip from array or string variable to tilemap.
  - **READ _var_{,...}** - Read values from data statements into variables.
  - **REM _text_** - Denotes comment.
  - **RENAME _filespec_ TO _filespec_** - Rename file or directory
@@ -220,7 +220,7 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - **SGN(_expression_)** - Return signum of expression.
  - **SIN(_float_)** - Return sine of argument.
  - **SOUND (_duration_,_frequency_)** - Generate a tone through the television speaker.
- - **SQR(_float)** - Return square root of argument.
+ - **SQR(_float_)** - Return square root of argument.
  - :zzz: **STASH BITMAP|TILEMAP|PALETTE _palette_{,...}** - _Not implemented_
  - **STASH SCREEN** - Copy current text screen to respective screen buffer.
  - **STOP** - Interrupt program execution.
