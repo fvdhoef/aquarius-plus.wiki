@@ -97,7 +97,7 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - **[HEX$(_string_)](BASIC-HEX-Function)** - Convert ASCII string into hexadecimal string.
  - **IF _expression_ GOTO _linefref_|THEN _lineno_|_statement_** - Branch to line or execute statements if expression evaluates to true.
  - **[IN(_port_)](BASIC-IN-Function)** - Read a Z80 I/O port.
- - **INDEX(*array,string)** - Search for element of array
+ - **INDEX(\*array,string)** - Search for element of array
  - **INT(_expression_)** - Return expression rounded down to nearest integer.
  - **INKEY** - Return ASCII code of most recently pressed key.
  - **INKEY$** - Return most recently pressed key as string.
@@ -131,7 +131,9 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - **LOOP PT3 {_filespec_}** - Play specified or previously loaded PT3 track repeatedly.
  - **LPOS(_expression__)** - Return current column position of printer.
  - **LPRINT TAB(_integer_)|SPC(_integer_)|_expression_|;|,{...}** - Output data to printer.
- - **MID$(_string_,_start_{,_len_})** - Return first up to _len_ or all remaining characters starting at character _start_ of string.
+ - :zzz:**MENU** - Not implemented
+ - **MID$(string,start{,len})** - Return first up to len or all remaining characters starting at character start of string.
+ - :zzz:**MID$(strvar,start_{,len})=string** - Not implemented
  - **MKDIR _dirname_** - Create directory.
  - **MOUSEB** - Return mouse button state
  - **MOUSEW** - Return mouse wheel delta
@@ -188,7 +190,7 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - :zzz: **[RGB(_r_,_g_,_b_)](BASIC-RGB-Function)** - _Not implemented_
  - **[RGB$(_r_,_g_,_b_)](BASIC-RGB-Function)** - Return string representing a single palette entry
  - **RIGHT$(_string_,_len_)** - Return the last up to _byte_ characters of string.
- _ **RND(_integer_)** - Return new or previous psuedo-random number or seeds the random number generator.
+ - **RND(_integer_)** - Return new or previous psuedo-random number or seeds the random number generator.
  - **RUN {_lineref_}** - Start program execution at first or specified line.
  - **RUN _filespec_** - Load and runs specified program, cartridge image, or FPGA core.
  - **[SAVE _filespec_ {ASC}](BASIC-SAVE-Statement)** - Save BASIC program to CAQ or ASCII file.
