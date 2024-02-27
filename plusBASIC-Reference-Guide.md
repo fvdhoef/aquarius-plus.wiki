@@ -104,7 +104,7 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - **INPUT {_stringliteral_;}_var_{,...}** - Prompt for keyboard input and assigns entries to variables.
  - **INSTR({_offset_,}_haystack_,_needle)** - Search for string _needle_ in string _haystack_.
  - **JOY(_stick)** - Read one or both game controllers.
- - **KEY(_keycode_)** - Check if key is currently pressed.
+ - *[*KEY(_keycode_)](BASIC-KEY-Function)** - Check if key is currently pressed.
  - **LEFT$(_string_,_len_)** - Return the first up to _len_ characters of string.
  - **LEN(_string_)** - Return length of string.
  - **\{LET} _var_=_expression_** - Define and assigns value to variable.
