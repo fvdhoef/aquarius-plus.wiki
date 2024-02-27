@@ -40,6 +40,7 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - **CD {_dirname_}** - Display current path or change directory.
  - **CD$** - Return current path.  
  - **CHR$(_byte_)** - Convert ASCII value to string.
+ - :zzz:**CIRCLE (x,y),radius{,{color}{,{start},{end}{,aspect}}}** - Not implemented
  - **CLEAR {_integer_{,_address_}}** - Clear all variables, optionally allocating string text space and top of BASIC RAM.
  - **CLOAD {{?}_filename_}|\*_array_** - Load or verify program or load array data from cassette.
  - :zzz: **CLOSE** - _Not implemented_
