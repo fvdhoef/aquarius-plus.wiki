@@ -4,21 +4,32 @@
 
 ***
 
-**FORMAT:** KEY ( _kbd-matrix-idx_ )
+**FORMAT:** KEY ( _keycode_ )
 
 **Action:** Returns a logical value (0 = FALSE, !0 = TRUE) when the key indicated by _kbd-matrix-idx_
-  - _kbd-matrix-idx_ is the matrix index value of the key to check
-```
-'=',$08,':',$0D,';','.',$9D,$7F ; Backspace, Return, INS DEL |  0, 1, 2, 3, 4, 5, 6, 7,
-'-','/','0','p','l',',',$8F,$8E ; CsrUp, CsrRt               |  8, 9,10,11,12,13,14,15,
-'9','o','k','m','n','j',$9E,$9F ; CsrLf, CsrDn               | 16,17,18,19,20,21,22,23,
-'8','i','7','u','h','b',$9B,$9A ; Home, End                  | 24,25,26,27,28,29,30,31,
-'6','y','g','v','c','f',$8A,$8B ; PgUp, PgDn                 | 32,33,34,35,36,37,38,39,
-'5','t','4','r','d','x',$89,$88 ; Pause, PrtScr              | 40,41,42,43,44,45,46,47,
-'3','e','s','z',' ','a',$9C,$8C ; Menu, Tab                  | 48,49,50,51,52,53,54,55,
-'2','w','1','q', 0 , 0 , 0 , 0  ;                            | 56,57,58,59,60,61,62,63
-```
-  - Illegal Quantity error results if the _keyboard-matrix-index_ is not between 0-63.
+  - _keycode_ is the key matrix index code of the key to check
+
+| Code |  Key   |   | Code |  Key   |   | Code |  Key  |   | Code |  Key  |
+| :--: | :---:  | - | :--: | :---:  | - | :--: | :---: | - | :--: | :---: |
+|   0  |   =    |   |  16  |   9    |   |  32  |   6   |   |  48  |   3   |
+|   1  |  <--   |   |  17  |   O    |   |  33  |   Y   |   |  49  |   E   |
+|   2  |   :    |   |  18  |   K    |   |  34  |   G   |   |  50  |   S   |
+|   3  | Return |   |  19  |   M    |   |  35  |   V   |   |  51  |   Z   |
+|   4  |  ;     |   |  20  |   N    |   |  36  |   C   |   |  52  | Space |
+|   5  |  .     |   |  21  |   J    |   |  37  |   F   |   |  53  |   A   |
+|   6  | Insert |   |  22  | CsrLf  |   |  38  |  PgUp |   |  54  |  Menu |
+|   7  | Delete |   |  23  | CsrDn  |   |  39  |  PgDn |   |  55  |  Tab  |
+|   8  |   -    |   |  24  |   8    |   |  40  |   5   |   |  56  |   2   |
+|   9  |   /    |   |  25  |   I    |   |  41  |   T   |   |  57  |   W   |
+|  10  |   0    |   |  26  |   7    |   |  42  |   4   |   |  58  |   1   |
+|  11  |   P    |   |  27  |   U    |   |  43  |   R   |   |  59  |   Q   |
+|  12  |   L    |   |  28  |   H    |   |  44  |   D   |   |  60  | Shift |
+|  13  |   ,    |   |  29  |   B    |   |  45  |   X   |   |  61  | Ctrl  |
+|  14  | CsrUp  |   |  30  |  Home  |   |  46  | Pause |   |  62  |  Alt  |
+|  15  | CrsRt  |   |  31  |  End   |   |  47  | PrtSc |   |  63  |  GUI  |
+
+
+  - Illegal Quantity error results if _keycode_ is not between 0-63.
 
 ***Examples:***
 
