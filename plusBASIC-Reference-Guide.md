@@ -127,7 +127,7 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - **NEXT {_var_,...}** - Terminate one or more _FOR_ loops.
  - **NEW** - Delete program and clears all variables.
  - **NOT _integer_** - Return bitwise NOT of _integer_**
- - **[ON _integer_ GOSUB _lineref_,...](BASIC-ON-Statement)** - `GOSUB` one of several line numbers based on _expression_.** - Return bitwise NOT o
+ - **[ON _integer_ GOSUB _lineref_,...](BASIC-ON-Statement)** - `GOSUB` one of several line numbers based on _expression_.
  - **[ON _integer_ GOTO _lineref_,...](BASIC-ON-Statement)** - `GOTO` one of several line numbers based on _expression_.
  - **[ON ERROR GOTO _lineref_](BASIC-ON-Statement)** - Enable or disable error trapping.
  - :zzz: **OPEN** - _Not implemented_
