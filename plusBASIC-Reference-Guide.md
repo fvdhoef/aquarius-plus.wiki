@@ -11,23 +11,10 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
 - **[Line Numbers and Labels](Line-Numbers-and-Labels)**
 
 ## plusBASIC Operators ##
- - **[- _expression_](BASIC-Expressions-and-Operators)** - Negate expression
- - **[_expression_ + _expression_](BASIC-Expressions-and-Operators)** - Add second expression to first expression
- - **[_expression_ - _expression_](BASIC-Expressions-and-Operators)** - Subtract second expression from first expression
- - **[_expression_ \* _expression_](BASIC-Expressions-and-Operators)** - Multiply first expression by second expression
- - **[_expression_ / _expression_](BASIC-Expressions-and-Operators)** - Divide  first expression by second expression
- - **[_expression_ ^ _expression_](BASIC-Expressions-and-Operators)** - Raise first expression to power second expression
- - **[_expression_ > _expression_](BASIC-Expressions-and-Operators)** - 
- - **[_expression_ = _expression_](BASIC-Expressions-and-Operators)** - 
- - **[_expression_ < _expression_](BASIC-Expressions-and-Operators)** - 
- - **[_expression_ >= _expression_](BASIC-Expressions-and-Operators)** - 
- - **[_expression_ <= _expression_](BASIC-Expressions-and-Operators)** - 
- - **[NOT _integer_](BASIC-Expressions-and-Operators)** - 
- - **[_expression_ MOD _expression_](BASIC-Expressions-and-Operators)** - 
- - **[_integer_ AND _integer_](BASIC-Expressions-and-Operators)** - 
- - **[_integer_ OR _integer_](BASIC-Expressions-and-Operators)** - 
- - **[_integer_ XOR _integer_](BASIC-Expressions-and-Operators)** - 
- - **[_string_ %% (_expression_{,...})](BASIC-Expressions-and-Operators)** - Perform string substitution.
+ - **[Arithmetic Operators](BASIC-Expressions-and-Operators#arithmetic-operators)** - '+' '-' '*' '/' 'MOD' '^' 
+ - **[Relational Operators](BASIC-Expressions-and-Operators#relational-operators)** - '=' '<>' '<' '>' '<=' '>=' 
+ - **[Logical Operators](BASIC-Expressions-and-Operators#logical-operators)** - 'NOT' 'OR' 'AND' 'XOR'
+ - **[String Operators](BASIC-Expressions-and-Operators#string-operations)** - '+' '%'  
 
 ## plusBASIC Statements and Functions ##
 
