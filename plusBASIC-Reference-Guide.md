@@ -61,8 +61,7 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - **END** - Terminate program execution.
  - **EVAL(_string_)** - Evaluate expression in string.
  - **EXP(_float_)** - Return argument to the power of mathematical constant _e_.
- - **FILEDIR$(_filespec_)** - Extract path from filespec. 
- - **FILEEXT$(_filespec_)** - Extract extension from filespec.
+ - **FILEDIR$() and FILEEXT$()** - Extract path or extension from filespec.
  - **FILL {@_page_},_address_,_oount_,_byte_** - Fill block of memory with byte.
  - **FILL {@_page_},_address_,_oount_,WORD _integer_** - Fill block of memory with integer.
  - **[FILL SCREEN {(_x_,_y_)-(_x_,_y_)} {CHR _character_} {COLOR fgcolor, bgcolor}](BASIC-FILL-SCREEN-Statement)** - Fill screen with character and/or colors.
@@ -73,8 +72,7 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - **[GET SCREEN (_x_,_y_)-(_x_,_y_) {CHR|ATTR} \*_array_|^_strvar_](BASIC-GET-SCREEN-Statement)** - Copy text screen clip to array or string variable.
  - **[GET TILEMAP (_x_,_y_)-(_x_,_y_) \*_array_|^_strvar_](BASIC-GET-TILEMAP-Statement)** - Copy tilemap clip to array or string variable.
  - **GETCHRSET** - Return character set currently in use.
- - **GETKEY** - Wait for key an return ASCII code.
- - **GETKEY$**  - Wait for key and return as string.
+ - **GETKEY and GETKEY$** - Wait for key and return as ASCII code or string.
  - **[GETPALETTE$(_palette_)](BASIC-GET-TILEMAP-Statement)** - Return palette contents.
  - **[GETSPRITE$(_spritedef_)](BASIC-GETSPRITE-Function)** - Return attributes of each spritle in the spritedef.
  - **[GETTILE$(_tileno_)](BASIC-GETTILE-Function)** - Return tile pixels.
@@ -215,27 +213,21 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - **STR$(_float_)** - Convert floating point number to ASCII string.
  - **STRING$(_length_{,_byte_|_string_})** - Create string of repeated character.
  - **STRPTR(_strvar_)** - Return address of text for string variable.
- - **SWAP BITMAP|TILEMAP|PALETTE _palette_{,...}** - _Not implemented_
+ - **SWAP BITMAP|TILEMAP** - _Not implemented_
  - **SWAP SCREEN** - Stop current text screen with respective screen buffer.
  - :zzz: **SWAP VARS _var_,_var_** - _Not implemented_
  - **TAN(_float_)** - Return tangent of argument.
  - **TILEMAP(_x_,_y_)** - Return tile index and properties in tile cell.
- - **TILEMAPX** - Return X-offset of tilemap.
- - **TILEMAPY** - Return X-offset of tilemap.
+ - **TILEMAPX and TILEMAPY** - Return X-offset and Y-offset of tilemap.
  - **[TIME$](BASIC-DATE-and-TIME-Functions)** - Return the current time.
  - **[TIMER](BASIC-TIMER-Pseudovariable)** - Return timer count.
  - **[TIMER = _expression_](BASIC-TIMER-Pseudovariable)** - Set and start jiffy timer.
- - :zzz: **TRIM$(_string_)** - _Not implemented_
- - **TRIMDIR$(_filespec_)** - Remove path from filespec.
- - **TRIMEXT$(_filespec_)** - Remove extension from filespec.
- - :zzz: **TRIMLEFT$(_string_)** - _Not implemented_
- - :zzz: **TRIMRIGHT$(_string_)** - _Not implemented_
- - **TRON** - Enable line number tracing.
- - **TROFF** - Disable line number tracing.
+ - **TRIM$(), TRIML$(), and TRIMR$()** - Remove characters from left, right, or both ends of string.
+ - **TRIMDIR$() and TRIMEXT$()** - Remove path or extension from filespec.
+ - **TRON and TROFF** - Enable or disable line number tracing.
  - **[USE CHRSET _0_|_1_|_filespec_](BASIC-CHRSET-Statements#use-chrset)** - Copy specified character set to character RAM.
  - **USR(_expression_)** - Call user-defined machine language routine passing argument and returning result.
  - **VAL(_float_)** - Convert ASCII string to floating point number.
  - **VARPTR(_var{$}_|_var{$}(...)_|\*_array{$}_)** - Return address of variable, array element, or array
- - **VER(_expression_)** - Return System or plusBASIC version as integer.
- - **VER$(_expression_)** - Return System or plusBASIC version as printable string.
+ - **VER() and VER$()** - Return System or plusBASIC version as integer or printable string.
  - :zzz: **WRITE** - _Not implemented_
