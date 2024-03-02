@@ -133,7 +133,7 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - :zzz: **OPEN** - _Not implemented_
  - **[OUT _port_,_byte_](BASIC-OUT-Statement)** - Write to a Z80 port.
  - **[PAUSE](BASIC-PAUSE-Statement)** - Halt program execution until key is pressed.
- - **[PAUSE _jiffies_](BASIC-PAUSE-Statement)** - _Not implemented_
+ - :zzz:**[PAUSE _jiffies_](BASIC-PAUSE-Statement)** - _Not implemented_
  - **PAUSE PT3** - Pause currently playing PT3 track.
  - **[PEEK({@_page_,}_address_)](BASIC-PEEK-and-DEEK-Functions)** - Read byte from memory.
  - **[PEEK$({@_page_,}_address_,_length_)](BASIC-PEEK-and-DEEK-Functions)** - Read string from memory.
