@@ -6,7 +6,7 @@
 
 **FORMAT:** KEY ( _keycode_ )
 
-**Action:** Returns a logical value (0 = FALSE, !0 = TRUE) when the key indicated by _keycode_ is pressed.
+**Action:** Returns a logical value (0 = FALSE, !0 = TRUE) when the key indicated by _keycode_ is pressed. **Note that _keycode_ is not the CHR code!**
   - _keycode_ is the key matrix index code of the key to check
 
 | Code |  Key   |   | Code |  Key   |   | Code |  Key  |   | Code |  Key  |
