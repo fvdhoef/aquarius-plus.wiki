@@ -158,6 +158,8 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - :zzz: **PSG _register_,_byte_{;...}** - Not implemented
  - **PSET (_x_,_y_)** - Draw bloxel on screen.
  - :zzz: **PSETB (_x_,_y_)** - _Not implemented_
+ - **PT3LOOP** - Return -1 if PT3 is set to loop, else 0.
+ - **PT3STATUS** - Return -1 if PT3 is playing, else 0.
  - **[PUT SCREEN (_x_,_y_) {CHR|ATTR} \*_array_|^_strvar_](BASIC-PUT-SCREEN-Statement)** - Copy clip from array or string variable to text screen.
  - **[PUT TILEMAP (_x_,_y_) \*_array_|^_strvar_](BASIC-PUT-TILEMAP-Statement)** - Copy clip from array or string variable to tilemap.
  - **READ _var_{,...}** - Read values from data statements into variables.
