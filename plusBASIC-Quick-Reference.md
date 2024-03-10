@@ -21,7 +21,8 @@
  
 ## Statement and functions
  - **ABS(_expression_)** - Return absolute value of expression.
- - **ARGS(_index_)** - _Not implemented_
+ - **ARGS** - Return number of RUN arguments
+ - **ARGS$(_index_)** - Return RUN argument number _index_.
  - **ASC(_string_)** - Return ASCII value of the first character of _string_.
  - **ASC$(_hexstring_)** - Convert _hex_string_ to an ASCII string.
  - **ATN(_float_)** - Return arctangent of argument.
@@ -31,6 +32,8 @@
  - **CHR$(_byte_)** - Convert ASCII value to string.
  - **CIRCLE (_x_,_y_),_radius_{,{_color_}{,{_start_},{_end_}{,_aspect_}}}** - _Not implemented_
  - **CLEAR {_integer_{,_address_}}** - Clear all variables, optionally allocating string text space and top of BASIC RAM.
+ - **CLEAR BITMAP {_fgcolor_,_bgcolor_}** - Clear 1bpp bitmap screen
+ - **CLEAR BITMAPC** - _Not implemented_
  - **CLOAD {{?}_filename_}|\*_array_** - Load or verify program or load array data from cassette.
  - **CLOSE** - _Not implemented_
  - **CLS {_fgcolor_,_bgcolor_}** - Clear the text screen.
@@ -61,13 +64,15 @@
  - **DOKE {@_page_,}_address_,_integer_** - Write integer to memory.
  - **EDIT {_lineref_}** - _Not implemented_
  - **END** - Terminate program execution.
- - **ERASE \*array{,\*array...}** - Delete arrays.
+ - **ERASE _\*array_{,_\*array_...}** - Delete arrays.
  - **EVAL(_string_)** - Evaluate expression in string.
  - **EXP(_float_)** - Return argument to the power of mathematical constant _e_.
  - **FILEDIR$(_filespec_)** - Extract path from filespec. 
  - **FILEEXT$(_filespec_)** - Extract extension from filespec.
  - **FILL {@_page_},_address_,_oount_,_byte_** - Fill block of memory with byte.
  - **FILL {@_page_},_address_,_oount_,WORD _integer_** - Fill block of memory with integer.
+ - **FILL BITMAP {BYTE _byte_} {COLOR _fgcolor_, _bgcolor_}** - Fill 1bpp bitmap with byte and/or colormap to colors
+ - **FILL BITMAPC COLOR _color_** - _Not implemented_**
  - **FILL SCREEN {(_x_,y_)-(_x_,_y_)} {CHR _character_} {COLOR fgcolor, bgcolor}** - Fill screen with character and/or colors.
  - **FILL TILEMAP {(_x_,y_)-(_x_,_y_)} TILE _tileno_{ ATTR _attrs_}{ PALETTE _palette_}** - Fill tilemap with specified tile, attributes and palette.
  - **FOR _var_=_expression_ TO _expression_ {STEP _expression_]** - Initiate a _FOR_ loop.
@@ -94,7 +99,7 @@
  - **INPUT {_stringliteral_;}_var_{,...}** - Prompt for keyboard input and assigns entries to variables.
  - **INSTR({_offset_,}_haystack_,_needle)** - Search for string _needle_ in string _haystack_.
  - **JOY(_stick)** - Read one or both game controllers.
- - **KEY(_keycode_)** - Check if key is currently pressed.
+ - **KEY({_keycode_|_string_})** - Check if key is currently pressed.
  - **LEFT$(_string_,_len_)** - Return the first up to _len_ characters of string.
  - **LEN(_string_)** - Return length of string.
  - **\{LET} _var_=_expression_** - Define and assigns value to variable.
@@ -147,21 +152,27 @@
  - **PEEKSCREEN$(_address_,_length_)** - Read string from screen RAM.
  - **PLAY PT3 {_filespec_}** - Play specified or previously loaded PT3 track.
  - **PLAY SAMPLE @_page_,_address_** - Play digital sample from previously loaded file.
+ - **POINT(_x_,_y_)** - Return status of bloxel.
+ - **POINTB(_x_,_y_)** - Return status of pixel in 1bpp screen.
+ - **POINTC(_x_,_y_)** - Return status of pixel in 4bpp screen.
  - **POKE {@_page_,}_address_,_byte_** - Write byte to memory.
  - **POKE {@_page_,}_address_,_string_** - Write string to memory.
  - **POKE COLOR _address_,_byte_** - Write byte to color RAM.
  - **POKE COLOR _address_,_string_** - Write string to color RAM.
  - **POKE SCREEN _address_,_byte_** - Write byte to screen RAM.
  - **POKE SCREEN _address_,_string_** - Write string to screen RAM.
- - **POINT(_x_,_y_)** - Return status of bloxel.
  - **POS(_expression__)** - Return current cursor column on printer.
  - **PRESET (_x_,_y_)** - Erase bloxel from screen.
- - **PRESETB (_x_,_y_)** - _Not implemented_
+ - **PRESETB (_x_,_y_)** - Erase pixel from 1bpp bitmap screen.
+ - **PRESETC (_x_,_y_)** - Erase pixel from 4bpp bitmap screen.
  - **PRINT TAB(_integer_)|SPC(_integer_)|_expression_|;|,{...}** - Display data on screen.
  - **PSG _register_,_byte_{,...}** - Write bytes to PSG register
  - **PSG _register_,_byte_{;...}** - Not implemented
- - **PSET (_x_,_y_)** - Draw bloxel on screen.
- - **PSETB (_x_,_y_)** - _Not implemented_
+ - **PSET (_x_,_y_)** - Draw bloxel on text screen.
+ - **PSETB (_x_,_y_)** - Draw pixel on 1bpp bitmap screen.
+ - **PSETC (_x_,_y_),_color_** - Draw pixel from 4bpp bitmap screen.
+ - **PT3LOOP** - Return -1 if PT3 is set to loop, else 0.
+ - **PT3STATUS** - Return -1 if PT3 is playing, else 0.
  - **PUT SCREEN (_x_,y_) {CHR|ATTR} \*_array_|^_strvar_** - Copy clip from array or string variable to text screen.
  - **PUT TILEMAP (_x_,y_) \*_array_|^_strvar_** - Copy clip from array or string variable to tilemap.
  - **READ _var_{,...}** - Read values from data statements into variables.
@@ -197,6 +208,7 @@
  - **SET FNKEY _key_ TO _string_** - Set auto-typed text when function key is pressed.
  - **SET KEY _mode_** - Set alternate keyboard port mode.
  - **SET PALETTE _palette_{,_index_} TO _rgblist_** - Set palette entries.
+ - **SET PT3 {ON|OFF}** - Set loop status of active or paused PT3 track.
  - **SET SAVE ASC ON|OFF** - Enable or disable forced saving of BASIC programs in ASCII format.
  - **SET SPRITE _spritedef_ {ON|OFF} {POS _x_,_y_} {TILE _tilelist_} {PALETTE _palettelist_} {ATTR _attrlist_}** - Set sprite properties.
  - **SET SPRITE _spritedef_ TILECLIP \*_array_|^_strvar_** - Set sprite to tile indexes and properties in tilemap clip.
@@ -235,7 +247,7 @@
  - **TRON** - Enable line tracing.
  - **TROFF** - Disable line tracing.
  - **USE CHRSET _0_|_1_|_filespec_** - Copy specified character set to character RAM.
- - **USR(_expression_)** - Call user-defined machine language routine.
+ - **USR(_expression_)** - Call user-defined machine language routine passing argument and returning result.
  - **VAL(_float_)** - Convert ASCII string to floating point number.
  - **VARPTR(_var{$}_|\*_array{$}_)** - Return address of variable, array element, or array
  - **VER(_expression_)** - Return System or plusBASIC version as integer.
