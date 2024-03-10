@@ -221,7 +221,7 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - **TRIMDIR$() and TRIMEXT$()** - Remove path or extension from filespec.
  - **TRON and TROFF** - Enable or disable line number tracing.
  - **[USE CHRSET](BASIC-CHRSET-Statements#use-chrset)** - Copy specified character set to character RAM.
- - **USR() - Call user-defined machine language routine passing argument and returning result.
+ - **USR()** - Call user-defined machine language routine passing argument and returning result.
  - **VAL()** - Convert ASCII string to floating point number.
  - **VARPTR()** - Return address of variable, array element, or array
  - **VER() and VER$()** - Return System or plusBASIC version as integer or printable string.
