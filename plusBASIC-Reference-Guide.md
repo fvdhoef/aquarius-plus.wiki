@@ -33,6 +33,7 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - **CHR$(_byte_)** - Convert ASCII value to string.
  - :zzz:**CIRCLE (x,y),radius{,{color}{,{start},{end}{,aspect}}}** - Not implemented
  - **CLEAR {_integer_{,_address_}}** - Clear all variables, optionally allocating string text space and top of BASIC RAM.
+ - **CLEAR BITMAP and CLEAR BITMAPC** - Clear 1bpp and 4bpp bitmap screens.
  - **CLOAD {{?}_filename_}|\*_array_** - Load or verify program or load array data from cassette.
  - :zzz: **CLOSE** - _Not implemented_
  - **[CLS {_fgcolor_,_bgcolor_}](BASIC-CLS-Statement)** - Clear the text screen.
@@ -68,6 +69,7 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - **FILEDIR$() and FILEEXT$()** - Extract path or extension from filespec.
  - **FILL {@_page_},_address_,_oount_,_byte_** - Fill block of memory with byte.
  - **FILL {@_page_},_address_,_oount_,WORD _integer_** - Fill block of memory with integer.
+ - **FILL BITMAP and FILL BITMAPC** - Fill 1bpp and 4bpp bitmap screens with specified color(s).
  - **[FILL SCREEN {(_x_,_y_)-(_x_,_y_)} {CHR _character_} {COLOR fgcolor, bgcolor}](BASIC-FILL-SCREEN-Statement)** - Fill screen with character and/or colors.
  - **[FILL TILEMAP {(_x_,_y_)-(_x_,_y_)} TILE _tileno_ {ATTR _attrs_} {PALETTE _palette_}](BASIC-FILL-TILEMAP-Statement)** - Fill tilemap with specified tile, attributes and palette.
  - **FOR _var_=_expression_ TO _expression_ {STEP _expression_]** - Initiate a _FOR_ loop.
@@ -153,15 +155,13 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - **[POKE COLOR _address_,_string_](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements)** - Write string to color RAM.
  - **[POKE SCREEN _address_,_byte_](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements)** - Write byte to screen RAM.
  - **[POKE SCREEN _address_,_string_](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements)** - Write string to screen RAM.
- - **POINT(_x_,_y_)** - Return status of bloxel.
+ - **POINT, POINTB, and POINTC** - Return status of bloxel or pixel.
  - **POS(_expression_)** - Return current cursor column on printer.
- - **PRESET (_x_,_y_)** - Erase bloxel from screen.
- - :zzz: **PRESETB (_x_,_y_)** - _Not implemented_
+ - **PRESET, PRESETB, and PRESETC** - Erase bloxel or pixel from screen.
  - **PRINT TAB(_integer_)|SPC(_integer_)|_expression_|;|,{...}** - Display data on screen.
  - **PSG _register_,_byte_{,...}** - Write bytes to PSG register
  - :zzz: **PSG _register_,_byte_{;...}** - Not implemented
- - **PSET (_x_,_y_)** - Draw bloxel on screen.
- - :zzz: **PSETB (_x_,_y_)** - _Not implemented_
+ - **PSET, PSETB, and PSETC** - Draw bloxel or pixel on screen.
  - **PT3LOOP** - Return -1 if PT3 is set to loop, else 0.
  - **PT3STATUS** - Return -1 if PT3 is playing, else 0.
  - **[PUT SCREEN (_x_,_y_) {CHR|ATTR} \*_array_|^_strvar_](BASIC-PUT-SCREEN-Statement)** - Copy clip from array or string variable to text screen.
