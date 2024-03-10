@@ -53,7 +53,7 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - :zzz: **DEF USR=_address_** - _Not implemented_
  - **DIM** - Create and allocates one or more arrays.
  - **DIR** - Display disk directory.
- - **DOKE](BASIC-POKE-and-DOKE-Statements)** - Write integer to memory.
+ - **[DOKE](BASIC-POKE-and-DOKE-Statements)** - Write integer to memory.
  - :zzz: **EDIT** - _Not implemented_
  - **END** - Terminate program execution.
  - **EVAL()** - Evaluate expression in string.
