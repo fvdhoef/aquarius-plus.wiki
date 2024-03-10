@@ -195,8 +195,8 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - **[SET SPRITE _spritedef_ TO _proplist_](BASIC-SETSPRITE-Statement)** - Set sprite properties from combined properties list.
  - **[SET SPRITE \* OFF|CLEAR](BASIC-SETSPRITE-Statement)** - Disable or clears all sprites.
  - **[SET TILE](BASIC-SET-TILE-Statement)** - Write tile definition video RAM.
- - **[SET TILEMAP** - Set tilemap cell to specified attributes
- - **[SET TILEMAP OFFSET)** - Scroll tilemap to specified position.
+ - **[SET TILEMAP](BASIC-SET-TILEMAP-Statement)** - Set tilemap cell to specified attributes
+ - **[SET TILEMAP OFFSET](BASIC-SET-TILEMAP-Statement)** - Scroll tilemap to specified position.
  - **SGN()** - Return signum of expression.
  - **SIN()** - Return sine of argument.
  - **SOUND ()** - Generate a tone through the television speaker.
