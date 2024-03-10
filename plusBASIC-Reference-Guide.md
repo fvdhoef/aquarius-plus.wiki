@@ -22,59 +22,50 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
 
 ## plusBASIC Statements and Functions ##
 
- - **ABS(_expression_)** - Return absolute value of expression.
- - :zzz: **ARGS(_index_)** - _Not implemented_
- - **[ASC(_string_)](BASIC-ASC-Function)** - Return ASCII value of the first character of _string_.
- - **[ASC$(_hexstring_)](BASIC-ASC-Function)** - Convert _hexstring_ to an ASCII string.
- - **ATN(_float_)** - Return arctangent of argument.
- - **[CALL _address_ {ARGS _hl_,_de_,_bc_,_a_}](BASIC-CALL-Statement)** - Executes machine language routine at address, optionally passing arguments into the associated registers.
- - **CD {_dirname_}** - Display current path or change directory.
- - **CD$** - Return current path.  
- - **CHR$(_byte_)** - Convert ASCII value to string.
- - :zzz:**CIRCLE (x,y),radius{,{color}{,{start},{end}{,aspect}}}** - Not implemented
- - **CLEAR {_integer_{,_address_}}** - Clear all variables, optionally allocating string text space and top of BASIC RAM.
+ - **ABS()** - Return absolute value of expression.
+ - :zzz: **ARGS()** - _Not implemented_
+ - **[ASC() and ASC$()](BASIC-ASC-Function)** - Convert string to ASCII code or hexadecimal string.
+ - **ATN()** - Return arctangent of argument.
+ - **[CALL](BASIC-CALL-Statement)** - Executes machine language routine at address, optionally passing arguments into the associated registers.
+ - **CD and CD$ ** - Set or display, and return current directory.
+ - **CHR$()** - Convert ASCII value to string.
+ - :zzz:**CIRCLE** - Not implemented
+ - **CLEAR** - Clear all variables, optionally allocating string text space and top of BASIC RAM.
  - **CLEAR BITMAP and CLEAR BITMAPC** - Clear 1bpp and 4bpp bitmap screens.
- - **CLOAD {{?}_filename_}|\*_array_** - Load or verify program or load array data from cassette.
+ - **CLOAD** - Load or verify program or load array data from cassette.
  - :zzz: **CLOSE** - _Not implemented_
- - **[CLS {_fgcolor_,_bgcolor_}](BASIC-CLS-Statement)** - Clear the text screen.
- - **[COMPARE (*_array_,*_array_)](BASIC-COMPARE-Function)** - Compare the binary contents of two numeric arrays.
- - **[COMPARE ({@_page_,}_address_,{@_page_,}_address_,_length_)](BASIC-COMPARE-Function)** - Compare two blocks of memory.
- - :zzz: **COMPARE (_filespec_,_filespec_)** - _Not implemented_
+ - **[CLS](BASIC-CLS-Statement)** - Clear the text screen.
+ - **[COMPARE ()](BASIC-COMPARE-Function)** - Compare numeric arrays or blocks of memory.
  - **CONT** - Resume program execution after STOP, Ctrl-C/Escape, or error.
- - **[COPY](BASIC-COPY-Statement)** - Copy text screen to serial printer.
- - :zzz: **COPY \*_array_ TO \*array** - _Not implemented_
- - **[COPY {@_page_,}_address_,_length_ TO {@_page_,}_address_ {FAST}](BASIC-COPY-Statement)** - Copy bytes from one section of memory to another.
- - **[COPY _filespec_ TO _filespec_](BASIC-COPY-Statement)** - Copy file to another file.
- - **COS(_float_)** - Return cosine of argument.
+ - **[COPY](BASIC-COPY-Statement)** - Copy text screen to serial printer or bytes from one block of memory to another.
+ - **COS()** - Return cosine of argument.
  - **CSAVE _filename_|\*_array_** - Save program or array data to cassette.
  - **DATA _literal_{,...}** - Define data for `READ` statement.
- - **[DATE$](BASIC-DATE-and-TIME-Functions)** - Return the current date.
- - **[DATETIME$](BASIC-DATE-and-TIME-Functions)** - Return the current date and time.
- - **DEC(_hexstring_)** - Convert hexadecimal string to integer.
- - **[DEEK({@_page_,}_address_)](BASIC-PEEK-and-DEEK-Functions)** - Read integer from memory.
- - **[DEF ATTRLIST _strvar_=_attr_,...](BASIC-DEF-ATTRLIST-Statement)** - Create a string list of sprite and/or tile attributes.
- - **DEF FN _var_(_var_) = _expression_** - Define user-defined function.
- - **DEF INTLIST _strvar_=_integer_,...** - Create a string list of integers.
- - **[DEF PALETTELIST _strvar_=_palette_,...](BASIC-DEF-PALETTELIST-Statement)** - Create a string list of palette numbers.
- - **[DEF RGBLIST _strvar_=_r_,_g_,_b_;...](BASIC-DEF-RGBLIST-Statement)** - Create a string list of RGB values.
- - **[DEF TILELIST _strvar_=_tileno_,...](BASIC-DEF-TILELIST-Statement)** - Create a string list of palatte indexes.
+ - **[DATE$ and DATETIME$](BASIC-DATE-and-TIME-Functions)** - Return the current date or date and time
+ - **DEC()** - Convert hexadecimal string to integer.
+ - **[DEEK()](BASIC-PEEK-and-DEEK-Functions)** - Read integer from memory.
+ - **[DEF ATTRLIST](BASIC-DEF-ATTRLIST-Statement)** - Create a string list of sprite and/or tile attributes.
+ - **DEF FN** - Define user-defined function.
+ - **DEF INTLIST** - Create a string list of integers.
+ - **[DEF PALETTELIST](BASIC-DEF-PALETTELIST-Statement)** - Create a string list of palette numbers.
+ - **[DEF RGBLIST](BASIC-DEF-RGBLIST-Statement)** - Create a string list of RGB values.
+ - **[DEF TILELIST](BASIC-DEF-TILELIST-Statement)** - Create a string list of palatte indexes.
  - :zzz: **DEF USR=_address_** - _Not implemented_
- - **DIM _array_(_dim_{,...}){,...}** - Create and allocates one or more arrays.
- - **DIR {_dirspec_}** - Display disk directory.
- - **[DOKE {@_page_,}_address_,_integer_](BASIC-POKE-and-DOKE-Statements)** - Write integer to memory.
- - :zzz: **EDIT {_lineref_}** - _Not implemented_
+ - **DIM** - Create and allocates one or more arrays.
+ - **DIR** - Display disk directory.
+ - **DOKE](BASIC-POKE-and-DOKE-Statements)** - Write integer to memory.
+ - :zzz: **EDIT** - _Not implemented_
  - **END** - Terminate program execution.
- - **EVAL(_string_)** - Evaluate expression in string.
- - **EXP(_float_)** - Return argument to the power of mathematical constant _e_.
+ - **EVAL()** - Evaluate expression in string.
+ - **EXP()** - Return argument to the power of mathematical constant _e_.
  - **FILEDIR$() and FILEEXT$()** - Extract path or extension from filespec.
- - **FILL {@_page_},_address_,_oount_,_byte_** - Fill block of memory with byte.
- - **FILL {@_page_},_address_,_oount_,WORD _integer_** - Fill block of memory with integer.
+ - **FILL** - Fill block of memory.
  - **FILL BITMAP and FILL BITMAPC** - Fill 1bpp and 4bpp bitmap screens with specified color(s).
- - **[FILL SCREEN {(_x_,_y_)-(_x_,_y_)} {CHR _character_} {COLOR fgcolor, bgcolor}](BASIC-FILL-SCREEN-Statement)** - Fill screen with character and/or colors.
- - **[FILL TILEMAP {(_x_,_y_)-(_x_,_y_)} TILE _tileno_ {ATTR _attrs_} {PALETTE _palette_}](BASIC-FILL-TILEMAP-Statement)** - Fill tilemap with specified tile, attributes and palette.
- - **FOR _var_=_expression_ TO _expression_ {STEP _expression_]** - Initiate a _FOR_ loop.
- - **FRE(_float_|_string_)** - Return amount of unused variable and array or string space (after forcing garage collection).
- - **GET ARGS _var_{,...}** - Read arguments from argument list after `GOSUB`.
+ - **[FILL SCREEN** - Fill screen with character and/or colors.
+ - **[FILL TILEMAP](BASIC-FILL-TILEMAP-Statement)** - Fill tilemap with specified tile, attributes and palette.
+ - **FOR ... TO ... STEP** - Initiate a _FOR_ loop.
+ - **FRE()** - Return amount of unused variable and array or string space (after forcing garage collection).
+ - **GET ARGS** - Read arguments from argument list after `GOSUB`.
  - **[GET SCREEN (_x_,_y_)-(_x_,_y_) {CHR|ATTR} \*_array_|^_strvar_](BASIC-GET-SCREEN-Statement)** - Copy text screen clip to array or string variable.
  - **[GET TILEMAP (_x_,_y_)-(_x_,_y_) \*_array_|^_strvar_](BASIC-GET-TILEMAP-Statement)** - Copy tilemap clip to array or string variable.
  - **GETCHRSET** - Return character set currently in use.
@@ -162,8 +153,7 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - **PSG _register_,_byte_{,...}** - Write bytes to PSG register
  - :zzz: **PSG _register_,_byte_{;...}** - Not implemented
  - **PSET, PSETB, and PSETC** - Draw bloxel or pixel on screen.
- - **PT3LOOP** - Return -1 if PT3 is set to loop, else 0.
- - **PT3STATUS** - Return -1 if PT3 is playing, else 0.
+ - **PT3LOOP and PT3STATUS** - Return PT3 player loop flag and play/pause status.
  - **[PUT SCREEN (_x_,_y_) {CHR|ATTR} \*_array_|^_strvar_](BASIC-PUT-SCREEN-Statement)** - Copy clip from array or string variable to text screen.
  - **[PUT TILEMAP (_x_,_y_) \*_array_|^_strvar_](BASIC-PUT-TILEMAP-Statement)** - Copy clip from array or string variable to tilemap.
  - **READ _var_{,...}** - Read values from data statements into variables.
@@ -204,36 +194,35 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - **[SET SPRITE _spritedef_ TILECLIP \*_array_|^_strvar_](BASIC-SETSPRITE-Statement)** - Set sprite to tile indexes and properties in tilemap clip.
  - **[SET SPRITE _spritedef_ TO _proplist_](BASIC-SETSPRITE-Statement)** - Set sprite properties from combined properties list.
  - **[SET SPRITE \* OFF|CLEAR](BASIC-SETSPRITE-Statement)** - Disable or clears all sprites.
- - **[SET TILE _tileno_ TO _tiledata_](BASIC-SET-TILE-Statement)** - Write tile definition video RAM.
- - **[SET TILEMAP (_x_,_y_) TO TILE _tileno_ {ATTR _attrs_} {PALETTE _palette_}](BASIC-SET-TILEMAP-Statement)** - Set tilemap cell to tile index, attributes, and palette.
- - **[SET TILEMAP (_x_,_y_) TO _integer_](BASIC-SET-TILEMAP-Statement)** - Set tilemap cell to integer represeting combined tile index, attributes, and palette.
- - **[SET TILEMAP OFFSET _x_,_y_](BASIC-SET-TILEMAP-Statement)** - Scroll tilemap to specified position.
- - **SGN(_expression_)** - Return signum of expression.
- - **SIN(_float_)** - Return sine of argument.
- - **SOUND (_duration_,_frequency_)** - Generate a tone through the television speaker.
- - **SQR(_float_)** - Return square root of argument.
+ - **[SET TILE](BASIC-SET-TILE-Statement)** - Write tile definition video RAM.
+ - **[SET TILEMAP** - Set tilemap cell to specified attributes
+ - **[SET TILEMAP OFFSET)** - Scroll tilemap to specified position.
+ - **SGN()** - Return signum of expression.
+ - **SIN()** - Return sine of argument.
+ - **SOUND ()** - Generate a tone through the television speaker.
+ - **SQR()** - Return square root of argument.
  - :zzz: **STASH BITMAP|TILEMAP|PALETTE _palette_{,...}** - _Not implemented_
  - **STASH SCREEN** - Copy current text screen to respective screen buffer.
  - **STOP** - Interrupt program execution.
  - **STOP PT3** - Stop currently playing PT3 track.
  - **STR$(_float_)** - Convert floating point number to ASCII string.
- - **STRING$(_length_{,_byte_|_string_})** - Create string of repeated character.
- - **STRPTR(_strvar_)** - Return address of text for string variable.
+ - **STRING$()** - Create string of repeated character.
+ - **STRPTR()** - Return address of text for string variable.
  - **SWAP BITMAP|TILEMAP** - _Not implemented_
  - **SWAP SCREEN** - Stop current text screen with respective screen buffer.
  - :zzz: **SWAP VARS _var_,_var_** - _Not implemented_
- - **TAN(_float_)** - Return tangent of argument.
- - **TILEMAP(_x_,_y_)** - Return tile index and properties in tile cell.
+ - **TAN()** - Return tangent of argument.
+ - **TILEMAP()** - Return tile index and properties in tile cell.
  - **TILEMAPX and TILEMAPY** - Return X-offset and Y-offset of tilemap.
  - **[TIME$](BASIC-DATE-and-TIME-Functions)** - Return the current time.
  - **[TIMER](BASIC-TIMER-Pseudovariable)** - Return timer count.
- - **[TIMER = _expression_](BASIC-TIMER-Pseudovariable)** - Set and start jiffy timer.
+ - **[TIMER)** - Set and start jiffy timer.
  - **TRIM$(), TRIML$(), and TRIMR$()** - Remove characters from left, right, or both ends of string.
  - **TRIMDIR$() and TRIMEXT$()** - Remove path or extension from filespec.
  - **TRON and TROFF** - Enable or disable line number tracing.
- - **[USE CHRSET _0_|_1_|_filespec_](BASIC-CHRSET-Statements#use-chrset)** - Copy specified character set to character RAM.
- - **USR(_expression_)** - Call user-defined machine language routine passing argument and returning result.
- - **VAL(_float_)** - Convert ASCII string to floating point number.
- - **VARPTR(_var{$}_|_var{$}(...)_|\*_array{$}_)** - Return address of variable, array element, or array
+ - **[USE CHRSET](BASIC-CHRSET-Statements#use-chrset)** - Copy specified character set to character RAM.
+ - **USR() - Call user-defined machine language routine passing argument and returning result.
+ - **VAL()** - Convert ASCII string to floating point number.
+ - **VARPTR()** - Return address of variable, array element, or array
  - **VER() and VER$()** - Return System or plusBASIC version as integer or printable string.
  - :zzz: **WRITE** - _Not implemented_
