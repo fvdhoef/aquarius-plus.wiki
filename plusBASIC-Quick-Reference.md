@@ -32,7 +32,7 @@
  - **CHR$(_byte_)** - Convert ASCII value to string.
  - **CIRCLE (_x_,_y_),_radius_{,{_color_}{,{_start_},{_end_}{,_aspect_}}}** - _Not implemented_
  - **CLEAR {_integer_{,_address_}}** - Clear all variables, optionally allocating string text space and top of BASIC RAM.
- - **CLEAR BITMAP {_fgcolor_,_bgcolor_}** - Clear 1bpp bitmap screen
+ - **CLEAR BITMAPB {_fgcolor_,_bgcolor_}** - Clear 1bpp bitmap screen
  - **CLEAR BITMAPC** - _Not implemented_
  - **CLOAD {{?}_filename_}|\*_array_** - Load or verify program or load array data from cassette.
  - **CLOSE** - _Not implemented_
