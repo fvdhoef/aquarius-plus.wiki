@@ -207,7 +207,7 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - **STOP** - Interrupt program execution.
  - **STOP PT3** - Stop currently playing PT3 track.
  - **STR$(_float_)** - Convert floating point number to ASCII string.
- - **STRING$()** - Create string of repeated character.
+ - **[STRING$()](BASIC-STRING$-Function)** - Create string of repeated character.
  - **STRPTR()** - Return address of text for string variable.
  - **SWAP BITMAP|TILEMAP** - _Not implemented_
  - **SWAP SCREEN** - Stop current text screen with respective screen buffer.
