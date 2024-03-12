@@ -27,7 +27,7 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - **[ASC() and ASC$()](BASIC-ASC-Function)** - Convert string to ASCII code or hexadecimal string.
  - **ATN()** - Return arctangent of argument.
  - **[CALL](BASIC-CALL-Statement)** - Executes machine language routine at address, optionally passing arguments into the associated registers.
- - **CD and CD$ ** - Set or display, and return current directory.
+ - **CD and CD$** - Set or display, and return current directory.
  - **CHR$()** - Convert ASCII value to string.
  - :zzz:**CIRCLE** - Not implemented
  - **CLEAR** - Clear all variables, optionally allocating string text space and top of BASIC RAM.
@@ -56,12 +56,13 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - **[DOKE](BASIC-POKE-and-DOKE-Statements)** - Write integer to memory.
  - :zzz: **EDIT** - _Not implemented_
  - **END** - Terminate program execution.
+ - **ERASE** - Remove array from memory.
  - **EVAL()** - Evaluate expression in string.
  - **EXP()** - Return argument to the power of mathematical constant _e_.
  - **FILEDIR$() and FILEEXT$()** - Extract path or extension from filespec.
  - **FILL** - Fill block of memory.
  - **FILL BITMAP and FILL BITMAPC** - Fill 1bpp and 4bpp bitmap screens with specified color(s).
- - **[FILL SCREEN** - Fill screen with character and/or colors.
+ - **FILL SCREEN** - Fill screen with character and/or colors.
  - **[FILL TILEMAP](BASIC-FILL-TILEMAP-Statement)** - Fill tilemap with specified tile, attributes and palette.
  - **FOR ... TO ... STEP** - Initiate a _FOR_ loop.
  - **FRE()** - Return amount of unused variable and array or string space (after forcing garage collection).
