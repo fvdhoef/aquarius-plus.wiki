@@ -22,7 +22,12 @@
 > Sets J to the ASCII value of the first character of J$
 
 ***
-_plusBASIC enhancement_
+
+# ASC
+
+**TYPE:** _plusBASIC_ string function
+
+***
 
 **FORMAT:** ASC$ ( _hexstring_ )
 
