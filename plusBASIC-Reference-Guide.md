@@ -31,7 +31,7 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - **CHR$()** - Convert ASCII value to string.
  - :zzz:**CIRCLE** - Not implemented
  - **CLEAR** - Clear all variables, optionally allocating string text space and top of BASIC RAM.
- - **CLEAR BITMAP and CLEAR BITMAPC** - Clear 1bpp and 4bpp bitmap screens.
+ - **CLEAR BITMAPB and CLEAR BITMAPC** - Clear 1bpp and 4bpp bitmap screens.
  - **CLOAD** - Load or verify program or load array data from cassette.
  - :zzz: **CLOSE** - _Not implemented_
  - **[CLS](BASIC-CLS-Statement)** - Clear the text screen.
