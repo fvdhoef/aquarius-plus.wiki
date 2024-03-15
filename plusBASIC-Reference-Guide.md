@@ -23,7 +23,7 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
 ## plusBASIC Statements and Functions ##
 
  - **ABS()** - Return absolute value of expression.
- - :zzz: **ARGS()** - _Not implemented_
+ - **ARGS and ARGS()** - Return RUN argument(s).
  - **[ASC() and ASC$()](BASIC-ASC-Function)** - Convert string to ASCII code or hexadecimal string.
  - **ATN()** - Return arctangent of argument.
  - **[CALL](BASIC-CALL-Statement)** - Executes machine language routine at address, optionally passing arguments into the associated registers.
