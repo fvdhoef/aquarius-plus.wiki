@@ -61,7 +61,7 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - **EXP()** - Return argument to the power of mathematical constant _e_.
  - **FILEDIR$() and FILEEXT$()** - Extract path or extension from filespec.
  - **FILL** - Fill block of memory.
- - **FILL BITMAP and FILL BITMAPC** - Fill 1bpp and 4bpp bitmap screens with specified color(s).
+ - **FILL BITMAP** - Fill bitmap screen with specified color(s).
  - **FILL SCREEN** - Fill screen with character and/or colors.
  - **[FILL TILEMAP](BASIC-FILL-TILEMAP-Statement)** - Fill tilemap with specified tile, attributes and palette.
  - **FOR ... TO ... STEP** - Initiate a _FOR_ loop.
