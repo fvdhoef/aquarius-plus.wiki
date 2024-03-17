@@ -197,22 +197,24 @@ The syntax is _string_expression_ `%` `(` _expression_list_ `)` where each occur
 Examples:
 
 ```
-A=1:B=2:PRINT "%% + %% = %%" % (A, B, A+B)
+A=1:B=2
+PRINT "%% + %% = %%" % (A, B, A+B)
 
 1 + 2 = 3
 ```
 
 ```
-F$="Fred":L$="Jones":N$="%%, %%" % (L$,F$)
+F$="Fred":L$="Jones"
+N$="%%, %%" % (L$,F$)
+PRINT N$
 
 Jones, Fred
 ```
 
 ```
-10 F$="COS":A=45
-20 X$="%%(%%)" % (F$,A)
-30 PRINT "%% = %%" % (X$,EVAL(X$))
-RUN 
+F$="COS":A=45
+X$="%%(%%)" % (F$,A)
+PRINT "%% = %%" % (X$,EVAL(X$))
 
 COS(45) = .525324
 ```
