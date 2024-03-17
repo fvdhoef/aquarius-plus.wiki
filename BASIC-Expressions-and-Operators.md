@@ -142,9 +142,11 @@ The following examples will help demonstrate how the logical operators work.
 | `-1 OR -2`  | $-1$     | -1 = binary llllllllllllllll and -2 = binary 1111111111111110, so -1 OR -2 = -1. The bit complement of sixteen zeros is sixteen ones, which is the two's complement representation of -1) |
 | `NOT X`     | $-(X+1)$ | The two's complement of any integer is the bit complement plus one |
 
-##  String Operations
+##  String Operators
 
-Strings may be concatenated using `+`. 
+### Concatenation.
+
+The concatenation operator `+` joins to strings together to create a new string.
 
 For example:
 ```
@@ -156,6 +158,9 @@ RUN
 FILENAME
 NEW FILENAME
 ```
+
+### Relational Operators
+
 Strings may be compared using the same relational operators that are used with numbers. String comparisons are made by taking one character at a
 time from each string and comparing the ASCII codes. 
  - If all the ASCII codes are the same, the strings are equal. 
@@ -180,3 +185,6 @@ Examples:
 `B$` < `"9/12/78"` where `B$` = `"8/12/78"`
 
 Thus, string comparisons can be used to test string values or to alphabetize strings. All string constants used in comparison expressions must be enclosed in quotation marks.
+
+### String Substitution
+
