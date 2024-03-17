@@ -61,7 +61,7 @@ For example, the expression `X+Y < (T-l)/Z` is true if the value of `X` plus `Y`
 
 More examples:
 ```
-IF SIN(X)<0 GOTO lOO0
+IF SIN(X) < 0 GOTO l000
 IF I MOD J <> 0 THEN K=K+1
 ```
 
@@ -150,9 +150,9 @@ The concatenation operator `+` joins to strings together to create a new string.
 
 For example:
 ```
-10- AS^'-FILE" : B$ = "NAME"
-20 PRINT A$ + B$
-30 PRINT "NEW " + A$ + B$
+10 AS$="FILE":B$="NAME"
+20 PRINT A$+B$
+30 PRINT "NEW "+A$+B$
 
 RUN
 FILENAME
@@ -188,3 +188,31 @@ Thus, string comparisons can be used to test string values or to alphabetize str
 
 ### String Substitution
 
+The string substitution operator `%` embeds values in a target string.
+
+The syntax is _string_expression_ `%` `(` _expression_list_ `)` where each occurence of the text '%%' in the list is substituted with the value of the matching expression in the list.
+  - _expression_list_ may contain both numeric and string operations.
+  - `Syntax error` results if the number of '%%' specifiers in _string_expression_ is not equal to the number of expressions in _expression_list_.
+
+Examples:
+
+```
+A=1:B=2:PRINT "%% + %% = %%" % (A, B, A+B)
+
+1 + 2 = 3
+```
+
+```
+F$="Fred":L$="Jones":N$="%%, %%" % (L$,F$)
+
+Jones, Fred
+```
+
+```
+10 F$="COS":A=45
+20 X$="%%(%%)" % (F$,A)
+30 PRINT "%% = %%" % (X$,EVAL(X$))
+RUN 
+
+COS(45) = .525324
+```
