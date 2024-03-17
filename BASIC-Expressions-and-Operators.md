@@ -192,7 +192,7 @@ The string substitution operator `%` embeds values in a target string.
 
 The syntax is _string_expression_ `%` `(` _expression_list_ `)` where each occurence of the text '%%' in the list is substituted with the value of the matching expression in the list.
   - _expression_list_ may contain both numeric and string operations.
-  - `Syntax error` results if the number of '%%' specifiers in _string_expression_ is not equal to the number of expressions in _expression_list_.
+  - `Syntax error` results if the number of `%%` specifiers in _string_expression_ is not equal to the number of expressions in _expression_list_.
 
 Examples:
 
