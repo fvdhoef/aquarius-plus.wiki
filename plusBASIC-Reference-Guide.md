@@ -32,7 +32,7 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - :zzz:**CIRCLE** - Not implemented
  - **CLEAR** - Clear all variables, optionally allocating string text space and top of BASIC RAM.
  - **CLEAR BITMAP** - Clear bloxel or bitmap screens.
- - **CLOAD** - Load or verify program or load array data from cassette.
+ - **CLOAD and CSAVE** - Load, verify or save program or load array data from or to cassette.
  - :zzz: **CLOSE** - _Not implemented_
  - **[CLS](BASIC-CLS-Statement)** - Clear the text screen.
  - **COLOR** - Set default draw colors.
@@ -40,7 +40,6 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - **CONT** - Resume program execution after STOP, Ctrl-C/Escape, or error.
  - **[COPY](BASIC-COPY-Statement)** - Copy text screen to serial printer or bytes from one block of memory to another.
  - **COS()** - Return cosine of argument.
- - **CSAVE _filename_|\*_array_** - Save program or array data to cassette.
  - **DATA _literal_{,...}** - Define data for `READ` statement.
  - **[DATE$ and DATETIME$](BASIC-DATE-and-TIME-Functions)** - Return the current date or date and time
  - **DEC()** - Convert hexadecimal string to integer.
@@ -65,26 +64,20 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - **FILL BITMAP** - Fill bitmap screen with specified color(s).
  - **FILL SCREEN** - Fill screen with character and/or colors.
  - **[FILL TILEMAP](BASIC-FILL-TILEMAP-Statement)** - Fill tilemap with specified tile, attributes and palette.
- - **FOR ... TO ... STEP** - Initiate a _FOR_ loop.
+ - **FOR ... TO ... STEP and NEXT** - Initiate and end a _FOR_ loop.
  - **FRE()** - Return amount of unused variable and array or string space (after forcing garage collection).
  - **GET ARGS** - Read arguments from argument list after `GOSUB`.
- - **[GET SCREEN (_x_,_y_)-(_x_,_y_) {CHR|ATTR} \*_array_|^_strvar_](BASIC-GET-SCREEN-Statement)** - Copy text screen clip to array or string variable.
- - **[GET TILEMAP (_x_,_y_)-(_x_,_y_) \*_array_|^_strvar_](BASIC-GET-TILEMAP-Statement)** - Copy tilemap clip to array or string variable.
+ - **[GET SCREEN](BASIC-GET-SCREEN-Statement) and [GET TILEMAP](BASIC-GET-TILEMAP-Statement)** - Copy text screen or tilemap clip to array or string variable.
  - **GETCHRSET** - Return character set currently in use.
  - **GETKEY and GETKEY$** - Wait for key and return as ASCII code or string.
- - **[GETPALETTE$(_palette_)](BASIC-GET-TILEMAP-Statement)** - Return palette contents.
- - **[GETSPRITE$(_spritedef_)](BASIC-GETSPRITE-Function)** - Return attributes of each spritle in the spritedef.
- - **[GETTILE$(_tileno_)](BASIC-GETTILE-Function)** - Return tile pixels.
- - **GOSUB _lineref_{:ARGS _expression_{,...} {RETURN _var_{,...}}** - Branch to subroutine with optional call and return arguments.
- - **GOTO _lineref_** - Branch to line specified by line number or label.
- - **[HEX$(_number_)](BASIC-HEX-Function)** - Convert byte or integer into hexadecimal string.
- - **[HEX$(_string_)](BASIC-HEX-Function)** - Convert ASCII string into hexadecimal string.
- - **IF _expression_ GOTO _linefref_|THEN _lineno_|_statement_** - Branch to line or execute statements if expression evaluates to true.
+ - **[GETPALETTE$](BASIC-GET-TILEMAP-Statement), [GETSPRITE$](BASIC-GETSPRITE-Function), and [GETTILE$](BASIC-GETTILE-Function)** - Return palette contents, sprite attributes, or return tile data.
+ - **GOSUB and GOTO** - Branch to subroutine or line.
+ - **[HEX$](BASIC-HEX-Function)** - Convert byte, integer or ASCII string into hexadecimal string.
+ - **IF ... THEN** - Branch to line or execute statements if expression evaluates to true.
  - **[IN(_port_)](BASIC-IN-Function)** - Read a Z80 I/O port.
  - **INDEX(\*array,string)** - Search for element of array
  - **INT(_expression_)** - Return expression rounded down to nearest integer.
- - **INKEY** - Return ASCII code of most recently pressed key.
- - **INKEY$** - Return most recently pressed key as string.
+ - **INKEY and INKEY$** - Return most recently pressed key as integer or string.
  - **INPUT {_stringliteral_;}_var_{,...}** - Prompt for keyboard input and assigns entries to variables.
  - **INSTR({_offset_,}_haystack_,_needle_)** - Search for string _needle_ in string _haystack_.
  - **JOY(_stick_)** - Read one or both game controllers.
@@ -92,15 +85,9 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - **LEFT$(_string_,_len_)** - Return the first up to _len_ characters of string.
  - **LEN(_string_)** - Return length of string.
  - **\{LET} _var_=_expression_** - Define and assigns value to variable.
- - :zzz: **LINE {(x1,y1)}-(x2,y2){,{color}{,B{F}}}}** - Not implemented
- - :zzz: **LINEH x,y1,y2** - Not implemented
- - :zzz: **LINEV x1,x2,y** - Not implemented
- - **LIST {_lineref_}** - Display program lines starting at beginning of program or specified line.
- - **LLIST {_lineref_}]** - Outputs program lines to printer starting at beginning of program or specified line.
- - **[LOAD _filespec_](BASIC-LOAD-Statement)** - Load BASIC program into memory.
- - **[LOAD _filespec_,{@_page_,}_address_](BASIC-LOAD-Statement)** - Load binary file into memory.
- - **[LOAD _filespec_,\*_array_](BASIC-LOAD-Statement)** - Load binary file data into numeric or string array.
- - **[LOAD _filespec_,\*_array_,ASC](BASIC-LOAD-Statement)** - Load ASCII into string array.
+ - :zzz: **LINE, LINEH, and LINEV** - Not implemented
+ - **LIST and LLIST {_lineref_}]** - Print program lines to screen or printer.
+ - **[LOAD](BASIC-LOAD-Statement)** - Load BASIC program, binary file, or array data into memory.
  - :zzz: **LOAD BITMAP** - _Not implemented_
  - **[LOAD CHRSET _filespec_](BASIC-CHRSET-Statements#load-chrset)** - Load character set into alternate character buffer.
  - **LOAD DIR _filespec_,\*_array_** - Load disk directory into string array.
@@ -120,21 +107,15 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - :zzz:**MID$(_strvar_,_start_{,len})=string** - Not implemented
  - **MKDIR _dirname_** - Create directory.
  - **MOUSEB, MOUSEW, MOUSEX, and MOUSEY** - Return mouse button status, wheel delta, and position.
- - **NEXT {_var_,...}** - Terminate one or more _FOR_ loops.
  - **NEW** - Delete program and clears all variables.
- - **NOT _integer_** - Return bitwise NOT of _integer_**
- - **[ON _integer_ GOSUB _lineref_,...](BASIC-ON-Statement)** - `GOSUB` one of several line numbers based on _expression_.
- - **[ON _integer_ GOTO _lineref_,...](BASIC-ON-Statement)** - `GOTO` one of several line numbers based on _expression_.
- - **[ON ERROR GOTO _lineref_](BASIC-ON-Statement)** - Enable or disable error trapping.
+ - **[ON GOSUB, ON GOTO, and ON ERROR](BASIC-ON-Statement)** - Branch to line or subroutine specified by expression or error condition.
  - :zzz: **OPEN** - _Not implemented_
  - **[OUT _port_,_byte_](BASIC-OUT-Statement)** - Write to a Z80 port.
  - **[PAUSE](BASIC-PAUSE-Statement)** - Halt program execution until key is pressed.
- - :zzz:**[PAUSE _jiffies_](BASIC-PAUSE-Statement)** - _Not implemented_
  - **PAUSE PT3** - Pause currently playing PT3 track.
  - **[PEEK and PEEK$](BASIC-PEEK-and-DEEK-Functions)** - Read byte or string from memory.
  - **PEEKCOLOR, PEEKCOLOR$, PEEKSCREEN, and PEEKSCREEN$** - Read byte or string from screen or color RAM.
- - **[PLAY PT3 {_filespec_}](BASIC-PLAY-PT3-Statement)** - Play specified or previously loaded PT3 track.
- - **[PLAY SAMPLE @_page_,_address_](BASIC-PLAY-SAMPLE-Statement)** - Play digital sample from previously loaded file.
+ - **[PLAY PT3](BASIC-PLAY-PT3-Statement) and [PLAY SAMPLE](BASIC-PLAY-SAMPLE-Statement)** - Play PT3 or digitized sound.
  - **[POKE](BASIC-POKE-and-DOKE-Statements)** - Write byte or string to memory.
  - **[POKE COLOR and POKE SCREEN _address_,_byte_](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements)** - Write byte or string to screen or color RAM.
  - **POINT** - Return status of bloxel or pixel.
@@ -163,31 +144,23 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - **[RGB$(_r_,_g_,_b_)](BASIC-RGB-Function)** - Return string representing a single palette entry
  - **RIGHT$(_string_,_len_)** - Return the last up to _byte_ characters of string.
  - **RND(_integer_)** - Return new or previous psuedo-random number or seeds the random number generator.
- - **RUN {_lineref_}** - Start program execution at first or specified line.
- - **RUN _filespec_** - Load and runs specified program, cartridge image, or FPGA core.
- - **[SAVE _filespec_ {ASC}](BASIC-SAVE-Statement)** - Save BASIC program to CAQ or ASCII file.
- - **[SAVE _filespec_,{@_page_,}_address_,_length_](BASIC-SAVE-Statement)** - Save memory to binary file.
- - **[SAVE _filespec_,\*_array_](BASIC-SAVE-Statement)** - Save numeric or string array data to file.
+ - **RUN** - Execute current basic program or load and execute program, cartridge image, or FPGA core.
+ - **[SAVE](BASIC-SAVE-Statement)** - Write BASIC program, memory, or array data to file.
  - :zzz: **SAVE BITMAP** - _Not implemented_
  - **SAVE FNKEYS _filespec_** - Save function key definitions to file.
  - **[SAVE PALETTE _p_,_filespec_](BASIC-SAVE-PALETTE-Statement)** - Save palette contents to file.
  - :zzz: **SAVE SCREEN** - _Not implemented_
  - :zzz: **SAVE TILEMAP** - _Not implemented_
  - **[SCREEN {_text_},{_graphics_},{_sprites_},{_priority_},{_remap_}](BASIC-SCREEN-Statement)** - Set screen mode.
- - **[SET COLOR _fgcolor_,_bgcolor_](BASIC-SET-COLOR-Statement)** - Enable color printing mode
- - **[SET COLOR OFF](BASIC-SET-COLOR-Statement)** - Disable color printing mode
+ - **[SET COLOR](BASIC-SET-COLOR-Statement)** - Enable or disable color printing mode
  - **[SET FAST ON|OFF](BASIC-SET-FAST-Statement)** - Enable or disables turbo mode.
  - **[SET FNKEY _key_ TO _string_](BASIC-SET-FNKEY-Statement)** - Set auto-typed text when function key is pressed.
  - **SET KEY _mode_** - Set alternate keyboard port mode.
  - **[SET PALETTE _palette_{,_index_} TO _rgblist_](BASIC-SET-PALETTE-Statement)** - Set palette entries.
  - **[SET SAVE ASC ON|OFF](BASIC-SET-SAVE-Statement)** - Enable or disable forced saving of BASIC programs in ASCII format.
- - **[SET SPRITE _spritedef_ {ON|OFF} {POS _x_,_y_} {TILE _tilelist_} {PALETTE _palettelist_} {ATTR _attrlist_}](BASIC-SETSPRITE-Statement)** - Set sprite properties.
- - **[SET SPRITE _spritedef_ TILECLIP \*_array_|^_strvar_](BASIC-SETSPRITE-Statement)** - Set sprite to tile indexes and properties in tilemap clip.
- - **[SET SPRITE _spritedef_ TO _proplist_](BASIC-SETSPRITE-Statement)** - Set sprite properties from combined properties list.
- - **[SET SPRITE \* OFF|CLEAR](BASIC-SETSPRITE-Statement)** - Disable or clears all sprites.
+ - **[SET SPRITE](BASIC-SETSPRITE-Statement)** - Set sprite properties.
  - **[SET TILE](BASIC-SET-TILE-Statement)** - Write tile definition video RAM.
- - **[SET TILEMAP](BASIC-SET-TILEMAP-Statement)** - Set tilemap cell to specified attributes
- - **[SET TILEMAP OFFSET](BASIC-SET-TILEMAP-Statement)** - Scroll tilemap to specified position.
+ - **[SET TILEMAP and SET TILEMAP OFFSET](BASIC-SET-TILEMAP-Statement)** - Set tilemap cell attributes or scroll tilemap.
  - **SGN()** - Return signum of expression.
  - **SIN()** - Return sine of argument.
  - **SOUND ()** - Generate a tone through the television speaker.
@@ -203,11 +176,9 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - **SWAP SCREEN** - Stop current text screen with respective screen buffer.
  - :zzz: **SWAP VARS _var_,_var_** - _Not implemented_
  - **TAN()** - Return tangent of argument.
- - **TILEMAP()** - Return tile index and properties in tile cell.
- - **TILEMAPX and TILEMAPY** - Return X-offset and Y-offset of tilemap.
+ - **TILEMAP, TILEMAPX and TILEMAPY** - Return tilemap cell propretiresor X-offset and Y-offset of tilemap.
  - **[TIME$](BASIC-DATE-and-TIME-Functions)** - Return the current time.
- - **[TIMER](BASIC-TIMER-Pseudovariable)** - Return timer count.
- - **[TIMER)** - Set and start jiffy timer.
+ - **[TIMER](BASIC-TIMER-Pseudovariable)** - Set and start jiffy timer or eeturn timer count.
  - **TRIM$(), TRIML$(), and TRIMR$()** - Remove characters from left, right, or both ends of string.
  - **TRIMDIR$() and TRIMEXT$()** - Remove path or extension from filespec.
  - **TRON and TROFF** - Enable or disable line number tracing.
