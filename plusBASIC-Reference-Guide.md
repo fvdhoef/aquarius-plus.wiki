@@ -31,7 +31,7 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - **CHR$()** - Convert ASCII value to string.
  - :zzz:**CIRCLE** - Not implemented
  - **CLEAR** - Clear all variables, optionally allocating string text space and top of BASIC RAM.
- - **CLEAR BITMAPB and CLEAR BITMAPC** - Clear 1bpp and 4bpp bitmap screens.
+ - **CLEAR BITMAP** - Clear bloxel or bitmap screens.
  - **CLOAD** - Load or verify program or load array data from cassette.
  - :zzz: **CLOSE** - _Not implemented_
  - **[CLS](BASIC-CLS-Statement)** - Clear the text screen.
@@ -131,28 +131,19 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - **[PAUSE](BASIC-PAUSE-Statement)** - Halt program execution until key is pressed.
  - :zzz:**[PAUSE _jiffies_](BASIC-PAUSE-Statement)** - _Not implemented_
  - **PAUSE PT3** - Pause currently playing PT3 track.
- - **[PEEK({@_page_,}_address_)](BASIC-PEEK-and-DEEK-Functions)** - Read byte from memory.
- - **[PEEK$({@_page_,}_address_,_length_)](BASIC-PEEK-and-DEEK-Functions)** - Read string from memory.
- - **PEEKCOLOR(_address_)** - Read byte from color RAM.
- - **PEEKCOLOR$(_address_,_length_)** - Read string from color RAM.
- - **PEEKSCREEN(_address_)** - Read byte from screen RAM.
- - **PEEKSCREEN$(_address_,_length_)** - Read string from screen RAM.
+ - **[PEEK and PEEK$](BASIC-PEEK-and-DEEK-Functions)** - Read byte or string from memory.
+ - **PEEKCOLOR, PEEKCOLOR$, PEEKSCREEN, and PEEKSCREEN$** - Read byte or string from screen or color RAM.
  - **[PLAY PT3 {_filespec_}](BASIC-PLAY-PT3-Statement)** - Play specified or previously loaded PT3 track.
  - **[PLAY SAMPLE @_page_,_address_](BASIC-PLAY-SAMPLE-Statement)** - Play digital sample from previously loaded file.
- - **[POKE {@_page_,}_address_,_byte_](BASIC-POKE-and-DOKE-Statements)** - Write byte to memory.
- - **[POKE {@_page_,}_address_,_string_](BASIC-POKE-and-DOKE-Statements)** - Write string to memory.
- - **[POKE COLOR _address_,_byte_](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements)** - Write byte to color RAM.
- - **[POKE COLOR _address_,_string_](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements)** - Write string to color RAM.
- - **[POKE SCREEN _address_,_byte_](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements)** - Write byte to screen RAM.
- - **[POKE SCREEN _address_,_string_](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements)** - Write string to screen RAM.
+ - **[POKE](BASIC-POKE-and-DOKE-Statements)** - Write byte or string to memory.
+ - **[POKE COLOR and POKE SCREEN _address_,_byte_](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements)** - Write byte or string to screen or color RAM.
  - **POINT** - Return status of bloxel or pixel.
  - **POS(_expression_)** - Return current cursor column.
  - **POSX and POSY** - Return last draw position.
- - **PRESET** - Erase bloxel or pixel from screen.
+ - **[PRESET and PSET](BASIC-PRESET-and-PSET-Statements)** - Draw or erase bloxel or pixel.
  - **PRINT TAB(_integer_)|SPC(_integer_)|_expression_|;|,{...}** - Display data on screen.
  - **PSG _register_,_byte_{,...}** - Write bytes to PSG register
  - :zzz: **PSG _register_,_byte_{;...}** - Not implemented
- - **PSET** - Draw bloxel or pixel on screen.
  - **PT3LOOP and PT3STATUS** - Return PT3 player loop flag and play/pause status.
  - **[PUT SCREEN (_x_,_y_) {CHR|ATTR} \*_array_|^_strvar_](BASIC-PUT-SCREEN-Statement)** - Copy clip from array or string variable to text screen.
  - **[PUT TILEMAP (_x_,_y_) \*_array_|^_strvar_](BASIC-PUT-TILEMAP-Statement)** - Copy clip from array or string variable to tilemap.
