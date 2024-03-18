@@ -35,6 +35,7 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - **CLOAD** - Load or verify program or load array data from cassette.
  - :zzz: **CLOSE** - _Not implemented_
  - **[CLS](BASIC-CLS-Statement)** - Clear the text screen.
+ - **COLOR** - Set default draw colors.
  - **[COMPARE ()](BASIC-COMPARE-Function)** - Compare numeric arrays or blocks of memory.
  - **CONT** - Resume program execution after STOP, Ctrl-C/Escape, or error.
  - **[COPY](BASIC-COPY-Statement)** - Copy text screen to serial printer or bytes from one block of memory to another.
@@ -118,10 +119,7 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - **MID$(string,start{,len})** - Return first up to len or all remaining characters starting at character start of string.
  - :zzz:**MID$(_strvar_,_start_{,len})=string** - Not implemented
  - **MKDIR _dirname_** - Create directory.
- - **MOUSEB** - Return mouse button state
- - **MOUSEW** - Return mouse wheel delta
- - **MOUSEX** - Return mouse x-position
- - **MOUSEY** - Return mouse y-position
+ - **MOUSEB, MOUSEW, MOUSEX, and MOUSEY** - Return mouse button status, wheel delta, and position.
  - **NEXT {_var_,...}** - Terminate one or more _FOR_ loops.
  - **NEW** - Delete program and clears all variables.
  - **NOT _integer_** - Return bitwise NOT of _integer_**
@@ -147,13 +145,14 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - **[POKE COLOR _address_,_string_](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements)** - Write string to color RAM.
  - **[POKE SCREEN _address_,_byte_](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements)** - Write byte to screen RAM.
  - **[POKE SCREEN _address_,_string_](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements)** - Write string to screen RAM.
- - **POINT, POINTB, and POINTC** - Return status of bloxel or pixel.
- - **POS(_expression_)** - Return current cursor column on printer.
- - **PRESET, PRESETB, and PRESETC** - Erase bloxel or pixel from screen.
+ - **POINT** - Return status of bloxel or pixel.
+ - **POS(_expression_)** - Return current cursor column.
+ - **POSX and POSY** - Return last draw position.
+ - **PRESET** - Erase bloxel or pixel from screen.
  - **PRINT TAB(_integer_)|SPC(_integer_)|_expression_|;|,{...}** - Display data on screen.
  - **PSG _register_,_byte_{,...}** - Write bytes to PSG register
  - :zzz: **PSG _register_,_byte_{;...}** - Not implemented
- - **PSET, PSETB, and PSETC** - Draw bloxel or pixel on screen.
+ - **PSET** - Draw bloxel or pixel on screen.
  - **PT3LOOP and PT3STATUS** - Return PT3 player loop flag and play/pause status.
  - **[PUT SCREEN (_x_,_y_) {CHR|ATTR} \*_array_|^_strvar_](BASIC-PUT-SCREEN-Statement)** - Copy clip from array or string variable to text screen.
  - **[PUT TILEMAP (_x_,_y_) \*_array_|^_strvar_](BASIC-PUT-TILEMAP-Statement)** - Copy clip from array or string variable to tilemap.
