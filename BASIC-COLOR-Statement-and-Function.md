@@ -1,5 +1,7 @@
 # COLOR
 
+**_Coming Soon_**
+
 **TYPE:** _plusBASIC_ graphics statement
 
 ***
