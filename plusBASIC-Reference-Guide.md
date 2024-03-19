@@ -121,7 +121,7 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - **POINT** - Return status of bloxel or pixel.
  - **POS(_expression_)** - Return current cursor column.
  - **POSX and POSY** - Return last draw position.
- - **[PRESET and PSET](BASIC-PRESET-and-PSET-Statements)** - Draw or erase bloxel or pixel.
+ - **[PSET, PRESET, and POINT](BASIC-PSET-and-PRESET-Statements-and-POINT-Function)** - Draw, erase, or return status of bloxel or pixel.
  - **PRINT TAB(_integer_)|SPC(_integer_)|_expression_|;|,{...}** - Display data on screen.
  - **PSG _register_,_byte_{,...}** - Write bytes to PSG register
  - :zzz: **PSG _register_,_byte_{;...}** - Not implemented
