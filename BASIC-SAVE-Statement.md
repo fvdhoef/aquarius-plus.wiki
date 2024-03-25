@@ -24,14 +24,33 @@
 
 **FORMAT:** SAVE *filespec* , ASC
 
-**Action:** Saves and de-tokenizes BASIC program to ASCII text file on SD card.
- - *filespec* is a string expression containing an optional path and the full file name.
- - The program in memory will save to a text file containing a human-readable BASIC program in ASCII format.
+**Action:** As above, but saves untokenized BASIC program to ASCII text file.
  
 ***Examples***
 
 ` SAVE "source.bas",ASC `
 > De-tokenizes BASIC program from memory and saves to ASCII file `source.bas` in current directory.
+
+***
+
+**FORMAT:** SAVE *filespec* , CAQ
+
+**Action:** As above, but saves program in BAQ format even if [`SET SAVE ASCII ON`](BASIC-SET-SAVE-Statement) is active.
+ - The program in memory will save to a text file containing a human-readable BASIC program in ASCII format.
+ 
+***Examples***
+
+` SAVE "source.baq",CAQ `
+
+***
+
+**FORMAT:** SAVE *filespec* , TOK
+
+**Action:** As above, but saves program as tokenized file without CAQ header.
+ 
+***Examples***
+
+` SAVE "source.bas",TOK `
 
 ***
 
