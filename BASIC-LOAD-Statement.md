@@ -31,7 +31,7 @@
 ` LOAD "/main.baq" `
 > Loads BASIC program file `main.baq` in root directory into memory.
 
-` LOAD "source.bas",ASC `
+` LOAD "source.bas" `
 > Tokenizes ASCII file `source.bas` in current directory into BASIC program in memory.
 
 ***
