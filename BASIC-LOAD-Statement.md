@@ -50,16 +50,16 @@
  
 ***Examples:***
 ```
-DIM A[99]
+DIM A(99)
 LOAD "data.arry",*A
 ```
-> Loads contents of array file `data.arry` into numeric array A[].
+> Loads contents of array file `data.arry` into numeric array A().
 
 ```
-DIM G$[2,12]
+DIM G$(2,12)
 LOAD "text.arry",*G$
 ```
-> Loads contents of array file `text.arry` into string array G$[].
+> Loads contents of array file `text.arry` into string array G$().
 
 ***
 **FORMAT:** LOAD *filespec* , *address*
