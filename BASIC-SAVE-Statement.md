@@ -66,16 +66,16 @@
  
 ***Examples:***
 ```
-DIM A[99]
+DIM A(99)
 SAVE "data.arry",*A
 ```
-> Saves contents of numeric array `A[]` from memory to file `data.arry` to SD card.
+> Saves contents of numeric array `A()` from memory to file `data.arry` to SD card.
 
 ```
-DIM G$[2,12]
+DIM G$(2,12)
 SAVE "text.arry",*G$
 ```
-> Saves contents of string array `G$[]` from memory to file `text.arry` to SD card.
+> Saves contents of string array `G$()` from memory to file `text.arry` to SD card.
 
 ***
 **FORMAT:** SAVE *filespec* , *address*, *length*
