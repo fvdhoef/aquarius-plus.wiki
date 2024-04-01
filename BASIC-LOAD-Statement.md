@@ -48,12 +48,18 @@
      - A file containing too much array data will be truncated to fit in the array.
  - `?Bad file` results if file is not array data in CAQ format.
  
-***Example:***
+***Examples:***
 ```
 DIM A[99]
-LOAD "data.caq",*A
+LOAD "data.arry",*A
 ```
-> Loads contents of array file `data.caq` into array A[].
+> Loads contents of array file `data.arry` into numeric array A[].
+
+```
+DIM G$[2,12]
+LOAD "text.arry",*G$
+```
+> Loads contents of array file `text.arry` into string array G$[].
 
 ***
 **FORMAT:** LOAD *filespec* , *address*
