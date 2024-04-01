@@ -64,12 +64,18 @@
      - The array must be **explicitly declared** with a DIM statement before saving it.
      - An array contains binary data with a length of 4 times the total number of elements bytes.
  
-***Example:***
+***Examples:***
 ```
 DIM A[99]
-SAVE "data.caq",*A
+SAVE "data.arry",*A
 ```
-> Saves contents of array `A[]` from memory to file `data.caq` to SD card.
+> Saves contents of numeric array `A[]` from memory to file `data.arry` to SD card.
+
+```
+DIM G$[2,12]
+SAVE "text.arry",*G$
+```
+> Saves contents of string array `G$[]` from memory to file `text.arry` to SD card.
 
 ***
 **FORMAT:** SAVE *filespec* , *address*, *length*
