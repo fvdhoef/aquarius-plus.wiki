@@ -20,6 +20,7 @@ Some wired USB keyboards work, as indicated by the list below, but keyboard with
 | Wired                | HP SK-2120                                      | Templeman                  |
 | Wired                | perixx PERIBOARD-409WU                          | Wharton                    |
 | Wired                | Rii Rk100+                                      | Kaylor                     |
+| Wired                | Microsoft Wired Keyboard 600                    | D.W.Scott                  |
 
 ## Keyboard Shortcuts (Hardware)
 
