@@ -74,17 +74,17 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - **GOSUB and GOTO** - Branch to subroutine or line.
  - **[HEX$](BASIC-HEX-Function)** - Convert byte, integer or ASCII string into hexadecimal string.
  - **IF ... THEN** - Branch to line or execute statements if expression evaluates to true.
- - **[IN(_port_)](BASIC-IN-Function)** - Read a Z80 I/O port.
- - **INDEX(\*array,string)** - Search for element of array
- - **INT(_expression_)** - Return expression rounded down to nearest integer.
+ - **[IN()](BASIC-IN-Function)** - Read a Z80 I/O port.
+ - **INDEX() and INMEM()** - Search for string in array or memory.
+ - **INT()** - Return expression rounded down to nearest integer.
  - **INKEY and INKEY$** - Return most recently pressed key as integer or string.
  - **INPUT {_stringliteral_;}_var_{,...}** - Prompt for keyboard input and assigns entries to variables.
  - **INSTR({_offset_,}_haystack_,_needle_)** - Search for string _needle_ in string _haystack_.
- - **JOY(_stick_)** - Read one or both game controllers.
- - **[KEY(_keycode_)](BASIC-KEY-Function)** - Check if key is currently pressed.
- - **LEFT$(_string_,_len_)** - Return the first up to _len_ characters of string.
- - **LEN(_string_)** - Return length of string.
- - **\{LET} _var_=_expression_** - Define and assigns value to variable.
+ - **JOY()** - Read one or both game controllers.
+ - **[KEY()](BASIC-KEY-Function)** - Check if key is currently pressed.
+ - **LEFT$()** - Return the first up to _len_ characters of string.
+ - **LEN()** - Return length of string.
+ - **LET}** - Define and assigns value to variable.
  - :zzz: **LINE, LINEH, and LINEV** - Not implemented
  - **LIST and LLIST {_lineref_}]** - Print program lines to screen or printer.
  - **[LOAD](BASIC-LOAD-Statement)** - Load BASIC program, binary file, or array data into memory.
