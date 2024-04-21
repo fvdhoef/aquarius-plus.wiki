@@ -32,11 +32,11 @@
  - **CHR$(_byte_)** - Convert ASCII value to string.
  - **CIRCLE (_x_,_y_),_radius_{,{_color_}{,{_start_},{_end_}{,_aspect_}}}** - _Not implemented_
  - **CLEAR {_integer_{,_address_}}** - Clear all variables, optionally allocating string text space and top of BASIC RAM.
- - **CLEAR BITMAPB {_fgcolor_,_bgcolor_}** - Clear 1bpp bitmap screen
- - **CLEAR BITMAPC** - _Not implemented_
+ - **CLEAR BITMAP {_fgcolor_,_bgcolor_}** - Clear bitmap screen
  - **CLOAD {{?}_filename_}|\*_array_** - Load or verify program or load array data from cassette.
  - **CLOSE** - _Not implemented_
  - **CLS {_fgcolor_,_bgcolor_}** - Clear the text screen.<!--CLS-->
+ - **COLOR _fgcolor_{,_bgcolor_}** - Set or get bitmap default color(s).
  - **COMPARE (*_array_,*_array_)** - Compare the binary contents of two numeric arrays.<!--COMPARE-->
  - **COMPARE ({@_page_,}_address_,{@_page_,}_address_,_length_)** - Compare two blocks of memory.<!--COMPARE-->
  - **COMPARE (_filespec_,_filespec_)** - _Not implemented_<!--COMPARE-->
@@ -44,7 +44,7 @@
  - **COPY** - Copy text screen to serial printer.<!--COPY-->
  - **COPY \*_array_ TO \*array** - _Not implemented_<!--COPY-->
  - **COPY {@_page_,}_address_,_length_ TO {@_page_,}_address_ {FAST}** - Copy bytes from one section of memory to another.<!--COPY-->
- - **COPY _filespec_ TO _filespec_** - _Not implemented_.<!--COPY-->
+ - **COPY FILE _filespec_ TO _filespec_** - Copy file.<!--COPY-->
  - **COS(_float_)** - Return cosine of argument.
  - **CSAVE _filename_|\*_array_** - Save program or array data to cassette.
  - **DATA _literal_{,...}** - Define data for `READ` statement.
@@ -62,6 +62,8 @@
  - **DIM _array_(_dim_{,...}){,...}** - Create and allocates one or more arrays.
  - **DIR {_dirspec_}** - Display disk directory.<!--DOKE-->
  - **DOKE {@_page_,}_address_,_integer_** - Write integer to memory.<!--DOKE-->
+ - **DRAW _command_string_** - _Not implemented_
+ - **DRAW TEXT (_col_,_row)_),_string_** - _Not implemented_
  - **EDIT {_lineref_}** - _Not implemented_
  - **END** - Terminate program execution.
  - **ERASE _\*array_{,_\*array_...}** - Delete arrays.
@@ -71,8 +73,7 @@
  - **FILEEXT$(_filespec_)** - Extract extension from filespec.
  - **FILL {@_page_},_address_,_oount_,_byte_** - Fill block of memory with byte.
  - **FILL {@_page_},_address_,_oount_,WORD _integer_** - Fill block of memory with integer.
- - **FILL BITMAP {BYTE _byte_} {COLOR _fgcolor_, _bgcolor_}** - Fill 1bpp bitmap with byte and/or colormap to colors
- - **FILL BITMAPC COLOR _color_** - _Not implemented_**
+ - **FILL BITMAP {BYTE _byte_} {COLOR _fgcolor_, _bgcolor_}** - Fill bitmap and/or colormap with byte and/or color(s).
  - **FILL SCREEN {(_x_,y_)-(_x_,_y_)} {CHR _character_} {COLOR fgcolor, bgcolor}** - Fill screen with character and/or colors.
  - **FILL TILEMAP {(_x_,y_)-(_x_,_y_)} TILE _tileno_{ ATTR _attrs_}{ PALETTE _palette_}** - Fill tilemap with specified tile, attributes and palette.<!--FILLTILE-->
  - **FOR _var_=_expression_ TO _expression_ {STEP _expression_]** - Initiate a _FOR_ loop.
@@ -82,12 +83,6 @@
  - **GET TILEMAP (_x_,y_)-(_x_,_y_) \*_array_|^_strvar_** - Copy tilemap clip to array or string variable.<!--GETTILE-->
  - **GETCHRSET** - Return character set currently in use.
  - **GETCOLOR** - Return screen printing colors.
- - **GETBITMAPBC** - Return 1bpp bitmap draw colors.
- - **GETBITMAPBX** - Return 1bpp bitmap last x-position.
- - **GETBITMAPBY** - Return 1bpp bitmap last y-position.
- - **GETBITMAPCC** - Return 4bpp bitmap draw color.
- - **GETBITMAPCX** - Return 4bpp bitmap last x-position.
- - **GETBITMAPCY** - Return 4bpp bitmap last y-position.
  - **GETKEY** - Wait for key an return ASCII code.
  - **GETKEY$**  - Wait for key and return as string.
  - **GETPALETTE$(_palette_)** - Return palette contents.<!--GETPALETTE-->
@@ -99,7 +94,8 @@
  - **HEX$(_string_)** - Convert ASCII string into hexadecimal string.<!--HEX-->
  - **IF _expression_ GOTO _linefref_|THEN _lineno_|_statement_** - Branch to line or execute statements if expression evaluates to true.
  - **IN(_port_)** - Read a Z80 I/O port.<!--IN-->
- - **INDEX(\*_array_,_string_)** - Search for element of array
+ - **INDEX(\*_array_,_string_)** - Search for string in element of array
+ - **INMEM({@_page_,}_address_,_string_)** - Search for string in memory.
  - **INT(_expression_)** - Return expression rounded down to nearest integer.
  - **INKEY** - Return ASCII code of most recently pressed key.
  - **INKEY$** - Return most recently pressed key as string.
@@ -118,7 +114,8 @@
  - **LOAD _filespec_** - Load BASIC program into memory.<!--LOAD-->
  - **LOAD _filespec_,{@_page_,}_address_** - Load binary file into memory.<!--LOAD-->
  - **LOAD _filespec_,\*_array_** - Load binary file data into numeric or string array.<!--LOAD-->
- - **LOAD _filespec_,\*_array_**,ASC - Load ASCII into string array.<!--LOAD-->
+ - **LOAD _filespec_,\*_array_,ASC** - Load multi-line ASCII file into string array.<!--LOAD-->
+ - **LOAD _filespec_,^_string_** - Load up to 255 characters of file into string variable.<!--LOAD-->
  - **LOAD BITMAP** - _Not implemented_
  - **LOAD CHRSET _filespec_** - Load character set into alternate character buffer.<!--LOAD-->
  - **LOAD DIR _filespec_,\*_array_** - Load disk directory into string array.
@@ -126,7 +123,6 @@
  - **LOAD PALETTE _p_,_filespec_** - Load file data ino palette.<!--LOAD-->
  - **LOAD PT3 _filespec_** - Load PT3 track into PT player buffer.
  - **LOAD SCREEN _filespec_** - Load file data screen.
- - **LOAD STRING** - _Not implemented_
  - **LOAD TILEMAP** - _Not implemented_
  - **LOCATE _x_,_y_** - Move text cursor to specified position.<!--LOCATE-->
  - **LOG(_float_)** - Return natural logarithm of argument.
@@ -159,25 +155,21 @@
  - **PEEKSCREEN$(_address_,_length_)** - Read string from screen RAM.
  - **PLAY PT3 {_filespec_}** - Play specified or previously loaded PT3 track.<!--PLAYPT3-->
  - **PLAY SAMPLE @_page_,_address_** - Play digital sample from previously loaded file.<!--PLAYSAMPLE-->
- - **POINT(_x_,_y_)** - Return status of bloxel.<!--POINT-->
- - **POINTB(_x_,_y_)** - Return status of pixel in 1bpp screen.<!--POINT-->
- - **POINTC(_x_,_y_)** - Return status of pixel in 4bpp screen.<!--POINT-->
+ - **POINT(_x_,_y_)** - Return status of bloxel or pixel.<!--PSET-->
  - **POKE {@_page_,}_address_,_byte_** - Write byte to memory.<!--POKE-->
  - **POKE {@_page_,}_address_,_string_** - Write string to memory.<!--POKE-->
  - **POKE COLOR _address_,_byte_** - Write byte to color RAM.<!--POKE-->
  - **POKE COLOR _address_,_string_** - Write string to color RAM.<!--POKE-->
  - **POKE SCREEN _address_,_byte_** - Write byte to screen RAM.<!--POKE-->
  - **POKE SCREEN _address_,_string_** - Write string to screen RAM.<!--POKE-->
- - **POS(_expression__)** - Return current cursor column on printer.
- - **PRESET (_x_,_y_)** - Erase bloxel from screen.
- - **PRESETB (_x_,_y_)** - Erase pixel from 1bpp bitmap screen.
- - **PRESETC (_x_,_y_)** - Erase pixel from 4bpp bitmap screen.
+ - **POS(_expression__)** - Return current cursor column.
+ - **POSX** - Return 1bpp bitmap last x-position.
+ - **POSY** - Return 1bpp bitmap last y-position.
+ - **PRESET (_x_,_y_)** - Erase bloxel or pixel.<!--PSET-->
  - **PRINT TAB(_integer_)|SPC(_integer_)|_expression_|;|,{...}** - Display data on screen.
  - **PSG _register_,_byte_{,...}** - Write bytes to PSG register
  - **PSG _register_,_byte_{;...}** - Not implemented
- - **PSET (_x_,_y_)** - Draw bloxel on text screen.
- - **PSETB (_x_,_y_)** - Draw pixel on 1bpp bitmap screen.
- - **PSETC (_x_,_y_){,_color_}** - Draw pixel from 4bpp bitmap screen.
+ - **PSET (_x_,_y_)** - Draw bloxel or pixel.<!--PSET-->
  - **PT3LOOP** - Return -1 if PT3 is set to loop, else 0.
  - **PT3STATUS** - Return -1 if PT3 is playing, else 0.
  - **PUT SCREEN (_x_,y_) {CHR|ATTR} \*_array_|^_strvar_** - Copy clip from array or string variable to text screen.<!--PUTSCREEN-->
@@ -200,7 +192,7 @@
  - **RND(_integer_)** - Return new or previous psuedo-random number or seeds the random number generator.
  - **RUN {_lineref_}** - Start program execution at first or specified line.
  - **RUN _filespec_** - Load and runs specified program, cartridge image, or FPGA core.
- - **SAVE _filespec_ {ASC}** - Save BASIC program to CAQ or ASCII file.<!--SAVE-->
+ - **SAVE _filespec_{,ASC|CAQ|TOK}** - Save BASIC program to CAQ or ASCII or raw tokenized file.<!--SAVE-->
  - **SAVE _filespec_,{@_page_,}_address_,_length_** - Save memory to binary file.<!--SAVE-->
  - **SAVE _filespec_,\*_array_** - Save numeric or string array data to file.<!--SAVE-->
  - **SAVE BITMAP** - _Not implemented_
@@ -209,13 +201,9 @@
  - **SAVE SCREEN** - _Not implemented_
  - **SAVE TILEMAP** - _Not implemented_
  - **SCREEN {_text_},{_graphics_},{_sprites_},{_priority_},{_remap_}** - Set screen mode.<!--SCREEN-->
- - **SET BITMAPBC fgcolor, bgcolor BITMAPBX x BITMAPBY y** - Set 1bpp bitmap draw colors, last-x, last-y.
- - **SET BITMAPCC color BITMAPCX x BITMAPCY y** - Set 4bpp bitmap draw colors, last-x, last-y.
  - **SET COLOR _fgcolor_,_bgcolor_** - Enable color printing mode.<!--SETCOLOR-->
- - **SET COLOR OFF** - Disable color printing mode.<!--SAVE-->
- - **SET COLORB _fgcolor_,_bgcolor_** - Set 1bpp bitmap draw colors.<!--SETCOLOR-->
- - **SET COLORC _color_** - Set 4bpp bitmap draw color.<!--SETCOLOR-->
- - **SET FAST ON|OFF** - Enable or disables turbo mode.<--SETFAST-->
+ - **SET COLOR OFF** - Disable color printing mode.<!--SETCOLOR-->
+ - **SET FAST ON|OFF** - Enable or disables turbo mode.<!--SETFAST-->
  - **SET FNKEY _key_ TO _string_** - Set auto-typed text when function key is pressed.<!--SETFNKY-->
  - **SET KEY _mode_** - Set alternate keyboard port mode.
  - **SET PALETTE _palette_{,_index_} TO _rgblist_** - Set palette entries.<!--SETPALETTE-->
@@ -258,6 +246,7 @@
  - **TRON** - Enable line tracing.
  - **TROFF** - Disable line tracing.
  - **USE CHRSET _0_|_1_|_filespec_** - Copy specified character set to character RAM.<!--USECHR-->
+ - **USE SCREEN {@_page_,}_text_,_graphics_** - _Not implemented_
  - **USR(_expression_)** - Call user-defined machine language routine passing argument and returning result.
  - **VAL(_float_)** - Convert ASCII string to floating point number.
  - **VARPTR(_var{$}_|\*_array{$}_)** - Return address of variable, array element, or array
