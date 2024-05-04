@@ -75,16 +75,15 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - **[HEX$](BASIC-HEX-Function)** - Convert byte, integer or ASCII string into hexadecimal string.
  - **IF ... THEN** - Branch to line or execute statements if expression evaluates to true.
  - **[IN()](BASIC-IN-Function)** - Read a Z80 I/O port.
- - **INDEX() and INMEM()** - Search for string in array or memory.
+ - **INDEX(), INMEM(), and INSTR()** - Search for string in array, memory, or string.
  - **INT()** - Return expression rounded down to nearest integer.
  - **INKEY and INKEY$** - Return most recently pressed key as integer or string.
  - **INPUT {_stringliteral_;}_var_{,...}** - Prompt for keyboard input and assigns entries to variables.
- - **INSTR({_offset_,}_haystack_,_needle_)** - Search for string _needle_ in string _haystack_.
  - **JOY()** - Read one or both game controllers.
  - **[KEY()](BASIC-KEY-Function)** - Check if key is currently pressed.
  - **LEFT$()** - Return the first up to _len_ characters of string.
  - **LEN()** - Return length of string.
- - **LET}** - Define and assigns value to variable.
+ - **LET** - Define and assigns value to variable.
  - :zzz: **LINE, LINEH, and LINEV** - Not implemented
  - **LIST and LLIST {_lineref_}]** - Print program lines to screen or printer.
  - **[LOAD](BASIC-LOAD-Statement)** - Load BASIC program, binary file, or array data into memory.
