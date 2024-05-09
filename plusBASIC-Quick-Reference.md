@@ -220,6 +220,7 @@
  - **SGN(_expression_)** - Return signum of expression.
  - **SIN(_float_)** - Return sine of argument.
  - **SOUND (_duration_,_frequency_)** - Generate a tone through the television speaker.
+ - **SPLIT _string_ INTO \*_array$_ DEL _delimiter_** - Split delimited string into string array elements
  - **SQR(_float)** - Return square root of argument.
  - **STASH BITMAP|TILEMAP** - _Not implemented_
  - **STASH SCREEN** - Copy current text screen to respective screen buffer.
