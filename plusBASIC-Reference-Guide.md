@@ -163,6 +163,7 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - **SGN()** - Return signum of expression.
  - **SIN()** - Return sine of argument.
  - **SOUND ()** - Generate a tone through the television speaker.
+ - **SPLIT** - Split delimited string into string array elements.
  - **SQR()** - Return square root of argument.
  - :zzz: **STASH BITMAP|TILEMAP|PALETTE _palette_{,...}** - _Not implemented_
  - **STASH SCREEN** - Copy current text screen to respective screen buffer.
