@@ -198,7 +198,7 @@
  - **SAVE BITMAP** - _Not implemented_
  - **SAVE FNKEYS _filespec_** - Save function key definitions to file.
  - **SAVE PALETTE _p_,_filespec_** - Save palette contents to file.<!--SAVE-->
- - **SAVE SCREEN** - _Not implemented_
+ - **SAVE SCREEN _filespec_** - Save text screen to file.
  - **SAVE TILEMAP** - _Not implemented_
  - **SCREEN {_text_},{_graphics_},{_sprites_},{_priority_},{_remap_}** - Set screen mode.<!--SCREEN-->
  - **SET COLOR _fgcolor_,_bgcolor_** - Enable color printing mode.<!--SETCOLOR-->
