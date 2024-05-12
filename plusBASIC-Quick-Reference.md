@@ -1,23 +1,42 @@
 # plusBASIC Quick Reference Guide
 
+## Literals
+  - _Numeric literals_ evaluate to floating point or integer numbers.
+    - **{_+_|_-_}{_digit_...|{_digit_}{_._}{_digit_...}}{_E_{_+_|_-_}_digit_...}** - A floating point decimal number.
+    - **{_+_|_-_}{_digit_...}** - An integer decimal number.<!--literals.int-->
+    - **$_hexdigit_...** - An integer hexadecimal number.<!--literals.hex-->
+    - **'_character_'** - An integer number equal to the ASCII code of _character_.<!--literals.chr-->
+  - _String literals_ evaluate to floating point of integer values.
+    - **"{_character_...}"** - A string containing the specified characters.<!--literals.str-->
+    - **$"{_hexdigit_...}"** - A string containing the characters specified by each two-digit hexadecimal number.<!--literals.hexstr-->
+    - **\\"{{_\\_}_character_}..."** - A string containing C style escape codes.<!--literals.escstr-->
 ## Operators
- - **- _expression_** - Negate expression
- - **_expression_ + _expression_** - Add second expression to first expression
- - **_expression_ - _expression_** - Subtract second expression from first expression
- - **_expression_ \* _expression_** - Multiply first expression by second expression
- - **_expression_ / _expression_** - Divide  first expression by second expression
- - **_expression_ ^ _expression_** - Raise first expression to power second expression
- - **_expression_ > _expression_** - 
- - **_expression_ = _expression_** - 
- - **_expression_ < _expression_** - 
- - **_expression_ >= _expression_** - 
- - **_expression_ <= _expression_** - 
- - **NOT _integer_** - 
- - **_expression_ MOD _expression_** - 
- - **_integer_ AND _integer_** - 
- - **_integer_ OR _integer_** - 
- - **_integer_ XOR _integer_** - 
- - **_string_ %% (_expression_{,...})** - Perform string substitution.
+ - *Arithmetic operations* evaluate performed using floating point math.<!--operators.arithmetic-->
+   - **- _expression_** - Negate expression<!--operators.arithmetic-->
+   - **_expression_ + _expression_** - Add second expression to first expression.
+   - **_expression_ - _expression_** - Subtract second expression from first expression.
+   - **_expression_ \* _expression_** - Multiply first expression by second expression.
+   - **_expression_ / _expression_** - Divide  first expression by second expression.
+   - **_expression_ ^ _expression_** - Raise first expression to power second expression.
+   - **_expression_ MOD _expression_** - Calculate the remainder of the first expression divided by the second expression.
+ - *Relational operations* return -1 if true, 0 if false.<!--operators.relational-->
+   - **_expression_ > _expression_** - True if first expression is greater than second expression.
+   - **_expression_ = _expression_** - True if first expression is equal second expression.
+   - **_expression_ < _expression_** - True if first expression is less than second expression.
+   - **_expression_ >= _expression_** - True if first expression is greater than or equal to second expression.
+   - **_expression_ <= _expression_** - True if first expression is less than or equal to second expression.
+ - *Logical operators* perform the corresponding boolean operation on the bits of the each integer expression.<!--operators.logical-->
+   - **NOT _integer_** - Sets resulting bit to 1 if the operand bit is 0.
+   - **_integer_ AND _integer_** - Sets resulting bit to 1 if both operand bits are 1.
+   - **_integer_ OR _integer_** - Sets the resulting bit to 1 if either operand bit is 1.
+   - **_integer_ XOR _integer_** - Sets resulting bit to 1 if one operand bits is 1, and the other is 0.
+ - *String operators* create new temporary string.<!--operators.string-->
+   - **_string_ + _string_** - Concatenates second string to the end of first string.
+   - **_string_ %% (_expression_{,...})** - Perform string substitution.
+
+## Special characters
+ - **\__label_** - Line label. Valid at the beginining of a line, or as the operand of a GOTO or GOSUB.
+ - **'comment** - Shortcut for REM. Valid at the beginning of a line, or after a statement terminating colon.
  
 ## Statement and functions
  - **ABS(_expression_)** - Return absolute value of expression.
@@ -123,7 +142,7 @@
  - **LOAD FNKEYS _filespec_** - Load function key definitions from file.<!--LOAD-->
  - **LOAD PALETTE _p_,_filespec_** - Load file data ino palette.<!--LOAD-->
  - **LOAD PT3 _filespec_** - Load PT3 track into PT player buffer.
- - **LOAD SCREEN _filespec_** - Load file data screen.
+ - **LOAD SCREEN _filespec_** - Load text screen from file.
  - **LOAD TILEMAP** - _Not implemented_
  - **LOCATE _x_,_y_** - Move text cursor to specified position.<!--LOCATE-->
  - **LOG(_float_)** - Return natural logarithm of argument.
@@ -214,7 +233,7 @@
  - **SET SPRITE _spritedef_ TILECLIP \*_array_|^_strvar_** - Set sprite to tile indexes and properties in tilemap clip.<!--SETSPRITE-->
  - **SET SPRITE _spritedef_ TO _proplist_** - Set sprite properties from combined properties list.<!--SETSPRITE-->
  - **SET SPRITE \* OFF|CLEAR** - Disable or clears all sprites.<!--SETSPRITE-->
- - **SET TILE _tileno_ TO _tiledata_** - Write tile definition video RAM.<!--SETTILE-->
+ - **SET TILE _tileno_ TO _tiledata_** - Write tile definition Video RAM.<!--SETTILE-->
  - **SET TILE _tileno_ TO CHR _ascii_code_, _fg_color_, _bg_color_** - Convert character definition to tile data and write to Video RAM.
  - **SET TILEMAP (_x_,_y_) TO TILE _tileno_ {ATTR _attrs_} {PALETTE _palette_}** - Set tilemap cell to tile index, attributes, and palette.<!--SETTILEMAP-->
  - **SET TILEMAP (_x_,_y_) TO _integer_** - Set tilemap cell to integer represeting combined tile index, attributes, and palette.<!--SETTILEMAP-->
