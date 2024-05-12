@@ -59,7 +59,6 @@
  - **DEF PALETTELIST _strvar_=_palette_,...** - Create a string list of palette numbers.<!--DEFPALETTE-->
  - **DEF RGBLIST _strvar_=_r_,_g_,_b_;...** - Create a string list of RGB values.<!--DEFRGB-->
  - **DEF TILELIST _strvar_=_tileno_,...** - Create a string list of palatte indexes.<!--DEFTILE-->
- - **DEF TILELIST _strvar_ TO CHR _ascii_code_, _fg_color_, _bg_color_** - Copy character definition to character definition
  - **DEF USR=_address_** - _Not implemented_
  - **DIM _array_(_dim_{,...}){,...}** - Create and allocates one or more arrays.
  - **DIR {_dirspec_}** - Display disk directory.<!--DOKE-->
@@ -216,6 +215,7 @@
  - **SET SPRITE _spritedef_ TO _proplist_** - Set sprite properties from combined properties list.<!--SETSPRITE-->
  - **SET SPRITE \* OFF|CLEAR** - Disable or clears all sprites.<!--SETSPRITE-->
  - **SET TILE _tileno_ TO _tiledata_** - Write tile definition video RAM.<!--SETTILE-->
+ - **SET TILE _tileno_ TO CHR _ascii_code_, _fg_color_, _bg_color_** - Convert character definition to tile data and write to Video RAM.
  - **SET TILEMAP (_x_,_y_) TO TILE _tileno_ {ATTR _attrs_} {PALETTE _palette_}** - Set tilemap cell to tile index, attributes, and palette.<!--SETTILEMAP-->
  - **SET TILEMAP (_x_,_y_) TO _integer_** - Set tilemap cell to integer represeting combined tile index, attributes, and palette.<!--SETTILEMAP-->
  - **SET TILEMAP OFFSET _x_,_y_** - Scroll tilemap to specified position.<!--SETTILEMAP-->
