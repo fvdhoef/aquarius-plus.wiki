@@ -46,6 +46,7 @@
  - **ASC$(_hexstring_)** - Convert _hex_string_ to an ASCII string.<!--ASC-->
  - **ATN(_float_)** - Return arctangent of argument.
  - **CALL _address_ {ARGS _hl_,_de_,_bc_,_a_}** - Executes machine language routine at address, optionally passing arguments into the associated registers.<!--CALL-->
+ - **CALL MODULE** - _Proposed enhancement_.
  - **CD {_dirname_}** - Display current path or change directory.
  - **CD$** - Return current path.  
  - **CHR$(_byte_)** - Convert ASCII value to string.
@@ -140,6 +141,7 @@
  - **LOAD CHRSET _filespec_** - Load character set into alternate character buffer.<!--LOAD-->
  - **LOAD DIR _filespec_,\*_array_** - Load disk directory into string array.
  - **LOAD FNKEYS _filespec_** - Load function key definitions from file.<!--LOAD-->
+ - **LOAD MODULE** - _Proposed enhancement._
  - **LOAD PALETTE _p_,_filespec_** - Load file data ino palette.<!--LOAD-->
  - **LOAD PT3 _filespec_** - Load PT3 track into PT player buffer.
  - **LOAD SCREEN _filespec_** - Load text screen from file.
