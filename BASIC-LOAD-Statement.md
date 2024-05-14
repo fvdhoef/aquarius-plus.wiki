@@ -92,4 +92,4 @@ LOAD "text.arry",*G$
  - Error 49, `Bad file` results if the file is not a valid bitmap file.
  - Error 50, `File not found` results if the file does not exist.
 
-**See also:** [Bitmap File Format](Resource-Graphics#bitmap-file-format).
+**See also:** [Bitmap Files](Resource-Graphics#bitmap-file-format).
