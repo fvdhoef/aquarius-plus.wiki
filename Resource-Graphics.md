@@ -1,4 +1,4 @@
-# Bitmap File Format
+# Bitmap Files
 
 ## 1 bit per pixel bitmap
 
