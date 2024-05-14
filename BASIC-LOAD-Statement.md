@@ -83,3 +83,13 @@ LOAD "text.arry",*G$
  - Error 5, `Illegal quantity` results if either *page* or *address* is not within it's respective range, or if the specified range is not RAM.
  - Error 6, `Overflow` results if the file overflows the end of page 20, 21, or 63.
  - Error 50, `File not found` results if the file does not exist. (as of v0.17f)
+
+***
+## LOAD BITMAP
+**FORMAT:** LOAD BITMAP *filespec*
+
+**Action:** Loads bitmap file into Video RAM.
+ - Error 49, `Bad file` results if the file is not a valid bitmap file.
+ - Error 50, `File not found` results if the file does not exist.
+
+**See also:** [Bitmap File Format](Resource-Bitmap).
