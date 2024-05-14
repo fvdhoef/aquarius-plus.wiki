@@ -26,7 +26,7 @@ SAVE filename$,@20,0,9192
 | 8000  | 8999 | Bitmap color data  |
 | 9000  | 9031 | Palette definition |
 
-This is the format of files created by the `SAVE BITMAP` statement.
+This is the format of files created by the `SAVE BITMAP` statement in graphics mode 2.
 
 **Portable**
 
@@ -35,5 +35,34 @@ This is the format of files created by the `SAVE BITMAP` statement.
 |   0   | 7999 | Bitmap pixel data  |
 | 8000  | 8999 | Bitmap color data  |
 
-Identical to the Commodore 64 Doodle file format.
+**Pixels only**
+
+| Start | End  | Description        |
+| :---: | :--: | :----------------- |
+|   0   | 7999 | Bitmap pixel data  |
+
+**Color only**
+
+| Start | End  | Description        |
+| :---: | :--: | :----------------- |
+|   0   | 999  | Bitmap color data  |
+
+## 4 bits per pixel bitmap
+
+**Standard**
+
+A snapshot of the bitmap data in Video RAM and corresponding palette definition.
+
+| Start | End   | Description        |
+| :---: | :--:  | :----------------- |
+|   0   | 15999 | Bitmap pixel data  |
+| 16000 | 16031 | Palette definition |
+
+This is the format of files created by the `SAVE BITMAP` statement in graphics mode 2.
+
+**Pixels only**
+
+| Start | End  | Description        |
+| :---: | :--: | :----------------- |
+|   0   | 15999 | Bitmap pixel data  |
 
