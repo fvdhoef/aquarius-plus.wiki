@@ -166,6 +166,7 @@
  - **ON ERROR GOTO _lineref_** - Enable or disable error trapping.<!--ON-->
  - **OPEN** - _Not implemented_
  - **OUT _port_,_byte_** - Write to a Z80 port.<!--OUT-->
+ - **PAD$(string,length{,char})** - Pad string on left or right.
  - **PAUSE** - Halt program execution until key is pressed.<!--PAUSE-->
  - **PAUSE _jiffies_** - _Not implemented_
  - **PAUSE PT3** - Pause currently playing PT3 track.
