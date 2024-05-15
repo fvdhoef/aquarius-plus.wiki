@@ -28,7 +28,7 @@
 
 ***Examples:***
 
-` TILEMAP (_x_,_y_) TO _int_
+` SET TILEMAP (_x_,_y_) TO _int_ `
 > Sets the cell at row 1 and column 2 of the tilemap to display display a tile using a combined tile index and properties.
  - _x_ is in integer in the range 0 through 63 which specifies the cell column.
  - _y_ is in integer in the range 0 through 31 which specified the cell row.
