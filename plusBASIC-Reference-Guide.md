@@ -49,6 +49,7 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - **DEF INTLIST** - Create a string list of integers.
  - **[DEF PALETTELIST](BASIC-DEF-PALETTELIST-Statement)** - Create a string list of palette numbers.
  - **[DEF RGBLIST](BASIC-DEF-RGBLIST-Statement)** - Create a string list of RGB values.
+ - **[DEF SPRITE](BASIC-DEF-SPRITE-Statement)** - Create a sprite definition.
  - **[DEF TILELIST](BASIC-DEF-TILELIST-Statement)** - Create a string list of palatte indexes.
  - :zzz: **DEF USR=_address_** - _Not implemented_
  - **DIM** - Create and allocates one or more arrays.
