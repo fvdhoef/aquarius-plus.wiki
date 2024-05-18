@@ -10,7 +10,7 @@
     - [Wi-Fi](Wi%E2%80%90Fi)
     - [Bluetooth](Bluetooth)
     - [Fixes](Fixes)
-### [Artist & Content Creator Guide}(Artist-Tools)
+### [Artist & Content Creator Guide](Artist-Tools)
 ### Developer Guide
   - [plusBASIC](plusBASIC-Reference-Guide)
   - [C (SDCC)](Software%20Development%20Kit)
