@@ -97,20 +97,20 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - **LOAD SCREEN _filespec_** - Load file data screen.
  - :zzz: **LOAD STRING** - _Not implemented_
  - :zzz: **LOAD TILEMAP** - _Not implemented_
- - **[LOCATE _x_,_y_](BASIC-LOCATE-Statement)** - Move text cursor to specified position.
+ - **LOCATE(BASIC-LOCATE-Statement)** - Move text cursor to specified position.
  - **LOG(_float_)** - Return natural logarithm of argument.
  - **LOOP PT3 {_filespec_}** - Play specified or previously loaded PT3 track repeatedly.
  - **LPOS(_expression_)** - Return current column position of printer.
  - **LPRINT TAB(_integer_)|SPC(_integer_)|_expression_|;|,{...}** - Output data to printer.
  - :zzz:**MENU** - Not implemented
- - **MID$(string,start{,len})** - Return first up to len or all remaining characters starting at character start of string.
- - :zzz:**MID$(_strvar_,_start_{,len})=string** - Not implemented
+ - **MID$()** - Return or replace substring.
  - **MKDIR _dirname_** - Create directory.
  - **MOUSEB, MOUSEW, MOUSEX, and MOUSEY** - Return mouse button status, wheel delta, and position.
  - **NEW** - Delete program and clears all variables.
  - **[ON GOSUB, ON GOTO, and ON ERROR](BASIC-ON-Statement)** - Branch to line or subroutine specified by expression or error condition.
  - :zzz: **OPEN** - _Not implemented_
- - **[OUT _port_,_byte_](BASIC-OUT-Statement)** - Write to a Z80 port.
+ - **[OUT](BASIC-OUT-Statement)** - Write to a Z80 port.
+ - **[PAD$()](BASIC-PAD-Function)** - Return padded string.
  - **[PAUSE](BASIC-PAUSE-Statement)** - Halt program execution until key is pressed.
  - **PAUSE PT3** - Pause currently playing PT3 track.
  - **[PEEK and PEEK$](BASIC-PEEK-and-DEEK-Functions)** - Read byte or string from memory.
@@ -123,27 +123,26 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - **POSX and POSY** - Return last draw position.
  - **[PSET, PRESET, and POINT](BASIC-PSET-and-PRESET-Statements-and-POINT-Function)** - Draw, erase, or return status of bloxel or pixel.
  - **PRINT TAB(_integer_)|SPC(_integer_)|_expression_|;|,{...}** - Display data on screen.
- - **PSG _register_,_byte_{,...}** - Write bytes to PSG register
- - :zzz: **PSG _register_,_byte_{;...}** - Not implemented
+ - **PSG** - Write bytes to PSG register
  - **PT3LOOP and PT3STATUS** - Return PT3 player loop flag and play/pause status.
- - **[PUT SCREEN (_x_,_y_) {CHR|ATTR} \*_array_|^_strvar_](BASIC-PUT-SCREEN-Statement)** - Copy clip from array or string variable to text screen.
- - **[PUT TILEMAP (_x_,_y_) \*_array_|^_strvar_](BASIC-PUT-TILEMAP-Statement)** - Copy clip from array or string variable to tilemap.
- - **READ _var_{,...}** - Read values from data statements into variables.
- - **REM _text_** - Denotes comment.
- - **RENAME _filespec_ TO _filespec_** - Rename file or directory
- - **RESUME _lineref_** - Clear error condition and continues program execution at specified line
+ - **[PUT SCREEN](BASIC-PUT-SCREEN-Statement)** - Copy clip from array or string variable to text screen.
+ - **[PUT TILEMAP](BASIC-PUT-TILEMAP-Statement)** - Copy clip from array or string variable to tilemap.
+ - **READ** - Read values from data statements into variables.
+ - **REM** - Denotes comment.
+ - **RENAME** - Rename file or directory
+ - **RESUME** - Clear error condition and continues program execution at specified line
  - **RESUME PT3** - Resume playing paused PT3 track.
- - **RESET \*_array_** - Set all array elements to 0 or empty string and collect garbage if string array.
- - **RESET PALETTE _palette_** - Reset palette to default RGB values.
+ - **RESET** - Set all array elements to 0 or empty string and collect garbage if string array.
+ - **RESET PALETTE** - Reset palette to default RGB values.
  - **RESET SCREEN** - Reset current text screen to default settings.
- - **RESTORE {_lineref_}** - Reset READ/DATA pointer to beginning of program or specified line.
+ - **RESTORE** - Reset READ/DATA pointer to beginning of program or specified line.
  - :zzz: **RESTORE BITMAP|TILEMAP|PALETTE _palette_{,...}** - _Not implemented_
  - **RESTORE SCREEN** - Copy respective screen buffer to current text screen..
- - **RETURN {_expression_{,...}}** - Resume program execution after GOSUB, optionally returning results.
+ - **RETURN** - Resume program execution after GOSUB, optionally returning results.
  - :zzz: **[RGB(_r_,_g_,_b_)](BASIC-RGB-Function)** - _Not implemented_
- - **[RGB$(_r_,_g_,_b_)](BASIC-RGB-Function)** - Return string representing a single palette entry
- - **RIGHT$(_string_,_len_)** - Return the last up to _byte_ characters of string.
- - **RND(_integer_)** - Return new or previous psuedo-random number or seeds the random number generator.
+ - **[RGB$()](BASIC-RGB-Function)** - Return string representing a single palette entry
+ - **RIGHT$()** - Return the last up to _byte_ characters of string.
+ - **RND()** - Return new or previous psuedo-random number or seeds the random number generator.
  - **RUN** - Execute current basic program or load and execute program, cartridge image, or FPGA core.
  - **[SAVE](BASIC-SAVE-Statement)** - Write BASIC program, memory, or array data to file.
  - :zzz: **SAVE BITMAP** - _Not implemented_
