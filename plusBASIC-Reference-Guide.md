@@ -177,7 +177,7 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - **TAN()** - Return tangent of argument.
  - **TILEMAP, TILEMAPX and TILEMAPY** - Return tilemap cell propretiresor X-offset and Y-offset of tilemap.
  - **[TIME$](BASIC-DATE-and-TIME-Functions)** - Return the current time.
- - **[TIMER](BASIC-TIMER-Pseudovariable)** - Set and start jiffy timer or eeturn timer count.
+ - **[TIMER](BASIC-TIMER-Function)** - Set and start jiffy timer or eeturn timer count.
  - **TRIM$(), TRIML$(), and TRIMR$()** - Remove characters from left, right, or both ends of string.
  - **TRIMDIR$() and TRIMEXT$()** - Remove path or extension from filespec.
  - **TRON and TROFF** - Enable or disable line number tracing.
