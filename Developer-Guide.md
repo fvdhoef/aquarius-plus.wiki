@@ -1,4 +1,4 @@
-# **Developer Guide **
+# **Developer Guide**
 
 The **Aquarius<sup>+</sup>** was designed from the ground up to allow programmers of all skill levels to create fun, useful, and engaging content.
 
