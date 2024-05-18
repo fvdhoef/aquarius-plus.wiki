@@ -118,7 +118,6 @@ On the **Aquarius<sup>+</sup>** the language is called **plusBASIC**. It was dev
  - **[PLAY PT3](BASIC-PLAY-PT3-Statement) and [PLAY SAMPLE](BASIC-PLAY-SAMPLE-Statement)** - Play PT3 or digitized sound.
  - **[POKE](BASIC-POKE-and-DOKE-Statements)** - Write byte or string to memory.
  - **[POKE COLOR and POKE SCREEN _address_,_byte_](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements)** - Write byte or string to screen or color RAM.
- - **POINT** - Return status of bloxel or pixel.
  - **POS(_expression_)** - Return current cursor column.
  - **POSX and POSY** - Return last draw position.
  - **[PSET, PRESET, and POINT](BASIC-PSET-and-PRESET-Statements-and-POINT-Function)** - Draw, erase, or return status of bloxel or pixel.
