@@ -23,7 +23,7 @@
 
 ***
 
-# ASC
+# ASC$
 
 **TYPE:** _plusBASIC_ string function
 
