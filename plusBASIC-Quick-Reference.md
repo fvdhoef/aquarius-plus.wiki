@@ -55,8 +55,8 @@
  - **ABS(_expression_)** - Return absolute value of expression.
  - **ARGS** - Return number of RUN arguments
  - **ARGS$(_index_)** - Return RUN argument number _index_.
- - **ASC(_string_)** - Return ASCII value of the first character of _string_.
- - **ASC$(_hexstring_)** - Convert _hex_string_ to an ASCII string.
+ - **[ASC(_string_)](BASIC-ASC-Function)** - Return ASCII value of the first character of _string_.
+ - **[ASC$(_hexstring_)](BASIC-ASC-Function)** - Convert _hex_string_ to an ASCII string.
  - **ATN(_float_)** - Return arctangent of argument.
  - **CALL _address_ {ARGS _hl_,_de_,_bc_,_a_}** - Executes machine language routine at address, optionally passing arguments into the associated registers.
  - **CALL MODULE** - _Proposed enhancement._
@@ -91,6 +91,8 @@
  - **DEF INTLIST _strvar_=_integer_,...** - Create a string list of integers.
  - **DEF PALETTELIST _strvar_=_palette_,...** - Create a string list of palette numbers.
  - **DEF RGBLIST _strvar_=_r_,_g_,_b_;...** - Create a string list of RGB values.
+ - **[DEF SPRITE _strvar_= _spritle_, _x-offset_, y-offset;...](BASIC-DEF-SPRITE-Statement)** - Create a sprite definition.<!--DEFSPRITE-->
+ - **[DEF SPRITE _strvar_= [_spritle_,...],...](BASIC-DEF-SPRITE-Statement)** - Create a sprite definition.<!--DEFSPRITE-->
  - **DEF TILELIST _strvar_=_tileno_,...** - Create a string list of palatte indexes.
  - **DEF USR=_address_** - _Not implemented._
  - **DIM _array_(_dim_{,...}){,...}** - Create and allocates one or more arrays.
