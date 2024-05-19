@@ -64,7 +64,8 @@
  - **CD$** - Return current path.
  - **CHR$(_byte_)** - Convert ASCII value to string.
  - **CIRCLE (_x_,_y_),_radius_{,{_color_}{,{_start_},{_end_}{,_aspect_}}}** - _Not implemented._
- - **CLEAR {_integer_{,_address_}}** - Clear all variables, optionally allocating string text space and top of BASIC RAM.
+ - **[CLEAR {_integer_{,_address_}}](BASIC-CLEAR-Statement)** - Clear all variables, optionally allocating string text space and top of BASIC RAM.->
+ - **[CLEAR \*_array_{,...}](BASIC-CLEAR-Statement)** - Clear numeric or string array data.->
  - **CLEAR BITMAP {_fgcolor_,_bgcolor_}** - Clear bitmap screen
  - **CLOAD {{?}_filename_}|\*_array_** - Load or verify program or load array data from cassette.
  - **CLOSE** - _Not implemented._
@@ -137,6 +138,7 @@
  - **INKEY$** - Return most recently pressed key as string.
  - **INPUT {_stringliteral_;}_var_{,...}** - Prompt for keyboard input and assigns entries to variables.
  - **INSTR({_offset_,}_haystack_,_needle)** - Search for string _needle_ in string _haystack_.
+ - **JOIN \*_array$_ INTO _string_ DEL _delimiter_** - Join string array elements into delimited string.
  - **JOY(_stick)** - Read one or both game controllers.
  - **[KEY({_keycode_|_string_})](BASIC-KEY-Function)** - Check if key is currently pressed.->
  - **LEFT$(_string_,_len_)** - Return the first up to _len_ characters of string.
@@ -259,7 +261,7 @@
  - **SGN(_expression_)** - Return signum of expression.
  - **SIN(_float_)** - Return sine of argument.
  - **SOUND (_duration_,_frequency_)** - Generate a tone through the television speaker.
- - **SPLIT _string_ INTO \*_array$_ DEL _delimiter_** - Split delimited string into string array elements
+ - **SPLIT _string_ INTO \*_array$_ DEL _delimiter_** - Split delimited string into string array elements.
  - **SQR(_float)** - Return square root of argument.
  - **STASH BITMAP|TILEMAP** - _Not implemented._
  - **STASH SCREEN** - Copy current text screen to respective screen buffer.
