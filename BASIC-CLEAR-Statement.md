@@ -6,10 +6,11 @@
 
 **FORMAT:** CLEAR
 
-**Action:** Clears BASIC variables, arrays, stack, and error trapping.
+**Action:** Clears BASIC workspace.
   - All simple variable and array definitions are discarded, freeing the variable space.
   - The machine stack is reset, clearing all FOR loops and active GOSUBs.
   - All string string refences are discarding, freeing string space.
+  - ON ERROR error traps are cleared and ERR and ERRLINE are set to 0. 
   - The BASIC program is preserved.
 
 **FORMAT:** CLEAR _integer_
