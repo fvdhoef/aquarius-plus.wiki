@@ -1,0 +1,35 @@
+# CLEAR
+
+**TYPE:** _BASIC system statement
+
+***
+
+**FORMAT:** CLEAR
+
+**Action:** Clears BASIC variables, arrays, stack, and error trapping.
+  - All simple variable and array definitions are discarded, freeing the variable space.
+  - The machine stack is reset, clearing all FOR loops and active GOSUBs.
+  - All string string refences are discarding, freeing string space.
+  - The BASIC program is preserved.
+
+**FORMAT:** CLEAR _integer_
+
+**Action:** As above but sets the amount of string space.
+  - _integer_ is the new size of string space bytes.
+  - The default string space size is 1024 bytes.
+
+**FORMAT:** CLEAR _integer_ , _address_
+
+**Action:** As above but sets the top of BASIC memory
+  - The end of BASIC memory is set to 1 less than _address_.
+  - The default top of memory is address 49152.
+
+***
+_plusBASIC v0.22v enhancement_
+
+**FORMAT:** CLEAR _array_list_
+
+**Action:** Clears the data in the specifies array(s)
+  - _array_list_ is one or more array reference in the form *_var_ or *_var_$ seperated by commas.
+  - All the bytes in the array data are set to 0, setting all elements of a numeric array to 0, and all elements of a string array to "".
+  - A garbge collection is done when a string array is specfied.
