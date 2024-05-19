@@ -77,7 +77,7 @@ We could save this program for later use by entering the **immediate mode** comm
  - **CD and CD$** - Set or display, and return current directory.
  - **CHR$()** - Convert ASCII value to string.
  - :zzz:**CIRCLE** - Not implemented
- - **CLEAR** - Clear all variables, optionally allocating string text space and top of BASIC RAM.
+ - **[CLEAR](BASIC-CLEAR-Statement)** - Clear BASIC workspace or array data.
  - **CLEAR BITMAP** - Clear bloxel or bitmap screens.
  - **CLOAD and CSAVE** - Load, verify or save program or load array data from or to cassette.
  - :zzz: **CLOSE** - _Not implemented_
@@ -98,7 +98,7 @@ We could save this program for later use by entering the **immediate mode** comm
  - **[DEF RGBLIST](BASIC-DEF-RGBLIST-Statement)** - Create a string list of RGB values.
  - **[DEF SPRITE](BASIC-DEF-SPRITE-Statement)** - Create a sprite definition.
  - **[DEF TILELIST](BASIC-DEF-TILELIST-Statement)** - Create a string list of palatte indexes.
- - :zzz: **DEF USR=_address_** - _Not implemented_
+ - :zzz: **DEF USR** - _Not implemented_
  - **DIM** - Create and allocates one or more arrays.
  - **DIR** - Display disk directory.
  - **[DOKE](BASIC-POKE-and-DOKE-Statements)** - Write integer to memory.
@@ -126,22 +126,22 @@ We could save this program for later use by entering the **immediate mode** comm
  - **INDEX(), INMEM(), and INSTR()** - Search for string in array, memory, or string.
  - **INT()** - Return expression rounded down to nearest integer.
  - **INKEY and INKEY$** - Return most recently pressed key as integer or string.
- - **INPUT {_stringliteral_;}_var_{,...}** - Prompt for keyboard input and assigns entries to variables.
+ - **INPUT** - Prompt for keyboard input and assigns entries to variables.
  - **JOY()** - Read one or both game controllers.
  - **[KEY()](BASIC-KEY-Function)** - Check if key is currently pressed.
  - **LEFT$()** - Return the first up to _len_ characters of string.
  - **LEN()** - Return length of string.
  - **LET** - Define and assigns value to variable.
  - :zzz: **LINE, LINEH, and LINEV** - Not implemented
- - **LIST and LLIST {_lineref_}]** - Print program lines to screen or printer.
+ - **LIST and LLIST]** - Print program lines to screen or printer.
  - **[LOAD](BASIC-LOAD-Statement)** - Load BASIC program, binary file, or array data into memory.
  - :zzz: **LOAD BITMAP** - _Not implemented_
  - **[LOAD CHRSET _filespec_](BASIC-CHRSET-Statements#load-chrset)** - Load character set into alternate character buffer.
- - **LOAD DIR _filespec_,\*_array_** - Load disk directory into string array.
- - **[LOAD FNKEYS _filespec_](BASIC-LOAD-FNKEYS-Statement)** - Load function key definitions from file.
- - **[LOAD PALETTE _p_,_filespec_](BASIC-LOAD-PALETTE-Statement)** - Load file data ino palette.
- - **LOAD PT3 _filespec_** - Load PT3 track into PT player buffer.
- - **LOAD SCREEN _filespec_** - Load file data screen.
+ - **LOAD DIR** - Load disk directory into string array.
+ - **[LOAD FNKEYS](BASIC-LOAD-FNKEYS-Statement)** - Load function key definitions from file.
+ - **[LOAD PALETTE](BASIC-LOAD-PALETTE-Statement)** - Load file data ino palette.
+ - **LOAD PT3** - Load PT3 track into PT player buffer.
+ - **LOAD SCREEN** - Load file data screen.
  - :zzz: **LOAD STRING** - _Not implemented_
  - :zzz: **LOAD TILEMAP** - _Not implemented_
  - **LOCATE(BASIC-LOCATE-Statement)** - Move text cursor to specified position.
