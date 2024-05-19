@@ -87,7 +87,7 @@ We could save this program for later use by entering the **immediate mode** comm
  - **CONT** - Resume program execution after STOP, Ctrl-C/Escape, or error.
  - **[COPY](BASIC-COPY-Statement)** - Copy text screen to serial printer or bytes from one block of memory to another.
  - **COS()** - Return cosine of argument.
- - **DATA _literal_{,...}** - Define data for `READ` statement.
+ - **DATA ** - Define data for `READ` statement.
  - **[DATE$ and DATETIME$](BASIC-DATE-and-TIME-Functions)** - Return the current date or date and time
  - **DEC()** - Convert hexadecimal string to integer.
  - **[DEEK()](BASIC-PEEK-and-DEEK-Functions)** - Read integer from memory.
@@ -145,13 +145,12 @@ We could save this program for later use by entering the **immediate mode** comm
  - :zzz: **LOAD STRING** - _Not implemented_
  - :zzz: **LOAD TILEMAP** - _Not implemented_
  - **LOCATE(BASIC-LOCATE-Statement)** - Move text cursor to specified position.
- - **LOG(_float_)** - Return natural logarithm of argument.
- - **LOOP PT3 {_filespec_}** - Play specified or previously loaded PT3 track repeatedly.
- - **LPOS(_expression_)** - Return current column position of printer.
- - **LPRINT TAB(_integer_)|SPC(_integer_)|_expression_|;|,{...}** - Output data to printer.
+ - **LOG()** - Return natural logarithm of argument.
+ - **LOOP PT3** - Play specified or previously loaded PT3 track repeatedly.
+ - **LPOS** - Return current column position of printer.
  - :zzz:**MENU** - Not implemented
  - **MID$()** - Return or replace substring.
- - **MKDIR _dirname_** - Create directory.
+ - **MKDIR ** - Create directory.
  - **MOUSEB, MOUSEW, MOUSEX, and MOUSEY** - Return mouse button status, wheel delta, and position.
  - **NEW** - Delete program and clears all variables.
  - **[ON GOSUB, ON GOTO, and ON ERROR](BASIC-ON-Statement)** - Branch to line or subroutine specified by expression or error condition.
@@ -168,7 +167,7 @@ We could save this program for later use by entering the **immediate mode** comm
  - **POS(_expression_)** - Return current cursor column.
  - **POSX and POSY** - Return last draw position.
  - **[PSET, PRESET, and POINT](BASIC-PSET-and-PRESET-Statements-and-POINT-Function)** - Draw, erase, or return status of bloxel or pixel.
- - **PRINT TAB(_integer_)|SPC(_integer_)|_expression_|;|,{...}** - Display data on screen.
+ - **PRINT, LPRINT, TAB(), and SPC().** - Print text to screen or printer.
  - **PSG** - Write bytes to PSG register
  - **PT3LOOP and PT3STATUS** - Return PT3 player loop flag and play/pause status.
  - **[PUT SCREEN](BASIC-PUT-SCREEN-Statement)** - Copy clip from array or string variable to text screen.
@@ -185,7 +184,6 @@ We could save this program for later use by entering the **immediate mode** comm
  - :zzz: **RESTORE BITMAP|TILEMAP|PALETTE _palette_{,...}** - _Not implemented_
  - **RESTORE SCREEN** - Copy respective screen buffer to current text screen..
  - **RETURN** - Resume program execution after GOSUB, optionally returning results.
- - :zzz: **[RGB(_r_,_g_,_b_)](BASIC-RGB-Function)** - _Not implemented_
  - **[RGB$()](BASIC-RGB-Function)** - Return string representing a single palette entry
  - **RIGHT$()** - Return the last up to _byte_ characters of string.
  - **RND()** - Return new or previous psuedo-random number or seeds the random number generator.
@@ -193,15 +191,15 @@ We could save this program for later use by entering the **immediate mode** comm
  - **[SAVE](BASIC-SAVE-Statement)** - Write BASIC program, memory, or array data to file.
  - :zzz: **SAVE BITMAP** - _Not implemented_
  - **SAVE FNKEYS _filespec_** - Save function key definitions to file.
- - **[SAVE PALETTE _p_,_filespec_](BASIC-SAVE-PALETTE-Statement)** - Save palette contents to file.
+ - **[SAVE PALETTE](BASIC-SAVE-PALETTE-Statement)** - Save palette contents to file.
  - :zzz: **SAVE SCREEN** - _Not implemented_
  - :zzz: **SAVE TILEMAP** - _Not implemented_
- - **[SCREEN {_text_},{_graphics_},{_sprites_},{_priority_},{_remap_}](BASIC-SCREEN-Statement)** - Set screen mode.
+ - **[SCREEN}](BASIC-SCREEN-Statement)** - Set screen mode.
  - **[SET COLOR](BASIC-SET-COLOR-Statement)** - Enable or disable color printing mode
- - **[SET FAST ON|OFF](BASIC-SET-FAST-Statement)** - Enable or disables turbo mode.
- - **[SET FNKEY _key_ TO _string_](BASIC-SET-FNKEY-Statement)** - Set auto-typed text when function key is pressed.
- - **SET KEY _mode_** - Set alternate keyboard port mode.
- - **[SET PALETTE _palette_{,_index_} TO _rgblist_](BASIC-SET-PALETTE-Statement)** - Set palette entries.
+ - **[SET FAST](BASIC-SET-FAST-Statement)** - Enable or disables turbo mode.
+ - **[SET FNKEY](BASIC-SET-FNKEY-Statement)** - Set auto-typed text when function key is pressed.
+ - **SET KEY** - Set alternate keyboard port mode.
+ - **[SET PALETTE](BASIC-SET-PALETTE-Statement)** - Set palette entries.
  - **[SET SAVE ASC ON|OFF](BASIC-SET-SAVE-Statement)** - Enable or disable forced saving of BASIC programs in ASCII format.
  - **[SET SPRITE](BASIC-SETSPRITE-Statement)** - Set sprite properties.
  - **[SET TILE](BASIC-SET-TILE-Statement)** - Write tile definition video RAM.
