@@ -207,7 +207,7 @@ We could save this program for later use by entering the **immediate mode** comm
  - **SGN()** - Return signum of expression.
  - **SIN()** - Return sine of argument.
  - **SOUND ()** - Generate a tone through the television speaker.
- - **SPLIT** - Split delimited string into string array elements.
+ - **SPLIT and JOIN** - Split delimited string into string array elements and vice-versa.
  - **SQR()** - Return square root of argument.
  - :zzz: **STASH BITMAP|TILEMAP|PALETTE _palette_{,...}** - _Not implemented_
  - **STASH SCREEN** - Copy current text screen to respective screen buffer.
@@ -220,7 +220,7 @@ We could save this program for later use by entering the **immediate mode** comm
  - **SWAP SCREEN** - Stop current text screen with respective screen buffer.
  - :zzz: **SWAP VARS _var_,_var_** - _Not implemented_
  - **TAN()** - Return tangent of argument.
- - **TILEMAP, TILEMAPX and TILEMAPY** - Return tilemap cell propretiresor X-offset and Y-offset of tilemap.
+ - **TILEMAP, TILEMAPX and TILEMAPY** - Return tilemap cell propreties or X-offset and Y-offset of tilemap.
  - **[TIME$](BASIC-DATE-and-TIME-Functions)** - Return the current time.
  - **[TIMER](BASIC-TIMER-Function)** - Set and start jiffy timer or eeturn timer count.
  - **TRIM$(), TRIML$(), and TRIMR$()** - Remove characters from left, right, or both ends of string.
