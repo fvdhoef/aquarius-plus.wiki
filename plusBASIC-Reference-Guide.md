@@ -71,7 +71,7 @@ We could save this program for later use by entering the **immediate mode** comm
 
  - **ABS()** - Return absolute value of expression.
  - **ARGS and ARGS()** - Return RUN argument(s).
- - **[ASC() and ASC$()](BASIC-ASC-Function)** - Convert string to ASCII code or hexadecimal string.
+ - **[ASC()](BASIC-ASC-Function#asc)** and **[ASC$()](BASIC-ASC-Function#asc-1)** - Convert string to ASCII code or hexadecimal string.
  - **ATN()** - Return arctangent of argument.
  - **[CALL](BASIC-CALL-Statement)** - Executes machine language routine at address, optionally passing arguments into the associated registers.
  - **CD and CD$** - Set or display, and return current directory.
