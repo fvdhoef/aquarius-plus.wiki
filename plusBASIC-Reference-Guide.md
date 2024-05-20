@@ -211,7 +211,7 @@ We could save this program for later use by entering the **immediate mode** comm
  - **[STRING$()](BASIC-STRING-Function)** - Create string of repeated character.
  - **STRPTR()** - Return address of text for string variable.
  - **SWAP BITMAP|TILEMAP** - _Not implemented_
- - :zzz: **SWAP VARS _var_,_var_** - _Not implemented_
+ - **SWAP VARS** - Swap contents of two variables.
  - **TAN()** - Return tangent of argument.
  - **TILEMAP, TILEMAPX and TILEMAPY** - Return tilemap cell propreties or X-offset and Y-offset of tilemap.
  - **[TIME$](BASIC-DATE-and-TIME-Functions)** - Return the current time.
