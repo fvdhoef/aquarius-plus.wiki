@@ -119,7 +119,7 @@ We could save this program for later use by entering the **immediate mode** comm
  - **GOSUB and GOTO** - Branch to subroutine or line.
  - **[HEX$](BASIC-HEX-Function)** - Convert byte, integer or ASCII string into hexadecimal string.
  - **IF ... THEN** - Branch to line or execute statements if expression evaluates to true.
- - **[IN()](BASIC-IN-Function)** - Read a Z80 I/O port.
+ - **[IN()](BASIC-IN-Function)** and **[OUT](BASIC-OUT-Statement)** - Read or write one or more bytes from or to one or more Z80 ports.
  - **INDEX(), INMEM(), and INSTR()** - Search for string in array, memory, or string.
  - **INT()** - Return expression rounded down to nearest integer.
  - **INKEY and INKEY$** - Return most recently pressed key as integer or string.
@@ -129,7 +129,7 @@ We could save this program for later use by entering the **immediate mode** comm
  - **LEN()** - Return length of string.
  - **LET** - Define and assigns value to variable.
  - :zzz: **LINE, LINEH, and LINEV** - Not implemented
- - **LIST and LLIST]** - Print program lines to screen or printer.
+ - **LIST and LLIST** - Print program lines to screen or printer.
  - **[LOAD](BASIC-LOAD-Statement)** - Load BASIC program, binary file, or array data into memory.
  - :zzz: **LOAD BITMAP** - _Not implemented_
  - **[LOAD CHRSET, USE CHRESET, and GETCHRSET](BASIC-CHRSET-Statements)** - Load character, acivate and query current character set.
@@ -151,7 +151,6 @@ We could save this program for later use by entering the **immediate mode** comm
  - **NEW** - Delete program and clears all variables.
  - **[ON GOSUB, ON GOTO, and ON ERROR](BASIC-ON-Statement)** - Branch to line or subroutine specified by expression or error condition.
  - :zzz: **OPEN** - _Not implemented_
- - **[OUT](BASIC-OUT-Statement)** - Write one or more bytes to one or more Z80 ports.
  - **[PAD$()](BASIC-PAD-Function)** - Return padded string.
  - **[PAUSE](BASIC-PAUSE-Statement)** - Halt program execution until key is pressed.
  - **PAUSE PT3** - Pause currently playing PT3 track.
