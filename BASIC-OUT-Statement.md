@@ -1,12 +1,17 @@
 # OUT
 
-**TYPE:** _USB BASIC_ System statement
+**TYPE:** _USB BASIC_ system statement
 
 ***
 **FORMAT:**  OUT _port_ , _byte_
 
 **Action:** Sends _byte_ to the I/O port _port_.
- - _port_ is an expression that reduces to in integer in the range 0 to 255.
+ - _port_ is an integer expression specifying  the I/O port the byte is to be sent to.
+   - If _port_ is in the range 0 through 255, it directly corresponds to the I/O port number.
+   - If _port_ is in the ranges -32768 through -1 or 256 through 32767.
+     - The the low byte specifies the I/O port to be written to.
+     - The high byte is placed on lines 7 through 15 of the address bus.
+ - _byte_ is an integer between 0 and 255 specifying the value to be sent to the port.
 
 ***Examples of OUT:***
 
@@ -17,13 +22,24 @@
 > Send a value of 14 to the Cassette sound port
 
 ***
-**FORMAT:**  OUT _address_ , _byte_
-
-**Action:** Writes _byte_ to the I/O port specified by the least significant byte of _address_.
-  - _address_ is an expression that reduces to in integer in the range -32768 to 32767.
-  - *Advanced:* During the write, _address_ is put on the Z80 address bus.
+plusBASIC _v0.22w_ enhancements
 
 ***
-plusBASIC enhancement
+**FORMAT:**  OUT _port_ , _bytes_ { ; _port_ , _bytes_ ...}
 
-  - _address_ can be a in the range -65535 and 65535 ($0000 to $FFFF).
+**Action:** Sends one or more bytes to one or more Z80 I/O ports.
+ - _port_ is an integer in the range -65536 through 65535.
+   - The low byte of _port_ specifies the I/O port to be written to
+   - The high byte of _port_ is place on lines 7 through 15 of the address bus.
+ - _bytes_ is is a list of one or more byte values and/or strings, separated by commas.
+
+***Examples of OUT:***
+
+` P$="ABCD":OUT 252,P$ `
+> Send bytes with values 64, 65, 66, and 67 to cassette port
+
+` 10 OUT 254,0,$"010203",4 `
+> Sends bytes with values 0, 1, 2, 3, and 4, to the printer port.
+
+` OUT $EA,17;$EB,$"0468" `
+> Sets the second color of palette 1 to RGB values 6, 4, and 8, respectively.
