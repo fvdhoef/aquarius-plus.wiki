@@ -55,50 +55,50 @@
  - **ABS(_expression_)** - Return absolute value of expression.
  - **ARGS** - Return number of RUN arguments
  - **ARGS$(_index_)** - Return RUN argument number _index_.
- - **[ASC(_string_)](BASIC-ASC-Function)** - Return ASCII value of the first character of _string_.->
- - **[ASC$(_hexstring_)](BASIC-ASC-Function)** - Convert _hex_string_ to an ASCII string.->
+ - **ASC(_string_)** - Return ASCII value of the first character of _string_.->
+ - **ASC$(_hexstring_)** - Convert _hex_string_ to an ASCII string.->
  - **ATN(_float_)** - Return arctangent of argument.
- - **[CALL _address_ {ARGS _hl_,_de_,_bc_,_a_}](BASIC-CALL-Statement)** - Executes machine language routine at address, optionally passing arguments into the associated registers.->
+ - **CALL _address_ {ARGS _hl_,_de_,_bc_,_a_}** - Executes machine language routine at address, optionally passing arguments into the associated registers.->
  - **CALL MODULE** - _Proposed enhancement._
  - **CD {_dirname_}** - Display current path or change directory.
  - **CD$** - Return current path.
  - **CHR$(_byte_)** - Convert ASCII value to string.
  - **CIRCLE (_x_,_y_),_radius_{,{_color_}{,{_start_},{_end_}{,_aspect_}}}** - _Not implemented._
- - **[CLEAR {_integer_{,_address_}}](BASIC-CLEAR-Statement)** - Clear all variables, optionally allocating string text space and top of BASIC RAM.->
- - **[CLEAR \*_array_{,...}](BASIC-CLEAR-Statement)** - Clear numeric or string array data.->
+ - **CLEAR {_integer_{,_address_}}** - Clear all variables, optionally allocating string text space and top of BASIC RAM.->
+ - **CLEAR \*_array_{,...}** - Clear numeric or string array data.->
  - **CLEAR BITMAP {_fgcolor_,_bgcolor_}** - Clear bitmap screen
  - **CLOAD {{?}_filename_}|\*_array_** - Load or verify program or load array data from cassette.
  - **CLOSE** - _Not implemented._
- - **[CLS {_fgcolor_,_bgcolor_}](BASIC-CLS-Function)** - Clear the text screen.->
- - **[COLOR _fgcolor_{,_bgcolor_}](BASIC-COMPARE-Function)** - Set or get bitmap default color(s).->
+ - **CLS {_fgcolor_,_bgcolor_}** - Clear the text screen.->
+ - **COLOR _fgcolor_{,_bgcolor_}** - Set or get bitmap default color(s).->
  - **COMPARE (*_array_,*_array_)** - Compare the binary contents of two numeric arrays.->
  - **COMPARE ({@_page_,}_address_,{@_page_,}_address_,_length_)** - Compare two blocks of memory.->
  - **COMPARE (_filespec_,_filespec_)** - _Not implemented._->
  - **CONT** - Resume program execution after STOP, Ctrl-C/Escape, or error.
- - **[COPY](BASIC-COPY-Statement)** - Copy text screen to serial printer.->
- - **[COPY \*_array_ TO \*array](BASIC-COPY-Statement)** - _Not implemented._->
- - **[COPY {@_page_,}_address_,_length_ TO {@_page_,}_address_ {FAST}](BASIC-COPY-Statement)** - Copy bytes from one section of memory to another.->
- - **[COPY FILE _filespec_ TO _filespec_](BASIC-COPY-Statement)** - Copy file.->
+ - **COPY** - Copy text screen to serial printer.->
+ - **COPY \*_array_ TO \*array** - _Not implemented._->
+ - **COPY {@_page_,}_address_,_length_ TO {@_page_,}_address_ {FAST}** - Copy bytes from one section of memory to another.->
+ - **COPY FILE _filespec_ TO _filespec_** - Copy file.->
  - **COS(_float_)** - Return cosine of argument.
  - **CSAVE _filename_|\*_array_** - Save program or array data to cassette.
  - **DATA _literal_{,...}** - Define data for `READ` statement.
- - **[DATE$](BASIC-DATE-and-TIME-Functions)** - Return the current date.->
- - **[DATETIME$](BASIC-DATE-and-TIME-Functions)** - Return the current date and time.->
+ - **DATE$** - Return the current date.->
+ - **DATETIME$** - Return the current date and time.->
  - **DEC(_hexstring_)** - Convert hexadecimal string to integer.
- - **[DEEK({@_page_,}_address_)](BASIC-PEEK-and-DEEK-Functions)** - Read integer from memory.->
+ - **DEEK({@_page_,}_address_)** - Read integer from memory.->
  - **DEF ATTRLIST _strvar_=_attr_,...** - Create a string list of sprite and/or tile attributes.
  - **DEF BYTELIST _strvar_=_byte_,...** - Create a string list of bytes.
- - **[DEF FN _var_(_var_) = _expression_](BASIC-DEF-ATTRLIST-Statement)** - Define user-defined function.->
+ - **DEF FN _var_(_var_) = _expression_** - Define user-defined function.->
  - **DEF INTLIST _strvar_=_integer_,...** - Create a string list of integers.
- - **[DEF PALETTELIST _strvar_=_palette_,...](BASIC-DEF-PALETTELIST-Statement)** - Create a string list of palette numbers.->
- - **[DEF RGBLIST _strvar_=_r_,_g_,_b_;...](BASIC-DEF-RGBLIST-Statement)** - Create a string list of RGB values.->
- - **[DEF SPRITE _strvar_= _spritle_, _x-offset_, y-offset;...](BASIC-DEF-SPRITE-Statement)** - Create a sprite definition.->
- - **[DEF SPRITE _strvar_= [_spritle_,...],...](BASIC-DEF-SPRITE-Statement)** - Create a sprite definition.->
- - **[DEF TILELIST _strvar_=_tileno_,...](BASIC-DEF-TILELIST-Statement)** - Create a string list of palatte indexes.->
- - **DEF USR=_address_** - _Not implemented._
+ - **DEF PALETTELIST _strvar_=_palette_,...** - Create a string list of palette numbers.->
+ - **DEF RGBLIST _strvar_=_r_,_g_,_b_;...** - Create a string list of RGB values.->
+ - **DEF SPRITE _strvar_= _spritle_, _x-offset_, y-offset;...** - Create a sprite definition.->
+ - **DEF SPRITE _strvar_= [_spritle_,...],...** - Create a sprite definition.->
+ - **DEF TILELIST _strvar_=_tileno_,...** - Create a string list of palatte indexes.->
+ - **DEF USR=_address_** - Set USR() machine language routine address.
  - **DIM _array_(_dim_{,...}){,...}** - Create and allocates one or more arrays.
- - **[DIR {_dirspec_}](BASIC-POKE-and-DOKE-Statement)** - Display disk directory.->
- - **[DOKE {@_page_,}_address_,_integer_](BASIC-POKE-and-DOKE-Statement)** - Write integer to memory.->
+ - **DIR {_dirspec_}** - Display disk directory.->
+ - **DOKE {@_page_,}_address_,_integer_{;...}** - Write one or more integers to memory.->
  - **DRAW _command_string_** - _Not implemented._
  - **DRAW TEXT (_col_,_row)_),_string_** - _Not implemented._
  - **EDIT {_lineref_}** - _Not implemented._
@@ -112,25 +112,26 @@
  - **FILL {@_page_},_address_,_oount_,WORD _integer_** - Fill block of memory with integer.
  - **FILL BITMAP {BYTE _byte_} {COLOR _fgcolor_, _bgcolor_}** - Fill bitmap and/or colormap with byte and/or color(s).
  - **FILL SCREEN {(_x_,y_)-(_x_,_y_)} {CHR _character_} {COLOR fgcolor, bgcolor}** - Fill screen with character and/or colors.
- - **[FILL TILEMAP {(_x_,y_)-(_x_,_y_)} TILE _tileno_{ ATTR _attrs_}{ PALETTE _palette_}](BASIC-FILLTILE-Statement)** - Fill tilemap with specified tile, attributes and palette.->
+ - **FILL TILEMAP {(_x_,y_)-(_x_,_y_)} TILE _tileno_{ ATTR _attrs_}{ PALETTE _palette_}** - Fill tilemap with specified tile, attributes and palette.->
  - **FOR _var_=_expression_ TO _expression_ {STEP _expression_]** - Initiate a _FOR_ loop.
  - **FRE(_float_|_string_)** - Return amount of unused variable and array or string space (after forcing garage collection).
  - **GET ARGS _var_{,...}** - Read arguments from argument list after `GOSUB`.
- - **[GET SCREEN (_x_,y_)-(_x_,_y_) {CHR|ATTR} \*_array_|^_strvar_](BASIC-GETSCREEN-Statement)** - Copy text screen clip to array or string variable.->
- - **[GET TILEMAP (_x_,y_)-(_x_,_y_) \*_array_|^_strvar_](BASIC-GETTILE-Function)** - Copy tilemap clip to array or string variable.->
+ - **GET SCREEN (_x_,y_)-(_x_,_y_) {CHR|ATTR} \*_array_|^_strvar_** - Copy text screen clip to array or string variable.->
+ - **GET TILEMAP (_x_,y_)-(_x_,_y_) \*_array_|^_strvar_** - Copy tilemap clip to array or string variable.->
  - **GETCHRSET** - Return character set currently in use.
  - **GETCOLOR** - Return screen printing colors.
  - **GETKEY** - Wait for key an return ASCII code.
  - **GETKEY$**  - Wait for key and return as string.
- - **[GETPALETTE$(_palette_)](BASIC-GETPALETTE-Function)** - Return palette contents.->
- - **[GETSPRITE$(_spritedef_)](BASIC-GETSPRITE-Function)** - Return attributes of each spritle in the spritedef.->
- - **[GETTILE$(_tileno_)](BASIC-GETTILE-Function)** - Return tile pixels.->
+ - **GETPALETTE$(_palette_)** - Return palette contents.->
+ - **GETSPRITE$(_spritedef_)** - Return attributes of each spritle in the spritedef.->
+ - **GETTILE$(_tileno_)** - Return tile pixels.->
  - **GOSUB _lineref_{:ARGS _expression_{,...} {RETURN _var_{,...}}** - Branch to subroutine with optional call and return arguments.
  - **GOTO _lineref_** - Branch to line specified by line number or label.
- - **[HEX$(_number_)](BASIC-HEX-Function)** - Convert byte or integer into hexadecimal string.->
- - **[HEX$(_string_)](BASIC-HEX-Function)** - Convert ASCII string into hexadecimal string.->
+ - **HEX$(_number_)** - Convert byte or integer into hexadecimal string.->
+ - **HEX$(_string_)** - Convert ASCII string into hexadecimal string.->
  - **IF _expression_ GOTO _linefref_|THEN _lineno_|_statement_** - Branch to line or execute statements if expression evaluates to true.
- - **[IN(_port_)](BASIC-IN-Function)** - Read a Z80 I/O port.->
+ - **IN(_port_)** - Read byte from Z80 I/O port.->
+ - **IN$(_port_,_length_)** - Read multiple bytes from Z80 I/O port.->
  - **INDEX(\*_array_,_string_)** - Search for string in element of array
  - **INMEM({@_page_,}_address_,_string_)** - Search for string in memory.
  - **INT(_expression_)** - Return expression rounded down to nearest integer.
@@ -140,7 +141,7 @@
  - **INSTR({_offset_,}_haystack_,_needle)** - Search for string _needle_ in string _haystack_.
  - **JOIN \*_array$_ INTO _string_ DEL _delimiter_** - Join string array elements into delimited string.
  - **JOY(_stick)** - Read one or both game controllers.
- - **[KEY({_keycode_|_string_})](BASIC-KEY-Function)** - Check if key is currently pressed.->
+ - **KEY({_keycode_|_string_})** - Check if key is currently pressed.->
  - **LEFT$(_string_,_len_)** - Return the first up to _len_ characters of string.
  - **LEN(_string_)** - Return length of string.
  - **\{LET} _var_=_expression_** - Define and assigns value to variable.
@@ -149,28 +150,28 @@
  - **LINEV _x1_,_x2_,_y_** - _Not implemented._
  - **LIST {_lineref_}** - Display program lines starting at beginning of program or specified line.
  - **LLIST {_lineref_}** - Outputs program lines to printer starting at beginning of program or specified line.
- - **[LOAD _filespec_](BASIC-LOAD-Statement)** - Load BASIC program into memory.->
- - **[LOAD _filespec_,{@_page_,}_address_](BASIC-LOAD-Statement)** - Load binary file into memory.->
- - **[LOAD _filespec_,\*_array_](BASIC-LOAD-Statement)** - Load binary file data into numeric or string array.->
- - **[LOAD _filespec_,\*_array_,ASC](BASIC-LOAD-Statement)** - Load multi-line ASCII file into string array.->
- - **[LOAD _filespec_,^_string_](BASIC-LOAD-Statement)** - Load up to 255 characters of file into string variable.->
+ - **LOAD _filespec_** - Load BASIC program into memory.->
+ - **LOAD _filespec_,{@_page_,}_address_** - Load binary file into memory.->
+ - **LOAD _filespec_,\*_array_** - Load binary file data into numeric or string array.->
+ - **LOAD _filespec_,\*_array_,ASC** - Load multi-line ASCII file into string array.->
+ - **LOAD _filespec_,^_string_** - Load up to 255 characters of file into string variable.->
  - **LOAD BITMAP _filespec_** - Load bitmap screen file into Video RAM.
- - **[LOAD CHRSET _filespec_](BASIC-CHRSET-Statements)** - Load character set into alternate character buffer.->
+ - **LOAD CHRSET _filespec_** - Load character set into alternate character buffer.->
  - **LOAD DIR _filespec_,\*_array_** - Load disk directory into string array.
- - **[LOAD FNKEYS _filespec_](BASIC-LOADFNKEYS-Statement)** - Load function key definitions from file.->
+ - **LOAD FNKEYS _filespec_** - Load function key definitions from file.->
  - **LOAD MODULE** - _Proposed enhancement._
- - **[LOAD PALETTE _p_,_filespec_](BASIC-LOADPALETTE-Statement)** - Load file data ino palette.->
+ - **LOAD PALETTE _p_,_filespec_** - Load file data ino palette.->
  - **LOAD PT3 _filespec_** - Load PT3 track into PT player buffer.
  - **LOAD SCREEN _filespec_** - Load text screen from file.
  - **LOAD TILEMAP** - _Not implemented._
- - **[LOCATE _x_,_y_](BASIC-LOCATE-Statement)** - Move text cursor to specified position.->
+ - **LOCATE _x_,_y_** - Move text cursor to specified position.->
  - **LOG(_float_)** - Return natural logarithm of argument.
  - **LOOP PT3 {_filespec_}** - Play specified or previously loaded PT3 track repeatedly.
  - **LPOS(_expression__)** - Return current column position of printer.
  - **LPRINT TAB(_integer_)|SPC(_integer_)|_expression_|;|,{...}** - Output data to printer.
  - **MENU** - _Not implemented._
  - **MID$(_string_,_start_{,_len_})** - Return first up to _len_ or all remaining characters starting at character _start_ of string.
- - **MID$(_strvar_,_start__{,_len_})=_string_** - _Not implemented._
+ - **MID$(_strvar_,_start__{,_len_})=_string_** - Replace text in string variable.
  - **MKDIR _dirname_** - Create directory.
  - **MOUSEB** - Return mouse button state
  - **MOUSEW** - Return mouse wheel delta
@@ -178,13 +179,13 @@
  - **MOUSEY** - Return mouse y-position
  - **NEXT {_var_,...}** - Terminate one or more _FOR_ loops.
  - **NEW** - Delete program and clears all variables.
- - **[ON _integer_ GOSUB _lineref_,...](BASIC-ON-Statement)** - `GOSUB` one of several line numbers based on _expression_.->
- - **[ON _integer_ GOTO _lineref_,...](BASIC-ON-Statement)** - `GOTO` one of several line numbers based on _expression_.->
- - **[ON ERROR GOTO _lineref_](BASIC-ON-Statement)** - Enable or disable error trapping.->
+ - **ON _integer_ GOSUB _lineref_,...** - `GOSUB` one of several line numbers based on _expression_.->
+ - **ON _integer_ GOTO _lineref_,...** - `GOTO` one of several line numbers based on _expression_.->
+ - **ON ERROR GOTO _lineref_** - Enable or disable error trapping.->
  - **OPEN** - _Not implemented._
- - **[OUT _port_,_byte_](BASIC-OUT-Statement)** - Write to a Z80 port.->
- - **[PAD$(string,length{,char})](BASIC-PAD-Function)** - Pad string on left or right.->
- - **[PAUSE](BASIC-PAUSE-Statement)** - Halt program execution until key is pressed.->
+ - **OUT _port_,_byte_|_string_{,...}{;...}** - Write to a Z80 port.->
+ - **PAD$(string,length{,char})** - Pad string on left or right.->
+ - **PAUSE** - Halt program execution until key is pressed.->
  - **PAUSE _jiffies_** - _Not implemented._
  - **PAUSE PT3** - Pause currently playing PT3 track.
  - **PEEK({@_page_,}_address_)** - Read byte from memory.->
@@ -194,26 +195,23 @@
  - **PEEKSCREEN(_address_)** - Read byte from screen RAM.
  - **PEEKSCREEN$(_address_,_length_)** - Read string from screen RAM.
  - **PLAY PT3 {_filespec_}** - Play specified or previously loaded PT3 track.->
- - **[PLAY SAMPLE @_page_,_address_](BASIC-PLAY-SAMPLE-Statement)** - Play digital sample from previously loaded file.->
- - **[POINT(_x_,_y_)](BASIC-PSET-and-PRESET-Statements-and-POINT-Function)** - Return status of bloxel or pixel.->
- - **[POKE {@_page_,}_address_,_byte_](BASIC-POKE-and-DOKE-Statement)** - Write byte to memory.->
- - **[POKE {@_page_,}_address_,_string_](BASIC-POKE-and-DOKE-Statement)** - Write string to memory.->
- - **[POKE COLOR _address_,_byte_](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements)** - Write byte to color RAM.->
- - **[POKE COLOR _address_,_string_](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements)** - Write string to color RAM.->
- - **[POKE SCREEN _address_,_byte_](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements)** - Write byte to screen RAM.->
- - **[POKE SCREEN _address_,_string_](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements)** - Write string to screen RAM.->
+ - **PLAY SAMPLE @_page_,_address_** - Play digital sample from previously loaded file.->
+ - **POINT(_x_,_y_)** - Return status of bloxel or pixel.->
+ - **POKE {@_page_,}_address_,_byte_|_string_{;..}.** - Write bytes and/or strings to memory.->
+ - **POKE COLOR _address_,_byte_|_string_{;...}** - Write bytes and/or strings to color RAM.->
+ - **POKE SCREEN _address_,_byte_|_string_{;...}** - Write bytes and/or strings to screen RAM.->
  - **POS(_expression__)** - Return current cursor column.
  - **POSX** - Return 1bpp bitmap last x-position.
  - **POSY** - Return 1bpp bitmap last y-position.
- - **[PRESET (_x_,_y_)](BASIC-PSET-and-PRESET-Statements-and-POINT-Function)** - Erase bloxel or pixel.->
+ - **PRESET (_x_,_y_)** - Erase bloxel or pixel.->
  - **PRINT TAB(_integer_)|SPC(_integer_)|_expression_|;|,{...}** - Display data on screen.
  - **PSG _register_,_byte_{,...}** - Write bytes to PSG register
  - **PSG _register_,_byte_{;...}** - Not implemented
- - **[PSET (_x_,_y_)](BASIC-PSET-and-PRESET-Statements-and-POINT-Function)** - Draw bloxel or pixel.->
+ - **PSET (_x_,_y_)** - Draw bloxel or pixel.->
  - **PT3LOOP** - Return -1 if PT3 is set to loop, else 0.
  - **PT3STATUS** - Return -1 if PT3 is playing, else 0.
- - **[PUT SCREEN (_x_,y_) {CHR|ATTR} \*_array_|^_strvar_](BASIC-PUT-SCREEN-Statement)** - Copy clip from array or string variable to text screen.->
- - **[PUT TILEMAP (_x_,y_) \*_array_|^_strvar_](BASIC-PUT-TILEMAP-Statement)** - Copy clip from array or string variable to tilemap.->
+ - **PUT SCREEN (_x_,y_) {CHR|ATTR} \*_array_|^_strvar_** - Copy clip from array or string variable to text screen.->
+ - **PUT TILEMAP (_x_,y_) \*_array_|^_strvar_** - Copy clip from array or string variable to tilemap.->
  - **READ _var_{,...}** - Read values from data statements into variables.
  - **REM _text_** - Denotes comment.
  - **RENAME _filespec_ TO _filespec_** - Rename file or directory
@@ -226,38 +224,39 @@
  - **RESTORE BITMAP|TILEMAP** - _Not implemented._
  - **RESTORE SCREEN** - Copy respective screen buffer to current text screen..
  - **RETURN {_expression_{,...}}** - Resume program execution after GOSUB, optionally returning results.
- - **[RGB(_r_,_g_,_b_)](BASIC-RGB-Function)** - _Not implemented._->
- - **[RGB$(_r_,_g_,_b_)](BASIC-RGB-Function)** - Return string representing a single palette entry.->
+ - **RGB(_r_,_g_,_b_)** - Return integer representing a single palette entry.->
+ - **RGB$(_r_,_g_,_b_)** - Return string representing a single palette entry.->
  - **RIGHT$(_string_,_len_)** - Return the last up to _byte_ characters of string.
  - **RND(_integer_)** - Return new or previous psuedo-random number or seeds the random number generator.
  - **RUN {_lineref_}** - Start program execution at first or specified line.
  - **RUN _filespec_** - Load and runs specified program, cartridge image, or FPGA core.
- - **[SAVE _filespec_{,ASC|CAQ|TOK}](BASIC-SAVE-Statement)** - Save BASIC program to CAQ or ASCII or raw tokenized file.->
- - **[SAVE _filespec_,{@_page_,}_address_,_length_](BASIC-SAVE-Statement)** - Save memory to binary file.->
- - **[SAVE _filespec_,\*_array_](BASIC-SAVE-Statement)** - Save numeric or string array data to file.->
+ - **SAVE _filespec_{,ASC|CAQ|TOK}** - Save BASIC program to CAQ or ASCII or raw tokenized file.->
+ - **SAVE _filespec_,{@_page_,}_address_,_length_** - Save memory to binary file.->
+ - **SAVE _filespec_,\*_array_** - Save numeric or string array data to file.->
  - **SAVE BITMAP _filespec_** - Save bitmap screen data from Video RAM to file.
  - **SAVE FNKEYS _filespec_** - Save function key definitions to file.
- - **[SAVE PALETTE _p_,_filespec_](BASIC-SAVEPALETTE-Statement)** - Save palette contents to file.->
+ - **SAVE PALETTE _p_,_filespec_** - Save palette contents to file.->
  - **SAVE SCREEN _filespec_** - Save text screen to file.
  - **SAVE TILEMAP** - _Not implemented._
- - **[SCREEN {_text_},{_graphics_},{_sprites_},{_priority_},{_remap_}](BASIC-SCREEN-Statement)** - Set screen mode.->
- - **[SET COLOR _fgcolor_,_bgcolor_](BASIC-SET-COLOR-Statement)** - Enable color printing mode.->
- - **[SET COLOR OFF](BASIC-SET-COLOR-Statement)** - Disable color printing mode.->
- - **[SET FAST ON|OFF](BASIC-SET-FAST-Statement)** - Enable or disables turbo mode.->
+ - **SCREEN {_text_},{_graphics_},{_sprites_},{_priority_},{_remap_}** - Set screen mode.->
+ - **SET BREAK ON|OFF** - _Incomplete_ Enable or disable control-c checking.
+ - **SET COLOR _fgcolor_,_bgcolor_** - Enable color printing mode.->
+ - **SET COLOR OFF** - Disable color printing mode.->
+ - **SET FAST ON|OFF** - Enable or disable turbo mode.->
  - **SET FNKEY _key_ TO _string_** - Set auto-typed text when function key is pressed.->
  - **SET KEY _mode_** - Set alternate keyboard port mode.
- - **[SET PALETTE _palette_{,_index_} TO _rgblist_](BASIC-SET-PALETTE-Statement)** - Set palette entries.->
- - **[SET PT3 LOOP {ON|OFF}](BASIC-SET-PT3-Statement)** - Set loop status of active or paused PT3 track.->
- - **[SET SAVE ASC ON|OFF](BASIC-SET-SAVE-Statement)** - Enable or disable forced saving of BASIC programs in ASCII format.->
- - **[SET SPRITE _spritedef_ {ON|OFF} {POS _x_,_y_} {TILE _tilelist_} {PALETTE _palettelist_} {ATTR _attrlist_}](BASIC-SETSPRITE-Statement)** - Set sprite properties.->
- - **[SET SPRITE _spritedef_ TILECLIP \*_array_|^_strvar_](BASIC-SETSPRITE-Statement)** - Set sprite to tile indexes and properties in tilemap clip.->
- - **[SET SPRITE _spritedef_ TO _proplist_](BASIC-SETSPRITE-Statement)** - Set sprite properties from combined properties list.->
- - **[SET SPRITE \* OFF|CLEAR](BASIC-SETSPRITE-Statement)** - Disable or clears all sprites.->
- - **[SET TILE _tileno_ TO _tiledata_](BASIC-SET-TILE-Statement)** - Write tile definition Video RAM.->
+ - **SET PALETTE _palette_{,_index_} TO _rgblist_** - Set palette entries.->
+ - **SET PT3 LOOP {ON|OFF}** - Set loop status of active or paused PT3 track.->
+ - **SET SAVE ASC ON|OFF** - Enable or disable forced saving of BASIC programs in ASCII format.->
+ - **SET SPRITE _spritedef_ {ON|OFF} {POS _x_,_y_} {TILE _tilelist_} {PALETTE _palettelist_} {ATTR _attrlist_}** - Set sprite properties.->
+ - **SET SPRITE _spritedef_ TILECLIP \*_array_|^_strvar_** - Set sprite to tile indexes and properties in tilemap clip.->
+ - **SET SPRITE _spritedef_ TO _proplist_** - Set sprite properties from combined properties list.->
+ - **SET SPRITE \* OFF|CLEAR** - Disable or clears all sprites.->
+ - **SET TILE _tileno_ TO _tiledata_** - Write tile definition Video RAM.->
  - **SET TILE _tileno_ TO CHR _ascii_code_, _fg_color_, _bg_color_** - Convert character definition to tile data and write to Video RAM.
- - **[SET TILEMAP (_x_,_y_) TO TILE _tileno_ {ATTR _attrs_} {PALETTE _palette_}](BASIC-SET-TILEMAP-Statement)** - Set tilemap cell to tile index, attributes, and palette.->
- - **[SET TILEMAP (_x_,_y_) TO _integer_](BASIC-SET-TILEMAP-Statement)** - Set tilemap cell to integer represeting combined tile index, attributes, and palette.->
- - **[SET TILEMAP OFFSET _x_,_y_](BASIC-SET-TILEMAP-Statement)** - Scroll tilemap to specified position.->
+ - **SET TILEMAP (_x_,_y_) TO TILE _tileno_ {ATTR _attrs_} {PALETTE _palette_}** - Set tilemap cell to tile index, attributes, and palette.->
+ - **SET TILEMAP (_x_,_y_) TO _integer_** - Set tilemap cell to integer represeting combined tile index, attributes, and palette.->
+ - **SET TILEMAP OFFSET _x_,_y_** - Scroll tilemap to specified position.->
  - **SGN(_expression_)** - Return signum of expression.
  - **SIN(_float_)** - Return sine of argument.
  - **SOUND (_duration_,_frequency_)** - Generate a tone through the television speaker.
@@ -268,18 +267,18 @@
  - **STOP** - Interrupt program execution.
  - **STOP PT3** - Stop currently playing PT3 track.
  - **STR$(_float_)** - Convert floating point number to ASCII string.
- - **[STRING$(_length_{,_byte_|_string_})](BASIC-STRING-Function)** - Create string of repeated character.->
+ - **STRING$(_length_{,_byte_|_string_})** - Create string of repeated character.->
  - **STRPTR(_strvar_)** - Return address of text for string variable.
  - **SWAP BITMAP|TILEMAP** - _Not implemented._
  - **SWAP SCREEN** - Swap current text screen with respective screen buffer.
- - **SWAP VARS _var_,_var_** - _Not implemented._
+ - **SWAP VARS _var_,_var_** - Swap contents of two variables.
  - **TAN(_float_)** - Return tangent of argument.
  - **TILEMAP(_x_,_y_)** - Return tile index and properties in tile cell.
  - **TILEMAPX** - Return X-offset of tilemap.
  - **TILEMAPY** - Return X-offset of tilemap.
- - **[TIME$](BASIC-DATE-and-TIME-Functions)** - Return the current time.->
+ - **TIME$** - Return the current time.->
  - **TIMER** - Return timer count.
- - **[TIMER = _expression_](BASIC-TIMER-Function)** - Set and start jiffy timer.->
+ - **TIMER = _expression_** - Set and start jiffy timer.->
  - **TRIM$(_string_{,_string_})** - Remove characters from both ends of string.
  - **TRIMDIR$(_filespec_)** - Remove path from filespec.
  - **TRIMEXT$(_filespec_)** - Remove extension from filespec.
@@ -287,11 +286,12 @@
  - **TRIMR$(_string_{,_string_})** - Remove characters from right end of string.
  - **TRON** - Enable line tracing.
  - **TROFF** - Disable line tracing.
- - **[USE CHRSET _0_|_1_|_filespec_](BASIC-CHRSET-Statements)** - Copy specified character set to character RAM.->
+ - **USE CHRSET _0_|_1_|_filespec_** - Copy specified character set to character RAM.->
  - **USE SCREEN {@_page_,}_text_,_graphics_** - _Not implemented._
  - **USR(_expression_)** - Call user-defined machine language routine passing argument and returning result.
  - **VAL(_float_)** - Convert ASCII string to floating point number.
  - **VARPTR(_var{$}_|\*_array{$}_)** - Return address of variable, array element, or array
  - **VER(_expression_)** - Return System or plusBASIC version as integer.
  - **VER$(_expression_)** - Return System or plusBASIC version as printable string.
+ - **WAIT _port_,_xor_mask_{,_and_mask_}** - Pause until specifie bit pattern received from IO port.
  - **WRITE** - _Not implemented._
