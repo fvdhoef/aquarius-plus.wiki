@@ -87,10 +87,9 @@ We could save this program for later use by entering the **immediate mode** comm
  - **CONT** - Resume program execution after STOP, Ctrl-C/Escape, or error.
  - **[COPY](BASIC-COPY-Statement)** - Copy text screen to serial printer or bytes from one block of memory to another.
  - **COS()** - Return cosine of argument.
- - **DATA ** - Define data for `READ` statement.
+ - **DATA** - Define data for `READ` statement.
  - **[DATE$ and DATETIME$](BASIC-DATE-and-TIME-Functions)** - Return the current date or date and time
  - **DEC()** - Convert hexadecimal string to integer.
- - **[DEEK()](BASIC-PEEK-and-DEEK-Functions)** - Read integer from memory.
  - **[DEF ATTRLIST](BASIC-DEF-ATTRLIST-Statement)** - Create a string list of sprite and/or tile attributes.
  - **DEF FN** - Define user-defined function.
  - **DEF INTLIST** - Create a string list of integers.
@@ -101,7 +100,6 @@ We could save this program for later use by entering the **immediate mode** comm
  - :zzz: **DEF USR** - _Not implemented_
  - **DIM** - Create and allocates one or more arrays.
  - **DIR** - Display disk directory.
- - **[DOKE](BASIC-POKE-and-DOKE-Statements)** - Write integer to memory.
  - :zzz: **EDIT** - _Not implemented_
  - **END** - Terminate program execution.
  - **ERASE** - Remove array from memory.
@@ -116,7 +114,6 @@ We could save this program for later use by entering the **immediate mode** comm
  - **FRE()** - Return amount of unused variable and array or string space (after forcing garage collection).
  - **GET ARGS** - Read arguments from argument list after `GOSUB`.
  - **[GET SCREEN](BASIC-GET-SCREEN-Statement) and [GET TILEMAP](BASIC-GET-TILEMAP-Statement)** - Copy text screen or tilemap clip to array or string variable.
- - **GETCHRSET** - Return character set currently in use.
  - **GETKEY and GETKEY$** - Wait for key and return as ASCII code or string.
  - **[GETPALETTE$](BASIC-GET-TILEMAP-Statement), [GETSPRITE$](BASIC-GETSPRITE-Function), and [GETTILE$](BASIC-GETTILE-Function)** - Return palette contents, sprite attributes, or return tile data.
  - **GOSUB and GOTO** - Branch to subroutine or line.
@@ -129,14 +126,13 @@ We could save this program for later use by entering the **immediate mode** comm
  - **INPUT** - Prompt for keyboard input and assigns entries to variables.
  - **JOY()** - Read one or both game controllers.
  - **[KEY()](BASIC-KEY-Function)** - Check if key is currently pressed.
- - **LEFT$()** - Return the first up to _len_ characters of string.
  - **LEN()** - Return length of string.
  - **LET** - Define and assigns value to variable.
  - :zzz: **LINE, LINEH, and LINEV** - Not implemented
  - **LIST and LLIST]** - Print program lines to screen or printer.
  - **[LOAD](BASIC-LOAD-Statement)** - Load BASIC program, binary file, or array data into memory.
  - :zzz: **LOAD BITMAP** - _Not implemented_
- - **[LOAD CHRSET _filespec_](BASIC-CHRSET-Statements#load-chrset)** - Load character set into alternate character buffer.
+ - **[LOAD CHRSET, USE CHRESET, and GETCHRSET](BASIC-CHRSET-Statements)** - Load character, acivate and query current character set.
  - **LOAD DIR** - Load disk directory into string array.
  - **[LOAD FNKEYS](BASIC-LOAD-FNKEYS-Statement)** - Load function key definitions from file.
  - **[LOAD PALETTE](BASIC-LOAD-PALETTE-Statement)** - Load file data ino palette.
@@ -149,8 +145,8 @@ We could save this program for later use by entering the **immediate mode** comm
  - **LOOP PT3** - Play specified or previously loaded PT3 track repeatedly.
  - **LPOS** - Return current column position of printer.
  - :zzz:**MENU** - Not implemented
- - **MID$()** - Return or replace substring.
- - **MKDIR ** - Create directory.
+ - **MID$(), LEFT$(), and RIGHT$()** - Return or replace substring.
+ - **MKDIR** - Create directory.
  - **MOUSEB, MOUSEW, MOUSEX, and MOUSEY** - Return mouse button status, wheel delta, and position.
  - **NEW** - Delete program and clears all variables.
  - **[ON GOSUB, ON GOTO, and ON ERROR](BASIC-ON-Statement)** - Branch to line or subroutine specified by expression or error condition.
@@ -159,10 +155,10 @@ We could save this program for later use by entering the **immediate mode** comm
  - **[PAD$()](BASIC-PAD-Function)** - Return padded string.
  - **[PAUSE](BASIC-PAUSE-Statement)** - Halt program execution until key is pressed.
  - **PAUSE PT3** - Pause currently playing PT3 track.
- - **[PEEK and PEEK$](BASIC-PEEK-and-DEEK-Functions)** - Read byte or string from memory.
- - **PEEKCOLOR, PEEKCOLOR$, PEEKSCREEN, and PEEKSCREEN$** - Read byte or string from screen or color RAM.
+ - **[PEEK(), PEEK$(), DEEK()](BASIC-PEEK-and-DEEK-Functions)** - Read byte, string, or integer from memory.
+ - **PEEKCOLOR(), PEEKCOLOR$(), PEEKSCREEN(), and PEEKSCREEN$()** - Read byte or string from screen or color RAM.
  - **[PLAY PT3](BASIC-PLAY-PT3-Statement) and [PLAY SAMPLE](BASIC-PLAY-SAMPLE-Statement)** - Play PT3 or digitized sound.
- - **[POKE](BASIC-POKE-and-DOKE-Statements)** - Write byte or string to memory.
+ - **[POKE and DOKE](BASIC-POKE-and-DOKE-Statements)** - Write byte, integer, or string to memory.
  - **[POKE COLOR and POKE SCREEN _address_,_byte_](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements)** - Write byte or string to screen or color RAM.
  - **POS(_expression_)** - Return current cursor column.
  - **POSX and POSY** - Return last draw position.
@@ -184,7 +180,6 @@ We could save this program for later use by entering the **immediate mode** comm
  - :zzz: **RESTORE BITMAP|TILEMAP|PALETTE _palette_{,...}** - _Not implemented_
  - **RETURN** - Resume program execution after GOSUB, optionally returning results.
  - **[RGB$()](BASIC-RGB-Function)** - Return string representing a single palette entry
- - **RIGHT$()** - Return the last up to _byte_ characters of string.
  - **RND()** - Return new or previous psuedo-random number or seeds the random number generator.
  - **RUN** - Execute current basic program or load and execute program, cartridge image, or FPGA core.
  - **[SAVE](BASIC-SAVE-Statement)** - Write BASIC program, memory, or array data to file.
@@ -224,7 +219,6 @@ We could save this program for later use by entering the **immediate mode** comm
  - **TRIM$(), TRIML$(), and TRIMR$()** - Remove characters from left, right, or both ends of string.
  - **TRIMDIR$() and TRIMEXT$()** - Remove path or extension from filespec.
  - **TRON and TROFF** - Enable or disable line number tracing.
- - **[USE CHRSET](BASIC-CHRSET-Statements#use-chrset)** - Copy specified character set to character RAM.
  - **USR()** - Call user-defined machine language routine passing argument and returning result.
  - **VAL()** - Convert ASCII string to floating point number.
  - **VARPTR()** - Return address of variable, array element, or array
