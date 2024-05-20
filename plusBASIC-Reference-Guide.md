@@ -144,7 +144,7 @@ We could save this program for later use by entering the **immediate mode** comm
  - **LOAD SCREEN** - Load file data screen.
  - :zzz: **LOAD STRING** - _Not implemented_
  - :zzz: **LOAD TILEMAP** - _Not implemented_
- - **LOCATE(BASIC-LOCATE-Statement)** - Move text cursor to specified position.
+ - **[LOCATE](BASIC-LOCATE-Statement)** - Move text cursor to specified position.
  - **LOG()** - Return natural logarithm of argument.
  - **LOOP PT3** - Play specified or previously loaded PT3 track repeatedly.
  - **LPOS** - Return current column position of printer.
@@ -182,7 +182,6 @@ We could save this program for later use by entering the **immediate mode** comm
  - **RESET SCREEN** - Reset current text screen to default settings.
  - **RESTORE** - Reset READ/DATA pointer to beginning of program or specified line.
  - :zzz: **RESTORE BITMAP|TILEMAP|PALETTE _palette_{,...}** - _Not implemented_
- - **RESTORE SCREEN** - Copy respective screen buffer to current text screen..
  - **RETURN** - Resume program execution after GOSUB, optionally returning results.
  - **[RGB$()](BASIC-RGB-Function)** - Return string representing a single palette entry
  - **RIGHT$()** - Return the last up to _byte_ characters of string.
@@ -210,14 +209,13 @@ We could save this program for later use by entering the **immediate mode** comm
  - **SPLIT and JOIN** - Split delimited string into string array elements and vice-versa.
  - **SQR()** - Return square root of argument.
  - :zzz: **STASH BITMAP|TILEMAP|PALETTE _palette_{,...}** - _Not implemented_
- - **STASH SCREEN** - Copy current text screen to respective screen buffer.
+ - **STASH SCREEN, RESTORE SCREEN, and SWAP SCREEN** - Copy current text screen to or from or swap with respective screen buffer.
  - **STOP** - Interrupt program execution.
  - **STOP PT3** - Stop currently playing PT3 track.
- - **STR$(_float_)** - Convert floating point number to ASCII string.
+ - **STR$()** - Convert floating point number to ASCII string.
  - **[STRING$()](BASIC-STRING-Function)** - Create string of repeated character.
  - **STRPTR()** - Return address of text for string variable.
  - **SWAP BITMAP|TILEMAP** - _Not implemented_
- - **SWAP SCREEN** - Stop current text screen with respective screen buffer.
  - :zzz: **SWAP VARS _var_,_var_** - _Not implemented_
  - **TAN()** - Return tangent of argument.
  - **TILEMAP, TILEMAPX and TILEMAPY** - Return tilemap cell propreties or X-offset and Y-offset of tilemap.
