@@ -151,7 +151,7 @@ We could save this program for later use by entering the **immediate mode** comm
  - **NEW** - Delete program and clears all variables.
  - **[ON GOSUB, ON GOTO, and ON ERROR](BASIC-ON-Statement)** - Branch to line or subroutine specified by expression or error condition.
  - :zzz: **OPEN** - _Not implemented_
- - **[OUT](BASIC-OUT-Statement)** - Write to a Z80 port.
+ - **[OUT](BASIC-OUT-Statement)** - Write one or more bytes to one or more Z80 ports.
  - **[PAD$()](BASIC-PAD-Function)** - Return padded string.
  - **[PAUSE](BASIC-PAUSE-Statement)** - Halt program execution until key is pressed.
  - **PAUSE PT3** - Pause currently playing PT3 track.
