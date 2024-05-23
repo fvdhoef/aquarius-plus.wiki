@@ -9,10 +9,13 @@
 **Action:** Loads tokenized BASIC program in CAQ format from SD card.
  - *filespec* is a string expression containing an optional path and the full file name.
  - plusBASIC will attempt to auto-detect the program file format.
-   - If CAQ format is detected, the program will be loaded accordingly.
-     - **Bad file error** will result if the file does not contain a valid CAQ header.
-   - If CAQ format is not detected, the file is assumed to be ASCII.
+   - If a CAQ header is detected, the program will be loaded accordingly.
+     - **Bad file error** will result if the CAQ header is invalid.
+   - If no CAQ header is found, load checks to see if the file is in TOK format.
+     - A TOK file contains the binary tokenized program minus the CAQ header and trailer.
+   - If neither of the above formats are detected, the file is assumed to be ASCII.
      - If the file is not in ASCII format, the results will be unpredictable.
+     - The maximum length of any one line is 255 characters.
      - Any blank lines (empty or all spaces) in the file will be ignored.
      - **Undefined line number error** will result if a line
        - has no line number
