@@ -216,7 +216,7 @@ We could save this program for later use by entering the **immediate mode** comm
  - **TRIM$(), TRIML$(), and TRIMR$()** - Remove characters from left, right, or both ends of string.
  - **TRIMDIR$() and TRIMEXT$()** - Remove path or extension from filespec.
  - **TRON and TROFF** - Enable or disable line number tracing.
- - **[USE CHRESET, GETCHRSET, LOAD CHRSET, and SAVE CHRSET](BASIC-CHRSET-Statements)** - Load character, acivate and query current character set.
+ - **[USE CHRESET, GETCHRSET, LOAD CHRSET, and SAVE CHRSET](BASIC-CHRSET-and-CHRDEF-Statements)** - Load character, acivate and query current character set.
  - **USR()** - Call user-defined machine language routine passing argument and returning result.
  - **VAL()** - Convert ASCII string to floating point number.
  - **VARPTR()** - Return address of variable, array element, or array
