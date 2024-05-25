@@ -58,3 +58,16 @@
     - LOAD CHRSET _filespec_ 
     - USE CHRSET 1
 
+# GETCHRSET
+
+**TYPE:** _plusBASIC_ graphics statement
+
+***
+
+**FORMAT:** GETCHRSET
+
+**Action:** Returns the character set currently in use.
+  - The possible return values are
+    - `0` - The standard AQUASCII character set.
+    - `1` - The character set in the alternate character set buffer.
+    - `-1` - The current character set has been altered using the `SET CHRDEF` statement.
