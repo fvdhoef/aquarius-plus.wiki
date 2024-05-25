@@ -1,6 +1,6 @@
 # LOAD CHRSET
 
-**TYPE:** _plusBASIC_ disk statement
+**TYPE:** _plusBASIC_ _v0.14c_ disk statement
 
 ***
 
@@ -39,7 +39,7 @@
 
 # USE CHRSET
 
-**TYPE:** _plusBASIC_ graphics statement
+**TYPE:** _plusBASIC_ _v0.21a_ graphics statement
 
 ***
 
