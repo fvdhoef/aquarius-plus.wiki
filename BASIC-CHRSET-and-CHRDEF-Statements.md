@@ -19,6 +19,24 @@
 
 ***
 
+# SAVE CHRSET
+
+**TYPE:** _plusBASIC_ disk statement
+
+**FORMAT:** SAVE CHARSET *filespec*
+
+**Action:** Save character set to binary character ROM file.
+ - *filespec* is a string expression containing an optional path and the full file name.
+ - The contents are Character RAM are written to the file.
+   - The resulting file will be 2048 bytes long.
+
+***Example:***
+
+`SAVE "savedchars.chr"`
+> Saves current character defininitions to character ROM file `savedchars.chr`.
+
+***
+
 # USE CHRSET
 
 **TYPE:** _plusBASIC_ graphics statement
