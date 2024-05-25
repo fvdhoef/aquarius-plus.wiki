@@ -131,13 +131,11 @@ We could save this program for later use by entering the **immediate mode** comm
  - **LIST and LLIST** - Print program lines to screen or printer.
  - **[LOAD](BASIC-LOAD-Statement)** - Load BASIC program, binary file, or array data into memory.
  - :zzz: **LOAD BITMAP** - _Not implemented_
- - **[LOAD CHRSET, USE CHRESET, and GETCHRSET](BASIC-CHRSET-Statements)** - Load character, acivate and query current character set.
  - **LOAD DIR** - Load disk directory into string array.
  - **[LOAD FNKEYS](BASIC-LOAD-FNKEYS-Statement)** - Load function key definitions from file.
  - **[LOAD PALETTE](BASIC-LOAD-PALETTE-Statement)** - Load file data ino palette.
  - **LOAD PT3** - Load PT3 track into PT player buffer.
  - **LOAD SCREEN** - Load file data screen.
- - :zzz: **LOAD STRING** - _Not implemented_
  - :zzz: **LOAD TILEMAP** - _Not implemented_
  - **[LOCATE](BASIC-LOCATE-Statement)** - Move text cursor to specified position.
  - **LOG()** - Return natural logarithm of argument.
@@ -186,7 +184,8 @@ We could save this program for later use by entering the **immediate mode** comm
  - **[SAVE PALETTE](BASIC-SAVE-PALETTE-Statement)** - Save palette contents to file.
  - :zzz: **SAVE SCREEN** - _Not implemented_
  - :zzz: **SAVE TILEMAP** - _Not implemented_
- - **[SCREEN}](BASIC-SCREEN-Statement)** - Set screen mode.
+ - **[SCREEN](BASIC-SCREEN-Statement)** - Set screen mode.
+ - **SET CHRDEF and GETCHRDEF()** - Redifine character or get character definition.
  - **[SET COLOR](BASIC-SET-COLOR-Statement)** - Enable or disable color printing mode
  - **[SET FAST](BASIC-SET-FAST-Statement)** - Enable or disables turbo mode.
  - **[SET FNKEY](BASIC-SET-FNKEY-Statement)** - Set auto-typed text when function key is pressed.
@@ -217,6 +216,7 @@ We could save this program for later use by entering the **immediate mode** comm
  - **TRIM$(), TRIML$(), and TRIMR$()** - Remove characters from left, right, or both ends of string.
  - **TRIMDIR$() and TRIMEXT$()** - Remove path or extension from filespec.
  - **TRON and TROFF** - Enable or disable line number tracing.
+ - **[USE CHRESET, GETCHRSET, LOAD CHRSET, and SAVE CHRSET](BASIC-CHRSET-Statements)** - Load character, acivate and query current character set.
  - **USR()** - Call user-defined machine language routine passing argument and returning result.
  - **VAL()** - Convert ASCII string to floating point number.
  - **VARPTR()** - Return address of variable, array element, or array
