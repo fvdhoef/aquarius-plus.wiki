@@ -60,7 +60,7 @@
 
 # GETCHRSET
 
-**TYPE:** _plusBASIC_ graphics statement
+**TYPE:** _plusBASIC_  _v0.21w_ graphics statement
 
 ***
 
