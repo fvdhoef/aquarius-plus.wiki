@@ -21,7 +21,7 @@
 
 # SAVE CHRSET
 
-**TYPE:** _plusBASIC_ disk statement
+**TYPE:** _plusBASIC_ _v022.x_ disk statement
 
 **FORMAT:** SAVE CHARSET *filespec*
 
@@ -71,3 +71,34 @@
     - `0` - The standard AQUASCII character set.
     - `1` - The character set in the alternate character set buffer.
     - `-1` - The current character set has been altered using the `SET CHRDEF` statement.
+
+***
+
+# SETCHRDEF
+
+**TYPE:** _plusBASIC_ _v022.x_ graphics statement
+
+***
+
+**FORMAT:**  SET CHRDEF$ _ascii_code_ TO _string_
+
+**Action:** Redefines a character.
+  - _ascii_code_ is the ASCII code of the character to be defined.
+  - _string is an 8 byte binary stringcontaining the character definition.
+  - Illegal quantity error results if _ascii_code_ is not in the range '0' through '255' or _string_ is not exactly 8 characters long.
+  
+***
+
+# GETCHRDEF
+
+**TYPE:** _plusBASIC_ _v022.x_ graphics statement
+
+***
+
+**FORMAT:** GETCHRDEF$ ( _ascii_code_ )
+
+**Action:** Returns the definition of the specified character.
+  - _ascii_code_ is the ASCII code of the requested character.
+    - Illegal quantity error results if _ascii_code_ is not in the range '0' through '255'.
+  - Returns a binary string of 8 byte containing the character definition.
+  
