@@ -10,7 +10,7 @@ RUN "esp:settings"
 
 This will open the settings program. Here you can type `HELP` to see a listing of all available commands. To set up Wi-Fi use the `WIFI SET` command and follow the on-screen instructions. After configuring Wi-Fi via this command, you can use the `WIFI` command to see if your Wi-Fi is successfully connected and the configured network settings.
 
-(Note: use `run "esp:settings.caq"` for older versions of the firmware.)
+(Note: use `run "esp:settings.caq"` for older versions of the firmware, or `run "esp:terminal.caq"` for prototype units that have not been updated.)
 
 ## Hostname
 
