@@ -2,7 +2,7 @@
 
 The **Aquarius<sup>+</sup>** was designed from the ground up to allow programmers of all skill levels to create fun, useful, and engaging content.
 
-## **[plusBASIC](plusBASIC-Quick-Reference)** 
+## **plusBASIC** 
 As the native development environment for the **Aquarius<sup>+</sup>**, **plusBASIC** is backwards-compatible with legacy **Aquarius and Extended BASIC** and adds dozens of new commands and keywords to unlock the enhanced features of the system:
 * [plusBASIC User Guide](plusBASIC-User-Guide)
 * [plusBASIC Reference Guide](plusBASIC-Reference-Guide)
