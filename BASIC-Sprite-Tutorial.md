@@ -1,11 +1,8 @@
 # BASIC Sprite Example
 
-## _** This tutorial is out of date**_
-
 ## The sprite
 
 This starfighter sprite using default text screen palette (1 = Red, 4 = Blue, 8 = Light Gray, F = Dark Gray)
-
 
 ```
       ...FF...
@@ -41,30 +38,60 @@ is made up of three 8x8 tiles.
 
 and the third tile is the second one horizontally flipped.
 
-## Defining the tiles
+## Writing the program
+### Setup
+
+First, all existing sprite definition are cleared.
 ```
-SET TILE 0 TO $"000FF00000F44F0000F44F0000F44F000F4444F00F4444F0F044440FF444444F" 
-SET TILE 1 TO $"000F488400F488880F488888F4444444F4444444F44FFFF4FFF0110F00011110" 
+100 REM Sprite Demo
+110 SET SPRITE * CLEAR
+```
+Then text screen 1 is selected, sprite display is enabled, and the text screen is cleared.
+```
+115 SCREEN 1,0,1:CLS 6,0
+```
+## Defining the tiles
+
+```
+120 T0$=$"...FF..."
+121 T1$=$"..F44F.."
+122 T2$=$"..F44F.."
+123 T3$=$"..F44F.."
+124 T4$=$".F4444F."
+125 T5$=$".F4444F."
+126 T6$=$"F.4444.F"
+127 T7$=$"F444444F"
+128 SET TILE 0 TO T0$+T1$+T2$+T3$+T4$+T5$+T6$+T7$
+
+130 T0$=$"...F4884"
+131 T1$=$"..F48888"
+132 T2$=$".F488888"
+133 T3$=$"F4444444"
+134 T4$=$"F4444444"
+135 T5$=$"F44FFFF4"
+136 T6$=$"FFF.11.F"
+137 T7$=$"00011110"
+138 SET TILE 1 TO T0$+T1$+T2$+T3$+T4$+T5$+T6$+T7$
 ```
 ## Defining and creating the Sprite
 The sprite is made up of spritles 0 at offset 0,4, 1 at offset 0,8, and 2 at offset 8,8.
 ```
-DEF SPRITE S$ = 0,4,0 ; 1,0,8 ; 2,8,8
+140 DEF SPRITE S$ = 0,4,0 ; 1,0,8 ; 2,8,8
 ```
 The spritles will use tiles 0, 1, and 1, respectively.
 ```
-DEF TILELIST T$ = 0,1,1
+150 DEF TILELIST T$ = 0,1,1
 ```
 The spritles all use the default attributes, except the third one, which is flipped horizontally.
 ```
-DEF ATTRLIST A$ = 0,0,2
+160 DEF ATTRLIST A$ = 0,0,2
 ```
 The sprite is then created.
 ```
-SET SPRITE S$ TILE T$ ATTR A$ 
+170 SET SPRITE S$ TILE T$ ATTR A$
 ```
-Then sprites are enabled, and the sprite is displayed.
+The sprite is now positioned and displayed.
 ```
-SCREEN 4 
-SET SPRITES S$ POS 152,92 ON
+180 SET SPRITE S$ POS 152,180 ON
 ```
+
