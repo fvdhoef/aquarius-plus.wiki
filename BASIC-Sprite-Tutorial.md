@@ -50,7 +50,7 @@ Then text screen 1 is selected, sprite display is enabled, and the text screen i
 ```
 115 SCREEN 1,0,1:CLS 6,0
 ```
-## Defining the tiles
+### Defining the tiles
 
 ```
 120 T0$=$"...FF..."
@@ -73,7 +73,7 @@ Then text screen 1 is selected, sprite display is enabled, and the text screen i
 137 T7$=$"00011110"
 138 SET TILE 1 TO T0$+T1$+T2$+T3$+T4$+T5$+T6$+T7$
 ```
-## Defining and creating the Sprite
+### Defining and creating the Sprite
 The sprite is made up of spritles 0 at offset 0,4, 1 at offset 0,8, and 2 at offset 8,8.
 ```
 140 DEF SPRITE S$ = 0,4,0 ; 1,0,8 ; 2,8,8
@@ -93,5 +93,13 @@ The sprite is then created.
 The sprite is now positioned and displayed.
 ```
 180 SET SPRITE S$ POS 152,180 ON
+```
+### Moving the sprite
+```
+200 REM Move the Sprite
+210 FOR I=180 TO 5 STEP -1
+220 SET SPRITE S$ POS 152,I
+230 FOR D=1 TO 10:NEXT
+240 NEXT
 ```
 
