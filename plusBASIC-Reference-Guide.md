@@ -116,14 +116,14 @@ We could save this program for later use by entering the **immediate mode** comm
  - **GETKEY and GETKEY$** - Wait for key and return as ASCII code or string.
  - **[GETPALETTE$](BASIC-GET-TILEMAP-Statement), [GETSPRITE$](BASIC-GETSPRITE-Function), and [GETTILE$](BASIC-GETTILE-Function)** - Return palette contents, sprite attributes, or return tile data.
  - **GOSUB and GOTO** - Branch to subroutine or line.
- - **[HEX$](BASIC-HEX-Function)** and **DEC()** - Convert byte, integer or ASCII string into hexadecimal string or hexadecimal string into integer,
+ - **[HEX$()](BASIC-HEX-Function)** and **DEC()** - Convert byte, integer or ASCII string into hexadecimal string or hexadecimal string into integer,
  - **IF ... THEN** - Branch to line or execute statements if expression evaluates to true.
  - **[IN()](BASIC-IN-Function)** and **[OUT](BASIC-OUT-Statement)** - Read or write one or more bytes from or to one or more Z80 ports.
  - **INDEX(), INMEM(), and INSTR()** - Search for string in array, memory, or string.
  - **INT()** - Return expression rounded down to nearest integer.
  - **INKEY and INKEY$** - Return most recently pressed key as integer or string.
  - **INPUT** - Prompt for keyboard input and assigns entries to variables.
- - **JOY()** - Read one or both game controllers.
+ - **[JOY()](BASIC-JOY-Function)** - Read one or both game controllers.
  - **[KEY()](BASIC-KEY-Function)** - Check if key is currently pressed.
  - **LEN()** - Return length of string.
  - **LET** - Define and assigns value to variable.
