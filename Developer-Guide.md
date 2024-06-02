@@ -4,8 +4,9 @@ The **Aquarius<sup>+</sup>** was designed from the ground up to allow programmer
 
 ## **[plusBASIC](plusBASIC-Quick-Reference)** 
 As the native development environment for the **Aquarius<sup>+</sup>**, **plusBASIC** is backwards-compatible with legacy **Aquarius and Extended BASIC** and adds dozens of new commands and keywords to unlock the enhanced features of the system:
-* [plusBASIC QuickRef](plusBASIC-Quick-Reference)
+* [plusBASIC User Guide](plusBASIC-User-Guide)
 * [plusBASIC Reference Guide](plusBASIC-Reference-Guide)
+* [plusBASIC QuickRef](plusBASIC-Quick-Reference)
 
 ## **C**
 Due to it's flexibility and speed, **C** development on the **Aquarius<sup>+</sup>** is the natural progression up from **plusBASIC**. As such, there are different paths a developer can take to begin coding in C on the system:
