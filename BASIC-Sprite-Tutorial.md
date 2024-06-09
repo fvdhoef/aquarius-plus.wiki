@@ -2,7 +2,7 @@
 
 ## The sprite
 
-This starfighter sprite using default text screen palette (1 = Red, 4 = Blue, 8 = Light Gray, F = Dark Gray)
+This starfighter sprite using default text screen palette (1 = Red, 4 = Blue, 8 = Light Gray, F = Dark Gray, "." = transparent)
 
 ```
       ...FF...
