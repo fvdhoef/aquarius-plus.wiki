@@ -46,7 +46,7 @@ Note that the third tile is the second one flipped horizontally.
 ## Writing the program
 ### Setup
 
-First, all existing sprite definition are cleared.
+First, all existing sprite definitions are cleared.
 ```
 100 REM Sprite Demo
 110 SET SPRITE * CLEAR
