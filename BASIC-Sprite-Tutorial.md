@@ -74,7 +74,11 @@ Then text screen 1 is selected, sprite display is enabled, and the text screen i
 138 SET TILE 1 TO T0$+T1$+T2$+T3$+T4$+T5$+T6$+T7$
 ```
 ### Defining and creating the Sprite
-The sprite is made up of spritles 0 at offset 0,4, 1 at offset 0,8, and 2 at offset 8,8.
+The sprite is made up of three "spritles" (sprite tiles):
+* 0 at offset 4,0
+* 1 at offset 0,8
+* 2 at offset 8,8
+
 ```
 140 DEF SPRITE S$ = 0,4,0 ; 1,0,8 ; 2,8,8
 ```
