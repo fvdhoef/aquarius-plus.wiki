@@ -1,8 +1,8 @@
 # Creating and animating a Sprite in plusBASIC
 
-## The sprite
+## The Sprite
 
-This starfighter sprite uses the default text screen palette:
+This starfighter Sprite uses the default text screen palette:
 * 1 = Red
 * 4 = Blue
 * 8 = Light Gray
@@ -28,7 +28,7 @@ This starfighter sprite uses the default text screen palette:
   ...1111..1111...
 ```
 
-It is made up of three 8x8 tiles:
+It is made up of three 8x8 Tiles:
 
 ```
   ...FF...  ...F4884  4884F...
@@ -41,21 +41,21 @@ It is made up of three 8x8 tiles:
   F444444F  ...1111.  .1111...
 ```
 
-Note that the third tile is the second one flipped horizontally.
+Note that the third Tile is the second one flipped horizontally.
 
 ## Writing the program
 ### Setup
 
-First, all existing sprite definitions are cleared.
+First, all existing Sprite definitions are cleared.
 ```
 100 REM Sprite Demo
 110 SET SPRITE * CLEAR
 ```
-Then text screen 1 is selected, sprite display is enabled, and the text screen is cleared.
+Then text screen 1 is selected, Sprite display is enabled, and the text screen is cleared.
 ```
 115 SCREEN 1,0,1:CLS 6,0
 ```
-### Defining the tiles
+### Defining the Tiles
 
 ```
 120 T0$=$"...FF..."
@@ -79,7 +79,7 @@ Then text screen 1 is selected, sprite display is enabled, and the text screen i
 138 SET TILE 1 TO T0$+T1$+T2$+T3$+T4$+T5$+T6$+T7$
 ```
 ### Defining and creating the Sprite
-The sprite is made up of three "spritles" (sprite tiles):
+The Sprite is made up of three "spritles" (sprite tiles):
 * 0 at offset 4,0
 * 1 at offset 0,8
 * 2 at offset 8,8
@@ -87,23 +87,24 @@ The sprite is made up of three "spritles" (sprite tiles):
 ```
 140 DEF SPRITE S$ = 0,4,0 ; 1,0,8 ; 2,8,8
 ```
-The spritles will use tiles 0, 1, and 1, respectively.
+The Spritles will use tiles 0, 1, and 1, respectively.
 ```
 150 DEF TILELIST T$ = 0,1,1
 ```
-The spritles all use the default attributes, except the third one, which is flipped horizontally.
+The Spritles all use the default attributes, except the third one, which is flipped horizontally.
 ```
 160 DEF ATTRLIST A$ = 0,0,2
 ```
-The sprite is then created.
+The Sprite is then created.
 ```
 170 SET SPRITE S$ TILE T$ ATTR A$
 ```
-The sprite is now positioned and displayed.
+The Sprite is now positioned and displayed.
 ```
 180 SET SPRITE S$ POS 152,180 ON
 ```
-### Moving the sprite
+### Moving the Sprite
+The following code creates a loop that moves the Sprite up the screen:
 ```
 200 REM Move the Sprite
 210 FOR I=180 TO 5 STEP -1
