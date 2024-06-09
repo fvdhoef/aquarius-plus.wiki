@@ -2,7 +2,12 @@
 
 ## The sprite
 
-This starfighter sprite using default text screen palette (1 = Red, 4 = Blue, 8 = Light Gray, F = Dark Gray, "." = transparent)
+This starfighter sprite uses the default text screen palette:
+* 1 = Red
+* 4 = Blue
+* 8 = Light Gray
+* F = Dark Gray
+* . = transparent)
 
 ```
       ...FF...
@@ -23,7 +28,7 @@ This starfighter sprite using default text screen palette (1 = Red, 4 = Blue, 8 
   ...1111..1111...
 ```
 
-is made up of three 8x8 tiles.
+It is made up of three 8x8 tiles:
 
 ```
   ...FF...  ...F4884  4884F...
@@ -36,7 +41,7 @@ is made up of three 8x8 tiles.
   F444444F  ...1111.  .1111...
 ```
 
-and the third tile is the second one horizontally flipped.
+Note that the third tile is the second one flipped horizontally.
 
 ## Writing the program
 ### Setup
