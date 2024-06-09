@@ -1,4 +1,4 @@
-# BASIC Sprite Example
+# Creating and animating a Sprite in plusBASIC
 
 ## The sprite
 
