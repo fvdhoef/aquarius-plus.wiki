@@ -103,7 +103,7 @@ The **Sprite** is now positioned and displayed at the center bottom of the scree
 ```
 180 SET SPRITE S$ POS 152,180 ON
 ```
-### Moving the **Sprite*
+### Moving the **Sprite**
 The following code creates a loop that moves the **Sprite** up the screen:
 ```
 200 REM Move the Sprite
