@@ -49,7 +49,7 @@ _plusBASIC enhancement_
 **Action** Disables error trapping.
   - Subsequent errors will print an error message and halt execution.
   - An ON ERROR GOTO statement that appears in an error trapping subroutine causes MX BASIC to stop and print the error message for the error that caused the trap.
-    - To prevent this, use RESUM or RESUME *line number* before the ON ERROR GOTO 0.
+    - To prevent this, use `RESUME` or `RESUME *line number*` before the ON ERROR GOTO 0.
     - It is recommended that all error trapping subroutines execute an ON ERROR GOTO 0 if an error is encountered for which there is no recovery action.
 
 ***Example:***
