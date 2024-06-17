@@ -39,11 +39,11 @@
 
 ***
 
-**FORMAT:** LOAD *filespec* , * *arrayvar*
+**FORMAT:** LOAD *filespec* , * _arrayvar_
 
 **Action:** Loads CAQ formatted numeric array file into BASIC array.
- - *filespec* is a string expression containing an optional path and the full file name.
- - *arrayvar* is the array variable name with no subscripts.
+ - _filespec_ is a string expression containing an optional path and the full file name.
+ - _arrayvar_ is the array variable name with no subscripts.
    - The array may be a numeric array. 
      - The array must be explicitly declared with a DIM statement before loading into it.
      - A numeric array contains binary data with a length of 4 times the total number of elements bytes.
@@ -82,6 +82,22 @@ LOAD "data.arry",*A
  - Error 5, `Illegal quantity` results if either *page* or *address* is not within it's respective range, or if the specified range is not RAM.
  - Error 6, `Overflow` results if the file overflows the end of page 20, 21, or 63.
  - Error 50, `File not found` results if the file does not exist. (as of v0.17f)
+
+***
+**FORMAT:** LOAD _filespec_ , ^ _stringvar_
+
+**Action:** Loads text file into a string variable.
+ - *filespec* is a string expression containing an optional path and the full file name.
+ - *stringvar* is a string variable name.
+ - Up to the first 255 characters will be loaded into the string.
+ 
+***Examples:***
+
+```
+DIM G$(2,12)
+LOAD "text.arry",*G$
+```
+> Loads contents of array file `text.arry` into string array G$().
 
 ***
 **FORMAT:** LOAD _filespec_ , \* _arrayvar_
