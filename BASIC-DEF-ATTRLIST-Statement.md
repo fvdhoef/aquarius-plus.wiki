@@ -6,7 +6,7 @@
 
 **FORMAT:** DEF ATTRLIST _var$_ = _attribute_list_
 
-**Action:** Creates a color index list.
+**Action:** Creates a string list of tile attributes.
  - _var$_ is a simple string variable.
  - attribute_list is a comma-separated list of tile or sprite attribute values.
    - Each attribute values is calculated by adding the following numbers for each attribute to be set:
