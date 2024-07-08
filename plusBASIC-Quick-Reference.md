@@ -159,9 +159,9 @@
  - **LOAD BITMAP _filespec_** - Load bitmap screen file into Video RAM.
  - **[LOAD CHRSET _filespec_](BASIC-CHRSET-and-CHRDEF-Statements)** - Load character set into alternate character buffer.
  - **LOAD DIR _filespec_,\*_array_** - Load disk directory into string array.
- - **[LOAD FNKEYS _filespec_](BASIC-LOADFNKEYS-Statement)** - Load function key definitions from file.
+ - **[LOAD FNKEYS _filespec_](BASIC-LOAD-FNKEYS-Statement)** - Load function key definitions from file.
  - **LOAD MODULE** - _Proposed enhancement._
- - **[LOAD PALETTE _p_,_filespec_](BASIC-LOADPALETTE-Statement)** - Load file data ino palette.
+ - **[LOAD PALETTE _p_,_filespec_](BASIC-LOAD-PALETTE-Statement)** - Load file data ino palette.
  - **LOAD PT3 _filespec_** - Load PT3 track into PT player buffer.
  - **LOAD SCREEN _filespec_** - Load text screen from file.
  - **LOAD TILEMAP** - _Not implemented._
