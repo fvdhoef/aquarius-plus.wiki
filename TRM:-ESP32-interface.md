@@ -15,6 +15,7 @@ Writing a 1 to _Transmit break_ will transmit a BREAK condition to indicate the 
 |   $03 | GETDATETIME       | Get current date/time                      | General                     |
 |   $08 | KEYMODE           | Set keyboard buffer mode                   | Keyboard                    |
 |   $0C | GETMOUSE          | Get mouse state                            | Mouse                       |
+|   $0E | GETGAMECTRL       | Get game controller state                  | Game Controller             |
 |   $10 | OPEN              | Open / create file                         | File                        |
 |   $11 | CLOSE             | Close open file                            | File                        |
 |   $12 | READ              | Read from file                             | File                        |
@@ -124,6 +125,49 @@ See the page on the [keyboard buffer](TRM%3A-Keyboard-buffer) for more info.
 | 3      | Y position (0-199)                                 |
 | 4      | Buttons (bit 0: left, bit 1: right, bit 2: middle) |
 | 5      | Mouse wheel delta (-128-127)                       |
+
+### GETGAMECTRL
+
+#### Request
+
+| Offset | Value                                                        |
+| ------ | ------------------------------------------------------------ |
+| 0      | $0E                                                          |
+| 1      | 0 (game controller index, for now only index 0 is supported) |
+
+#### Response
+
+| Offset | Value                                                       |
+| ------ | ----------------------------------------------------------- |
+| 0      | 0 on success / ERR_NOT_FOUND if game controller not present |
+| 1      | Left stick X (-128-127)                                     |
+| 2      | Left stick Y (-128-127)                                     |
+| 3      | Right stick X (-128-127)                                    |
+| 4      | Right stick Y (-128-127)                                    |
+| 5      | Left trigger (0-255)                                        |
+| 6      | Right trigger (0-255)                                       |
+| 7-8    | Buttons bitmask (16-bit little endian)                      |
+
+Buttons:
+
+| Idx | Description                                                                    |
+| --- | ------------------------------------------------------------------------------ |
+| 0   | A                                                                              |
+| 1   | B                                                                              |
+| 2   | X                                                                              |
+| 3   | Y                                                                              |
+| 4   | View                                                                           |
+| 5   | Guide (Xbox button)                                                            |
+| 6   | Menu                                                                           |
+| 7   | LS (Button in left stick)                                                      |
+| 8   | RS (Button in right stick)                                                     |
+| 9   | LB (Left shoulder button)                                                      |
+| 10  | RB (Right shoulder button)                                                     |
+| 11  | D-pad up                                                                       |
+| 12  | D-pad down                                                                     |
+| 13  | D-pad left                                                                     |
+| 14  | D-pad right                                                                    |
+| 15  | Share (only present on Xbox Series S/X controller, not on Xbox One controller) |
 
 ### OPEN
 
