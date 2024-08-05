@@ -39,6 +39,7 @@ A key point is that _MX_ _BASIC_ and earlier run on the original Aquarius hardwa
 - USB BASIC system function (e.g. [IN()](https://github.com/fvdhoef/aquarius-plus/wiki/BASIC-IN-Function) )
 - USB BASIC system statement (e.g. [CALL](https://github.com/fvdhoef/aquarius-plus/wiki/BASIC-CALL-Statement) )
 - plusBASIC disk statement
+- plusBASIC flow control statement
 - plusBASIC graphics function
 - plusBASIC graphics statement
 - plusBASIC I/O statement
