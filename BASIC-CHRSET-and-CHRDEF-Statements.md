@@ -1,6 +1,6 @@
 # LOAD CHRSET
 
-**TYPE:** _plusBASIC_ _v0.14c_ disk statement
+**TYPE:** [_plusBASIC_ _v0.14c_ disk statement](BASIC-Statement-and-Function-Types)
 
 ***
 
@@ -91,7 +91,7 @@
 
 # GETCHRDEF
 
-**TYPE:** _plusBASIC_ _v022.x_ graphics statement
+**TYPE:** [_plusBASIC_ _v022.x_ graphics statement](BASIC-Statement-and-Function-Types)
 
 ***
 
