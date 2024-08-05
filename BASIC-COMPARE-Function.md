@@ -1,6 +1,6 @@
 # COMPARE
 
-**TYPE:** _plusBASIC_ relational function
+**TYPE:** [_plusBASIC_ relational function](BASIC-Statement-and-Function-Types)
 
 ***
 
