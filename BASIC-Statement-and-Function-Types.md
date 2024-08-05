@@ -8,7 +8,7 @@ A _BASIC_ function is _BASIC_ subroutine that is called with or without comma-de
 
 A _BASIC_ statement is a _BASIC_ command with or without space-delineated arguments without parantheses.
 
-    statement AR1 "file_path"
+    statement AR1 "some-arg"
 
 A major difference between functions and statements is that a statement that is executed and succeeds or results in an error, while a function is an expression that returns a value, or can be evaluated to a value.
 
