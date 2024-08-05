@@ -13,7 +13,7 @@ A _BASIC_ statement is a _BASIC_ command with or without space delineated argume
 A major difference between functions and statements is that a statement is not an expression that can be evaluated to a value, rather it is a command to be executed.
 
 
-**List of Statement and Function Types**
+# List of Statement and Function Types
 - BASIC arithmetic function (added for ABS, will change other math functions to this type)
 - BASIC conversion function
 - BASIC flow control statement
