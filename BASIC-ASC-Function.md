@@ -25,7 +25,7 @@
 
 # ASC$
 
-**TYPE:** [_plusBASIC_ string function](https://github.com/fvdhoef/aquarius-plus/wiki/BASIC-Statement-and-Function-Types)
+**TYPE:** [_plusBASIC_ string function](BASIC-Statement-and-Function-Types)
 
 ***
 
