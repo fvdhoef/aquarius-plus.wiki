@@ -4,15 +4,14 @@
 
 A _BASIC_ function is _BASIC_ subroutine that is called with comma delineated arguments within parentheses.
 
-    func(ar1,ar2$)
+    function (ar1,ar2$)
 
 A _BASIC_ statement is a _BASIC_command with space delineated arguments without parantheses.
 
-    state AR1 "file_path"
+    statement AR1 "file_path"
 
 
-
-
+**List of Statement and Function Types**
 - BASIC arithmetic function (added for ABS, will change other math functions to this type)
 - BASIC conversion function
 - BASIC flow control statement
