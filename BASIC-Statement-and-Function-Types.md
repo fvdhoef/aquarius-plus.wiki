@@ -13,11 +13,16 @@ A major difference between functions and statements is that a statement is execu
 
 
 # BASIC Statement and Function Type Origins and Progression
-- _BASIC_ statements and functions are from the original Aquarius BASIC ROMS present on the original hardware.   
-- _Extended_ _BASIC_ statements and functions were added by the Extended BASIC add-on cartridge.
-- _USB_ _BASIC_ statements and functions were present on various adapters.
-- _MX_ _BASIC_ is a branch of the BASIC implementation that has some overlap and some differences.
-- _plusBASIC_ statements and functions have been added with the development and implementation of the Aquarius+.
+
+- _BASIC_ statements and functions are from the original Aquarius BASIC ROMS present on the original hardware.   Original BASIC (S1 & S2) = 8K in ROM. 
+
+- _Extended_ _BASIC_ statements and functions were added by the Extended BASIC add-on cartridge. Extended BASIC = Original BASIC in ROM + 4K cartridge ROM.
+
+- _USB_ _BASIC_ statements and functions were present on various cartridges.   USB BASIC = Original BASIC in ROM + 16K cartridge ROM.
+
+- _MX_ _BASIC_ is a branch of the BASIC implementation that has some overlap and some differences.  MX BASIC = Original BASIC in ROM + 16K cartdrige ROM. 
+
+- _plusBASIC_ statements and functions have been added with the development and implementation of the Aquarius+.  The maximum ROM footprint from plusBASIC is 48K.
 
 A key point is that _MX_ _BASIC_ and earlier run on the original Aquarius hardware, while _plusBASIC_ is specific the Aquarius+ firmware.
 
