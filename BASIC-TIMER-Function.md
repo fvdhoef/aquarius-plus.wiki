@@ -1,6 +1,6 @@
 # TIMER
 
-**TYPE:** _plusBASIC_ audio pseudovariable
+**TYPE:** [_plusBASIC_ audio pseudovariable](BASIC-Statement-and-Function-Types)
 
 ***
 
