@@ -1,6 +1,6 @@
 # CLS
 
-**TYPE:** _Extended BASIC_ I/O statement
+**TYPE:** [_Extended BASIC_ I/O statement](https://github.com/fvdhoef/aquarius-plus/wiki/BASIC-Statement-and-Function-Types)
 
 ***
 
