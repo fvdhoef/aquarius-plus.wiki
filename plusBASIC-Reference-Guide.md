@@ -14,7 +14,7 @@
 
 ## plusBASIC Statements and Functions ##
 
- - **ABS()** - Return absolute value of expression.
+ - **[ABS()]** - Return absolute value of expression.
  - **ARGS and ARGS()** - Return RUN argument(s).
  - **[ASC()](BASIC-ASC-Function#asc)** and **[ASC$()](BASIC-ASC-Function#asc-1)** - Convert string to ASCII code or hexadecimal string.
  - **ATN()** - Return arctangent of argument.
