@@ -6,7 +6,7 @@
 
 ***
 
-**TYPE:** _plusBASIC_ graphics statement
+**TYPE:** [_plusBASIC_ graphics statement](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** PSET ( _x-coordinate_ , _x-coordinate_ )
 
@@ -49,7 +49,7 @@
 
 # PRESET
 
-**TYPE:** _plusBASIC_ graphics statement
+**TYPE:** [_plusBASIC_ graphics statement](BASIC-Statement-and-Function-Types)
 
 ***
 
@@ -59,7 +59,7 @@
 
 # POINT
 
-**TYPE:** _plusBASIC_ graphics function
+**TYPE:** [_plusBASIC_ graphics function](BASIC-Statement-and-Function-Types)
 
 ***
 
