@@ -10,7 +10,7 @@ A _BASIC_ statement is a _BASIC_ command with or without space-delineated argume
 
     statement AR1 "file_path"
 
-A major difference between functions and statements is that a statement is not an expression that can be evaluated to a value, rather it is a command to be executed.
+A major difference between functions and statements is that a statement that is executed and succeeds or results in an error, while a function is an expression that returns a value, or can be evaluated to a value.
 
 
 # List of Statement and Function Types
