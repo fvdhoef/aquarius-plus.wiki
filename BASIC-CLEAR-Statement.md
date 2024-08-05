@@ -1,6 +1,6 @@
 # CLEAR
 
-**TYPE:** BASIC system statement
+**TYPE:** [BASIC system statement](https://github.com/fvdhoef/aquarius-plus/wiki/BASIC-Statement-and-Function-Types)
 
 ***
 
