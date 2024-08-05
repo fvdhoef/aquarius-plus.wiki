@@ -10,6 +10,8 @@ A _BASIC_ statement is a _BASIC_ command with or without space delineated argume
 
     statement AR1 "file_path"
 
+A major difference between functions and statements is that a statement is not an expression that can be evaluated to a value, rather it is a command to be executed.
+
 
 **List of Statement and Function Types**
 - BASIC arithmetic function (added for ABS, will change other math functions to this type)
