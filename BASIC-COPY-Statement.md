@@ -1,6 +1,6 @@
 # COPY
 
-**TYPE:** _BASIC_ system statement
+**TYPE:** [_BASIC_ system statement](BASIC-Statement-and-Function-Types)
 ***
 **FORMAT:** COPY
 
@@ -17,6 +17,8 @@
 
 ***
 _plusBASIC enhancements_
+
+**TYPE:** [_plusBASIC_ system statement](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** COPY *source* , *length* TO *destination*
 
