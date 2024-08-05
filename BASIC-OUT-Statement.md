@@ -1,6 +1,6 @@
 # OUT
 
-**TYPE:** _USB BASIC_ system statement
+**TYPE:** [_USB BASIC_ system statement](BASIC-Statement-and-Function-Types)
 
 ***
 **FORMAT:**  OUT _port_ , _byte_
