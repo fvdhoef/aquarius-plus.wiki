@@ -1,5 +1,5 @@
 # POKE
-**TYPE:** _BASIC_ System statement
+**TYPE:** [_BASIC_ System statement](BASIC-Statement-and-Function-Types)
 ***
 
 **FORMAT:** POKE _address_ , _byte_
