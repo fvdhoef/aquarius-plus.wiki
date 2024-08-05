@@ -1,6 +1,6 @@
 # CLEAR
 
-**TYPE:** _BASIC system statement
+**TYPE:** BASIC system statement
 
 ***
 
