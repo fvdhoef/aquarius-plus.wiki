@@ -1,6 +1,6 @@
 # CLS
 
-**TYPE:** [_Extended BASIC_ I/O statement](https://github.com/fvdhoef/aquarius-plus/wiki/BASIC-Statement-and-Function-Types)
+**TYPE:** [_Extended BASIC_ I/O statement](BASIC-Statement-and-Function-Types)
 
 ***
 
@@ -19,7 +19,7 @@
 ***
 _plusBASIC enhancement_ 
 
-**TYPE:** [_plusBASIC_ I/O statement](https://github.com/fvdhoef/aquarius-plus/wiki/BASIC-Statement-and-Function-Types)
+**TYPE:** [_plusBASIC_ I/O statement](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** CLS _fgcolor_ , _bgcolor_
 
