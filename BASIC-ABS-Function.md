@@ -1,6 +1,6 @@
 # ABS
 
-**TYPE:** _BASIC_ conversion function
+**TYPE:** _BASIC_ arithmetic function
 
 ***
 
