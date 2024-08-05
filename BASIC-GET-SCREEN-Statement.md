@@ -1,6 +1,6 @@
 # GET SCREEN
 
-**TYPE:** _plusBASIC_ graphics statement
+**TYPE:** [_plusBASIC_ graphics statement](BASIC-Statement-and-Function-Types)
 
 ***
 **FORMAT:** GET SCREEN ( _startcol_ , _startrow_ ) - ( _endcol_ , _endrow_ ) , *_arrayname_
