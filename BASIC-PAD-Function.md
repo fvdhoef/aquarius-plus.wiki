@@ -1,6 +1,6 @@
 # PAD
 
-**TYPE:** _plusBASIC v0.22t_ string function
+**TYPE:** [_plusBASIC v0.22t_ string function](BASIC-Statement-and-Function-Types)
 
 ***
 
