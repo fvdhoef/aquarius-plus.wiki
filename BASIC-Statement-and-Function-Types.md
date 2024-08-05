@@ -4,7 +4,7 @@
 
 A _BASIC_ function is _BASIC_ subroutine that is called with comma delineated arguments within parentheses.
 
-    function (ar1,ar2$)
+    function(ar1,ar2$)
 
 A _BASIC_ statement is a _BASIC_command with space delineated arguments without parantheses.
 
