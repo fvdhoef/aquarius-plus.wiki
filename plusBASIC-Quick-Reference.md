@@ -52,7 +52,7 @@
  - **'comment** - Shortcut for REM. Valid at the beginning of a line, or after a statement terminating colon.
 
 ## Statement and functions
- - **ABS(_expression_)** - Return absolute value of expression.
+ - **[ABS(_expression_)](BASIC-ABS-Function)** - Return absolute value of expression.
  - **ARGS** - Return number of RUN arguments
  - **ARGS$(_index_)** - Return RUN argument number _index_.
  - **[ASC(_string_)](BASIC-ASC-Function)** - Return ASCII value of the first character of _string_.
