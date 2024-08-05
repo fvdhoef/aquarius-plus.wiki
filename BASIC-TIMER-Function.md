@@ -10,7 +10,7 @@
   - _count_ is a number in the range 0 through 16,777,215.
     - Setting the timer to non-zero number starts the countdown.
     - Setting the timer to zero stops the timer.
-  - The timer counts down in **jiffies**, each jiffy being 1/60th second. 
+  - The timer counts down in **[jiffies](https://en.wikipedia.org/wiki/Jiffy_(time))**, each jiffy being 1/60th second. 
     - When the count reaches 0, it stops.
 
 ***Advanced:***
