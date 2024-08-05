@@ -15,12 +15,10 @@
 ` PRINT ABS(-1) `
 > Prints `1` the absolute value of -1.
 
-`X=ABS(-65)
-
-PRINT X`
+`X=ABS(-65)`
+`PRINT X`
 > Prints `65` the absolute value of -65.
 
-`Y=ABS(-18+X)
-
-PRINT Y`
+`Y=ABS(-18+X)`
+`PRINT Y`
 > Prints `83` the absolute value of the sum of the variable X from the previous value and -18.
