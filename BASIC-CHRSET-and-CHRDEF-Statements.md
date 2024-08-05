@@ -21,7 +21,7 @@
 
 # SAVE CHRSET
 
-**TYPE:** _plusBASIC_ _v022.x_ disk statement
+**TYPE:** [_plusBASIC_ _v022.x_ disk statement](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** SAVE CHARSET *filespec*
 
@@ -39,7 +39,7 @@
 
 # USE CHRSET
 
-**TYPE:** _plusBASIC_ _v0.21a_ graphics statement
+**TYPE:** [_plusBASIC_ _v0.21a_ graphics statement](BASIC-Statement-and-Function-Types)
 
 ***
 
@@ -60,7 +60,7 @@
 
 # GETCHRSET
 
-**TYPE:** _plusBASIC_  _v0.21w_ graphics statement
+**TYPE:** [_plusBASIC_  _v0.21w_ graphics statement](BASIC-Statement-and-Function-Types)
 
 ***
 
@@ -76,7 +76,7 @@
 
 # SETCHRDEF
 
-**TYPE:** _plusBASIC_ _v022.x_ graphics statement
+**TYPE:** [_plusBASIC_ _v022.x_ graphics statement](BASIC-Statement-and-Function-Types)
 
 ***
 
