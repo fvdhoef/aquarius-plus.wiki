@@ -1,6 +1,6 @@
 # BASIC Function and Statement Types
 
-** Functions and Statements
+**Functions and Statements
 
 
 - BASIC arithmetic function (added for ABS, will change other math functions to this type)
