@@ -1,6 +1,6 @@
 # STRING$
 
-**TYPE:** _plusBASIC_ string function
+**TYPE:** [_plusBASIC_ string function](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** STRING$ ( _length_ )
 
