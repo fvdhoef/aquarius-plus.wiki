@@ -1,6 +1,6 @@
 # IN
 
-**TYPE:** _USB BASIC_ system function
+**TYPE:** [_USB BASIC_ system function](BASIC-Statement-and-Function-Types)
 
 ***
 
