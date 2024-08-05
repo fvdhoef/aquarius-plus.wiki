@@ -1,6 +1,6 @@
 # CALL
 
-**TYPE:** _USB BASIC_ System statement
+**TYPE:** [_USB BASIC_ System statement](https://github.com/fvdhoef/aquarius-plus/wiki/BASIC-Statement-and-Function-Types)
 
 ***
 
