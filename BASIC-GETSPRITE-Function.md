@@ -1,6 +1,6 @@
 # GETSPRITE$
 
-**TYPE:** _plusBASIC_ graphics function
+**TYPE:** [_plusBASIC_ graphics function](BASIC-Statement-and-Function-Types)
 
 ***
 
