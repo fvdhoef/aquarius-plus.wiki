@@ -1,5 +1,5 @@
 # PEEK
-**TYPE:** _BASIC_ System Function
+**TYPE:** [_BASIC_ System Function](BASIC-Statement-and-Function-Types)
 ***
 **FORMAT:** PEEK ( _address_ )
 
