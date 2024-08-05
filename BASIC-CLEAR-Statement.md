@@ -28,6 +28,9 @@
 ***
 _plusBASIC v0.22v enhancement_
 
+**TYPE:** [plusBASIC system statement](https://github.com/fvdhoef/aquarius-plus/wiki/BASIC-Statement-and-Function-Types)
+
+
 **FORMAT:** CLEAR _array_list_
 
 **Action:** Clears the data in the specified array(s)
