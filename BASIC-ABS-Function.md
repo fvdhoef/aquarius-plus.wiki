@@ -1,6 +1,6 @@
 # ABS
 
-**TYPE:** [_BASIC_ arithmetic function](https://github.com/fvdhoef/aquarius-plus/wiki/BASIC-Statement-and-Function-Types)
+**TYPE:** [_BASIC_ arithmetic function](BASIC-Statement-and-Function-Types)
 
 ***
 
