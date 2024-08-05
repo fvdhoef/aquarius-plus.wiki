@@ -14,11 +14,14 @@ A major difference between functions and statements is that a statement is execu
 
 
 
-# BASIC Statement and Function Type Origins
+# BASIC Statement and Function Type Origins and Progression
 - _BASIC_ statements and functions are from the original Aquarius BASIC ROMS present on the original hardware.   
 - _Extended_ _BASIC_ statements and functions were added by the Extended BASIC add-on cartridge.
 - _USB_ _BASIC_ statements and functions were present on various adapters.
+- _MX_ _BASIC_ is a branch of the BASIC implementation that has some overlap and some differences.
 - _plusBASIC_ statements and functions have been added with the development and implementation of the Aquarius+.
+
+A key point is that _MX_ _BASIC_ and earlier run on the original Aquarius hardware, while _plusBASIC_ is specific the Aquarius+ firmware.
 
 
 # List of Statement and Function Types
