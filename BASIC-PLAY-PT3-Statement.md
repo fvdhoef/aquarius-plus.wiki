@@ -1,5 +1,5 @@
 # PLAY PT3
-**TYPE:** _BASIC_ System statement
+**TYPE:** [_BASIC_ System statement](BASIC-Statement-and-Function-Types)
 ***
 
 **FORMAT:** PLAY PT3
