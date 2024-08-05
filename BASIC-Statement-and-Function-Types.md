@@ -6,7 +6,7 @@ A _BASIC_ function is _BASIC_ subroutine that is called with or without comma-de
 
     function(ar1,ar2$)
 
-A _BASIC_ statement is a _BASIC_ command with or without space-delineated arguments without parantheses.
+A _BASIC_ statement is a _BASIC_ command with or without space-delineated arguments and without parentheses.
 
     statement AR1 "some-arg"
 
