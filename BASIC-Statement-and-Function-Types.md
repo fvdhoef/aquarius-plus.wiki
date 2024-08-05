@@ -31,7 +31,7 @@ A key point is that _MX_ _BASIC_ and earlier run on the original Aquarius hardwa
 - BASIC arithmetic function (added for ABS, will change other math functions to this type)
 - BASIC conversion function
 - BASIC flow control statement
-- BASIC system function (e.g. [KEY()](https://github.com/fvdhoef/aquarius-plus/wiki/BASIC-KEY-Function) )
+- BASIC system function
 - BASIC system statement
 - Extended BASIC I/O statement
 - USB BASIC disk statement
