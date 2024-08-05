@@ -33,11 +33,11 @@ A key point is that _MX_ _BASIC_ and earlier run on the original Aquarius hardwa
 - BASIC flow control statement
 - BASIC system function (e.g. [KEY()](https://github.com/fvdhoef/aquarius-plus/wiki/BASIC-KEY-Function) )
 - BASIC system statement
-- Extended BASIC I/O statement (e.g. [CLS](https://github.com/fvdhoef/aquarius-plus/wiki/BASIC-CLS-Statement) )
-- USB BASIC disk statement (e.g. [LOAD](https://github.com/fvdhoef/aquarius-plus/wiki/BASIC-LOAD-Statement) )
-- USB BASIC string function (e.g. [HEX$()](https://github.com/fvdhoef/aquarius-plus/wiki/BASIC-HEX-Function) )
-- USB BASIC system function (e.g. [IN()](https://github.com/fvdhoef/aquarius-plus/wiki/BASIC-IN-Function) )
-- USB BASIC system statement (e.g. [CALL](https://github.com/fvdhoef/aquarius-plus/wiki/BASIC-CALL-Statement) )
+- Extended BASIC I/O statement
+- USB BASIC disk statement
+- USB BASIC string function
+- USB BASIC system function
+- USB BASIC system statement
 - plusBASIC audio pseudovariable
 - plusBASIC disk statement
 - plusBASIC flow control statement
