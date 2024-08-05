@@ -1,6 +1,6 @@
 # SET FAST
 
-**TYPE:** _plusBASIC_ system statement
+**TYPE:** [_plusBASIC_ system statement](BASIC-Statement-and-Function-Types)
 
 ***
 
