@@ -1,6 +1,6 @@
 # PUT SCREEN
 
-**TYPE:** _plusBASIC_ graphics statement
+**TYPE:** [_plusBASIC_ graphics statement](BASIC-Statement-and-Function-Types)
 
 ***
 **FORMAT:** PUT SCREEN ( _column_ , _row_ ) , _arrayname_
