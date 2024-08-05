@@ -1,6 +1,6 @@
 # LOCATE
 
-**TYPE:** _Extended BASIC_ I/O statement
+**TYPE:** [_Extended BASIC_ I/O statement](BASIC-Statement-and-Function-Types)
 
 ***
 
