@@ -41,6 +41,7 @@ A key point is that _MX_ _BASIC_ and earlier run on the original Aquarius hardwa
 - plusBASIC disk statement
 - plusBASIC graphics function
 - plusBASIC graphics statement
+- plusBASIC I/O statement
 - plusBASIC relational function
 - plusBASIC system function
 - plusBASIC system statement
