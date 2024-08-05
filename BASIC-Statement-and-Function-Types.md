@@ -14,7 +14,7 @@ A major difference between functions and statements is that a statement is execu
 
 # BASIC Statement and Function Type Origins and Progression
 
-- _BASIC_ statements and functions are from the original Aquarius BASIC ROMS present on the original hardware.   Original BASIC (S1 & S2) = 8K in ROM. 
+- _BASIC_ statements and functions are from the original Aquarius BASIC ROMS present on the original hardware.   Original BASIC (S1 & S2) = 8K motherboard ROM. 
 
 - _Extended_ _BASIC_ statements and functions were added by the Extended BASIC add-on cartridge. Extended BASIC = Original BASIC in ROM + 4K cartridge ROM.
 
