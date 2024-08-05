@@ -17,7 +17,9 @@
 > Clears screen with default colors and moves the cursor to the top left position of the screen.
 
 ***
-_plusBASIC enhancement_
+_plusBASIC enhancement_ 
+
+**TYPE:** [_plusBASIC_ I/O statement](https://github.com/fvdhoef/aquarius-plus/wiki/BASIC-Statement-and-Function-Types)
 
 **FORMAT:** CLS _fgcolor_ , _bgcolor_
 
