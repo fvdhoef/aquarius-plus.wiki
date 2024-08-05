@@ -20,7 +20,7 @@ A major difference between functions and statements is that a statement is execu
 
 - _USB_ _BASIC_ statements and functions were present on various cartridges.   USB BASIC = Original BASIC ROM + 16K cartridge ROM.
 
-- _MX_ _BASIC_ is a branch of the BASIC implementation that has some overlap and some differences.  MX BASIC = Original BASIC ROM + 16K cartridge ROM. 
+- _MX_ _BASIC_ (Micro Expander BASIC) is a branch of the BASIC implementation that has some overlap and some differences.  MX BASIC = Original BASIC ROM + 16K cartridge ROM. 
 
 - _plusBASIC_ statements and functions have been added with the development and implementation of the Aquarius+.  The maximum ROM footprint for plusBASIC is 48K.
 
