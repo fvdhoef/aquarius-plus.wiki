@@ -2,11 +2,11 @@
 
 **Functions and Statements**
 
-A _BASIC_ function is _BASIC_ subroutine that is called with comma delineated arguments within parentheses.
+A _BASIC_ function is _BASIC_ subroutine that is called with optional comma delineated arguments within parentheses.
 
     function(ar1,ar2$)
 
-A _BASIC_ statement is a _BASIC_ command with space delineated arguments without parantheses.
+A _BASIC_ statement is a _BASIC_ command with optional space delineated arguments without parantheses.
 
     statement AR1 "file_path"
 
