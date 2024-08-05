@@ -1,4 +1,4 @@
-# Functions and Statements**
+# Functions and Statements
 
 A _BASIC_ function is _BASIC_ subroutine that is called with or without comma-delineated arguments within parentheses.
 
