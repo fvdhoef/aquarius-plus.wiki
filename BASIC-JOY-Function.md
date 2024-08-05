@@ -1,6 +1,6 @@
 # JOY
 
-**TYPE:** [_USB BASIC system statement](BASIC-Statement-and-Function-Types)
+**TYPE:** [_USB BASIC_ system statement](BASIC-Statement-and-Function-Types)
 
 ***
 
