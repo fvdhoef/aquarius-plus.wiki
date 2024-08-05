@@ -6,7 +6,7 @@
 
 **FORMAT:** ABS ( _expr_ )
 
-**Action:** Returns the absolute value of a number (the number alone, without a plus or minus sign).  The value returned is always positive.
+**Action:** Returns the [absolute value](https://en.wikipedia.org/wiki/Absolute_value) of a number (the number alone, without a plus or minus sign).  The value returned is always positive.
   - _expr_ is the numeric expression to be evaluated.
 
 
