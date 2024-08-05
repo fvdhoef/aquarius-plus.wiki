@@ -1,6 +1,6 @@
 # HEX$
 
-**TYPE:** _USB BASIC_ string function
+**TYPE:** [_USB BASIC_ string function](BASIC-Statement-and-Function-Types)
 
 ***
 
@@ -19,6 +19,8 @@
 
 ***
 _plusBASIC enhancement_
+
+**TYPE:** [_plusBASIC_ string function](BASIC-Statement-and-Function-Types)
 
  - _address_ can be in the range -65535 and 65535 ($0000 to $FFFF).
 
