@@ -1,6 +1,6 @@
 # ASC
 
-**TYPE:** [_BASIC_ conversion function](https://github.com/fvdhoef/aquarius-plus/wiki/BASIC-Statement-and-Function-Types)
+**TYPE:** [_BASIC_ conversion function](BASIC-Statement-and-Function-Types)
 
 ***
 
