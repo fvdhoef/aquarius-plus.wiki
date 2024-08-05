@@ -1,6 +1,6 @@
 # KEY
 
-**TYPE:** _BASIC_ system function
+**TYPE:** [_BASIC_ system function](BASIC-Statement-and-Function-Types)
 
 ***
 
