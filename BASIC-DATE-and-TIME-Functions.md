@@ -1,6 +1,6 @@
 # DATE$
 
-**TYPE:** _plusBASIC_ System function 
+**TYPE:** [_plusBASIC_ System function](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** DATE$
 
@@ -18,7 +18,7 @@
 
 # TIME$
 
-**TYPE:** _plusBASIC_ System function 
+**TYPE:** [_plusBASIC_ System function](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** TIME$
 
@@ -36,7 +36,7 @@
 
 # DATETIME$
 
-**TYPE:** _plusBASIC_ System function 
+**TYPE:** [_plusBASIC_ System function](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** DATETIME$ 
 
