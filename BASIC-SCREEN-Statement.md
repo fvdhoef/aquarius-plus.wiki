@@ -1,6 +1,6 @@
 # SCREEN
 
-**TYPE:** _plusBASIC v0.16d_ graphics statement
+**TYPE:** [_plusBASIC v0.16d_ graphics statement](BASIC-Statement-and-Function-Types)
 
 ***
 
