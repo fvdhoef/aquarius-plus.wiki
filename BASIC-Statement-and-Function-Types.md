@@ -22,7 +22,7 @@ A major difference between functions and statements is that a statement is execu
 
 - _MX_ _BASIC_ is a branch of the BASIC implementation that has some overlap and some differences.  MX BASIC = Original BASIC ROM + 16K cartridge ROM. 
 
-- _plusBASIC_ statements and functions have been added with the development and implementation of the Aquarius+.  The maximum ROM footprint from plusBASIC is 48K.
+- _plusBASIC_ statements and functions have been added with the development and implementation of the Aquarius+.  The maximum ROM footprint for plusBASIC is 48K.
 
 A key point is that _MX_ _BASIC_ and earlier run on the original Aquarius hardware, while _plusBASIC_ is specific the Aquarius+ firmware.
 
