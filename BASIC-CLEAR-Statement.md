@@ -30,7 +30,7 @@ _plusBASIC v0.22v enhancement_
 
 **FORMAT:** CLEAR _array_list_
 
-**Action:** Clears the data in the specifies array(s)
+**Action:** Clears the data in the specified array(s)
   - _array_list_ is one or more array reference in the form *_var_ or *_var_$ seperated by commas.
   - All the bytes in the array data are set to 0, setting all elements of a numeric array to 0, and all elements of a string array to "".
   - A garbge collection is done when a string array is specfied.
