@@ -24,6 +24,8 @@
 ***
 plusBASIC _v0.22w_ enhancements
 
+**TYPE:** [_plusBASIC_ system statement](BASIC-Statement-and-Function-Types)
+
 ***
 **FORMAT:**  OUT _port_ , _bytes_ { ; _port_ , _bytes_ ...}
 
