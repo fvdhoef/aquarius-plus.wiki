@@ -13,6 +13,14 @@ A _BASIC_ statement is a _BASIC_ command with or without space-delineated argume
 A major difference between functions and statements is that a statement that is executed and succeeds or results in an error, while a function is an expression that returns a value, or can be evaluated to a value.
 
 
+
+# BASIC Statement and Function Type Origins
+- _BASIC_ statements and functions are from the original Aquarius basic ROMS present on the original hardware.   
+- _Extended_ _BASIC_ statements and functions were present on the Extended BASIC add-on cartridge.
+- _USB_ _BASIC_ statements and functions were present on various adapters.
+- _plusBASIC_ statements and functions have been added with the development and implementation of the Aquarius+.
+
+
 # List of Statement and Function Types
 - BASIC arithmetic function (added for ABS, will change other math functions to this type)
 - BASIC conversion function
