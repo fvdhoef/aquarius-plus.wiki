@@ -66,8 +66,8 @@ A key point is that _MX_ _BASIC_ and earlier run on the original Aquarius hardwa
 
 - [Conversion](BASIC-Conversion)
 
-[ARGS](BASIC-ARGS-ARGS$-Function)
-[ASC](BASIC-ASC-Function)
+  [ARGS](BASIC-ARGS-ARGS$-Function)
+  [ASC](BASIC-ASC-Function)
 
 - [Disk](BASIC-Disk)
 
