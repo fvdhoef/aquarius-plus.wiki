@@ -66,7 +66,7 @@ A key point is that _MX_ _BASIC_ and earlier run on the original Aquarius hardwa
 
 - Conversion
 
-  [ARGS](BASIC-ARGS-ARGS$-Function#ARGS)
+  [ARGS](BASIC‐Conversion#args)
   [ASC$](BASIC-ASC-Function#ASC$)
 
 - Disk
@@ -81,7 +81,7 @@ A key point is that _MX_ _BASIC_ and earlier run on the original Aquarius hardwa
 
 - String
 
-  [ARGS$()](BASIC-ARGS-ARGS$-Function#ARGS$)
+  [ARGS$()](BASIC‐Conversion#args#args-1)
   [ARC$()](BASIC-ASC-Function#ASC$)
 
 - System
