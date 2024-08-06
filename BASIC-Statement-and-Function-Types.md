@@ -61,6 +61,7 @@ A key point is that _MX_ _BASIC_ and earlier run on the original Aquarius hardwa
   - [ABS()](BASIC-ABS-Function)
 - Conversion
   - [ARGS](BASIC-ARGS-ARGS$-Function)
+  - [ASC](BASIC-ASC-Function)
 - Disk
 - Flow Control
 - Graphic
@@ -68,4 +69,5 @@ A key point is that _MX_ _BASIC_ and earlier run on the original Aquarius hardwa
 - Relational
 - String
   - [ARGS$()](BASIC-ARGS-ARGS$-Function)
+  - [ARC$()](BASIC-ASC-Function#asc1)
 - System
