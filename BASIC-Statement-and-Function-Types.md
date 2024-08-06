@@ -8,7 +8,7 @@ function(ar1,ar2$)
 
 A _BASIC_ statement is a _BASIC_ command with or without space-delineated arguments and without parentheses.
 
-```
+```basic
 statement AR1 "some-arg
 ```
 
