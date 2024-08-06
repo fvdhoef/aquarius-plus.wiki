@@ -56,19 +56,32 @@ A key point is that _MX_ _BASIC_ and earlier run on the original Aquarius hardwa
 
 
 ## Statement and Function Categories
+
 - [Audio](BASIC-Audio)
+
 - [Arithmetic](BASIC-Arithmetic)
-  [ABS()](BASIC-Arithmetic#ABS) [ATN()](BASIC-Arithmetic#ATN)
+
+[ABS()](BASIC-Arithmetic#ABS)
+[ATN()](BASIC-Arithmetic#ATN)
+
 - [Conversion](BASIC-Conversion)
-  - [ARGS](BASIC-ARGS-ARGS$-Function)
-  - [ASC](BASIC-ASC-Function)
+
+[ARGS](BASIC-ARGS-ARGS$-Function)
+[ASC](BASIC-ASC-Function)
+
 - [Disk](BASIC-Disk)
+
 - [Flow Control](BASIC-Flow-Control)
+
 - [Graphic](BASIC-Graphic)
+
 - [IO](BASIC-IO)
+
 - [Relational](BASIC-Relational)
+
 - [String](BASIC-String)
   - [ARGS$()](BASIC-ARGS-ARGS$-Function)
   - [ARC$()](BASIC-ASC-Function#asc-1)
+
 - [System](BASIC-System)
   - [CALL](BASIC-CALL-Statement)
