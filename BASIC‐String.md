@@ -31,7 +31,13 @@
 20 A$=ASC$(H$)
 30 DATA FF
 ```
+
 > Sets A$ to a ASCII character 255.
 
-` PRINT ASC("30313233") `
+```
+PRINT ASC("30313233")
+```
+
 > Prints `0123`
+
+---
