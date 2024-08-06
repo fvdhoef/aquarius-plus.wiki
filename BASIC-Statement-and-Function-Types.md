@@ -33,7 +33,6 @@ A key point is that _MX_ _BASIC_ and earlier run on the original Aquarius hardwa
 
 # List of Statement and Function Types
 - BASIC arithmetic function
-  - [ABS()](BASIC-ABS-Function)
 - BASIC conversion function
 - BASIC flow control statement
 - BASIC system function
@@ -46,13 +45,27 @@ A key point is that _MX_ _BASIC_ and earlier run on the original Aquarius hardwa
 - plusBASIC I/O statement
 - plusBASIC audio pseudovariable
 - plusBASIC conversion function
-  - [ARGS](BASIC-ARGS-ARGS$-Function)
 - plusBASIC disk statement
 - plusBASIC flow control statement
 - plusBASIC graphics function
 - plusBASIC graphics statement
 - plusBASIC relational function
 - plusBASIC string function
-  - [ARGS$()](BASIC-ARGS-ARGS$-Function)
 - plusBASIC system function
 - plusBASIC system statement
+
+
+# Statement and Function Categories
+- Audio
+- Arithmetic
+  - [ABS()](BASIC-ABS-Function)
+- Conversion
+  - [ARGS](BASIC-ARGS-ARGS$-Function)
+- Disk
+- Flow Control
+- Graphic
+- IO 
+- Relational
+- String
+  - [ARGS$()](BASIC-ARGS-ARGS$-Function)
+- System
