@@ -2,11 +2,15 @@
 
 A _BASIC_ function is _BASIC_ subroutine that is called with or without comma-delineated arguments within parentheses.
 
-    function(ar1,ar2$)
+```
+function(ar1,ar2$)
+```
 
 A _BASIC_ statement is a _BASIC_ command with or without space-delineated arguments and without parentheses.
 
-    statement AR1 "some-arg"
+```
+statement AR1 "some-arg
+```
 
 A major difference between functions and statements is that a statement is executed and either succeeds or results in an error, while a function is an expression that returns a value, or can be evaluated to a value.
 
