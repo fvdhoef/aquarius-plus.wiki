@@ -4,7 +4,7 @@
 
 **FORMAT:** ARGS$ ( _index_ )
 
-**Action:** Returns the	RUN argument string at index _index_
+**Action:** Returns the	RUN argument string at _index_
 
 ***Examples:***
 
