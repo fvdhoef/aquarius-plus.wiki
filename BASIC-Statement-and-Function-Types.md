@@ -16,7 +16,7 @@ A major difference between functions and statements is that a statement is execu
 
 
 
-# BASIC Statement and Function Type Origins and Progression
+## BASIC Statement and Function Type Origins and Progression
 
 - _BASIC_ statements and functions are from the original Aquarius BASIC ROMS present on the original hardware.   Original BASIC (S1 & S2) = 8K motherboard ROM. 
 
@@ -31,7 +31,7 @@ A major difference between functions and statements is that a statement is execu
 A key point is that _MX_ _BASIC_ and earlier run on the original Aquarius hardware, while _plusBASIC_ is specific the Aquarius+ firmware.
 
 
-# List of Statement and Function Types
+## Statement and Function Types
 - BASIC arithmetic function
 - BASIC conversion function
 - BASIC flow control statement
@@ -55,7 +55,7 @@ A key point is that _MX_ _BASIC_ and earlier run on the original Aquarius hardwa
 - plusBASIC system statement
 
 
-# Statement and Function Categories
+## Statement and Function Categories
 - Audio
 - Arithmetic
   - [ABS()](BASIC-ABS-Function)
