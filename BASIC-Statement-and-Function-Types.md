@@ -45,11 +45,14 @@ A key point is that _MX_ _BASIC_ and earlier run on the original Aquarius hardwa
 - USB BASIC system statement
 - plusBASIC I/O statement
 - plusBASIC audio pseudovariable
+- BASIC conversion function
+  - [ARGS](BASIC-ARGS-ARGS$-Function)
 - plusBASIC disk statement
 - plusBASIC flow control statement
 - plusBASIC graphics function
 - plusBASIC graphics statement
 - plusBASIC relational function
 - plusBASIC string function
+  - [ARGS$()](BASIC-ARGS-ARGS$-Function)
 - plusBASIC system function
 - plusBASIC system statement
