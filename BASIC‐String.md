@@ -21,7 +21,7 @@
 **Action:** Convert hex_string to an ASCII string.
   - _hexstring_ is a string containing an even number of hexadecimal digits.
     - Returns a string of length 0 if the length of _hexstring_ is 0.
-    - Illegal Quantity results if _hexstring_ contains an odd number of characters or any character is not a hexadecimal digit.
+    - [Illegal Quantity](plusBASIC-Error-Messages) results if _hexstring_ contains an odd number of characters or any character is not a hexadecimal digit.
 
 ***Examples:***
 
