@@ -11,7 +11,7 @@
     - **$"{_hexdigit_...}"** - A string containing the characters specified by each two-digit hexadecimal number.
     - **\\"{{_\\_}_character_}..."** - A string containing C style escape codes.
 ## Variables
-  - _Numeric variables_ contain an floating point or integer numbers.
+  - _Numeric variables_ contain a floating point or integer value.
     - **_alpha_{_alphanum_|~...}** - Numeric variable.
     - **_alpha_{_alphanum_|~...}((_index_{,_index_...})** - Numeric array element.
   - _String variables_ contain a string of ASCII characters.
