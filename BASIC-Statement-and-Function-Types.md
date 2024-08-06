@@ -2,7 +2,7 @@
 
 A _BASIC_ function is _BASIC_ subroutine that is called with or without comma-delineated arguments within parentheses.
 
-```
+```basic
 function(ar1,ar2$)
 ```
 
