@@ -17,7 +17,7 @@
  - **[ABS()](BASIC-ABS-Function)** - Return absolute value of expression.
  - **[ARGS](BASIC-ARGS-ARGS$-Function) and [ARGS$()](BASIC-ARGS-ARGS$-Function)** - Return number of RUN arguments, Return RUN argument string(s).
  - **[ASC()](BASIC-ASC-Function#asc)** and **[ASC$()](BASIC-ASC-Function#asc-1)** - Convert string to ASCII code or hexadecimal string.
- - **ATN()** - Return arctangent of argument.
+ - **[ATN()](BASIC-ATN-Function)** - Return arctangent of argument.
  - **[CALL](BASIC-CALL-Statement)** - Executes machine language routine at address, optionally passing arguments into the associated registers.
  - **CD and CD$** - Set or display, and return current directory.
  - **CHR$()** - Convert ASCII value to string.
