@@ -35,9 +35,9 @@
 > Sets A$ to a ASCII character 255.
 
 ```
-PRINT ASC("30313233")
+PRINT ASC$("30313233")
 ```
 
-> Prints `0123`
+> Prints `0123` -- the ascii characters for hex values 30, 31, 32, and 33.
 
 ---
