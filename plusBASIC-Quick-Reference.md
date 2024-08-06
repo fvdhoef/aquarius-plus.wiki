@@ -56,7 +56,7 @@
  - **[ARGS](BASIC‐Conversion#args)** - Return number of RUN arguments
  - **[ARGS$(_index_)](BASIC‐String#args)** - Return RUN argument number _index_.
  - **[ASC(_string_)](BASIC-Conversion#asc)** - Return ASCII value of the first character of _string_.
- - **[ASC$(_hexstring_)](BASIC-String#asc)** - Convert _hex_string_ to an ASCII string.
+ - **[ASC$(_hexstring_)](BASIC‐String#asc)** - Convert _hex_string_ to an ASCII string.
  - **[ATN(_float_)](BASIC-Arithmetic#ATN)** - Return arctangent of argument.
  - **[CALL _address_ {ARGS _hl_,_de_,_bc_,_a_}](BASIC-CALL-Statement)** - Executes machine language routine at address, optionally passing arguments into the associated registers.
  - **CALL MODULE** - _Proposed enhancement._
