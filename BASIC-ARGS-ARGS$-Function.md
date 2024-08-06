@@ -1,6 +1,6 @@
 # ARGS
 
-**TYPE:** [_BASIC_ conversion function](BASIC-Statement-and-Function-Types)
+**TYPE:** [_plusBASIC_ conversion function](BASIC-Statement-and-Function-Types)
 
 ***
 
