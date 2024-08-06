@@ -53,8 +53,8 @@
 
 ## Statement and functions
  - **[ABS(_expression_)](BASIC-Arithmetic#ABS)** - Return absolute value of expression.
- - **ARGS** - Return number of RUN arguments
- - **ARGS$(_index_)** - Return RUN argument number _index_.
+ - **[ARGS](BASIC‐Conversion#args)** - Return number of RUN arguments
+ - **[ARGS$(_index_)](BASIC‐Conversion#args-1)** - Return RUN argument number _index_.
  - **[ASC(_string_)](BASIC-ASC-Function)** - Return ASCII value of the first character of _string_.
  - **[ASC$(_hexstring_)](BASIC-ASC-Function)** - Convert _hex_string_ to an ASCII string.
  - **[ATN(_float_)](BASIC-Arithmetic#ATN)** - Return arctangent of argument.
