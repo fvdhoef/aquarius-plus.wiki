@@ -1,1 +1,5 @@
-~This page is work in progress~
+==This page is work in progress.==
+
+The varies error messages one may encounter from plusBASIC will be documented here.
+
+- Undefined line number error -- The BASIC interpreter encountered an out of sequence line number.  While line numbers may be discontiguous, they must always increase.  Check that there are none out of order.
