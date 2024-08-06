@@ -57,7 +57,7 @@ A key point is that _MX_ _BASIC_ and earlier run on the original Aquarius hardwa
 
 ## Statement and Function Categories
 
-- [Audio](BASIC-Audio)
+- ##[Audio](BASIC-Audio)
 
 - [Arithmetic](BASIC-Arithmetic)
 
