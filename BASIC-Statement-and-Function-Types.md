@@ -59,6 +59,7 @@ A key point is that _MX_ _BASIC_ and earlier run on the original Aquarius hardwa
 - Audio
 - Arithmetic
   - [ABS()](BASIC-ABS-Function)
+  - [ATN()](BASIC-ATN-Function)
 - Conversion
   - [ARGS](BASIC-ARGS-ARGS$-Function)
   - [ASC](BASIC-ASC-Function)
