@@ -32,7 +32,7 @@ A key point is that _MX_ _BASIC_ and earlier run on the original Aquarius hardwa
 
 
 # List of Statement and Function Types
-- BASIC arithmetic function (added for ABS, will change other math functions to this type)
+- BASIC arithmetic function
 - BASIC conversion function
 - BASIC flow control statement
 - BASIC system function
@@ -42,13 +42,13 @@ A key point is that _MX_ _BASIC_ and earlier run on the original Aquarius hardwa
 - USB BASIC string function
 - USB BASIC system function
 - USB BASIC system statement
+- plusBASIC I/O statement
 - plusBASIC audio pseudovariable
 - plusBASIC disk statement
 - plusBASIC flow control statement
 - plusBASIC graphics function
 - plusBASIC graphics statement
-- plusBASIC I/O statement
 - plusBASIC relational function
+- plusBASIC string function
 - plusBASIC system function
 - plusBASIC system statement
-- plusBASIC string function
