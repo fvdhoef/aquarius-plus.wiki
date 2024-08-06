@@ -80,8 +80,10 @@ A key point is that _MX_ _BASIC_ and earlier run on the original Aquarius hardwa
 - Relational
 
 - String
+
   [ARGS$()](BASIC-ARGS-ARGS$-Function)
-  [ARC$()](BASIC-ASC-Function#asc-1)
+  [ARC$()](BASIC-ASC-Function#asc$)
 
 - System
+
   [CALL](BASIC-CALL-Statement)
