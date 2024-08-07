@@ -15,7 +15,7 @@ CD
 ```
 > Immediately after boot up prints the string "/"
 
-**FORMAT:** CD [_path-spec_](plusBASIC-Path-Spec)
+**FORMAT:** CD _path-spec_
 
 **Action:** Changes the current directory to the path specified by the path-spec.
 - Prints "Ok" upon successful current directory change.
