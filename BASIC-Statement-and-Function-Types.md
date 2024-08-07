@@ -63,6 +63,10 @@ A key point is that _MX_ _BASIC_ and earlier run on the original Aquarius hardwa
 
   [ARGS](BASIC-ARGS-Statements-and-Functions)
   [ASC](BASIC‐Conversion‐Functions#asc)
+  [DEC](BASIC-Conversion-Functions#dec)
+  DEF BYTELIST
+  DEF INTLIST
+  
 
 - Disk Functions & Statements
 
@@ -72,6 +76,12 @@ A key point is that _MX_ _BASIC_ and earlier run on the original Aquarius hardwa
 
   [COLOR](BASIC-COLOR-Statement-and-Function)
   [DEF ATTRLIST](BASIC-DEF-ATTRLIST-Statement)
+  [DEF PALETTELIST](BASIC-DEF-PALETTELIST-Statement)
+  [DEF RGBLIST](BASIC-DEF-RGBLIST-Statement)
+  [DEF SPRITE](BASIC-DEF-SPRITE-Statement)
+  [DEF TILELIST](BASIC-DEF-TILELIST-Statement)
+  [DEF PALLETELIST](BASIC-DEF-PALETTELIST-Statement)
+
 
 - IO Functions & Statements
 
@@ -99,4 +109,7 @@ A key point is that _MX_ _BASIC_ and earlier run on the original Aquarius hardwa
   [COPY](BASIC-COPY-Statement)
   [DATE$](BASIC-DATE-and-TIME-Functions#date)
   [DATETIME$](BASIC-DATE-and-TIME-Functions#datetime)
+  [DEEK](BASIC-PEEK-and-DEEK-Functions#deek)
+  [PEEK](BASIC-PEEK-and-DEEK-Functions#peek)
+  [PEEK$](BASIC-PEEK-and-DEEK-Functions#peek-1)
   [TIME$](BASIC-DATE-and-TIME-Functions#time)
