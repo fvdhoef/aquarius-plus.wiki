@@ -76,6 +76,7 @@ A key point is that _MX_ _BASIC_ and earlier run on the original Aquarius hardwa
 - Graphic Functions & Statements
   - [COLOR](BASIC-COLOR-Statement-and-Function)
   - ~CIRCLE~
+  - CLEAR BITMAP
   - [DEF ATTRLIST](BASIC-DEF-ATTRLIST-Statement)
   - [DEF PALETTELIST](BASIC-DEF-PALETTELIST-Statement)
   - [DEF RGBLIST](BASIC-DEF-RGBLIST-Statement)
@@ -87,8 +88,10 @@ A key point is that _MX_ _BASIC_ and earlier run on the original Aquarius hardwa
   - [DEF TILELIST](BASIC-DEF-TILELIST-Statement)
 
 - IO Functions & Statements
+  - CLOAD
   - ~CLOSE~
   - [CLS](BASIC-CLS-Statement)
+  - CSAVE
 
 - Math Functions & Statements
   - [ABS()](BASIC-Math-Functions#abs)
