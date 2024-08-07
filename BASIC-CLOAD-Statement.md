@@ -5,7 +5,9 @@
 ***
 
 **FORMAT:** CLOAD  "file-name"
+
 **FORMAT:** CLOAD? "file-name"
+
 **FORMAT:** CLOAD* array-name
 
 **Action:** 
