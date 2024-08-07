@@ -2,6 +2,8 @@
 
 The varies error messages one may encounter from plusBASIC will be documented here.
 
+- `File not found error` -- the path or file was not present on the SD card.  In some cases this error will be returned if the SD card is not inserts.
+
 - `Illegal Quantity` -- The value of an expression or the content of a string were invalid for the called function or statement.
 
 - `No disk error` -- There is no SD Card present in the system.
