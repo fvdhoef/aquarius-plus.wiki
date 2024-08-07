@@ -71,6 +71,7 @@ A key point is that _MX_ _BASIC_ and earlier run on the original Aquarius hardwa
 - Graphic Functions & Statements
 
   [COLOR](BASIC-COLOR-Statement-and-Function)
+  [DEF ATTRLIST](BASIC-DEF-ATTRLIST-Statement)
 
 - IO Functions & Statements
 
