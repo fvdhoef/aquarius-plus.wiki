@@ -20,7 +20,7 @@
  - **[ATN()](BASIC-Math-Functions#atn)** - Return arctangent of argument.
  - **[CALL](BASIC-CALL-Statement)** - Execute machine language routine at address, optionally passing arguments into the associated registers.
  - **CD and CD$** - Set or display, and return current directory.
- - **CHR$()** - Convert ASCII value to string.
+ - **[CHR$()](BASIC-CHR$-Function)** - Convert ASCII value to string.
  - :zzz:**CIRCLE** - Not implemented
  - **[CLEAR](BASIC-CLEAR-Statement)** - Clear BASIC workspace or array data.
  - **CLEAR BITMAP** - Clear bloxel or bitmap screens.
