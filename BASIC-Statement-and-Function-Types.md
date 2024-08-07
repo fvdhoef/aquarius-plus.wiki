@@ -72,6 +72,7 @@ A key point is that _MX_ _BASIC_ and earlier run on the original Aquarius hardwa
   - CD$
 
 - Flow Control
+  - CONT
 
 - Graphic Functions & Statements
   - [COLOR](BASIC-COLOR-Statement-and-Function)
