@@ -74,7 +74,7 @@ A key point is that _MX_ _BASIC_ and earlier run on the original Aquarius hardwa
 
 - IO Functions and Statements
 
-  [CSL](BASIC-CLS-Statement)
+  [CLS](BASIC-CLS-Statement)
 
 - Math Functions and Statements
 
