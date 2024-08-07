@@ -69,8 +69,10 @@ A key point is that _MX_ _BASIC_ and earlier run on the original Aquarius hardwa
 - Flow Control
 
 - Graphic Functions and Statements
+  [COLOR](BASIC-COLOR-Statement-and-Function)
 
 - IO Functions and Statements
+  [CSL](BASIC-CLS-Statement)
 
 - Math Functions and Statements
 
@@ -78,6 +80,7 @@ A key point is that _MX_ _BASIC_ and earlier run on the original Aquarius hardwa
   [ATN()](BASIC-Math-Functions#atn)
 
 - Relational Functions and Statements
+  [COMPARE](BASIC-COMPARE-Function)
 
 - String Functions & Statements
 
@@ -88,3 +91,5 @@ A key point is that _MX_ _BASIC_ and earlier run on the original Aquarius hardwa
   [ARGS](BASIC-ARGS-Statements-and-Functions#args)
   [ARGS$()](BASIC-ARGS-Statements-and-Functions#args-1)
   [CALL](BASIC-CALL-Statement#CALL)
+  [CLEAR](BASIC-CLEAR-Statement)
+
