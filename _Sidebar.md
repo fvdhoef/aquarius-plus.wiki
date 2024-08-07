@@ -13,6 +13,7 @@
     - [Fixes](Fixes)
 ### [Artist & Content Creator Guide](Artist-Tools)
 ### [Developer Guide](Developer-Guide)
+  - [plusBASIC QuickRef](plusBASIC-Quick-Reference)
   - [plusBASIC Programmer's Reference Guide](plusBASIC-Programmer's-Reference-Guide)
 ### [Maker Guide](Maker%20Guide)
 ### [Designer Guide](Technical%20Reference%20Manual)
