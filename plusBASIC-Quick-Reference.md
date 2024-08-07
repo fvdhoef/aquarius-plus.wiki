@@ -1,4 +1,5 @@
 # plusBASIC Quick Reference Guide
+***Note: This page is automatically generated and updated via script. Edits will be overwritten.***
 
 ## Literals
   - _Numeric literals_ evaluate to floating point or integer numbers.
