@@ -1,15 +1,3 @@
-# ARGS$
-
-**TYPE:** [_plusBASIC_ string function](BASIC-Statement-and-Function-Types)
-
-**FORMAT:** ARGS$ ( _index_ )
-
-**Action:** Returns the	RUN argument string at _index_
-
-***Examples:***
-
----
-
 # ASC$
 
 **TYPE:** [_plusBASIC_ string function](BASIC-Statement-and-Function-Types)
