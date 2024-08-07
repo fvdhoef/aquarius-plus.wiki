@@ -74,8 +74,8 @@ A key point is that _MX_ _BASIC_ and earlier run on the original Aquarius hardwa
 
 - Math Functions and Statements
 
-  [ABS()](BASIC-Arithmetic#ABS)
-  [ATN()](BASIC-Arithmetic#ATN)
+  [ABS()](BASIC-Arithmetic#abs)
+  [ATN()](BASIC-Arithmetic#atn)
 
 - Relational Functions and Statements
 
