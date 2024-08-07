@@ -9,6 +9,8 @@ number must have a value between 0 and 255, or an [?FC](BASIC-Error-Messages) er
 
 EXAMPLES of CHR$ Function:
 
+```
   10 PRINT CHR$(65) : REM 65 = UPPER CASE A
   20 A$=CHR$(13) : REM 13 = RETURN KEY
   50 A=ASC(A$) : A$ = CHR$(A) : REM CONVERTS TO ASCII CODE AND BACK
+```
