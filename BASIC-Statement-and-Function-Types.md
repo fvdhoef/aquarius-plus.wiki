@@ -83,10 +83,6 @@ A key point is that _MX_ _BASIC_ and earlier run on the original Aquarius hardwa
   - [DEF RGBLIST](BASIC-DEF-RGBLIST-Statement)
   - [DEF SPRITE](BASIC-DEF-SPRITE-Statement)
   - [DEF TILELIST](BASIC-DEF-TILELIST-Statement)
-  - [DEF PALLETELIST](BASIC-DEF-PALETTELIST-Statement)
-  - [DEF RGBLIST](BASIC-DEF-RGBLIST-Statement)
-  - [DEF SPRITE][BASIC-DEF-SPRITE-Statement)
-  - [DEF TILELIST](BASIC-DEF-TILELIST-Statement)
 
 - IO Functions & Statements
   - CLOAD
