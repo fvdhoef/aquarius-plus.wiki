@@ -15,7 +15,7 @@
 ## plusBASIC Statements and Functions ##
 
  - **[ABS()](BASIC-Arithmetic#ABS)** - Return absolute value of expression.
- - **[ARGS](BASIC‐Conversion#args) and [ARGS$()](BASIC‐String#args)** - Return number of RUN arguments, Return RUN argument string(s).
+ - **[ARGS, ARGS$(), and GET ARGS](BASIC-ARGS-Statements-and-Functions)** - Return number of RUN arguments, Return RUN argument string(s).
  - **[ASC()](BASIC‐Conversion#asc)** and **[ASC$()](BASIC‐String#asc)** - Convert string to ASCII code or Convert hex_string to an ASCII string.
  - **[ATN()](BASIC-ATN-Function)** - Return arctangent of argument.
  - **[CALL](BASIC-CALL-Statement)** - Executes machine language routine at address, optionally passing arguments into the associated registers.
@@ -56,7 +56,6 @@
  - **[FILL TILEMAP](BASIC-FILL-TILEMAP-Statement)** - Fill tilemap with specified tile, attributes and palette.
  - **FOR ... TO ... STEP and NEXT** - Initiate and end a _FOR_ loop.
  - **FRE()** - Return amount of unused variable and array or string space (after forcing garage collection).
- - **GET ARGS** - Read arguments from argument list after `GOSUB`.
  - **[GET SCREEN](BASIC-GET-SCREEN-Statement) and [GET TILEMAP](BASIC-GET-TILEMAP-Statement)** - Copy text screen or tilemap clip to array or string variable.
  - **GETKEY and GETKEY$** - Wait for key and return as ASCII code or string.
  - **[GETPALETTE$](BASIC-GET-TILEMAP-Statement), [GETSPRITE$](BASIC-GETSPRITE-Function), and [GETTILE$](BASIC-GETTILE-Function)** - Return palette contents, sprite attributes, or return tile data.
@@ -100,7 +99,7 @@
  - **PEEKCOLOR(), PEEKCOLOR$(), PEEKSCREEN(), and PEEKSCREEN$()** - Read byte or string from screen or color RAM.
  - **[PLAY PT3](BASIC-PLAY-PT3-Statement) and [PLAY SAMPLE](BASIC-PLAY-SAMPLE-Statement)** - Play PT3 or digitized sound.
  - **[POKE and DOKE](BASIC-POKE-and-DOKE-Statements)** - Write byte, integer, or string to memory.
- - **[POKE COLOR and POKE SCREEN _address_,_byte_](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements)** - Write byte or string to screen or color RAM.
+ - **[POKE COLOR and POKE SCREEN](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements)** - Write byte or string to screen or color RAM.
  - **POS(_expression_)** - Return current cursor column.
  - **POSX and POSY** - Return last draw position.
  - **[PSET, PRESET, and POINT](BASIC-PSET-and-PRESET-Statements-and-POINT-Function)** - Draw, erase, or return status of bloxel or pixel.
