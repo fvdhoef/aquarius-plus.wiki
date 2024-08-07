@@ -1,6 +1,6 @@
 # Functions and Statements
 
-A _BASIC_ function is _BASIC_ subroutine that is called with or without comma-delineated arguments within parentheses.
+A _BASIC_ function is a _BASIC_ routine that takes one or more arguments and evaluates to a single return value.  
 
 ```basic
 function(ar1,ar2$)
@@ -68,20 +68,26 @@ A key point is that _MX_ _BASIC_ and earlier run on the original Aquarius hardwa
   
 
 - Disk Functions & Statements
+  - CD
+  - CD$
 
 - Flow Control
 
 - Graphic Functions & Statements
   - [COLOR](BASIC-COLOR-Statement-and-Function)
+  - ~CIRCLE~
   - [DEF ATTRLIST](BASIC-DEF-ATTRLIST-Statement)
   - [DEF PALETTELIST](BASIC-DEF-PALETTELIST-Statement)
   - [DEF RGBLIST](BASIC-DEF-RGBLIST-Statement)
   - [DEF SPRITE](BASIC-DEF-SPRITE-Statement)
   - [DEF TILELIST](BASIC-DEF-TILELIST-Statement)
   - [DEF PALLETELIST](BASIC-DEF-PALETTELIST-Statement)
-
+  - [DEF RGBLIST](BASIC-DEF-RGBLIST-Statement)
+  - [DEF SPRITE][BASIC-DEF-SPRITE-Statement)
+  - [DEF TILELIST](BASIC-DEF-TILELIST-Statement)
 
 - IO Functions & Statements
+  - ~CLOSE~
   - [CLS](BASIC-CLS-Statement)
 
 - Math Functions & Statements
@@ -93,6 +99,7 @@ A key point is that _MX_ _BASIC_ and earlier run on the original Aquarius hardwa
 
 - String Functions & Statements
   - [ASC$()](BASIC‐String#asc)
+  - CHR$
 
 - System Functions, Statements, & Pseudo-Variable
   - [ARGS](BASIC-ARGS-Statements-and-Functions#args)
