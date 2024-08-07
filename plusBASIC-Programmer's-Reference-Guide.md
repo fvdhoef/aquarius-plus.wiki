@@ -19,7 +19,7 @@
  - **[ASC()](BASIC‐ASC‐Function)** and **[ASC$()](BASIC‐ASC$‐Function)** - Convert string to ASCII code or Convert hex_string to an ASCII string.
  - **[ATN()](BASIC-Math-Functions#atn)** - Return arctangent of argument.
  - **[CALL](BASIC-CALL-Statement)** - Execute machine language routine at address, optionally passing arguments into the associated registers.
- - **CD and CD$** - Set or display, and return current directory.
+ - **[CD](plusBASIC-CD-Statement#cd) and [CD$](plusBASIC-CD-Statement#cd-1)** - Set or display, and return current directory.
  - **[CHR$()](BASIC-CHR$-Function)** - Convert ASCII value to string.
  - :zzz:**CIRCLE** - Not implemented
  - **[CLEAR](BASIC-CLEAR-Statement)** - Clear BASIC workspace or array data.
