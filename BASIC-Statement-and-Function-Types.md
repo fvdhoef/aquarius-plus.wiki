@@ -1,21 +1,5 @@
 # Functions and Statements
 
-A _BASIC_ function is a _BASIC_ routine that takes one or more arguments and evaluates to a single return value.  
-
-```basic
-function(ar1,ar2$)
-```
-
-A _BASIC_ statement is a _BASIC_ command with or without space-delineated arguments and without parentheses.
-
-```basic
-statement AR1 "some arg"
-```
-
-A major difference between functions and statements is that a statement is executed and either succeeds or results in an error, while a function is an expression that returns a value, or can be evaluated to a value.
-
-
-
 ## BASIC Statement and Function Type Origins and Progression
 
 - _BASIC_ statements and functions are from the original Aquarius BASIC ROMS present on the original hardware.   Original BASIC (S1 & S2) = 8K motherboard ROM. 
