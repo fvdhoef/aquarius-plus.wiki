@@ -9,7 +9,7 @@ As the native development environment for the **Aquarius<sup>+</sup>**, **plusBA
 * [plusBASIC QuickRef](plusBASIC-Quick-Reference)
 * [plusBASIC Tutorials](plusBASIC-Tutorials)
 * [plusBASIC Statement and Function Types](BASIC-Statement-and-Function-Types)
-* [PlusBASIC Error Messages](BASIC-Error-Messages)
+* [PlusBASIC Error Messages](plusBASIC-Error-Messages)
 
 ## **C**
 Due to it's flexibility and speed, **C** development on the **Aquarius<sup>+</sup>** is the natural progression up from **plusBASIC**. As such, there are different paths a developer can take to begin coding in C on the system:
