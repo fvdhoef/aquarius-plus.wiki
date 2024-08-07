@@ -9,6 +9,7 @@
     - [Keyboard](Keyboard)
     - [Wi-Fi](Wi%E2%80%90Fi)
     - [Bluetooth](Bluetooth)
+      - [Xbox Controller](Bluetooth#using-an-xbox-series-sx-controller-with-the-aquarius)
     - [Fixes](Fixes)
 ### [Artist & Content Creator Guide](Artist-Tools)
 ### [Developer Guide](Developer-Guide)
