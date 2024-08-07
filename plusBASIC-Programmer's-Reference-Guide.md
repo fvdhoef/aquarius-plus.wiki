@@ -24,7 +24,7 @@
  - :zzz:**CIRCLE** - Not implemented
  - **[CLEAR](BASIC-CLEAR-Statement)** - Clear BASIC workspace or array data.
  - **CLEAR BITMAP** - Clear bloxel or bitmap screens.
- - **CLOAD and CSAVE** - Load, verify or save program or load array data from or to cassette.
+ - **[CLOAD](BASIC-CLOAD-Statement) and CSAVE** - Load, verify or save program or load array data from or to cassette.
  - :zzz: **CLOSE** - _Not implemented_
  - **[CLS](BASIC-CLS-Statement)** - Clear the text screen.
  - **[COLOR](BASIC-COLOR-Statement-and-Function)** - Set or return default bitmap colors.
