@@ -7,7 +7,7 @@
 **FORMAT:** CHR$ (_number_)
 
 **Action:** This function converts an Aquarius ASCII code to its character
-equivalent. See [Appendix C](BASIC-Appendix-C) for a list of characters and their codes. The
+equivalent. See [Appendix C](plusBASIC-Appendix-C) for a list of characters and their codes. The
 number must have a value between 0 and 255, or an [?FC](plusBASIC-Error-Messages) error message results.
 
 ***EXAMPLES***
