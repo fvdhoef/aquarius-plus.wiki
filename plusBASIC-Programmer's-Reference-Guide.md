@@ -1,4 +1,4 @@
-# plusBASIC Reference Guide
+# plusBASIC Programmer's Reference Guide
 
 ## plusBASIC Programming Concepts
 
