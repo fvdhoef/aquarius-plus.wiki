@@ -2,9 +2,9 @@
 While the **Aquarius<sup>+</sup>** is a flexible system to develop for, it is more typical that assets like graphics, fonts, and music are developed on more modern systems. Below is a list of tools and websites our team frequently use to develop applications for the **Aquarius<sup>+</sup>**:
 
 ## Screen Editors ##
-* **[Aquarius Draw](https://aquarius.mattpilz.com/draw/)** is a screen (CHARRAM + COLRAM) editor, developed by Matt Pilz for the **Aquarius** and **Aquarius<sup>+</sup>** platforms. Screens can be saved as BASIC or ASM (TASM or zmac), or can be exported to 2k SCR format. Future enhancements for CHARROM and palette editing are in development.
+* **[Aquarius Draw](https://aquarius.mattpilz.com/draw/)** is a screen (CHARRAM + COLRAM) editor, developed by Matt Pilz for the **Aquarius** and **Aquarius<sup>+</sup>** platforms. Screens can be saved as BASIC or ASM (TASM or zmac), or can be exported to 2k SCR format. The tool also allows the editing and saving of color [PALETTEs](BASIC-LOAD-PALETTE-Statement) and [CHRSETs](BASIC-CHRSET-and-CHRDEF-Statements).
 
-## Graphics Editors ##
+## Graphics Tools & Editors ##
 * **[Aseprite](https://www.aseprite.org/)** is a pixel-based artwork and animation tool for sprites and tiles. It is reasonably priced and runs on Windows, macOS, and Linux.
 * **[Tiled](https://www.mapeditor.org/)** is a tilemap editor that allows you to make scrolling graphics fields. It is donor-ware and runs on Windows, macOS, and Linux.
 
