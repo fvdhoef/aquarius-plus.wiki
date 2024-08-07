@@ -1,41 +1,13 @@
-Aquarius<sup>+</sup>
+# CLOAD
 
-=======================================================================
-Title: BASIC KEYWORD [Statement|Function]
------------------------------------------------------------------------
-
-=======================================================================
-Text:
------------------------------------------------------------------------
-
-# KEYWORD
-
-**TYPE:** _whichBASIC v0.##x_ typeof [statement|function|pseudovariable]
+**TYPE:** [BASIC statement](BASIC-Statement-and-Function-Types)
 
 ***
 
-**FORMAT:** KEYWORD _arg_ , _arg_ ...
+**FORMAT:** CLOAD  "file-name"
+**FORMAT:** CLOAD? "file-name"
+**FORMAT:** CLOAD* array-name
 
-**Action:** descriptive text
-  - 
-    -
-  - 
-    -
-  - 
-    -
+**Action:** 
 
-***Examples:***
-
-` code `
-> Explanation
-
-***
-_plusBASIC enhancement_
-
-**FORMAT:** KEYWORD [args]
-
-etc.
-
-
-Links to other pages: [title](page_name)
-In unordered list: - **[title](page_name)** 
+  ***TODO***
