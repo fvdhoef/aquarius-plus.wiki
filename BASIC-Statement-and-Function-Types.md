@@ -81,9 +81,11 @@ A key point is that _MX_ _BASIC_ and earlier run on the original Aquarius hardwa
 
 - String
 
-  [ARGS$()](BASIC‐Conversion#args#args-1)
   [ASC$()](BASIC-String#asc)
 
-- System Functions and Statements
+- System Functions, Statements, & Pseudo-Variable
 
+  [ARGS](BASIC-ARGS-Statements-and-Functions#args)
+  [ARGS$()](BASIC-ARGS-Statements-and-Functions#args-1)
+  
   [CALL](BASIC-CALL-Statement#CALL)
