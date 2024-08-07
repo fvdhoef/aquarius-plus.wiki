@@ -59,11 +59,6 @@ A key point is that _MX_ _BASIC_ and earlier run on the original Aquarius hardwa
 
 - Audio Functions and Statments
 
-- Math Functions and Statements
-
-  [ABS()](BASIC-Arithmetic#ABS)
-  [ATN()](BASIC-Arithmetic#ATN)
-
 - Conversion Functions and Statements
 
   [ARGS](BASIC‐Conversion#args)
@@ -76,6 +71,11 @@ A key point is that _MX_ _BASIC_ and earlier run on the original Aquarius hardwa
 - Graphic Functions and Statements
 
 - IO Functions and Statements
+
+- Math Functions and Statements
+
+  [ABS()](BASIC-Arithmetic#ABS)
+  [ATN()](BASIC-Arithmetic#ATN)
 
 - Relational Functions and Statements
 
