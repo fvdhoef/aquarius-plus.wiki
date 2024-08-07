@@ -96,7 +96,7 @@ A key point is that _MX_ _BASIC_ and earlier run on the original Aquarius hardwa
 
 - System Functions, Statements, & Pseudo-Variable
   - [ARGS](BASIC-ARGS-Statements-and-Functions#args)
-  - [ARGS$()](BASIC-ARGS-Statements-and-Functions#args-1)
+  - [ARGS$](BASIC-ARGS-Statements-and-Functions#args-1)
   - [CALL](BASIC-CALL-Statement#CALL)
   - [CLEAR](BASIC-CLEAR-Statement)
   - [COPY](BASIC-COPY-Statement)
