@@ -14,10 +14,10 @@
 
 ## plusBASIC Statements and Functions ##
 
- - **[ABS()](BASIC-Arithmetic#abs)** - Return absolute value of expression.
+ - **[ABS()](BASIC-Math-Functions#abs)** - Return absolute value of expression.
  - **[ARGS, ARGS$(), and GET ARGS](BASIC-ARGS-Statements-and-Functions)** - Pass arguments into RUN or GOSUB.
  - **[ASC()](BASIC‐Conversion‐Functions#asc)** and **[ASC$()](BASIC‐String#asc)** - Convert string to ASCII code or Convert hex_string to an ASCII string.
- - **[ATN()](BASIC-Arithmetic#atn)** - Return arctangent of argument.
+ - **[ATN()](BASIC-Math-Functions#atn)** - Return arctangent of argument.
  - **[CALL](BASIC-CALL-Statement)** - Execute machine language routine at address, optionally passing arguments into the associated registers.
  - **CD and CD$** - Set or display, and return current directory.
  - **CHR$()** - Convert ASCII value to string.
