@@ -57,31 +57,31 @@ A key point is that _MX_ _BASIC_ and earlier run on the original Aquarius hardwa
 
 ## Statement and Function Categories
 
-- Audio Functions and Statments
+- Audio Functions & Statments
 
-- Conversion Functions and Statements
+- Conversion Functions & Statements
 
   [ARGS](BASIC-ARGS-Statements-and-Functions)
   [ASC](BASIC‐Conversion‐Functions#asc)
 
-- Disk Functions and Statements
+- Disk Functions & Statements
 
 - Flow Control
 
-- Graphic Functions and Statements
+- Graphic Functions & Statements
 
   [COLOR](BASIC-COLOR-Statement-and-Function)
 
-- IO Functions and Statements
+- IO Functions & Statements
 
   [CLS](BASIC-CLS-Statement)
 
-- Math Functions and Statements
+- Math Functions & Statements
 
   [ABS()](BASIC-Math-Functions#abs)
   [ATN()](BASIC-Math-Functions#atn)
 
-- Relational Functions and Statements
+- Relational Functions & Statements
 
   [COMPARE](BASIC-COMPARE-Function)
 
