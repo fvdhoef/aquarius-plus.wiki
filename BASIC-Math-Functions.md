@@ -29,10 +29,10 @@
 
 **TYPE:** [_BASIC_ arithmetic function](BASIC-Statement-and-Function-Types)
 
-**FORMAT:** ATN ( _expr_ )
+**FORMAT:** ATN ( _float_ )
 
-**Action:** Returns the [arc tangent](https://en.wikipedia.org/wiki/Inverse_trigonometric_functions) of the numeric _expr_ argument.
-  - _expr_ is the numeric expression to be evaluated.
+**Action:** Returns the [arc tangent](https://en.wikipedia.org/wiki/Inverse_trigonometric_functions) of the numeric _float_ argument.
+  - _float_ is floating number to be evaluated.
 
 
 ***Examples:***
