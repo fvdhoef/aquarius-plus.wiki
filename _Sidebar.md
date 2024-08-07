@@ -4,7 +4,7 @@
   - [Quick Start](Quick-Start)
     - [Standard Edition](Quick-Start)
     - [Mini Edition](Quick-Start-Mini)
-  - [Interacting with plusBASIC](plusBASIC)
+  - [plusBASIC User Guide](plusBASIC-User-Guide)
   - Hardware
     - [Keyboard](Keyboard)
     - [Wi-Fi](Wi%E2%80%90Fi)
