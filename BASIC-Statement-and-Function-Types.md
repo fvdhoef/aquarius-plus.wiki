@@ -88,7 +88,7 @@ A key point is that _MX_ _BASIC_ and earlier run on the original Aquarius hardwa
 
 - String Functions & Statements
 
-  [ASC$()](BASIC-String#asc)
+  [ASC$()](BASIC‐String#asc)
 
 - System Functions, Statements, & Pseudo-Variable
 
