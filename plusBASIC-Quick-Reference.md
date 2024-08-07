@@ -52,12 +52,12 @@
  - **'comment** - Shortcut for REM. Valid at the beginning of a line, or after a statement terminating colon.
 
 ## Statement and functions
- - **[ABS(_expression_)](BASIC-Arithmetic#ABS)** - Return absolute value of expression.
+ - **[ABS(_expression_)](BASIC-Math-Functions#abs)** - Return absolute value of expression.
  - **[ARGS](BASIC‐Conversion#args)** - Return number of RUN arguments
  - **[ARGS$(_index_)](BASIC‐String#args)** - Return RUN argument number _index_.
  - **[ASC(_string_)](BASIC‐Conversion‐Functions#asc)** - Return ASCII value of the first character of _string_.
  - **[ASC$(_hexstring_)](BASIC‐String#asc)** - Convert _hex_string_ to an ASCII string.
- - **[ATN(_float_)](BASIC-Arithmetic#atn)** - Return arctangent of argument.
+ - **[ATN(_float_)](BASIC-Math-Functions#atn)** - Return arctangent of argument.
  - **[CALL _address_ {ARGS _hl_,_de_,_bc_,_a_}](BASIC-CALL-Statement)** - Executes machine language routine at address, optionally passing arguments into the associated registers.
  - **CALL MODULE** - _Proposed enhancement._
  - **CD {_dirname_}** - Display current path or change directory.
