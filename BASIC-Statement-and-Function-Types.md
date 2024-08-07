@@ -79,7 +79,7 @@ A key point is that _MX_ _BASIC_ and earlier run on the original Aquarius hardwa
 
 - Relational Functions and Statements
 
-- String
+- String Functions & Statements
 
   [ASC$()](BASIC-String#asc)
 
@@ -87,5 +87,4 @@ A key point is that _MX_ _BASIC_ and earlier run on the original Aquarius hardwa
 
   [ARGS](BASIC-ARGS-Statements-and-Functions#args)
   [ARGS$()](BASIC-ARGS-Statements-and-Functions#args-1)
-  
   [CALL](BASIC-CALL-Statement#CALL)
