@@ -6,6 +6,7 @@ While the **Aquarius<sup>+</sup>** is a flexible system to develop for, it is mo
 
 ## Graphics Tools & Editors ##
 * **[Aseprite](https://www.aseprite.org/)** is a pixel-based artwork and animation tool for sprites and tiles. It is reasonably priced and runs on Windows, macOS, and Linux.
+* **[ImageMagick](https://imagemagick.org/)** is a command-line tool that automates conversion of graphics files to binary formats that plusBASIC can treat loadable objects.
 * **[Tiled](https://www.mapeditor.org/)** is a tilemap editor that allows you to make scrolling graphics fields. It is donor-ware and runs on Windows, macOS, and Linux.
 
 ## Digital Audio ###
