@@ -12,7 +12,7 @@
 
 # ARGS$
 
-**TYPE:** [_plusBASIC_ system pseudo-variable](BASIC-Statement-and-Function-Types)
+**TYPE:** [_plusBASIC_ system function](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** ARGS$(argnum)
 
