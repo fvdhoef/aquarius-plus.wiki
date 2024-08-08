@@ -1,10 +1,34 @@
 ***This page is in active development.***
 
 ## Command Line ##
+The **Aquarius<sup>+</sup>** has a few methods by which a user can interact with it. There is the keyboard, the mouse, SD card reader, game controllers... even the built-in WiFi connector can be used to [interact with the system](Wi%E2%80%90Fi#file-server-webdav).
 
+But let's focus on the keyboard, the most common method used in controlling **plusBASIC**. When the **Aquarius<sup>+</sup>** starts up, a flashing message appears:
+
+```
+         BASIC
+
+Press RETURN key to start
+```
+This is an invitation from the system letting you know it's waiting for you to begin. Very polite, right?
+
+So let's do what it's asking and press the **ENTER/RETURN** key. The screen changes to a light blue/cyan, and displays the message below... or something very similar, depending on the version you're using or how your system is configured...
+
+```
+Copyright © 1982 by Microsoft inc. S3
+Aquarius+ System V0.33
+plusBASIC v0.23x
+
+Ok
+```
+You can now begin typing on your keyboard. As you do, letters and symbols will appear beneath the `Ok`. The **Aquarius<sup>+</sup>** is giving you the opportunity to give it instructions or **commands**, entered as a **line** of text, hence the term **Command Line**. A line is terminated by pressing the **ENTER/RETURN** key. If you gave the **Aquarius<sup>+</sup>** an instruction it understands, it will perform or **execute** it for you and then display `Ok`, letting you know it's complete.
+
+But until we are familiar with the commands the system understands, we'll likely confuse it, so it will respond with a `BEEP` and display an error message, typically `Syntax error`. There's no harm in this: you won't damage or break the system. But to perform useful tasks on the **Aquarius<sup>+</sup>**, you'll need to understand **plusBASIC** and the different modes of operation it has.
 
 ## Immediate Mode ##
-When interacting with a **Command Line**-based system like the **Aquarius<sup>+</sup>**, there are mundane tasks that need to be completed quickly, without writing an entire program to execute them. This is known as **Immediate Mode**, where commands are entered in a single line with no **line numbers** preceding them. To begin we'll perform two tasks:
+When interacting with a **Command Line**-based system like the **Aquarius<sup>+</sup>**, there are mundane tasks that need to be completed quickly, without writing an entire program to execute them. This is known as **Immediate Mode**, where commands are entered in a single line with no **line numbers** preceding them.
+
+To begin we'll perform two tasks:
 * The first is the `FRE(0)` command, which returns the amount of **FRE**e RAM available for a BASIC program. It is just a number, so to show it on the screen, we have to tell the system to display it by including the `PRINT` command in front of it.
 * Next is the command to list the contents of the current **DIR**rectory on the SD card, `DIR`. It's job is to display the contents of a directory  (sometimes called a **folder**) to the screen, so we don't have to add the `PRINT` command in front of it... in fact, the **Aquarius<sup>+</sup>** will complain if we do!
 
