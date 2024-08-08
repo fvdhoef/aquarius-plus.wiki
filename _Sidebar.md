@@ -1,4 +1,4 @@
-<sub>[ To Search the wiki press pages above and then enter a search term ]</sub>
+_[ To Search the wiki press pages above and then enter a search term. ]_
 
 
 ### [Home](Home)
