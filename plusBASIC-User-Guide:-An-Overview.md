@@ -7,11 +7,9 @@ In the late 1970s when personal home computers were introduced and became afford
 While not (currently) delivered in printed form with the **Aquarius<sup>+</sup>** computer, this manual, the **plusBASIC User Guide**, is intended to serve those same purposes.
 
 ## A Brief History of the Aquarius Computer ##
-*(I will be brief. I promise.)*
+In late 1981, in partnership with **ASTEC Electronics**, **Radofin Electronics** designed a line of Z80-based computer systems targeted at the burgeoning home computer market. Their entry-level **CHECKERS** proof of concept featured an inexpensive chicklet keyboard, 2k of RAM, character-based color graphics, and the ability to add hardware and software via an expansion port. The more advanced **CHESS** unit had similar features, but sported a mechanical keyboard and built-in Extended BASIC. **CHESS** was originally designed to have additional features such as higher quality RGB video out, programmable graphics, and more RAM, but those features were later scrapped. There were ideas for a more advanced third prototype system (no clever nickname), but it was never to be.
 
-In late 1981, Radofin Electronics in partnership with ASTEC developed a set of Z80-based computer systems targeted at the home computer market. The entry-level **CHECKERS** prototype featured a chicklet keyboard, 2k of RAM, character-based color graphics, and the ability to add features and software via an expansion port. The more advanced **CHESS** prototype featured a mechanical keyboard and built-in Extended BASIC, and was originally designed to have higher quality RGB video out, programmable graphics, and more RAM, but those features were later removed.
-
-Radofin 
+At the time, **Radofin** was the primary manufacturer for the popular **Mattel Electronics Intellivision** video game system, with components sourced from **ASTEC**. **Radofin** also manufactured rebranded versions for other retailers such as Sears and Radio Shack. After a very productive quarterly sales & manufacturing briefing with Mattel after the holiday season, Radofin took the opportunity to present the **CHECKERS** and **CHESS** concepts.
 
 Since the **Aquarius** platform was abandoned by Mattel in 1984, and then by Radofin in 1990, it is an open environment for both hardware and software, just waiting to be explored.
 
