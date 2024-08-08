@@ -10,8 +10,9 @@ _[ To Search for pages in the wiki press pages above and then enter a search ter
   - [plusBASIC User Guide](plusBASIC-User-Guide)
   - Hardware
     - [Keyboard](Keyboard)
-    - [Wi-Fi](Wi%E2%80%90Fi)
+    - [Wi-Fi Configuration and Capabilities](Wi%E2%80%90Fi)
       - [Updating the System Firmware](Wi‐Fi#wi-fi-functions)
+      - [WebDav Remote File System Access](Wi‐Fi#file-server-webdav)
     - [Bluetooth](Bluetooth)
       - [Xbox Controller](Bluetooth#using-an-xbox-series-sx-controller-with-the-aquarius)
     - [Fixes](Fixes)
