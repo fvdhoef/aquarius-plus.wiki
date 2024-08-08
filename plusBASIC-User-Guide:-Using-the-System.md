@@ -1,6 +1,6 @@
 ***This page is in active development.***
 
-## Immediate vs. Program Modes ##
+## Immediate Mode ##
 When interacting with a command-line based system like the **Aquarius<sup>+</sup>**, there are mundane tasks that need to be completed quickly, without writing an entire program to execute them. This is known as **Immediate Mode**, where commands are entered in a single line with no **line numbers** preceding them. To begin we'll perform two tasks:
 * The first is the `FRE(0)` command, which returns the amount of **FRE**e RAM available for a BASIC program. It is just a number, so to show it on the screen, we have to tell the system to display it by including the `PRINT` command in front of it.
 * Next is the command to list the contents of the current **DIR**rectory on the SD card, `DIR`. It's job is to display the contents of a directory  (sometimes called a **folder**) to the screen, so we don't have to add the `PRINT` command in front of it... in fact, the **Aquarius<sup>+</sup>** will complain if we do!
