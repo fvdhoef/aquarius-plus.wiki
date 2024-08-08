@@ -6,7 +6,7 @@ In the late 1970s when personal home computers were introduced and became afford
 
 While not (currently) delivered in printed form with the **Aquarius<sup>+</sup>** computer, this manual, the **plusBASIC User Guide**, is intended to serve those same purposes.
 
-## A Brief History of Mattel Aquarius and the Aquarius<sup>+</sup> Computers ##
+## A Brief History of the Aquarius Computer ##
 *(I will be brief. I promise.)*
 
 ## BASIC and plusBASIC ##
