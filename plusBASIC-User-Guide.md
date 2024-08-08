@@ -8,7 +8,7 @@ As enthusiasm for the **Aquarius<sup>+</sup>** grows, it is important to acknowl
 * **Frank van den Hoef** - System Architect and designer of the virtual & physical hardware, the emulators, and associated system releases, as well as lead of the "
 * **Curtis F Kaylor** - Software Architect and programmer for the **Aquarius<sup>+</sup>** Kernel, SYSROM, and lead of **plusBASIC programmers** working group
 * **Mack Wharton** - Software developer and contributor to core Kernel modules, and **Aquarius** historian
-* **Matt Pilz** - Contributor and developer of **AquariusDraw** screen, CHRSET, and PALLETTE editing tool
+* **Matt Pilz** - Contributor and developer of **AquariusDraw**, a SCREEN, CHRSET, and PALLETTE editing tool
 * **Mike Hogsett** - Technical writer and contributing editor of **Aquarius<sup>+</sup> Programmer's Reference Guide**
 * **Roy Templeman** - Developer and software publisher, contributor to **plusBASIC programmers** working group
 * **Jay Mundy** - Developer and software publisher, contributor to **plusBASIC programmers** working group
@@ -16,6 +16,7 @@ As enthusiasm for the **Aquarius<sup>+</sup>** grows, it is important to acknowl
 
 ## Table of Contents ##
 ***In development***
+* Introduction (this page)
 * [Overview](plusBASIC-User-Guide%3A-An-Overview)
   * [Introduction](plusBASIC-User-Guide%3A-An-Overview#Introduction)
   * [A Brief History of the Aquarius Computer](plusBASIC-User-Guide$3A-An-Overview#a-brief-history-of-the-aquarius-computer)
