@@ -9,7 +9,9 @@ While not (currently) delivered in printed form with the **Aquarius<sup>+</sup>*
 ## A Brief History of the Aquarius Computer ##
 *(I will be brief. I promise.)*
 
-In 1983, the original **Aquarius** computer was modestly appointed, particularly when compared to more popular systems released a year or two earlier, such as the Commodore 64 and Atari 1200XL. The more underwhelming features included a chicklet keyboard, only 1.7k of available stock RAM, character-based color graphics, and the need to add an expansion module (at extra cost) for expanded sound and controller functionality.
+In late 1981, Radofin Electronics in partnership with ASTEC developed a set of Z80-based computer systems targeted at the home computer market. The entry-level **CHECKERS** prototype featured a chicklet keyboard, 2k of RAM, character-based color graphics, and the ability to add features and software via an expansion port. The more advanced **CHESS** prototype featured a mechanical keyboard and built-in Extended BASIC, and was originally designed to have higher quality RGB video out, programmable graphics, and more RAM, but those features were later removed.
+
+Radofin 
 
 Since the **Aquarius** platform was abandoned by Mattel in 1984, and then by Radofin in 1990, it is an open environment for both hardware and software, just waiting to be explored.
 
