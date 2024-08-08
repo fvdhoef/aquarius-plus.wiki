@@ -1,7 +1,10 @@
 ***This page is in active development.***
 
+## Command Line ##
+
+
 ## Immediate Mode ##
-When interacting with a command-line based system like the **Aquarius<sup>+</sup>**, there are mundane tasks that need to be completed quickly, without writing an entire program to execute them. This is known as **Immediate Mode**, where commands are entered in a single line with no **line numbers** preceding them. To begin we'll perform two tasks:
+When interacting with a **Command Line**-based system like the **Aquarius<sup>+</sup>**, there are mundane tasks that need to be completed quickly, without writing an entire program to execute them. This is known as **Immediate Mode**, where commands are entered in a single line with no **line numbers** preceding them. To begin we'll perform two tasks:
 * The first is the `FRE(0)` command, which returns the amount of **FRE**e RAM available for a BASIC program. It is just a number, so to show it on the screen, we have to tell the system to display it by including the `PRINT` command in front of it.
 * Next is the command to list the contents of the current **DIR**rectory on the SD card, `DIR`. It's job is to display the contents of a directory  (sometimes called a **folder**) to the screen, so we don't have to add the `PRINT` command in front of it... in fact, the **Aquarius<sup>+</sup>** will complain if we do!
 
@@ -37,11 +40,11 @@ Note here that because ENTER/RETURN was only used once, only a single `Ok` ackno
 
 Compound commands allow a small amount of sequential processing to be done in a single **Immediate Mode** command line. Using **Immediate Mode** commands will become second nature to you, the more you interact with the **Aquarius<sup>+</sup>**. We'll cover more of **immediate mode** commands later, but for now you have a simple, direct way of interacting with the system.
 
-## Immediate Mode ##
+## Programming Mode ##
 
 Like many other early implementations of BASIC, **plusBASIC** organizes its **code** (instructions for the computer to perform) using **line numbers**. These are just numbers (positive integers between 1 and 65529) added to the beginning of each line of **code** that allow the **Aquarius<sup>+</sup>** to sort and execute the instructions in the order intended by the programmer. In more modern programming languages (including newer versions of BASIC), **line numbers** are no longer used, rather, sections of code are organized in paragraph **blocks** that are prioritized, interpreted, and executed using combinations of indented text, parenthesis, brackets, and special punctuation.
 
-**plusBASIC** **code** can written and reviewed on both **Aquarius<sup>+</sup>** hardware and emulators in **Immediate Mode** by typing in the instructions character-by-character (using BKSP/DELETE to fix mistakes) via the keyboard, starting with a **line number** and a SPACE, continuing with one or more **plusBASIC** instructions (each "phrase" separated by a COLON), and completed by pressing the RETURN/ENTER key. Since the line of text started with a **line number**, it is considered to be part of a program, and the computer saves it to memory, sorting it among the other lines by the **line number**.
+As discussed above, **plusBASIC** **code** can written and reviewed on both **Aquarius<sup>+</sup>** hardware and emulators in **Immediate Mode** by typing in the instructions character-by-character (using BKSP/DELETE to fix mistakes) via the keyboard, starting with a **line number** and a SPACE, continuing with one or more **plusBASIC** instructions (each "phrase" separated by a COLON), and completed by pressing the RETURN/ENTER key. Since the line of text started with a **line number**, it is considered to be part of a program, and the computer saves it to memory, sorting it among the other lines by the **line number**.
 
 **Line numbers** are typically assigned by the programmer at intervals of 10, 100, or 1000. This allows extra "room" between lines to add additional code without having to completely **refactor** (renumber) the program instructions. The programmer is also free to type in lines of **code** out-of-order, allowing them to add new instructions in earlier sections of the program even after parts closer to the end are finished. The computer will know to sort them by **line number** even if line 100 is typed into the system AFTER line 500. 
 
