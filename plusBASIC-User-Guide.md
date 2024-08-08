@@ -1,9 +1,24 @@
 ***This PAGE is in ACTIVE development.***
+
+## Table of Contents ##
+***In development***
+* Introduction
+  * [Table of Contents](#Table-of-Contents)
+  * [Foreword](#Foreword)
+  * [Acknowledgements](#Acknowledgements)
+* [Overview](plusBASIC-User-Guide%3A-An-Overview)
+  * [Introduction](plusBASIC-User-Guide%3A-An-Overview#Introduction)
+  * [A Brief History of the Aquarius Computer](plusBASIC-User-Guide$3A-An-Overview#a-brief-history-of-the-aquarius-computer)
+  * [BASIC and plusBASIC](plusBASIC-User-Guide%3A-An-Overview#BASIC-and-plusBASIC)
+* [Using the System](plusBASIC-User-Guide%3A-Using-the-System)
+  * Interactive Mode
+
 ## Foreword ##
 The **Aquarius<sup>+</sup>** is an open-source 8-bit Z80-based computer system developed as a successor to the failed **Mattel Aquarius** computer. It has two hardware implementations, the [Standard Edition](Quick-Start) and the [Mini Edition](Quick-Start-Mini), and also has emulators for Windows, MacOS, and Linux, all kept in parity with each other as system updates are released. In reimagining the system, it became apparent that new commands would be required to take advantage of the extended features of the **Aquarius<sup>+</sup>**, so a revised BASIC language, **plusBASIC**, was created to achieve backwards compatibility with original software, and so that new commands, functions, and objects could be incorporated into the lexicon.
 
 This wiki document, the **plusBASIC User Guide** is an attempt to collect and present all of this information to a wide range of users, from the newcomer to the more experienced developer. It is a companion to the [**plusBASIC Programmer's Reference Guide**](plusBASIC-Programmer's-Reference-Guide), a thorough and exhaustive collection of all commands, functions, and objects, updated in real time as features are enhanced. There are also Tutorials, Quick References, and other documents that have been around since the beginning of the project. The content in these pages will be more deliberately curated and incorporated into the **plusBASIC User Guide** and [**plusBASIC Programmer's Reference Guide**](plusBASIC-Programmer's-Reference-Guide) as the language, OS, and environment mature.
 
+## Acknowledgements ##
 As enthusiasm for the **Aquarius<sup>+</sup>** grows, it is important to acknowledge the dedication and passion of the volunteers who work to improve the system. This is a **hobby** for every one of the individuals listed below, so be considerate and supportive in your interaction with them:
 * **Frank van den Hoef** - System Architect and designer of the virtual & physical hardware, the emulators, and associated system releases, as well as lead of the "
 * **Curtis F Kaylor** - Software Architect and programmer for the **Aquarius<sup>+</sup>** Kernel, SYSROM, and lead of **plusBASIC programmers** working group
@@ -13,13 +28,3 @@ As enthusiasm for the **Aquarius<sup>+</sup>** grows, it is important to acknowl
 * **Roy Templeman** - Developer and software publisher, contributor to **plusBASIC programmers** working group
 * **Jay Mundy** - Developer and software publisher, contributor to **plusBASIC programmers** working group
 * **Sean Harrington** - **Aquarius<sup>+</sup>** system evangelist, contributing editor of the **plusBASIC User Guide**, cheerleader, and sometimes developer
-
-## Table of Contents ##
-***In development***
-* Introduction (this page)
-* [Overview](plusBASIC-User-Guide%3A-An-Overview)
-  * [Introduction](plusBASIC-User-Guide%3A-An-Overview#Introduction)
-  * [A Brief History of the Aquarius Computer](plusBASIC-User-Guide$3A-An-Overview#a-brief-history-of-the-aquarius-computer)
-  * [BASIC and plusBASIC](plusBASIC-User-Guide%3A-An-Overview#BASIC-and-plusBASIC)
-* [Using the System](plusBASIC-User-Guide%3A-Using-the-System)
-  * Interactive Mode
