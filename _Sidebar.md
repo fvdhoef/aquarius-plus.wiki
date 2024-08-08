@@ -1,3 +1,6 @@
+<sub>[ To Search the wiki press pages above and then enter a search term ]</sub>
+
+
 ### [Home](Home)
 ### User Guide
   - [Introduction](User%20Guide)
