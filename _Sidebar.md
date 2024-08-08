@@ -3,7 +3,6 @@ _[ To Search for pages in the wiki press pages above and then enter a search ter
 
 ### [Home](Home)
 ### User Guide
-  - [Introduction](User%20Guide)
   - [Quick Start](Quick-Start)
     - [Standard Edition](Quick-Start)
     - [Mini Edition](Quick-Start-Mini)
