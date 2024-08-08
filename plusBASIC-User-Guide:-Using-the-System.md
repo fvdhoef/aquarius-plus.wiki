@@ -5,9 +5,9 @@ When interacting with a command-line based system like the **Aquarius<sup>+</sup
 * The first is the `FRE(0)` command, which returns the amount of **FRE**e RAM available for a BASIC program. It is just a number, so to show it on the screen, we have to tell the system to display it by including the `PRINT` command in front of it.
 * Next is the command to list the contents of the current **DIR**rectory on the SD card, `DIR`. It's job is to display the contents of a directory  (sometimes called a **folder**) to the screen, so we don't have to add the `PRINT` command in front of it... in fact, the **Aquarius<sup>+</sup>** will complain if we do!
 
-So, here are our two **immediate mode** commands, one on each line followed by an ENTER/RETURN:
+So, here are our two commands, each typed in on a line of its own, followed by an ENTER/RETURN:
 
-**Immediate Mode Example**
+**Single Line Command Example**
 ```
 PRINT FRE(0)
 -32280
@@ -19,9 +19,11 @@ DIR
 23-08-09 14:44 <DIR> roms
 Ok
 ``` 
-And here are the two commands on the same line, separated using the `:` character, and followed again by ENTER/RETURN...
+Note that because we have used the ENTER/RETURN key twice, there are two `Ok` acknowledgements from the computer, letting us know it's done.
 
-**Immediate Mode Compound Statement Example**
+And here are the two commands typed on the same line, separated using the `:` character, and followed again by ENTER/RETURN...
+
+**Compound Command Example**
 ```
 PRINT FRE(0):DIR
 -32274
@@ -31,6 +33,8 @@ PRINT FRE(0):DIR
 23-08-09 14:44 <DIR> roms
 Ok
 ``` 
+Note here that because ENTER/RETURN was only used once, only a single `Ok` acknowledgement is shown AFTER both commands have been executed.
+
 This allows a small amount of sequential processing to be done in a single **Immediate Mode** command. Using **Immediate Mode** commands will become second nature to you, the more you interact with the **Aquarius<sup>+</sup>**. We'll cover more of **immediate mode** commands later, but for now you have a simple, direct way of interacting with the system.
 
 ## Immediate Mode ##
