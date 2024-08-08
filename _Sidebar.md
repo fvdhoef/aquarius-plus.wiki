@@ -8,7 +8,7 @@
   - Hardware
     - [Keyboard](Keyboard)
     - [Wi-Fi](Wi%E2%80%90Fi)
-      - [Updating the Firmware](Wi‐Fi#wi-fi-functions)
+      - [Updating the System Firmware](Wi‐Fi#wi-fi-functions)
     - [Bluetooth](Bluetooth)
       - [Xbox Controller](Bluetooth#using-an-xbox-series-sx-controller-with-the-aquarius)
     - [Fixes](Fixes)
