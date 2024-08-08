@@ -1,1 +1,6 @@
-**This page is work in progress**
+**This page is work in progress**. 
+**Please add entries that need explanation***
+
+- Object
+- Structure
+
