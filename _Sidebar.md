@@ -23,5 +23,6 @@ _[ To Search for pages in the wiki press pages above and then enter a search ter
   - [plusBASIC Tutorials](plusBASIC-Tutorials)
   - [plusBASIC Statement and Function Types](BASIC-Statement-and-Function-Types)
   - [plusBASIC Error Messages](plusBASIC-Error-Messages)
+  - [plusBASIC Glossary of Terms](plusBASIC-Glossary-of-Terms)
 ### [Maker Guide](Maker%20Guide)
 ### [Designer Guide](Technical%20Reference%20Manual)
