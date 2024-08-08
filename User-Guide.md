@@ -1,4 +1,5 @@
 # Aquarius<sup>+</sup> User Guide
+***To be deprecated in favor of the [plusBASIC User Guide](plusBASIC-User-Guide)***
 
 ## Introduction
 Welcome to the **Aquarius<sup>+</sup> User Guide**. In this documentation, you'll be shown all the great and interesting things that an Aquarius<sup>+</sup> can do. We developed the **Aquarius<sup>+</sup>** because we love playing with and working on 8-bit retro computers. Since the **Aquarius** platform was abandoned by Mattel in 1984, and then by Radofin in 1990, it is an open environment for both hardware and software, just waiting to be explored.
