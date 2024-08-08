@@ -1,0 +1,66 @@
+***This page is in active development.***
+## Immediate Mode ##
+
+Like many other early implementations of BASIC, **plusBASIC** organizes its **code** (instructions for the computer to perform) using **line numbers**. These are just numbers (positive integers between 1 and 65529) added to the beginning of each line of **code** that allow the **Aquarius<sup>+</sup>** to sort and execute the instructions in the order intended by the programmer. In more modern programming languages (including newer versions of BASIC), **line numbers** are no longer used, rather, sections of code are organized in paragraph **blocks** that are prioritized, interpreted, and executed using combinations of indented text, parenthesis, brackets, and special punctuation.
+
+**plusBASIC** **code** can written and reviewed on both **Aquarius<sup>+</sup>** hardware and emulators in **Immediate Mode** by typing in the instructions character-by-character (using BKSP/DELETE to fix mistakes) via the keyboard, starting with a **line number** and a SPACE, continuing with one or more **plusBASIC** instructions (each "phrase" separated by a COLON), and completed by pressing the RETURN/ENTER key. Since the line of text started with a **line number**, it is considered to be part of a program, and the computer saves it to memory, sorting it among the other lines by the **line number**.
+
+**Line numbers** are typically assigned by the programmer at intervals of 10, 100, or 1000. This allows extra "room" between lines to add additional code without having to completely **refactor** (renumber) the program instructions. The programmer is also free to type in lines of **code** out-of-order, allowing them to add new instructions in earlier sections of the program even after parts closer to the end are finished. The computer will know to sort them by **line number** even if line 100 is typed into the system AFTER line 500. 
+
+If a **plusBASIC** instruction is typed in **Immediate Mode** without a preceding **line number**, the computer executes the instructions **immediately** without saving them to memory. Commands issued in **Immediate Mode** without line numbers DO modify variables, objects, and memory locations, but they are not SAVED as part of the program.
+
+While editing in **Immediate Mode** is useful for troubleshooting and testing, a better practice is to use a text editor to modify and arrange the **plusBASIC** code. The **Aquarius<sup>+</sup>** has an included text editor, **AQDS** (**AQ**uarius **D**evelopment **S**ystem) that allows more effective editing of a program than the **Immediate Mode** method. Like many text editors and word processors, it uses cursor keys for navigation and allows selection of blocks of text for copying and pasting elsewhere in the document. **Line numbers** are still needed for each line of instructions with colons separating "phrases", **but the programmer must manually sort them by line number**, otherwise any line number lower than a previously higher one will discontinue loading of the file. There are Python utilities that can automatically renumber a file, but this can't be done on **Aquarius<sup>+</sup>** hardware.
+
+The best approach is to use a Windows, MacOS, or Linux-based text editor to create and modify the files, but the code has to be transferred between the PC and the **Aquarius<sup>+</sup>** environment, either via the SD Card or a network connection when using **Aquarius<sup>+</sup>** hardware, or most commonly directly editing files in the AquariusPlusDisk directory for the emulator so that edits can be saved and tested quickly.
+
+By default, **plusBASIC** saves programs in a "tokenized" format when using the `SAVE "filename"` command. The tokenized format is only partially legible in a text editor, with line numbers and keywords replaced with odd characters (byte values), making the file uneditable. If the `SAVE "filename", ASC` command is used, **plusBASIC** saves the program as clear text ASCII, fully editable in a text editor. The default `SAVE` command can be set to always save in ASCII format if the command `SET SAVE ASC ON` is executed. This instruction can also be saved into the **autoexec** file to run at start-up and default the system to perform ASCII saves, even without using the `,ASC` parameter. This effect can be reversed with the command `SET SAVE ASC OFF`. Note that ASCII text files take slightly longer for **plusBASIC** to execute as they must first be tokenized within memory. The default tokenized format (commonly using the .BAQ extension) is faster, but again is not editable in a text editor.
+
+## Immediate vs. Program Modes ##
+***To be relocated***
+
+When interacting with a command-line based system like the **Aquarius<sup>+</sup>**, there are tasks that need to be done quickly, without writing a program to execute them. This is known as **Immediate Mode**, where commands are entered in a single line with no line numbers preceeding them. To begin we'll perform two tasks. The first is the `FRE(0)` command, which returns the amount of **FREe** RAM available for a BASIC program. It is just a number, so to show it on the screen, we have to tell the system to show it by using the `PRINT` command in front of it. Next is the command to list the contents of the current **DIRrectory** on the SD card, `DIR`. It already prints out the contents to the screen, so we don't have to add the `PRINT` command in front of it (in fact, the **Aquarius<sup>+</sup>** will complain if we do!). So, here are our two **immediate mode** commands:
+
+**Immediate Mode Example**
+```
+PRINT FRE(0)
+-32280
+Ok
+DIR
+23-08-09 14:44 <DIR> demos
+23-08-09 14:44 <DIR> games
+23-08-09 14:44 <DIR> music
+23-08-09 14:44 <DIR> roms
+Ok
+``` 
+We could even string the two **immediate mode** commands together by using the `:` joining command...
+
+**Immediate Mode Compound Statement Example**
+```
+PRINT FRE(0):DIR
+-32274
+23-08-09 14:44 <DIR> demos
+23-08-09 14:44 <DIR> games
+23-08-09 14:44 <DIR> music
+23-08-09 14:44 <DIR> roms
+Ok
+``` 
+This allows a small amount of sequential processing to be done in a single **immediate mode** command. Using **immediate mode** commands will become second nature to you, the more you interact with the **Aquarius<sup>+</sup>**. We'll cover more of **immediate mode** commands later, but for now you have a simple, direct way of interacting with the system.
+
+Sometimes more logic or user interaction is needed, so a series of commands need to be chained together to complete the task along with looping, branching, or user input. This is known as **Program Mode**. In **program mode** commands are entered as a series of lines, each preceeded by a sequence of line numbers:
+
+**Program Mode Example**
+```
+10 print fre(0)
+20 dir
+run
+-32291
+23-08-09 14:44 <DIR> demos
+23-08-09 14:44 <DIR> games
+23-08-09 14:44 <DIR> music
+23-08-09 14:44 <DIR> roms
+Ok
+```
+The above program does the same thing as the compound **immediate mode** commands, but it does so in one program that is easy to execute. Note that we use the **immediate mode** command `RUN` to make the program work. If we wanted to see the list of program commands, we would use the **immediate mode** command `LIST`. If we wanted to change any of the lines, we could retype or edit them, but that is a topic for later.
+
+We could save this program for later use by entering the **immediate mode** command `SAVE "FRE-DIR.BAS"`, which would save this program to the current directory as a BASIC program file named "FRE-DIR.BAS". We could then use the **immediate mode** command `LOAD "FRE-DIR.BAS"` to put the program into memory, and then use the **immediate mode** command `RUN` to execute it, or we could combine the two commands into `RUN "FRE-DIR.BAS"` to load and run the program in one step.
+
