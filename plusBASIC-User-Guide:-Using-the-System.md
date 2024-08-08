@@ -19,7 +19,7 @@ DIR
 23-08-09 14:44 <DIR> roms
 Ok
 ``` 
-Note that because we have used the ENTER/RETURN key twice, there are two `Ok` acknowledgements from the computer, letting us know it's done.
+Note that because we have used the ENTER/RETURN key twice, there are two `Ok` acknowledgements from the computer, letting us know each has been completed.
 
 And here are the two commands typed on the same line, separated using the `:` character, and followed again by ENTER/RETURN...
 
@@ -33,7 +33,7 @@ PRINT FRE(0):DIR
 23-08-09 14:44 <DIR> roms
 Ok
 ``` 
-Note here that because ENTER/RETURN was only used once, only a single `Ok` acknowledgement is shown AFTER both commands have been executed.
+Note here that because ENTER/RETURN was only used once, only a single `Ok` acknowledgement is shown AFTER both commands have been completed.
 
 This allows a small amount of sequential processing to be done in a single **Immediate Mode** command. Using **Immediate Mode** commands will become second nature to you, the more you interact with the **Aquarius<sup>+</sup>**. We'll cover more of **immediate mode** commands later, but for now you have a simple, direct way of interacting with the system.
 
