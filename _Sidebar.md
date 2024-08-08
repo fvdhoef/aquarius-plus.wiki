@@ -11,8 +11,12 @@ _[ To Search for pages in the wiki press pages above and then enter a search ter
   - Hardware
     - [Keyboard](Keyboard)
     - [Wi-Fi Configuration and Capabilities](Wi%E2%80%90Fi)
+      - [Configuration](Wi‐Fi#setting-up-wi-fi)
+      - [Hostname](Wi‐Fi#hostname)
       - [Updating the System Firmware](Wi‐Fi#wi-fi-functions)
+      - [System Date-Time](Wi‐Fi#time-syncronization)
       - [WebDav Remote File System Access](Wi‐Fi#file-server-webdav)
+      - [Remote Keyboard Control](Wi‐Fi#remote-typing)
     - [Bluetooth](Bluetooth)
       - [Xbox Controller](Bluetooth#using-an-xbox-series-sx-controller-with-the-aquarius)
     - [Fixes](Fixes)
