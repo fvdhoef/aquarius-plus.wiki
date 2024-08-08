@@ -1,4 +1,38 @@
 ***This page is in active development.***
+
+## Immediate vs. Program Modes ##
+When interacting with a command-line based system like the **Aquarius<sup>+</sup>**, there are mundane tasks that need to be completed quickly, without writing an entire program to execute them. This is known as **Immediate Mode**, where commands are entered in a single line with no **line numbers** preceding them. To begin we'll perform two tasks:
+* The first is the `FRE(0)` command, which returns the amount of **FRE**e RAM available for a BASIC program. It is just a number, so to show it on the screen, we have to tell the system to display it by including the `PRINT` command in front of it.
+* Next is the command to list the contents of the current **DIR**rectory on the SD card, `DIR`. It's job is to display the contents of a directory  (sometimes called a **folder**) to the screen, so we don't have to add the `PRINT` command in front of it... in fact, the **Aquarius<sup>+</sup>** will complain if we do!
+
+So, here are our two **immediate mode** commands, one on each line followed by an ENTER/RETURN:
+
+**Immediate Mode Example**
+```
+PRINT FRE(0)
+-32280
+Ok
+DIR
+23-08-09 14:44 <DIR> demos
+23-08-09 14:44 <DIR> games
+23-08-09 14:44 <DIR> music
+23-08-09 14:44 <DIR> roms
+Ok
+``` 
+And here are the two commands on the same line, separated using the `:` character, and followed again by ENTER/RETURN...
+
+**Immediate Mode Compound Statement Example**
+```
+PRINT FRE(0):DIR
+-32274
+23-08-09 14:44 <DIR> demos
+23-08-09 14:44 <DIR> games
+23-08-09 14:44 <DIR> music
+23-08-09 14:44 <DIR> roms
+Ok
+``` 
+This allows a small amount of sequential processing to be done in a single **Immediate Mode** command. Using **Immediate Mode** commands will become second nature to you, the more you interact with the **Aquarius<sup>+</sup>**. We'll cover more of **immediate mode** commands later, but for now you have a simple, direct way of interacting with the system.
+
 ## Immediate Mode ##
 
 Like many other early implementations of BASIC, **plusBASIC** organizes its **code** (instructions for the computer to perform) using **line numbers**. These are just numbers (positive integers between 1 and 65529) added to the beginning of each line of **code** that allow the **Aquarius<sup>+</sup>** to sort and execute the instructions in the order intended by the programmer. In more modern programming languages (including newer versions of BASIC), **line numbers** are no longer used, rather, sections of code are organized in paragraph **blocks** that are prioritized, interpreted, and executed using combinations of indented text, parenthesis, brackets, and special punctuation.
@@ -14,37 +48,6 @@ While editing in **Immediate Mode** is useful for troubleshooting and testing, a
 The best approach is to use a Windows, MacOS, or Linux-based text editor to create and modify the files, but the code has to be transferred between the PC and the **Aquarius<sup>+</sup>** environment, either via the SD Card or a network connection when using **Aquarius<sup>+</sup>** hardware, or most commonly directly editing files in the AquariusPlusDisk directory for the emulator so that edits can be saved and tested quickly.
 
 By default, **plusBASIC** saves programs in a "tokenized" format when using the `SAVE "filename"` command. The tokenized format is only partially legible in a text editor, with line numbers and keywords replaced with odd characters (byte values), making the file uneditable. If the `SAVE "filename", ASC` command is used, **plusBASIC** saves the program as clear text ASCII, fully editable in a text editor. The default `SAVE` command can be set to always save in ASCII format if the command `SET SAVE ASC ON` is executed. This instruction can also be saved into the **autoexec** file to run at start-up and default the system to perform ASCII saves, even without using the `,ASC` parameter. This effect can be reversed with the command `SET SAVE ASC OFF`. Note that ASCII text files take slightly longer for **plusBASIC** to execute as they must first be tokenized within memory. The default tokenized format (commonly using the .BAQ extension) is faster, but again is not editable in a text editor.
-
-## Immediate vs. Program Modes ##
-***To be relocated***
-
-When interacting with a command-line based system like the **Aquarius<sup>+</sup>**, there are tasks that need to be done quickly, without writing a program to execute them. This is known as **Immediate Mode**, where commands are entered in a single line with no line numbers preceeding them. To begin we'll perform two tasks. The first is the `FRE(0)` command, which returns the amount of **FREe** RAM available for a BASIC program. It is just a number, so to show it on the screen, we have to tell the system to show it by using the `PRINT` command in front of it. Next is the command to list the contents of the current **DIRrectory** on the SD card, `DIR`. It already prints out the contents to the screen, so we don't have to add the `PRINT` command in front of it (in fact, the **Aquarius<sup>+</sup>** will complain if we do!). So, here are our two **immediate mode** commands:
-
-**Immediate Mode Example**
-```
-PRINT FRE(0)
--32280
-Ok
-DIR
-23-08-09 14:44 <DIR> demos
-23-08-09 14:44 <DIR> games
-23-08-09 14:44 <DIR> music
-23-08-09 14:44 <DIR> roms
-Ok
-``` 
-We could even string the two **immediate mode** commands together by using the `:` joining command...
-
-**Immediate Mode Compound Statement Example**
-```
-PRINT FRE(0):DIR
--32274
-23-08-09 14:44 <DIR> demos
-23-08-09 14:44 <DIR> games
-23-08-09 14:44 <DIR> music
-23-08-09 14:44 <DIR> roms
-Ok
-``` 
-This allows a small amount of sequential processing to be done in a single **immediate mode** command. Using **immediate mode** commands will become second nature to you, the more you interact with the **Aquarius<sup>+</sup>**. We'll cover more of **immediate mode** commands later, but for now you have a simple, direct way of interacting with the system.
 
 Sometimes more logic or user interaction is needed, so a series of commands need to be chained together to complete the task along with looping, branching, or user input. This is known as **Program Mode**. In **program mode** commands are entered as a series of lines, each preceeded by a sequence of line numbers:
 
