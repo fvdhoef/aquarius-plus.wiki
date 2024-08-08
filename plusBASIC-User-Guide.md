@@ -2,7 +2,7 @@
 
 ## Table of Contents ##
 ***In development***
-* Introduction
+* [Introduction](plusBASIC-User-Guide)
   * [Table of Contents](#Table-of-Contents)
   * [Foreword](#Foreword)
   * [Acknowledgements](#Acknowledgements)
