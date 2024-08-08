@@ -17,15 +17,15 @@ The first signs of trouble were reports from retailers in early August 1983 of w
 
 In short, **Mattel Electronics** was decimated by the ensuing home video game crash of 1983. Parent company **Mattel** was advised by their accountants to "Either get out of the electronics business, or get out of business". The result was a $394 million loss to the company, most of it from lost revenue in unsold **Intellivision** system and cartridges, but also in the **Aquarius**. The rights to the **Aquarius** system were transferred to **Radofin**, as well as a contract settlement payout and ownership of all remaining inventory.
 
-**Radofin** rebranded and bundled the remaining inventory so that discount retailers could move product. They released **CHESS** under the **Radofin** brand as the **Aquarius II**. As it was only released in Europe and the UK, the computer is quite rare and fetches thousands of dollars with collectors. **Radofin** themselves went out of business in 1990, and with their closure, ownership of the trademark and intellectual property passed into the public domain, as the purchaser of their assets was interested primarily in their manufacturing equipment and real estate.
+**Radofin** rebranded and bundled the remaining inventory so that discount retailers could move product. They released **CHESS** under the **Radofin** brand as the **Aquarius II**. As it was only released in Europe and the UK, the computer is quite rare and fetches thousands of dollars with collectors. **Radofin** themselves went out of business in 1990, and with their closure, ownership of the **Aquarius** trademark and intellectual property passed into the public domain, as the purchaser of their assets was interested primarily in acquiring their manufacturing equipment and real estate.
 
-Decades later, **Frank van den Hoef** and **Sean Harrington** developed the **Aquarius<sup>+</sup>**, an update to the **Mattel Aquarius**, designed to overcome the limitations of the original platform:
-* Modern, flexible video solution that supports bitmapped graphics, sprites, and tiles, delivered through clean VGA output
+Decades later, **Frank van den Hoef** and **Sean Harrington** developed the **Aquarius<sup>+</sup>**, an update to the **Mattel Aquarius**, designed to overcome the limitations of the original platform. It featured:
+* Modern, flexible video solution that supported bitmapped graphics, sprites, and tiles, delivered through clean VGA output
 * Dual AY sound chips (virtual) for six sound voices
 * 512kb of paged RAM in four 16k banks
 * Reworked SYSROM and programmable CHARROM
 * Integrated SD card and commands (remove dependency on cassette loading)
-* WiFi connectivity
+* WiFi connectivity for Internet access
 * Bluetooth connectivity for modern game controllers
 * Backward compatibility with existing Aquarius hardware and software
 
