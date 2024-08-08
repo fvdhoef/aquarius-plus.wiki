@@ -1,10 +1,30 @@
 ***This PAGE is in ACTIVE development. Thank you for your patience as we balance coding with documentation.***
-## Overview ##
-In many 8-bit systems like the **Aquarius<sup>+</sup>**, the default language for interacting with and programming is **BASIC**. Developed in 1963 by John Kemeney and Thomas Kurtz as a "**B**eginner's **A**ll-purpose **S**ymbolic **I**nstruction **C**ode", BASIC was originally designed as an interactive mainframe timesharing language. It's commands are English-like, and the simplicity of the loops and branching elements are easy for new programmers to grasp.
+## Foreword ##
+The **Aquarius<sup>+</sup>** is an open-source 8-bit Z80-based computer system developed as a successor to the failed **Mattel Aquarius** computer. It has two hardware implementations, the [Standard Edition](Quick-Start) and the [Mini Edition](Quick-Start-Mini), and also has emulators for Windows, MacOS, and Linux, all kept in parity with each other as system updates are released. In reimagining the system, it became apparent that new commands would be required to take advantage of the extended features of the **Aquarius<sup>+</sup>**, so a revised BASIC language, **plusBASIC**, was created to achieve backwards compatibility with original software, and new commands, functions, and objects were added to the lexicon.
 
-The **Aquarius<sup>+</sup>** uses a modern implementation of the original Aquarius BASIC called **plusBASIC** with features from a variety of sources, including Extended BASIC, USB BASIC, MX BASIC, and GW-BASIC. The goal is to allow programs written for the original Aquarius to run, as-is, so that the legacy software will continue to function. Software that has been released for the Micro Expander / Aquarius MX should also run, as most of the commands are structured in the same way. It was developed by Curtis F. Kaylor beginning in July 2023 in response to the need to update the original USB BASIC 1.1 port (from the Aquarius Micro Expander / MX) to something that can intelligently use the new hardware features. Curtis' development of MX BASIC 2.0 made him the ideal candidate to expand the language for the **Aquarius<sup>+</sup>**. **plusBASIC** is a collection of commands from various sources, including Aquarius/MS BASIC, Extended BASIC, USB and MX BASIC, and others.
+This wiki document, the **plusBASIC User Guide** is an attempt to collect and present all of this information to a wide range of users, from the newcomer to the more experienced developer. It is a companion to the [**plusBASIC Programmer's Reference Guide**](plusBASIC-Programmer's-Reference-Guide), a thorough and exhaustive collection of all commands, functions, and objects, updated in real time as features are enhanced. There are also Tutorials, Quick References, and other documents that have been around since the beginning of the project. The content in these pages will be more deliberately curated and incorporated into the **plusBASIC User Guide** and [**plusBASIC Programmer's Reference Guide**](plusBASIC-Programmer's-Reference-Guide) as the language, OS, and environment mature.
+
+As enthusiasm for the **Aquarius<sup>+</sup>** grows, it is important to acknowledge the dedication and passion of the volunteers who work to improve the system. This is a **hobby** for every one of the individuals listed below, so be considerate and supportive in your interaction with them:
+* **Frank van den Hoef** - System Architect and designer of the virtual & physical hardware, the emulators, and associated system releases, as well as lead of the "
+* **Curtis F Kaylor** - Software Architect and programmer for the **Aquarius<sup>+</sup>** Kernel, SYSROM, and lead of **plusBASIC programmers** working group
+* **Mack Wharton** - Software developer and contributor to core Kernel modules, and **Aquarius** historian
+* **Matt Pilz** - Contributor and developer of **AquariusDraw** screen, CHRSET, and PALLETTE editing tool
+* **Mike Hogsett** - Technical writer and contributing editor of **Aquarius<sup>+</sup> Programmer's Reference Guide**
+* **Roy Templeman** - Developer and software publisher, contributor to **plusBASIC programmers** working group
+* **Jay Mundy** - Developer and software publisher, contributor to **plusBASIC programmers** working group
+* **Sean Harrington** - **Aquarius<sup>+</sup>** system evangelist, contributing editor of the **plusBASIC User Guide**, cheerleader, and sometimes developer
+
+## Table of Contents ##
+***In development***
+* [Overview](plusBASIC-User-Guide%3A-An-Overview)
+  * [Introduction](plusBASIC-User-Guide%3A-An-Overview#Introduction)
+  * [A Brief History of the Aquarius Computer](plusBASIC-User-Guide$3A-An-Overview#a-brief-history-of-the-aquarius-computer)
+  * [BASIC and plusBASIC](plusBASIC-User-Guide%3A-An-Overview#BASIC-and-plusBASIC)
+
 
 ## Immediate vs. Program Modes ##
+***To be relocated***
+
 When interacting with a command-line based system like the **Aquarius<sup>+</sup>**, there are tasks that need to be done quickly, without writing a program to execute them. This is known as **Immediate Mode**, where commands are entered in a single line with no line numbers preceeding them. To begin we'll perform two tasks. The first is the `FRE(0)` command, which returns the amount of **FREe** RAM available for a BASIC program. It is just a number, so to show it on the screen, we have to tell the system to show it by using the `PRINT` command in front of it. Next is the command to list the contents of the current **DIRrectory** on the SD card, `DIR`. It already prints out the contents to the screen, so we don't have to add the `PRINT` command in front of it (in fact, the **Aquarius<sup>+</sup>** will complain if we do!). So, here are our two **immediate mode** commands:
 
 **Immediate Mode Example**
