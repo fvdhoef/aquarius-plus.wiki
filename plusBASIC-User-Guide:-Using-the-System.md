@@ -62,7 +62,7 @@ Ok
 ``` 
 Note here that because ENTER/RETURN was only used once, only a single `Ok` acknowledgement is shown AFTER both commands have been completed.
 
-Compound commands allow a small amount of sequential processing to be done in a single **Immediate Mode** command line. Using **Immediate Mode** commands will become second nature to you, the more you interact with the **Aquarius<sup>+</sup>**. We'll cover more of **immediate mode** commands later, but for now you have a simple, direct way of interacting with the system.
+Compound commands allow a small amount of sequential processing to be done in a single **Immediate Mode** command line. Using **Immediate Mode** commands will become second nature to you, the more you interact with the **Aquarius<sup>+</sup>**. We'll cover more of these commands later, but for now you have a simple, direct way of interacting with the system.
 
 ## Programming Mode ##
 
