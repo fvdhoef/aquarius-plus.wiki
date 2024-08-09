@@ -29,7 +29,7 @@
 
 ***
 
-**FORMAT:** PSET ( _x-coordinate_ , _x-coordinate_ ), _color_
+**FORMAT:** PSET ( _x-coordinate_ , _y-coordinate_ ), _color_
 
 **Action:** As above, with the following stipulations:
   - In 4bpp bitmap mode, the pixel is drawn in the specified color.
@@ -37,7 +37,7 @@
   - In 40 or 80 column text mode, `Syntax error` results.
   - In 1bpp bitmap mode, `Missing operand error` results.
 
-**FORMAT:** PSET ( _x-coordinate_ , _x-coordinate_ ), _fgcolor_, _bgcolor_
+**FORMAT:** PSET ( _x-coordinate_ , _y-coordinate_ ), _fgcolor_, _bgcolor_
 
 **Action:** As above, with the following stipulations:
   - In 1bpp bitmap mode, sets the foreground and background color of the pixel's 8x8 color cell to _fgcolor_ and _bgcolor_, respectively.
@@ -53,7 +53,7 @@
 
 ***
 
-**FORMAT:** PRESET ( _x-coordinate_ , _x-coordinate_ )
+**FORMAT:** PRESET ( _x-coordinate_ , _y-coordinate_ )
 
 **Action:** As above, but erases a bloxel or pixel at the specified position on the screen.
 
@@ -63,7 +63,7 @@
 
 ***
 
-**FORMAT:** POINT ( _x-coordinate_ , _x-coordinate_ )
+**FORMAT:** POINT ( _x-coordinate_ , _y-coordinate_ )
 
 **Action:** As above, but returns the status of the bloxel or pixel at the specified position on the screen.
   - In 40 and 80 text mode, returns `1` if the bloxel is set, or `0` if it is reset.
