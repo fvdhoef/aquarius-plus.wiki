@@ -51,7 +51,6 @@ This section describes the processes, standards, and accommodations used in edit
   * **PALLETTE** = `**PALETTE**`
 * For key Aquarius<sup>+</sup> **documents** or **concepts** that are mentioned in the body of a page which have other dedicated pages in this Wiki, use the following markdown examples as a guide:
   * [**plusBASIC Programmer's Reference Guide**](plusBASIC-Programmer's-Reference-Guide) = `[**plusBASIC Programmer's Reference Guide**](plusBASIC-Programmer's-Reference-Guide)`
-    * *Include the label and the link to make it easier for users to navigate the Wiki!*
   * [**Quick Start**](Quick-Start) = `[**Quick Start**](Quick-Start)`
 * For consistency, the following standards for common terms shall used in this document:
   * **Bluetooth** and **Bluetooth LE** *(not BlueTooth, BT, or BTLE)*
