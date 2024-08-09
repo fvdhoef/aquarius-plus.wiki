@@ -1,0 +1,3 @@
+***This PAGE is in ACTIVE development.***
+## Getting an Aquarius+ ##
+When a new tool or technology is introduced, the intended user must be shown the proper methods of using it if they are expected to establish proficiency or (eventually) mastery. Tools without such training quickly gather dust (or rust) in favor of older, more familiar ones, even if an exponential increase in work efficiency could be achieved.
