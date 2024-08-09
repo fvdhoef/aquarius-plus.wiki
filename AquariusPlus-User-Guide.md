@@ -6,11 +6,11 @@
   * [Table of Contents](#Table-of-Contents)
   * [Foreword](#Foreword)
   * [Acknowledgements](#Acknowledgements)
-* [Overview](plusBASIC-User-Guide%3A-An-Overview)
+* [Overview](AquariusPlus-User-Guide%3A-An-Overview)
   * [Introduction](plusBASIC-User-Guide%3A-An-Overview#Introduction)
   * [A Brief History](plusBASIC-User-Guide$3A-An-Overview#a-brief-history)
   * [BASIC and plusBASIC](plusBASIC-User-Guide%3A-An-Overview#BASIC-and-plusBASIC)
-* [Using the System](plusBASIC-User-Guide%3A-Using-the-System)
+* [Using the System](AquariusPlus-User-Guide%3A-Using-the-System)
   * Interactive Mode
 
 ## Foreword ##
