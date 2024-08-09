@@ -32,7 +32,7 @@ The name of the tag can be found on the release page next to a little icon of a 
 
 ### Time Syncronization
 
-The **Aquarius<sup>+</sup>** will sync the time with an internet time service. This time is used to give newly created files a correct time and date. **Currently there is no setting yet to configure the time zone.**
+If you have already connected the **Aquarius<sup>+</sup>** to a WiFi, it will sync the time with an internet time service. This time is used to give newly created files a correct time and date. **Currently there is no setting yet to configure the time zone.**
 
 ### File Server (WebDav)
 
