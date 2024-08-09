@@ -6,11 +6,13 @@ In the late 1970s when personal home computers were introduced and became afford
 
 While not (currently) delivered in printed form with the **Aquarius<sup>+</sup>** computer, this manual, the **plusBASIC User Guide**, is intended to serve those same purposes.
 
-## A Brief History of the Aquarius Computer ##
+## A Brief History ##
+### Radofin & Mattel Electronics ###
 In late 1981, **Radofin Electronics** in partnership with **ASTEC** designed a line of Z80-based computer systems targeted at the burgeoning home computer market. Their entry-level proof of concept, nicknamed **CHECKERS**, featured an inexpensive chicklet keyboard, 2k of RAM, character-based color graphics, and the ability to add hardware and software via an expansion port. The more advanced **CHESS** unit had similar features, but sported a mechanical keyboard and built-in Extended BASIC. **CHESS** was originally designed to have additional features such as higher quality RGB video out, programmable graphics, and more RAM, but those features were later scrapped. There were plans for a more advanced third prototype system (no board game-based nickname), but it was never formally developed.
 
 At the time, **Radofin** was the primary manufacturer of the popular **Intellivision** video game system by **Mattel Electronics** (with components sourced from **ASTEC**), and also manufactured rebranded versions of the system for Sears and Radio Shack. After a very productive quarterly sales & manufacturing meeting with Mattel after the 1981 holiday season, **Radofin** took the opportunity to present the **CHECKERS** and **CHESS** concepts. **Mattel** had toyed with the idea of entering the home computer market for years, even revealing a flashy "Home Computer" add-on for the **Intellivision** that was never released, but which became a point of contention with consumers and the Federal Trade Commission.
 
+### Mattel Aquarius ###
 **Mattel** and **Radofin** entered into an agreement to develop and release **CHECKERS** as the **Mattel Electronics Aquarius Home Computer System**. The system was engineered and prepped for manufacturing in 1982. Units were teased at the **International Toy Fair** in early 1983, with a full announcement and roll-out on June 5, 1983 at the **Consumer Electronics Show** in Chicago. Most of the system hardware components were available to consumers by July of that year, along with a dozen software titles on cartridge.
 
 The first signs of trouble were reports from retailers in early August 1983 of weak sales. It was still over a month before holiday sales would kick into high gear, but **Radofin** executives were summoned to **Mattel Electronics** headquarters in El Segundo, California to discuss options. That same week, a wave of layoffs at **Mattel Electronics** had been announced, and as the **Radofin** team waited in the lobby, they witnessed employee after employee escorted from the building, each carrying a box of personal items.
@@ -19,6 +21,7 @@ In short, **Mattel Electronics** was decimated by the ensuing home video game cr
 
 **Radofin** rebranded and bundled the remaining inventory so that discount retailers could move product. They released **CHESS** under the **Radofin** brand as the **Aquarius II**. As it was only released in Europe and the UK, the computer is quite rare and fetches thousands of dollars with collectors. **Radofin** themselves went out of business in 1990, and with their closure, ownership of the **Aquarius** trademark and intellectual property passed into the public domain, as the purchaser of their assets was interested primarily in acquiring their manufacturing equipment and real estate.
 
+### Aquarius<sup>+</sup> ###
 Decades later, **Frank van den Hoef** and **Sean Harrington** developed the **Aquarius<sup>+</sup>**, an update to the **Mattel Aquarius**, designed to overcome the limitations of the original platform. It featured:
 * Modern, flexible video solution that supported bitmapped graphics, sprites, and tiles, delivered through clean VGA output
 * Dual AY sound chips (virtual) for six sound voices
@@ -29,7 +32,7 @@ Decades later, **Frank van den Hoef** and **Sean Harrington** developed the **Aq
 * Bluetooth connectivity for modern game controllers
 * Backward compatibility with existing Aquarius hardware and software
 
-Prototypes were manufactured in early 2023, and the project was opened up to users on June 5, 2023, the 40th anniversary of the release of the original **Aquarius** computer. In August 2023, **Curtis F Kaylor** joined the development team to work on **plusBASIC**.
+Prototypes were manufactured in early 2023, and the project was opened to users on June 5, 2023, the 40th anniversary of the release of the original **Aquarius** computer. In August 2023, **Curtis F Kaylor** joined the development team to work on **plusBASIC**.
 
 ## BASIC and plusBASIC ##
 In many personal home computer systems like the original **Mattel Aquarius**, the default language for interacting with and programming is **BASIC**. Developed in 1963 by John Kemeney and Thomas Kurtz as a "**B**eginner's **A**ll-purpose **S**ymbolic **I**nstruction **C**ode", **BASIC** was originally designed as an interactive mainframe timesharing language. It's commands are English-like, and the simplicity of the loops and branching elements are easy for new programmers to grasp.
