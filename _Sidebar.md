@@ -19,7 +19,7 @@ _[ To Search for pages in the **wiki**, press **Pages** above and then enter a s
     - [Bluetooth](Bluetooth)
       - [Xbox Controller](Bluetooth#using-an-xbox-series-sx-controller-with-the-aquarius)
     - [Fixes](Fixes)
-### [Artist & Content Creator Guide](Artist-Tools)
+### [Artists & Designers Guide](Artist-Tools)
 ### [Developers](Developer-Guide)
   - plusBASIC
     - [plusBASIC QuickRef](plusBASIC-Quick-Reference)
