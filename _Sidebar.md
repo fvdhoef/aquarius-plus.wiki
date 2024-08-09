@@ -32,9 +32,9 @@
   - C Language Development Resources
     - [Aquarius DevStudio](Aquarius-DevStudio)
     - SDCC
-      - [SDCC on MacOS](SDK%3A-Getting-started-on-MacOS)
-      - [SDCC on Windows](SDK%3A-Getting-started-on-Windows)
-      - [SDCC Project makefiles](SDK%3A-Project-makefiles)
+      - [SDCC on MacOS](SDK:-Getting-started-on-MacOS)
+      - [SDCC on Windows](SDK:-Getting-started-on-Windows)
+      - [SDCC Project makefiles](SDK:-Project-makefiles)
 
 ### [Makers](Maker%20Guide)
 ### [Engineers](Technical%20Reference%20Manual)
