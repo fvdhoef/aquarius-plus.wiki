@@ -30,7 +30,7 @@ The name of the tag can be found on the release page next to a little icon of a 
 ![tag example](https://github.com/fvdhoef/aquarius-plus/assets/48173585/fc216c69-f553-4d37-994b-5d3a7b36ad14)
 
 
-### Time Syncronization
+### Time Synchronization
 
 If you have already connected the **Aquarius<sup>+</sup>** to a WiFi, it will sync the time with an internet time service. This time is used to give newly created files a correct time and date. **Currently there is no setting yet to configure the time zone.**
 
