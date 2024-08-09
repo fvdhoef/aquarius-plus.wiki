@@ -8,7 +8,7 @@
   * [Acknowledgements](#Acknowledgements)
 * [Overview](plusBASIC-User-Guide%3A-An-Overview)
   * [Introduction](plusBASIC-User-Guide%3A-An-Overview#Introduction)
-  * [A Brief History of the Aquarius Computer](plusBASIC-User-Guide$3A-An-Overview#a-brief-history-of-the-aquarius-computer)
+  * [A Brief History](plusBASIC-User-Guide$3A-An-Overview#a-brief-history)
   * [BASIC and plusBASIC](plusBASIC-User-Guide%3A-An-Overview#BASIC-and-plusBASIC)
 * [Using the System](plusBASIC-User-Guide%3A-Using-the-System)
   * Interactive Mode
