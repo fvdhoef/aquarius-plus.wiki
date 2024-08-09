@@ -49,7 +49,7 @@ This section describes the processes, standards, and accommodations used in edit
   * **plusBASIC** = `**plusBASIC**`
   * **SPRITE** = `**SPRITE**`
   * **PALLETTE** = `**PALETTE**`
-* For key Aquarius<sup>+</sup> **documents** or **concepts** that are mentioned in the body of a page which are explained in detail on pages in this Wiki, use the following markdown examples as a guide:
+* For key Aquarius<sup>+</sup> **documents** or **concepts** that are mentioned in the body of a page which are explained in detail on another page in this Wiki, use the following markdown examples as a guide:
   * [**plusBASIC Programmer's Reference Guide**](plusBASIC-Programmer's-Reference-Guide) = `[**plusBASIC Programmer's Reference Guide**](plusBASIC-Programmer's-Reference-Guide)`
   * [**Quick Start**](Quick-Start) = `[**Quick Start**](Quick-Start)`
 * For consistency, the following standards for common terms shall used in this document:
