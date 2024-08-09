@@ -6,6 +6,7 @@
   * [Table of Contents](#Table-of-Contents)
   * [Foreword](#Foreword)
   * [Acknowledgements](#Acknowledgements)
+  * [Colophon](#Colophon)
 * [Overview](AquariusPlus-User-Guide%3A-An-Overview)
   * [Introduction](plusBASIC-User-Guide%3A-An-Overview#Introduction)
   * [A Brief History](plusBASIC-User-Guide$3A-An-Overview#a-brief-history)
@@ -28,8 +29,31 @@ As enthusiasm for the **Aquarius<sup>+</sup>** grows, it is important to acknowl
 * **Frank van den Hoef** - System Architect and designer of the virtual & physical hardware, the emulators, and associated system releases, as well as lead of the "
 * **Curtis F Kaylor** - Software Architect and programmer for the **Aquarius<sup>+</sup>** Kernel, SYSROM, and lead of **plusBASIC programmers** working group
 * **Mack Wharton** - Software developer and contributor to core Kernel modules, and **Aquarius** historian
-* **Matt Pilz** - Contributor and developer of **AquariusDraw**, a SCREEN, CHRSET, and PALLETTE editing tool
+* **Matt Pilz** - Contributor and developer of **Aquarius Draw**, a SCREEN, CHRSET, and PALLETTE editing tool
 * **Mike Hogsett** - Technical writer and contributing editor of **Aquarius<sup>+</sup> Programmer's Reference Guide**
 * **Roy Templeman** - Developer and software publisher, contributor to **plusBASIC programmers** working group
 * **Jay Mundy** - Developer and software publisher, contributor to **plusBASIC programmers** working group
 * **Sean Harrington** - **Aquarius<sup>+</sup>** system evangelist, contributing editor of the **plusBASIC User Guide**, cheerleader, and sometimes developer
+
+## Colophon ##
+This section describes the processes, standards, and accommodations used in editing this document:
+* The primary goal of this document is to create a thorough introductory guide for users new to the **Aquarius<sup>+</sup>**.
+* The page **title** for all subsequent pages in this guide shall use **"AquariusPlus User Guide: "** as a prefix:
+  * This is done because the Wiki engine cannot save/display the **+** symbol correctly as part of the page name.
+  * For example, a page on **sprites** would be titled `AquariusPlus User Guide: Sprites`
+  * The inline LINK to the previous example would be `[Aquarius<sup>+</sup> User Guide: Sprites](AquariusPlus-User-Guide:-Sprites)`
+* For key Aquarius<sup>+</sup> **terms** that are mentioned in the body of a page which have no corresponding links to other pages, use the following markdown examples as a guide:
+  * **Aquarius<sup>+</sup>** = `**Aquarius<sup>+</sup>**`
+  * **Aquarius<sup>+</sup> User Guide** = `**Aquarius<sup>+</sup> User Guide**`
+  * **Mattel Aquarius** = `**Mattel Aquarius**`
+  * **plusBASIC** = `**plusBASIC**`
+  * **SPRITE** = `**SPRITE**`
+  * **PALLETTE** = `**PALETTE**`
+* For key Aquarius<sup>+</sup> **documents** or **concepts** that are mentioned in the body of a page which have other dedicated pages in this Wiki, use the following markdown examples as a guide:
+  * [**plusBASIC Programmer's Reference Guide**](plusBASIC-Programmer's-Reference-Guide) = `[**plusBASIC Programmer's Reference Guide**](plusBASIC-Programmer's-Reference-Guide)`
+    * *Include the label and the link to make it easier for users to navigate the Wiki!*
+  * [**Quick Start**](Quick-Start) = `[**Quick Start**](Quick-Start)`
+* For consistency, the following standards for common terms shall used in this document:
+  * **Bluetooth** and **Bluetooth LE** *(not BlueTooth, BT, or BTLE)*
+  * **Wi-Fi** *(not Wifi or WiFi)*
+
