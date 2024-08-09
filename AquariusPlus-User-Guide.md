@@ -10,8 +10,12 @@
   * [Introduction](plusBASIC-User-Guide%3A-An-Overview#Introduction)
   * [A Brief History](plusBASIC-User-Guide$3A-An-Overview#a-brief-history)
   * [BASIC and plusBASIC](plusBASIC-User-Guide%3A-An-Overview#BASIC-and-plusBASIC)
+* [Setting Up the System](AquariusPlus-User-Guide%3A-Setting-Up-the-System)
 * [Using the System](AquariusPlus-User-Guide%3A-Using-the-System)
-  * Interactive Mode
+  * [Command Line](AquariusPlus-User-Guide%3A-Using-the-System#Command-Line)
+  * [Immediate Mode](AquariusPlus-User-Guide%3A-Using-the-System#Immediate-Mode)
+  * [Programming Mode](AquariusPlus-User-Guide%3A-Using-the-System#Programming-Mode)
+  * [Program Editors](AquariusPlus-User-Guide%3A-Using-the-System#Program-Editors)
 
 ## Foreword ##
 The **Aquarius<sup>+</sup>** is an open-source 8-bit Z80-based computer system developed as a successor to the **Mattel Aquarius** computer. It has two hardware implementations, the [Standard Edition](Quick-Start) and the [Mini Edition](Quick-Start-Mini), and also has emulators for Windows, MacOS, and Linux, all kept in parity with each other as system updates are released. In reimagining the system, it became apparent that new commands would be required to take advantage of the extended features of the **Aquarius<sup>+</sup>**, so a revised BASIC language, **plusBASIC**, was created to achieve backwards compatibility with original software, and so that new commands, functions, and objects could be incorporated into the lexicon.
