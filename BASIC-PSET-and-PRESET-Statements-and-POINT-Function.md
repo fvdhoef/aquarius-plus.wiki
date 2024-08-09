@@ -8,7 +8,7 @@
 
 **TYPE:** [_plusBASIC_ graphics statement](BASIC-Statement-and-Function-Types)
 
-**FORMAT:** PSET ( _x-coordinate_ , _x-coordinate_ )
+**FORMAT:** PSET ( _x-coordinate_ , _y-coordinate_ )
 
 **Action:** Draws a bloxel or pixel at the specified position on the screen.
   - _x-coordinate_ is the horizontal position of the bloxel or pixel.
