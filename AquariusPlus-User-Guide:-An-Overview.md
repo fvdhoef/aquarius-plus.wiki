@@ -43,7 +43,7 @@ Kaylor's previously-completed annotated disassembly of the **Aquarius S1 and S2 
 
 ## Other Languages ##
 Writing programs for the **Aquarius<sup>+</sup>** is not limited to **plusBASIC**. Thanks to the 48-year tenure of the **Z80** processor that serves as the heart of the system, there are many development environments available to programmers. While it is beyond the scope of the **AquariusPlus User Guide** to cover these in detail, below is a short list of options.
+* **[AQDS](Aquarius-DevStudio)** (C♭) - **C♭** is a lightweight, **C**-style language designed specifically to run on the **Aquarius<sup>+</sup>**. It includes an [file manager](Aquarius-DevStudio#file-manager), [editor](Aquarius-DevStudio#text-editor), [assembler](Aquarius%20DevStudio%20Assembler), and [compiler](Aquarius%20DevStudio%20Cb%20Compiler). When used with the **Aquarius<sup>+</sup> emulator** for troubleshooting and monitoring, it is a full-featured, on-system development environment. 
 * **C** - 
-* **Cb** - 
 * **[CP/M](CPM)** - **CP/M** (**C**ontrol **P**rogram / **M**onitor) is not a development environment but rather an operating system for which a large library of tools have been written, including programming languages. The **Aquarius<sup>+</sup>** comes with a **[CP/M](CPM)** v2.2 environment within which compilers such as Turbo Pascal or Fortran can be run.
 * **Z80 Assembly** - 
