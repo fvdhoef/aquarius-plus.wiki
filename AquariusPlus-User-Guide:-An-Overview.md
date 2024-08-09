@@ -32,7 +32,10 @@ Decades later, **Frank van den Hoef** and **Sean Harrington** developed the **Aq
 * Bluetooth connectivity for modern game controllers
 * Backward compatibility with existing Aquarius hardware and software
 
-Prototypes were manufactured in early 2023, and the project was opened to users on June 5, 2023, the 40th anniversary of the release of the original **Aquarius** computer. In August 2023, **Curtis F Kaylor** joined the development team to work on **plusBASIC**.
+Prototypes were manufactured in early 2023, and the project was opened to users on June 5, 2023, the 40th anniversary of the release of the original **Aquarius** computer. In August 2023, **Curtis F Kaylor** joined the development team to work on **plusBASIC**, detailed below.
+
+## System Architecture ##
+*[Visio, here I come...]*
 
 ## BASIC and plusBASIC ##
 In many personal home computer systems like the original **Mattel Aquarius**, the default language for interacting with and programming is **BASIC**. Developed in 1963 by John Kemeney and Thomas Kurtz as a "**B**eginner's **A**ll-purpose **S**ymbolic **I**nstruction **C**ode", **BASIC** was originally designed as an interactive mainframe timesharing language. It's commands are English-like, and the simplicity of the loops and branching elements are easy for new programmers to grasp.
