@@ -76,7 +76,7 @@ A **plusBASIC** **program** can written and reviewed on both **Aquarius<sup>+</s
 
 If a **plusBASIC** instruction is typed into **command line** without a preceding **line number**, the computer executes the instructions **immediately** without saving them to memory. Commands issued in **Immediate Mode** without line numbers DO modify variables, objects, and memory locations, but they are not SAVED as part of the program.
 
-Sometimes more logic or user interaction is needed, so a series of commands need to be chained together to complete the task along with looping, branching, or user input. This is known as **Program Mode**. In **programming mode** commands are entered as a series of lines, each preceded by a **line number**:
+Sometimes more logic or user interaction is needed, so a series of commands need to be chained together to complete the task along with looping, branching, or user input. This is known as **Programming Mode**. In **Programming Mode** commands are entered as a series of lines, each preceded by a **line number**:
 
 **Programming Mode Example**
 ```
