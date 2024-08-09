@@ -42,7 +42,8 @@ The **Aquarius<sup>+</sup>** uses an expansion of the original Aquarius BASIC ca
 Kaylor's previously-completed annotated disassembly of the **Aquarius S1 and S2 SYSROMs**, as well as his work on **MX BASIC** made him the ideal candidate to expand the **BASIC** language to access the new system features added of the **Aquarius<sup>+</sup>**. These enhancements also necessitated that Kaylor create the **S3 SYSROM**, a Kernel-based revision to the **S2 SYSROM** that allowed more flexibility in where core routines can be accessed and stored. The **S3 SYSROM** can also be used in an original **Aquarius**, but significant hardware modifications must be made to incorporate the ROM. While the **S3 SYSROM** is effectively complete, the **plusBASIC** language is still in active development, with new features added regularly.
 
 ## Other Languages ##
-* C
-* Cb
-* CP/M
-* Z80 Assembly
+Writing programs for the **Aquarius<sup>+</sup>** is not limited to **plusBASIC**. Thanks to the 48-year tenure of the **Z80** processor that serves as the heart of the system, there are many development environments available to programmers. While it is beyond the scope of the **AquariusPlus User Guide** to cover these in detail, below is a short list of options.
+* **C** - 
+* **Cb** - 
+* **[CP/M](CPM)** - **CP/M** (**C**ontrol **P**rogram / **M**onitor) is not a development environment but rather an operating system for which a large library of tools have been written, including programming languages. The **Aquarius<sup>+</sup>** comes with a **[CP/M](CPM)** v2.2 environment within which compilers such as Turbo Pascal or Fortran can be run.
+* **Z80 Assembly** - 
