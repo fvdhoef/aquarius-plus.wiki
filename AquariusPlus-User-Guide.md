@@ -42,7 +42,7 @@ This section describes the processes, standards, and accommodations used in edit
 * The page **title** for all subsequent pages in this guide shall use **"AquariusPlus User Guide: "** as a prefix:
   * This is done because the Wiki engine cannot save/display the **+** symbol correctly as part of the page name.
   * For example, a page on **sprites** would be titled `AquariusPlus User Guide: Sprites`
-  * The inline LINK to the previous example would be `[Aquarius<sup>+</sup> User Guide: Sprites](AquariusPlus-User-Guide:-Sprites)`
+  * The inline LINK to the previous example would be `[Aquarius<sup>+</sup> User Guide: Sprites](AquariusPlus-User-Guide%3A-Sprites)`
 * For key Aquarius<sup>+</sup> **terms** that are mentioned in the body of a page which have no corresponding links to other pages, use the following markdown examples as a guide:
   * **Aquarius<sup>+</sup>** = `**Aquarius<sup>+</sup>**`
   * **Aquarius<sup>+</sup> User Guide** = `**Aquarius<sup>+</sup> User Guide**`
