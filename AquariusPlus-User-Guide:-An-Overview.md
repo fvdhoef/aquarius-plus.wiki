@@ -4,7 +4,7 @@ When a new tool or technology is introduced, the intended user must be shown the
 
 In the late 1970s when personal home computers were introduced and became affordable to own and simple to use, it was customary to include a printed introductory "User Guide" with them. These manuals were usually concisely organized, written, and illustrated so that all levels of users could learn how to operate this new portal of fun and productivity. Examples of processes, commands, and programs were listed in easy-to-read (and easy-to-type) text, and accompanying narrative explanations gave new users the confidence to experiment without the fear of breaking something, irreparably.
 
-While not (currently) delivered in printed form with the **Aquarius<sup>+</sup>** computer, this manual, the **plusBASIC User Guide**, is intended to serve those same purposes.
+While not (currently) delivered in printed form with the **Aquarius<sup>+</sup>** computer, this manual, the **AquariusPlus User Guide**, is intended to serve those same purposes.
 
 ## A Brief History ##
 ### Radofin & Mattel Electronics ###
