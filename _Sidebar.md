@@ -1,4 +1,4 @@
-_[ To Search for pages in the **wiki**, press **Pages** above and then enter a search term in the "Find a page..." box. ]_
+*To Search for pages in the **wiki**, press **Pages** above and type a search term in the "Find a page..." box. Results will update beneath automatically.*
 
 
 ### [Home](Home)
