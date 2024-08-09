@@ -25,7 +25,7 @@ Decades later, **Frank van den Hoef** and **Sean Harrington** developed the **Aq
 * 512kb of paged RAM in four 16k banks
 * Reworked SYSROM and programmable CHARROM
 * Integrated SD card and commands (remove dependency on cassette loading)
-* WiFi connectivity for Internet access
+* Wi-Fi connectivity for Internet access
 * Bluetooth connectivity for modern game controllers
 * Backward compatibility with existing Aquarius hardware and software
 
