@@ -2,7 +2,7 @@ _[ To Search for pages in the **wiki**, press **Pages** above and then enter a s
 
 
 ### [Home](Home)
-### User Guide
+### Users
   - [Quick Start](Quick-Start)
     - [Standard Edition](Quick-Start)
     - [Mini Edition](Quick-Start-Mini)
@@ -20,7 +20,7 @@ _[ To Search for pages in the **wiki**, press **Pages** above and then enter a s
       - [Xbox Controller](Bluetooth#using-an-xbox-series-sx-controller-with-the-aquarius)
     - [Fixes](Fixes)
 ### [Artist & Content Creator Guide](Artist-Tools)
-### [Developer Guide](Developer-Guide)
+### [Developers](Developer-Guide)
   - plusBASIC
     - [plusBASIC QuickRef](plusBASIC-Quick-Reference)
     - [plusBASIC User Guide](plusBASIC-User-Guide)
@@ -36,5 +36,5 @@ _[ To Search for pages in the **wiki**, press **Pages** above and then enter a s
       - [SDCC on Windows](SDK%3A-Getting-started-on-Windows)
       - [SDCC Project makefiles](SDK%3A-Project-makefiles)
 
-### [Maker Guide](Maker%20Guide)
-### [Designer Guide](Technical%20Reference%20Manual)
+### [Makers](Maker%20Guide)
+### [Engineers](Technical%20Reference%20Manual)
