@@ -10,6 +10,7 @@
   * [Introduction](plusBASIC-User-Guide%3A-An-Overview#Introduction)
   * [A Brief History](plusBASIC-User-Guide$3A-An-Overview#a-brief-history)
   * [BASIC and plusBASIC](plusBASIC-User-Guide%3A-An-Overview#BASIC-and-plusBASIC)
+  * [Other Languages](plusBASIC-User-Guide%3A-An-Overview#Other-Languages)
 * [Setting Up the System](AquariusPlus-User-Guide%3A-Setting-Up-the-System)
 * [Using the System](AquariusPlus-User-Guide%3A-Using-the-System)
   * [Command Line](AquariusPlus-User-Guide%3A-Using-the-System#Command-Line)
