@@ -35,8 +35,8 @@
  - **[DATA](BASIC-Data-Statement)** - Define data for `READ` statement.
  - **[DATE$ and DATETIME$](BASIC-DATE-and-TIME-Functions)** - Return the current date or date and time
  - **[DEF ATTRLIST](BASIC-DEF-ATTRLIST-Statement)** - Create a string list of sprite and/or tile attributes.
- - **DEF FN** - Define user-defined function.
- - **DEF INTLIST** - Create a string list of integers.
+ - :warning: **DEF FN** - Define user-defined function.
+ - :warning: **DEF INTLIST** - Create a string list of integers.
  - **[DEF PALETTELIST](BASIC-DEF-PALETTELIST-Statement)** - Create a string list of palette numbers.
  - **[DEF RGBLIST](BASIC-DEF-RGBLIST-Statement)** - Create a string list of RGB values.
  - **[DEF SPRITE](BASIC-DEF-SPRITE-Statement)** - Create a sprite definition.
