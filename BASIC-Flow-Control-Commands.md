@@ -43,7 +43,7 @@ Then use CONT to resume from where the Aquarius left off.
 
 [ insert descriptive overview  of basic flow control mechanisms ]
 
-# CONT
+# END
 
 **TYPE:** [BASIC flow control command](BASIC-Statement-and-Function-Types)
 
