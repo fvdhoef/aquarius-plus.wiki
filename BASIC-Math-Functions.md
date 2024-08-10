@@ -41,6 +41,7 @@
 
 > Prints ~π/4 ( replace with actual value returned from AQ+ )~
 
+---
 
 # COS
 
