@@ -24,10 +24,12 @@ typing CONT to re-start the program.
 
 _Examples:_
 
+```
   10 PI=0:C=1
   20 PI=PI+4/C-4/(C+2)
   30 PRINT PI
   40 C=C+4:GOTO 20
+```
 
 This program calculates the value of PI. RUN this program, and after
 a short while hit the <RUN/STOP> key. You will see the display:
