@@ -4,32 +4,30 @@
 
 **FORMAT:** FRE ( _number_ )
 
-**Action:** 
+**Action:** Returns the amount of RAM available to a BASIC program and its variables. 
+  - The expression in parentheses can have any numeric value, and it is not used in the calculation.
+  - If a program tries to use more space than is available, [Out of memory](plusBASIC-Error-Messages) results.
 
-This function tells you how much RAM is available for your program 
-and its variables. If a program tries to use more space than is
-available, the [Out of memory error](plusBASIC-Error-Messages) results.
+***Examples:***
 
-The expression in parentheses can have any value, and it is not used in
-the calculation.
+` PRINT FRE(0) `
 
-:warning: NOTE: If the result of FRE is negative, add 65536 to the FRE number to 
-get the number of bytes available in memory. 
+` 10 X = (FRE(K)-1000)/7 `
 
-:thought_balloon:   Aquarius<sup>+</sup> : This is the memory available and visible to _plusBASIC_ and does not include memory beyond the 64k address space boundary.
+` 950 IF FRE(0)< 100 THEN PRINT "NOT ENOUGH ROOM" `
 
-The following always tells you the current available RAM:
-  
-```
-PRINT FRE(0) - (FRE(0) < 0)* 65536
-```
+**FORMAT:** FRE ( _string_ )
 
-***EXAMPLES of FRE Function:***
+**Action:** Returns the amount of space available for string variables. 
+  - Forces a garbage collection (removing all unused strings) before calculating the available space.
+  - The expression in parentheses can have any valid string, and it is not used in the calculation.
+  - If a program tries to use more string space than is available, [Out of string space](plusBASIC-Error-Messages) results.
 
-```
-PRINT FRE(0)
-10 X = (FRE(K)-1000)/7
-950 IF FRE(0)< 100 THEN PRINT "NOT ENOUGH ROOM"
-```
+***Examples:***
+
+` PRINT FRE("") `
+
+` 10 IF FRE("")<255 THEN PRINT "Not enough string space":END `
+
 
 ---
