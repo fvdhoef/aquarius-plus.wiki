@@ -4,7 +4,7 @@
 
 ---
 
-**FORMAT:** <variable>( <subscripts> ) [ <variable> ( <subscripts> ) ... ]
+**FORMAT:** _variable_( _subscripts_ ) [ _variable_ ( _subscripts_ ) ... ]
 
 **Action:** 
 
