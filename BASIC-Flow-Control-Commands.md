@@ -9,7 +9,7 @@
 **FORMAT:** CONT
 
 **Action:** 
-  - This command re-starts the execution of a program which was
+This command re-starts the execution of a program which was
 halted by a STOP or END statement or the <RUN/STOP> key being pressed.
 The program will re-start at the exact place from which it left off.
 
