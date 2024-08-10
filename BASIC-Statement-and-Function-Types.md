@@ -21,6 +21,7 @@ A key point is that _MX_ _BASIC_ and earlier run on the original Aquarius hardwa
 - BASIC flow control statement
 - BASIC system function
 - BASIC system statement
+- BASIC variable statement
 - Extended BASIC I/O statement
 - USB BASIC disk statement
 - USB BASIC string function
