@@ -40,3 +40,22 @@
     PRINT ATN(1)
 
 > Prints ~π/4 ( replace with actual value returned from AQ+ )~
+
+
+# COS
+
+**TYPE:** [_BASIC_ arithmetic function](BASIC-Statement-and-Function-Types)
+
+**FORMAT:** COS ( _float_ )
+
+**Action:** 
+
+This mathematical function calculates the cosine of the number,
+where the number is an angle in radians.
+
+***Examples:***
+
+```
+10 PRINT COS(0)
+20 X = COS(Y* {pi} /180) : REM CONVERT DEGREES TO RADIANS
+```
