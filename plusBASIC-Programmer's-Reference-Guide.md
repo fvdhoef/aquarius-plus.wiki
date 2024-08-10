@@ -21,11 +21,11 @@
  - **[CALL](BASIC-CALL-Statement)** - Execute machine language routine at address, optionally passing arguments into the associated registers.
  - **[CD](plusBASIC-CD-Statement#cd) and [CD$](plusBASIC-CD-Statement#cd-1)** - Set or display, and return current directory.
  - **[CHR$()](BASIC-CHR$-Function)** - Convert ASCII value to string.
- - :bangbang:**CIRCLE** - Not implemented
+ - :x:**CIRCLE** - Not implemented
  - **[CLEAR](BASIC-CLEAR-Statement)** - Clear BASIC workspace or array data.
  - **CLEAR BITMAP** - Clear bloxel or bitmap screens.
  - **[CLOAD](BASIC-CLOAD-Statement) and CSAVE** - Load, verify or save program or load array data from or to cassette.
- - :bangbang: **CLOSE** - _Not implemented_
+ - :x: **CLOSE** - _Not implemented_
  - **[CLS](BASIC-CLS-Statement)** - Clear the text screen.
  - **[COLOR](BASIC-COLOR-Statement-and-Function)** - Set or return default bitmap colors.
  - **[COMPARE()](BASIC-COMPARE-Function)** - Compare numeric arrays or blocks of memory.
@@ -41,10 +41,10 @@
  - **[DEF RGBLIST](BASIC-DEF-RGBLIST-Statement)** - Create a string list of RGB values.
  - **[DEF SPRITE](BASIC-DEF-SPRITE-Statement)** - Create a sprite definition.
  - **[DEF TILELIST](BASIC-DEF-TILELIST-Statement)** - Create a string list of palatte indexes.
- - :bangbang: **DEF USR** - _Not implemented_
+ - :x: **DEF USR** - _Not implemented_
  - **DIM** - Create and allocates one or more arrays.
  - **DIR** - Display disk directory.
- - :bangbang: **EDIT** - _Not implemented_
+ - :x: **EDIT** - _Not implemented_
  - **END** - Terminate program execution.
  - **ERASE** - Remove array from memory.
  - **EVAL()** - Evaluate expression in string.
@@ -71,27 +71,27 @@
  - **[KEY()](BASIC-KEY-Function)** - Check if key is currently pressed.
  - **LEN()** - Return length of string.
  - **LET** - Define and assigns value to variable.
- - :bangbang: **LINE, LINEH, and LINEV** - Not implemented
+ - :x: **LINE, LINEH, and LINEV** - Not implemented
  - **LIST and LLIST** - Print program lines to screen or printer.
  - **[LOAD](BASIC-LOAD-Statement)** - Load BASIC program, binary file, or array data into memory.
- - :bangbang: **LOAD BITMAP** - _Not implemented_
+ - :x: **LOAD BITMAP** - _Not implemented_
  - **LOAD DIR** - Load disk directory into string array.
  - **[LOAD FNKEYS](BASIC-LOAD-FNKEYS-Statement)** - Load function key definitions from file.
  - **[LOAD PALETTE](BASIC-LOAD-PALETTE-Statement)** - Load file data ino palette.
  - **LOAD PT3** - Load PT3 track into PT player buffer.
  - **LOAD SCREEN** - Load file data screen.
- - :bangbang: **LOAD TILEMAP** - _Not implemented_
+ - :x: **LOAD TILEMAP** - _Not implemented_
  - **[LOCATE](BASIC-LOCATE-Statement)** - Move text cursor to specified position.
  - **LOG()** - Return natural logarithm of argument.
  - **LOOP PT3** - Play specified or previously loaded PT3 track repeatedly.
  - **LPOS** - Return current column position of printer.
- - :bangbang:**MENU** - Not implemented
+ - :x:**MENU** - Not implemented
  - **MID$(), LEFT$(), and RIGHT$()** - Return or replace substring.
  - **MKDIR** - Create directory.
  - **MOUSEB, MOUSEW, MOUSEX, and MOUSEY** - Return mouse button status, wheel delta, and position.
  - **NEW** - Delete program and clears all variables.
  - **[ON GOSUB, ON GOTO, and ON ERROR](BASIC-ON-Statement)** - Branch to line or subroutine specified by expression or error condition.
- - :bangbang: **OPEN** - _Not implemented_
+ - :x: **OPEN** - _Not implemented_
  - **[PAD$()](BASIC-PAD-Function)** - Return padded string.
  - **[PAUSE](BASIC-PAUSE-Statement)** - Halt program execution until key is pressed.
  - **PAUSE PT3** - Pause currently playing PT3 track.
@@ -117,17 +117,17 @@
  - **RESET PALETTE** - Reset palette to default RGB values.
  - **RESET SCREEN** - Reset current text screen to default settings.
  - **RESTORE** - Reset READ/DATA pointer to beginning of program or specified line.
- - :bangbang: **RESTORE BITMAP|TILEMAP|PALETTE _palette_{,...}** - _Not implemented_
+ - :x: **RESTORE BITMAP|TILEMAP|PALETTE _palette_{,...}** - _Not implemented_
  - **RETURN** - Resume program execution after GOSUB, optionally returning results.
  - **[RGB$()](BASIC-RGB-Function)** - Return string representing a single palette entry
  - **RND()** - Return new or previous psuedo-random number or seeds the random number generator.
  - **RUN** - Execute current basic program or load and execute program, cartridge image, or FPGA core.
  - **[SAVE](BASIC-SAVE-Statement)** - Write BASIC program, memory, or array data to file.
- - :bangbang: **SAVE BITMAP** - _Not implemented_
+ - :x: **SAVE BITMAP** - _Not implemented_
  - **SAVE FNKEYS _filespec_** - Save function key definitions to file.
  - **[SAVE PALETTE](BASIC-SAVE-PALETTE-Statement)** - Save palette contents to file.
- - :bangbang: **SAVE SCREEN** - _Not implemented_
- - :bangbang: **SAVE TILEMAP** - _Not implemented_
+ - :x: **SAVE SCREEN** - _Not implemented_
+ - :x: **SAVE TILEMAP** - _Not implemented_
  - **[SCREEN](BASIC-SCREEN-Statement)** - Set screen mode.
  - **SET CHRDEF and GETCHRDEF()** - Redifine character or get character definition.
  - **[SET COLOR](BASIC-SET-COLOR-Statement)** - Enable or disable color printing mode
@@ -144,7 +144,7 @@
  - **SOUND ()** - Generate a tone through the television speaker.
  - **SPLIT and JOIN** - Split delimited string into string array elements and vice-versa.
  - **SQR()** - Return square root of argument.
- - :bangbang: **STASH BITMAP|TILEMAP|PALETTE _palette_{,...}** - _Not implemented_
+ - :x: **STASH BITMAP|TILEMAP|PALETTE _palette_{,...}** - _Not implemented_
  - **STASH SCREEN, RESTORE SCREEN, and SWAP SCREEN** - Copy current text screen to or from or swap with respective screen buffer.
  - **STOP** - Interrupt program execution.
  - **STOP PT3** - Stop currently playing PT3 track.
@@ -165,4 +165,4 @@
  - **VAL()** - Convert ASCII string to floating point number.
  - **VARPTR()** - Return address of variable, array element, or array
  - **VER() and VER$()** - Return System or plusBASIC version as integer or printable string.
- - :bangbang: **WRITE** - _Not implemented_
+ - :x: **WRITE** - _Not implemented_
