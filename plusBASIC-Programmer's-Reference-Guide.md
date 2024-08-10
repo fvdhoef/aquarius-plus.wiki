@@ -21,7 +21,7 @@
  - **[CALL](BASIC-CALL-Statement)** - Execute machine language routine at address, optionally passing arguments into the associated registers.
  - **[CD](plusBASIC-CD-Statement#cd) and [CD$](plusBASIC-CD-Statement#cd-1)** - Set or display, and return current directory.
  - **[CHR$()](BASIC-CHR$-Function)** - Convert ASCII value to string.
- - :x:**CIRCLE** - Not implemented
+ - :x: **CIRCLE** - Not implemented
  - **[CLEAR](BASIC-CLEAR-Statement)** - Clear BASIC workspace or array data.
  - **CLEAR BITMAP** - Clear bloxel or bitmap screens.
  - **[CLOAD](BASIC-CLOAD-Statement) and CSAVE** - Load, verify or save program or load array data from or to cassette.
@@ -85,7 +85,7 @@
  - **LOG()** - Return natural logarithm of argument.
  - **LOOP PT3** - Play specified or previously loaded PT3 track repeatedly.
  - **LPOS** - Return current column position of printer.
- - :x:**MENU** - Not implemented
+ - :x: **MENU** - Not implemented
  - **MID$(), LEFT$(), and RIGHT$()** - Return or replace substring.
  - **MKDIR** - Create directory.
  - **MOUSEB, MOUSEW, MOUSEX, and MOUSEY** - Return mouse button status, wheel delta, and position.
