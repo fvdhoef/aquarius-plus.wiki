@@ -40,3 +40,38 @@ Type the command PRINT C to see how far the Aquarius has gotten.
 Then use CONT to resume from where the Aquarius left off.
 
 ---
+
+[ insert descriptive overview  of basic flow control mechanisms ]
+
+# CONT
+
+**TYPE:** [BASIC flow control command](BASIC-Statement-and-Function-Types)
+
+---
+
+**FORMAT:** END
+
+**Action:** 
+
+Action: This finishes a program's execution and displays the `Ok`
+message, returning control to the person operating the computer. There
+may be any number of `END` statements within a program. While it is not
+necessary to include any `END` statements at all, it is recommended that
+a program does conclude with one, rather than just running out of lines.
+
+The `END` statement is similar to the `STOP` statement. The only difference
+is that STOP causes the computer to display the message `BREAK IN LINE XX`
+and `END` just displays `Ok`. Both statements allow the computer to resume
+execution by typing the CONT command.
+
+_EXAMPLES of END Statement:_
+
+```
+10 PRINT"DO YOU REALLY WANT TO RUN THIS PROGRAM"
+20 INPUT A$
+30 IF A$ = "NO" THEN END
+40 REM REST OF PROGRAM . . .
+999 END
+```
+
+---
