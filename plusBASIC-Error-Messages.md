@@ -10,5 +10,7 @@ The varies error messages one may encounter from plusBASIC will be documented he
 
 - `Duplicate Definition error` -- Attempt to dimension an array variable that has already been dimensioned.
 
+- `Overflow error` -- The calculation generated a result too large to be represented by the floating-point variable.
+
 - `Undefined line number error` -- The BASIC interpreter encountered an out of sequence line number.  While line numbers may be discontiguous, they must always increase.  Check that there are none out of order.
 
