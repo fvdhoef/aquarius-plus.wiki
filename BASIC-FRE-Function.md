@@ -5,8 +5,9 @@
 **FORMAT:** FRE ( _number_ )
 
 **Action:** Returns the amount of RAM available to a BASIC program and its variables. 
-  - The resul
   - The expression in parentheses can have any numeric value, and it is not used in the calculation.
+  - Returns an integer in the range of -32768 through 32767.
+    - Use the formula `FRE(0) - (FRE(0) < 0)* 65536` to convert this to a positive number.
   - If a program tries to use more space than is available, [Out of memory](plusBASIC-Error-Messages) results.
 
 ***Examples:***
@@ -33,18 +34,9 @@
 ***
 _plusBASIC v0.22y enhancement_
 
-**FORMAT:** FRE ( _arg_ )
-
- - FRE ( 0 )
-   - Action: Returns the number of bytes in memory not being used by BASlC.
- - FRE ( 1 )
-   - Action: Returns the total size of string space (as set by the first argument of CLEAR).
- - FRE ( 2 ) 
-   - Action: Returns the top of BASIC memory (as set by the second argument of CLEAR).
- - FRE ( 3 ) 
-   - Action: Returns the top of user memory (the highest value allowed for CLEAR).
- - FRE ( *string* )
-   - Action: Forces a garbage collection before returning the number of free bytes of string space. 
-     - BASIC will not initiate garbage collection until all free memory has been used up. 
-     - Therefore, using FRE("") periodically will result in shorter delays for each garbage collection.
-  - Any other argument returns an FC error.
+**FORMAT:** FRE ( _number_ )
+ - If _number_ < 0, works as above, but always returns a positive number.
+ - If _number_ = 0, works as above.
+ - If _number_ = 1, returns the total size of string space (as set by the first argument of CLEAR).
+ - If _number_ = 1, returns the top of BASIC memory (as set by the second argument of CLEAR).
+ - Any other numeric argument results in [Illegal quantity](plusBASIC-Error-Messages).
