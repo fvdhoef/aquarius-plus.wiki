@@ -23,7 +23,7 @@
  - **[CHR$()](BASIC-CHR$-Function)** - Convert ASCII value to string.
  - :x: **CIRCLE** - Not implemented
  - **[CLEAR](BASIC-CLEAR-Statement)** - Clear BASIC workspace or array data.
- - **CLEAR BITMAP** - Clear bloxel or bitmap screens.
+ - :warning: **CLEAR BITMAP** - Clear bloxel or bitmap screens.
  - **[CLOAD](BASIC-CLOAD-Statement) and CSAVE** - Load, verify or save program or load array data from or to cassette.
  - :x: **CLOSE** - _Not implemented_
  - **[CLS](BASIC-CLS-Statement)** - Clear the text screen.
