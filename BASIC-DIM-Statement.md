@@ -25,7 +25,7 @@ above, or of strings or integer numbers. If the variables are other than
 normal numeric, use the $ or % signs after the variable name to indicate
 string or integer variables,
 
-:warning: _If an array referenced in a program was never DiMensioned, it is
+:warning: _If an array referenced in a program was never DIMensioned, it is
 automatically dimensioned to 11 elements in each dimension used in the
 first reference._ :warning:
 
