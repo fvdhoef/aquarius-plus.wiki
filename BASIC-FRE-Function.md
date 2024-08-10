@@ -16,7 +16,8 @@ the calculation.
 :warning: NOTE: If the result of FRE is negative, add 65536 to the FRE number to 
 get the number of bytes available in memory. 
 
-:thought_ballon: 
+:thought_balloon: 
+
 Aquarius<sup>+</sup> : This is the memory available and visible to _plusBASIC_ and does not include memory beyond the 64k address space boundary.
 
 The following always tells you the current available RAM:
