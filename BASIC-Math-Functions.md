@@ -60,3 +60,27 @@ where the number is an angle in radians.
 10 PRINT COS(0)
 20 X = COS( Y * 3.14159 / 180 ) : REM CONVERT DEGREES TO RADIANS
 ```
+
+---
+
+# EXP
+
+**TYPE:** [_BASIC_ Function - Numeric](BASIC-Statement-and-Function-Types)
+
+**FORMAT:** EXP ( _number_ )
+
+**Action:** 
+
+Action: This mathematical function calculates the [constant e
+(2.71828)](https://en.wikipedia.org/wiki/E_(mathematical_constant))
+raised to the power of the number given. A value greater
+than :warning: **FIGURE OUT NUMBER** :warning: causes an [?OV Error](plusBASIC-Error-Messages) to occur.
+
+***EXAMPLES of EXP Function:***
+
+```
+10 PRINT EXP ( 1 )
+20 X = Y * EXP ( Z * Q )
+```
+
+---
