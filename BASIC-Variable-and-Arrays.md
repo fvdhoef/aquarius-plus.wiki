@@ -33,7 +33,7 @@ Illegal variable names
 ### _plusBASIC enhancement (v0.17)_
 
 A one or two character variable name may be followed with a tilde `~` followed by a series of letters, digits or tildes (and optional `$`).
-This series can include keywords, so space is required between a numeric tilde variable and following `AND` or `OR` operator.
+This series can include keywords, so space is required between a numeric tilde variable and following `AND` or `OR` operator.  :warning: The tilde notation does not work with arrays. :warning:
 
 ## Floating-point and String Arrays
 
