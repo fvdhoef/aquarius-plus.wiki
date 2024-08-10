@@ -42,7 +42,7 @@
  - **[DEF SPRITE](BASIC-DEF-SPRITE-Statement)** - Create a sprite definition.
  - **[DEF TILELIST](BASIC-DEF-TILELIST-Statement)** - Create a string list of palatte indexes.
  - :x: **DEF USR** - _Not implemented_
- - **DIM** - Create and allocates one or more arrays.
+ - **[DIM](BASIC-DIM-Statement)** - Create and allocates one or more arrays.
  - **DIR** - Display disk directory.
  - :x: **EDIT** - _Not implemented_
  - **END** - Terminate program execution.
