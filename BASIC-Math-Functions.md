@@ -51,7 +51,7 @@
 
 **Action:** 
 
-This mathematical function calculates the cosine of the number,
+This mathematical function calculates the [cosine](https://en.wikipedia.org/wiki/Sine_and_cosine) of the number,
 where the number is an angle in radians.
 
 ***Examples:***
