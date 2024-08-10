@@ -8,7 +8,7 @@ The varies error messages one may encounter from plusBASIC will be documented he
 
 - `No disk error` -- There is no SD Card present in the system.
 
-- `REDIM'D ARRAY error` -- 
+- `Duplicate Definition error` -- Attempt to dimension an array variable that has already been dimensioned.
 
 - `Undefined line number error` -- The BASIC interpreter encountered an out of sequence line number.  While line numbers may be discontiguous, they must always increase.  Check that there are none out of order.
 
