@@ -2,7 +2,7 @@
 
 # CONT
 
-**TYPE:** [BASIC flow control command](BASIC-Statement-and-Function-Types)
+**TYPE:** [BASIC Command - Flow Control](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** CONT
 
@@ -43,7 +43,7 @@ Then use CONT to resume from where the Aquarius left off.
 
 # END
 
-**TYPE:** [BASIC flow control command](BASIC-Statement-and-Function-Types)
+**TYPE:** [BASIC Statement - Flow Control](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** END
 
