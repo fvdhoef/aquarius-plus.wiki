@@ -45,7 +45,7 @@
  - **[DIM](BASIC-DIM-Statement)** - Create and allocates one or more arrays.
  - **[DIR](plusBASIC-DIR-Statement)** - Display disk directory.
  - :x: **EDIT** - _Not implemented_
- - **END** - Terminate program execution.
+ - **[END](BASIC-Flow-Control-Commands#end)** - Terminate program execution.
  - **ERASE** - Remove array from memory.
  - **EVAL()** - Evaluate expression in string.
  - **EXP()** - Return argument to the power of mathematical constant _e_.
