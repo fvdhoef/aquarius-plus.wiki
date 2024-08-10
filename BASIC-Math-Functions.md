@@ -58,5 +58,5 @@ where the number is an angle in radians.
 
 ```
 10 PRINT COS(0)
-20 X = COS(Y* {pi} /180) : REM CONVERT DEGREES TO RADIANS
+20 X = COS( Y * 3.14159 / 180 ) : REM CONVERT DEGREES TO RADIANS
 ```
