@@ -46,7 +46,7 @@
  - **[DIR](plusBASIC-DIR-Statement)** - Display disk directory.
  - :x: **EDIT** - _Not implemented_
  - **[END](BASIC-Flow-Control-Commands#end)** - Terminate program execution.
- - **ERASE** - Remove array from memory.
+ - :warning: **ERASE** - Remove array from memory.
  - **EVAL()** - Evaluate expression in string.
  - **EXP()** - Return argument to the power of mathematical constant _e_.
  - **FILEDIR$() and FILEEXT$()** - Extract path or extension from filespec.
