@@ -74,7 +74,7 @@ where the number is an angle in radians.
 Action: This mathematical function calculates the [constant e
 (2.71828)](https://en.wikipedia.org/wiki/E_(mathematical_constant))
 raised to the power of the number given. A values greater
-than approximately 87.33656 cause an [Overflow Error](plusBASIC-Error-Messages) to occur.
+than approximately 87.33655 cause an [Overflow Error](plusBASIC-Error-Messages) to occur.
 
 ***EXAMPLES of EXP Function:***
 
