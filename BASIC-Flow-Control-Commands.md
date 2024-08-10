@@ -1,4 +1,4 @@
-[ insert description examples of basic flow control mechanisms ]
+[ insert descriptive overview  of basic flow control mechanisms ]
 
 # CONT
 
