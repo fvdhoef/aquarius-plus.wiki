@@ -4,8 +4,6 @@
 
 **TYPE:** [BASIC flow control command](BASIC-Statement-and-Function-Types)
 
----
-
 **FORMAT:** CONT
 
 **Action:** 
@@ -46,8 +44,6 @@ Then use CONT to resume from where the Aquarius left off.
 # END
 
 **TYPE:** [BASIC flow control command](BASIC-Statement-and-Function-Types)
-
----
 
 **FORMAT:** END
 
