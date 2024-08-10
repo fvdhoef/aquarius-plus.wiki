@@ -15,7 +15,7 @@ is zero, and the highest is the number given in the DIM statement, which
 has a maximum of 32767.
 
 The DIM statement _must_ be executed once and only once for each array.
-A [REDIM'D ARRAY error](plusBASIC-Error-Messages) occurs if this line is re-executed. Therefore,
+A [Duplicate Definition error](plusBASIC-Error-Messages) occurs if this line is re-executed. Therefore,
 most programs perform all DIM operations at the very beginning.
 
 There may be any number of dimensions and *255 subscripts* in an array,
