@@ -48,7 +48,7 @@
  - **[END](BASIC-Flow-Control-Commands#end)** - Terminate program execution.
  - :warning: **ERASE** - Remove array from memory.
  - :warning: **EVAL()** - Evaluate expression in string.
- - **EXP()** - Return argument to the power of mathematical constant _e_.
+ - **[EXP()](BASIC-Math-Functions#exp)** - Return argument to the power of mathematical constant _e_.
  - **FILEDIR$() and FILEEXT$()** - Extract path or extension from filespec.
  - **FILL** - Fill block of memory.
  - **FILL BITMAP** - Fill bitmap screen with specified color(s).
