@@ -60,7 +60,7 @@ _EXAMPLE of FOOTBALL SCORE-KEEPING Using DIM:_
 160 NEXT
 ```
 
-:thought_balloon: CALCULATING MEMORY USED BY DIM:
+:notebook: CALCULATING MEMORY USED BY DIM:
 ```
 3 bytes for the array descriptor
 2 bytes for each dimension
