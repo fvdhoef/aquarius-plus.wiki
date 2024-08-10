@@ -14,6 +14,12 @@
 
 ## plusBASIC Statements and Functions ##
 
+:x: denotes functions and statements that have not yet been implemented.
+
+:warning: denotes functions and statements that require detailed documentation created.
+
+Note:  This is a work in progress.  Please mind the dust while we flesh out these reference materials.
+
  - **[ABS()](BASIC-Math-Functions#abs)** - Return absolute value of expression.
  - **[ARGS, ARGS$(), and GET ARGS](BASIC-ARGS-Statements-and-Functions)** - Pass arguments into RUN or GOSUB.
  - **[ASC()](BASIC‐ASC‐Function)** and **[ASC$()](BASIC‐ASC$‐Function)** - Convert string to ASCII code or Convert hex_string to an ASCII string.
