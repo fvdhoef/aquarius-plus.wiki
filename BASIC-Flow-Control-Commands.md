@@ -34,7 +34,7 @@ _Examples:_
 This program calculates the value of PI. RUN this program, and after
 a short while hit the <RUN/STOP> key. You will see the display:
                
-  BREAK IN 20  *NOTE: Might be different number.*
+  `BREAK IN 20`  *NOTE: Might be different number.*
 
 Type the command PRINT C to see how far the Aquarius has gotten.
 Then use CONT to resume from where the Aquarius left off.
