@@ -29,7 +29,7 @@
  - **[CLS](BASIC-CLS-Statement)** - Clear the text screen.
  - **[COLOR](BASIC-COLOR-Statement-and-Function)** - Set or return default bitmap colors.
  - **[COMPARE()](BASIC-COMPARE-Function)** - Compare numeric arrays or blocks of memory.
- - **[CONT](BASIC-Flow-Control-Commands)** - Resume program execution after STOP, Ctrl-C/Escape, or error.
+ - **[CONT](BASIC-Flow-Control-Commands#cont)** - Resume program execution after STOP, Ctrl-C/Escape, or error.
  - **[COPY](BASIC-COPY-Statement)** - Copy text screen to serial printer or bytes from one block of memory to another.
  - **COS()** - Return cosine of argument.
  - **DATA** - Define data for `READ` statement.
