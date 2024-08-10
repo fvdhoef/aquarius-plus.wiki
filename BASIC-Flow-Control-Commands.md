@@ -39,8 +39,6 @@ Then use CONT to resume from where the Aquarius left off.
 
 ---
 
-[ insert descriptive overview  of basic flow control mechanisms ]
-
 # END
 
 **TYPE:** [BASIC Statement - Flow Control](BASIC-Statement-and-Function-Types)
