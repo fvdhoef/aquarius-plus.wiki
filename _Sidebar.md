@@ -23,7 +23,6 @@
 ### [Developers](Developer-Guide)
   - plusBASIC
     - [plusBASIC QuickRef](plusBASIC-Quick-Reference)
-    - [plusBASIC User Guide](plusBASIC-User-Guide)
     - [plusBASIC Programmer's Reference Guide](plusBASIC-Programmer's-Reference-Guide)
     - [plusBASIC Tutorials](plusBASIC-Tutorials)
     - [plusBASIC Statement and Function Types](BASIC-Statement-and-Function-Types)
