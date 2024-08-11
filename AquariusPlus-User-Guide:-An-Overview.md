@@ -16,11 +16,9 @@ At the time, **Radofin** was the primary manufacturer of the popular **Intellivi
 **Mattel** and **Radofin** entered into an agreement to develop and release **CHECKERS** as the **Mattel Electronics Aquarius Home Computer System**. The system was engineered and prepped for manufacturing in 1982. Units were teased at the **International Toy Fair** in early 1983, with a full announcement and roll-out on June 5, 1983 at the **Consumer Electronics Show** in Chicago. Most of the system hardware components were available to consumers by July of that year, along with a dozen software titles on cartridge. Here were the system features:
 
 * Zilog Z80 processor running at ~3.8Mhz
-* 4k of onboard RAM
-* 1k of Character RAM 
-* 1k of Color RAM
-* Expansion bus for ROMs and RAM
-* RF Modulator for video out
+* 4k of onboard RAM: 1k of Character RAM + 1k of Color RAM + 2k of Program RAM
+* Expansion bus for ROMs and RAM
+* RF Modulator for video out
 * Chicklet-style keyboard with 50 rubber keys
 * Printer and Data Recorder ports
 * PLA1 and PLA2 for system management
@@ -37,9 +35,7 @@ In short, **Mattel Electronics** was decimated by the ensuing home video game cr
 Decades later, **Frank van den Hoef** and **Sean Harrington** developed the **Aquarius<sup>+</sup>**, an update to the **Mattel Aquarius**, designed to overcome the limitations of the original platform. It featured:
 
 * Zilog Z80 processor running at ~3.8Mhz + Turbo mode
-* 512kb of paged RAM in four 16k banks
-* 2k of Character RAM
-* 2k of Color RAM
+* 512kb of paged RAM in four 16k banks, including 2k of Character RAM and 2k of Color RAM
 * Legacy expansion bus, controller, printer, and cassette ports
 * VGA output with sprites, bitmaps, tiles, & 80 column mode
 * USB port for keyboard + mouse input
