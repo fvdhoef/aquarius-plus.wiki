@@ -34,7 +34,7 @@ In short, **Mattel Electronics** was decimated by the ensuing home video game cr
 ### Aquarius<sup>+</sup> ###
 Decades later, **Frank van den Hoef** and **Sean Harrington** developed the **Aquarius<sup>+</sup>**, an update to the **Mattel Aquarius**, designed to overcome the limitations of the original platform. It featured:
 
-* Zilog Z80 processor running at ~3.8Mhz + Turbo mode
+* Zilog Z80 processor running at ~3.8Mhz or ~7.6Mhz Turbo mode
 * 512kb of paged RAM in four 16k banks, including 2k of Character RAM and 2k of Color RAM
 * Legacy expansion bus, controller, printer, and cassette ports
 * VGA output with sprites, bitmaps, tiles, & 80 column mode
