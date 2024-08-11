@@ -17,7 +17,7 @@ At the time, **Radofin** was the primary manufacturer of the popular **Intellivi
 
 * Zilog Z80 processor running at ~3.8Mhz
 * 4k of onboard RAM: 1k of Character RAM + 1k of Color RAM + 2k of Program RAM
-* Expansion bus for ROMs and RAM
+* Expansion bus for ROMs and additional RAM
 * RF Modulator for video out
 * Chicklet-style keyboard with 50 rubber keys
 * Printer and Data Recorder ports
