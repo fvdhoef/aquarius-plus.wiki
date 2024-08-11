@@ -13,7 +13,19 @@ In late 1981, **Radofin Electronics** in partnership with **ASTEC** designed a l
 At the time, **Radofin** was the primary manufacturer of the popular **Intellivision** video game system by **Mattel Electronics** (with components sourced from **ASTEC**), and also manufactured rebranded versions of the system for Sears and Radio Shack. After a very productive quarterly sales & manufacturing meeting with Mattel after the 1981 holiday season, **Radofin** took the opportunity to present the **CHECKERS** and **CHESS** concepts. **Mattel** had toyed with the idea of entering the home computer market for years, even revealing a flashy "Home Computer" add-on for the **Intellivision** that was never released, but which became a point of contention with consumers and the Federal Trade Commission.
 
 ### Mattel Aquarius ###
-**Mattel** and **Radofin** entered into an agreement to develop and release **CHECKERS** as the **Mattel Electronics Aquarius Home Computer System**. The system was engineered and prepped for manufacturing in 1982. Units were teased at the **International Toy Fair** in early 1983, with a full announcement and roll-out on June 5, 1983 at the **Consumer Electronics Show** in Chicago. Most of the system hardware components were available to consumers by July of that year, along with a dozen software titles on cartridge.
+**Mattel** and **Radofin** entered into an agreement to develop and release **CHECKERS** as the **Mattel Electronics Aquarius Home Computer System**. The system was engineered and prepped for manufacturing in 1982. Units were teased at the **International Toy Fair** in early 1983, with a full announcement and roll-out on June 5, 1983 at the **Consumer Electronics Show** in Chicago. Most of the system hardware components were available to consumers by July of that year, along with a dozen software titles on cartridge. Here were the system features:
+
+* Zilog Z80 processor running at ~3.8Mhz
+* 4k of onboard RAM
+* 1k of Character RAM 
+* 1k of Color RAM
+* Expansion bus for ROMs and RAM
+* RF Modulator for video out
+* Chicklet-style keyboard with 50 rubber keys
+* Printer and Data Recorder ports
+* PLA1 and PLA2 for system management
+* TEA1002 video chip
+* 8k SYSTEM ROM
 
 The first signs of trouble were reports from retailers in early August 1983 of weak sales. It was still over a month before holiday sales would kick into high gear, but **Radofin** executives were summoned to **Mattel Electronics** headquarters in El Segundo, California to discuss options. That same week, a wave of layoffs at **Mattel Electronics** had been announced, and as the **Radofin** team waited in the lobby, they witnessed employee after employee escorted from the building, each carrying a box of personal items.
 
@@ -23,14 +35,18 @@ In short, **Mattel Electronics** was decimated by the ensuing home video game cr
 
 ### Aquarius<sup>+</sup> ###
 Decades later, **Frank van den Hoef** and **Sean Harrington** developed the **Aquarius<sup>+</sup>**, an update to the **Mattel Aquarius**, designed to overcome the limitations of the original platform. It featured:
-* Modern, flexible video solution that supported bitmapped graphics, sprites, and tiles, delivered through clean VGA output
-* Dual AY sound chips (virtual) for six sound voices
+
+* Zilog Z80 processor running at ~3.8Mhz + Turbo mode
 * 512kb of paged RAM in four 16k banks
-* Reworked SYSROM and programmable CHARROM
-* Integrated SD card and commands (remove dependency on cassette loading)
-* Wi-Fi connectivity for Internet access
-* Bluetooth connectivity for modern game controllers
-* Backward compatibility with existing Aquarius hardware and software
+* 2k of Character RAM
+* 2k of Color RAM
+* Legacy expansion bus, controller, printer, and cassette ports
+* VGA output with sprites, bitmaps, tiles, & 80 column mode
+* USB port for keyboard + mouse input
+* SD card for high-speed data storage and retrieval
+* Spartan 6 FPGA for system devices (sound, IO, etc.)
+* ESP32 S3 with WiFi and Bluetooth connectivity
+* OTA system updates delivered wirelessly
 
 Prototypes were manufactured in early 2023, and the project was opened to users on June 5, 2023, the 40th anniversary of the release of the original **Aquarius** computer. In August 2023, **Curtis F Kaylor** joined the development team to work on **plusBASIC**, detailed below.
 
