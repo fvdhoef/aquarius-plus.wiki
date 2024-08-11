@@ -37,12 +37,13 @@ As enthusiasm for the **Aquarius<sup>+</sup>** grows, it is important to acknowl
 * **Sean Harrington** - **Aquarius<sup>+</sup>** system evangelist, contributing editor of the **plusBASIC User Guide**, cheerleader, and sometimes developer
 
 ## Colophon ##
-This section describes the processes, standards, and accommodations used in editing this document:
-* The primary goal of this document is to create a thorough introductory guide for users new to the **Aquarius<sup>+</sup>**.
+This section describes the processes, standards, and accommodations used in editing this document.
+
+***The primary goal of this document is to create a thorough introductory guide for users new to the **Aquarius<sup>+</sup>**.***
 * The page **title** for all subsequent pages in this guide shall use **"AquariusPlus User Guide: "** as a prefix:
   * This is done because the Wiki engine cannot save/display the **+** symbol correctly as part of the page name.
   * For example, a page on **sprites** would be titled `AquariusPlus User Guide: Sprites`
-  * The inline LINK to the previous example would be `[Aquarius<sup>+</sup> User Guide: Sprites](AquariusPlus-User-Guide%3A-Sprites)`
+  * The inline LINK to the previous example would be `[Aquarius<sup>+</sup> User Guide: Sprites](AquariusPlus-User-Guide%3A-Sprites)`. Note that the `COLON` must be replaced with `%3A` in the link, due to the way GH Wiki delimits text.
 * For key Aquarius<sup>+</sup> **terms** that are mentioned in the body of a page which have no corresponding links to other pages, use the following markdown examples as a guide:
   * **Aquarius<sup>+</sup>** = `**Aquarius<sup>+</sup>**`
   * **Aquarius<sup>+</sup> User Guide** = `**Aquarius<sup>+</sup> User Guide**`
