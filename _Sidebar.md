@@ -6,7 +6,7 @@
   - [Quick Start](Quick-Start)
     - [Standard Edition](Quick-Start)
     - [Mini Edition](Quick-Start-Mini)
-  - [Aquarius+ User Guide](AquariusPlus-User-Guide)
+  - [Aquarius<sup>+</sup> User Guide](AquariusPlus-User-Guide)
   - Hardware
     - [Keyboard](Keyboard)
     - [Wi-Fi Configuration and Capabilities](Wi%E2%80%90Fi)
