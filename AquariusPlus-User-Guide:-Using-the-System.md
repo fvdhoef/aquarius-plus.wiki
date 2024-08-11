@@ -3,7 +3,7 @@
 ## Command Line ##
 The **Aquarius<sup>+</sup>** has a handful of methods by which a user can interact with it. There is the keyboard, the mouse, SD card reader, game controllers... even the built-in Wi-Fi connector can be used to [interact with the system](Wi%E2%80%90Fi#file-server-webdav). But let's focus on the keyboard, the most common method used in controlling **plusBASIC**.
 
-When the **Aquarius<sup>+</sup>** starts up, a flashing message appears:
+When the **Aquarius<sup>+</sup>** starts up, the text below appears on a flashing background:
 
 ```
          BASIC
