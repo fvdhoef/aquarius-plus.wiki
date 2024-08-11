@@ -5,7 +5,7 @@
 **FORMAT:** FRE ( _number_ )
 
 **Action:** Returns the amount of RAM available to a BASIC program and its variables. 
-  - The expression in parentheses can have any numeric value, and it is not used in the calculation.
+  - In Aquarius BASIC and plusBASIC prior to v0.22y, the value of _number_ does not affect the result (see below for more).
   - Returns an integer in the range of -32768 through 32767 (see below for more options).
   - If a program tries to use more space than is available, [Out of memory](plusBASIC-Error-Messages) results.
 
