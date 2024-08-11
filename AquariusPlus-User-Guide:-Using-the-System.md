@@ -10,9 +10,9 @@ When the **Aquarius<sup>+</sup>** starts up, the text below appears on a flashin
 
 Press RETURN key to start
 ```
-This is an invitation from the system letting you know it's waiting for you to begin. Very polite, right?
+This is an invitation from the system letting you know it's waiting for you to begin. Very polite, right? So let's do what it's asking and press the `RETURN` key. 
 
-So let's do what it's asking and press the **ENTER/RETURN** key. The screen changes to a light blue/cyan, and displays the message below... or something very similar, depending on the version you're using or how your system is configured...
+Now, the keyboard that you're using with the **Aquarius<sup>+</sup>** probably doesn't have a `RETURN` key, but it probably does have an `ENTER` key. For inclusivity, we'll refer to it as the **ENTER/RETURN** from now on. The screen changes to a light blue/cyan, and displays the message below... or something very similar, depending on the version you're using or how your system is configured...
 
 ```
 Copyright © 1982 by Microsoft inc. S3
