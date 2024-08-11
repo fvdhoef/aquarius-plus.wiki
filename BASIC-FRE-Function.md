@@ -35,6 +35,7 @@ _plusBASIC v0.22y enhancement_
 
 **FORMAT:** FRE ( _number_ )
  - If _number_ < 0, works as above, but always returns a positive number.
+   - This is preferred over using FRE(0).
  - If _number_ = 0, works as above.
  - If _number_ = 1, returns the total size of string space (as set by the first argument of CLEAR).
  - If _number_ = 2, returns the top of BASIC memory (as set by the second argument of CLEAR).
