@@ -29,7 +29,7 @@ But until we are familiar with the commands the system understands, we'll likely
 When interacting with a **Command Line**-based system like the **Aquarius<sup>+</sup>**, there are mundane tasks that need to be completed quickly, without writing an entire program to execute them. This is known as **Immediate Mode**, where commands are entered in a single line with no **line numbers** preceding them.
 
 To begin we'll perform two tasks:
-* The first is the `FRE(0)` command, which returns the amount of **FRE**e RAM available for a BASIC program. It is just a number, so to show it on the screen, we have to tell the system to display it by including the `PRINT` command in front of it.
+* The first is the `FRE(0)` command, which returns the amount of **FRE**e RAM available for a BASIC program. It is just a number, so by itself, the system doesn't know what to do with it... there is a **noun** but no **verb** in the request... so to tell the **Aquarius<sup>+</sup>** to **display** it, we type the `PRINT` command (and a `SPACE`) in front of `FRE(0)`.
 * Next is the command to list the contents of the current **DIR**rectory on the SD card, `DIR`. It's job is to display the contents of a directory  (sometimes called a **folder**) to the screen, so we don't have to add the `PRINT` command in front of it... in fact, the **Aquarius<sup>+</sup>** will complain if we do!
 
 So, here are our two commands, each typed in on a line of its own, followed by an ENTER/RETURN:
