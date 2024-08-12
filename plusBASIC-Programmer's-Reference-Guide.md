@@ -55,7 +55,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :warning: **ERASE** - Remove array from memory.
  - :warning: **EVAL()** - Evaluate expression in string.
  - **[EXP()](BASIC-Math-Functions#exp)** - Return argument to the power of mathematical constant _e_.
- - **FILEDIR$() and FILEEXT$()** - Extract path or extension from filespec.
+ - :warning: **FILEDIR$() and FILEEXT$()** - Extract path or extension from filespec.
  - **FILL** - Fill block of memory.
  - **FILL BITMAP** - Fill bitmap screen with specified color(s).
  - **FILL SCREEN** - Fill screen with character and/or colors.
