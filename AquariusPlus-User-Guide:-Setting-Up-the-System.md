@@ -15,7 +15,15 @@ An **emulator** is a piece of software you run on a modern computer that looks a
   * **AquariusPlusEmu-Windows-x64-portable-Vx.xx.zip** - Standalone version for Windows systems. Can be installed and run from a removable drive or folder the user has permissions for.
 
 ### Aquarius<sup>+</sup> Hardware ###
-The **Aquarius<sup>+</sup>** project is **open source**, meaning that all of the code and documentation needed to make or modify one is available for free (with appropriate attribution for non-commercial use). When mentioning **an Aquarius<sup>+</sup>**, we imply a **physical** device which includes a **PCB** (**P**rinted **C**ircuit **B**oard) with **components** attached/soldered to it (computer chips, ports & connectors, resistors, etc.), enclosed in a protective plastic **case** with openings that allow the ports and connectors to be accessed, along with a label and rubber feet. Some packages include an **SD memory card**, a **USB micro power cable**, or other accessories. Sometimes the **PCB** alone is available, allowing users to create and customize their own case.
+The **Aquarius<sup>+</sup>** project is **open source**, meaning that all of the code and documentation needed to make or modify one is available for free (with appropriate attribution for non-commercial use). When mentioning **an Aquarius<sup>+</sup>**, we imply a **physical** device which includes a **PCB** (**P**rinted **C**ircuit **B**oard) with **components** attached/soldered to it (computer chips, ports & connectors, resistors, etc.), enclosed in a protective plastic **case** with openings that allow the ports and connectors to be accessed, along with a label and rubber feet. Some packages include an **SD memory card**, a **USB micro power cable**, or other accessories. Sometimes the **PCB** alone is available, allowing users to create and customize their own case. In any case, a [quick search of eBay using the phrase **Aquarius+ Computer**](https://www.ebay.com/sch/i.html?_from=R40&_trksid=p2334524.m570.l1313&_nkw=aquarius%2B+computer) should yield good results.
+
+## Plugging Everything In ##
+Rather than repeat information covered elsewhere in this Wiki, here are links to Quick Start setup guides for various versions of the **Aquarius<sup>+</sup>**:
+* [Quick Start Guide for Standard](Quick-Start)
+* [Quick Start Guide for Mini](Quick-Start-Mini)
+
+
+
 
 
 
