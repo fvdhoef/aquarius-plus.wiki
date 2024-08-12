@@ -10,7 +10,7 @@ An **emulator** is a piece of software you run on a modern computer that looks a
   * **AquariusPlusEmu-Linux-Vx.xx.zip** - Version for Linux systems.
   * **AquariusPlusEmu-macOS-Vx.xx.zip** - Version for macOS systems.
   * **AquariusPlusEmu-Windows-Vx.xx.msi** - Version for Windows systems with "polite" installer.
-    * Newer versions of Windows don't recognize this as a "reliable" installer, and navigating into the "Advanced options" of the warning will allow users to over ride and install this software.
+    * Newer versions of Windows don't recognize this as a "reliable" installer, so navigating into the "Advanced options" of the warning will allow users to over ride and install this software.
     * The default "SD Card Directory" is stored in the user's Documents folder, but can be moved wherever desired from within the emulator menu.
   * **AquariusPlusEmu-Windows-x64-portable-Vx.xx.zip** - Standalone version for Windows systems. Can be installed and run from a removable drive or folder the user has permissions for.
 
