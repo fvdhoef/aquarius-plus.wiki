@@ -5,7 +5,7 @@ Now that you've had an overview of the **Aquarius<sup>+</sup>**, we hope you lik
 ### Aquarius<sup>+</sup> Emulator ###
 An **emulator** is a piece of software you run on a modern computer that looks and behaves like another (usually) older computer or game system. The **Aquarius<sup>+</sup>** Emulator can run on Windows, MacOS, and Linux, which means that you can take the system with you and work on the go. The emulator is updated with every new release of the system. Best of all, the software is FREE to download, install, and use... a truly no-risk/no-cost option for learning and using **Aquarius<sup>+</sup>**.
 * ***If you already have the emulator installed, you MIGHT need to uninstall the old version first.***
-* Click [HERE](https://github.com/fvdhoef/aquarius-plus/releases) for the newest release of **Aquarius<sup>+</sup>** software. The newest version is always listed at the top of this page.
+* Click [HERE](https://github.com/fvdhoef/aquarius-plus/releases) for the newest release of **Aquarius<sup>+</sup>** software. The newest version is always listed at the top of the page.
 * On the **Releases** page, scroll down and click the triangle to the left of the word **Assets** to make sure it's contents are listed:
   * **AquariusPlusEmu-Linux-Vx.xx.zip** - Version for Linux systems.
   * **AquariusPlusEmu-macOS-Vx.xx.zip** - Version for macOS systems.
