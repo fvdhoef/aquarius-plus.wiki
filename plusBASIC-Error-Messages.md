@@ -1,5 +1,9 @@
 **This page is work in progress**
 
+
+See also : [pseudo-var ERR](plusBASIC-Pseudo-Variables)
+
+
 The varies error messages one may encounter from plusBASIC will be documented here.
 
 - `File not found error` -- the path or file was not present on the SD card.  In some cases this error will be returned if the SD card itself is not present.
