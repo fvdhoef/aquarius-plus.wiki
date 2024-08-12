@@ -56,17 +56,17 @@ Other parts of the system follow this process and wait their turn for the **Z80*
 
 The difference between **RAM** and the **SYSROM** is that within **RAM**, information in each of the "cubbies" can be changed, where in the **SYSROM** it cannot. When power is turned off or interrupted, all of the information in each of the "cubbies" can become erased or damaged, so **RAM** starts off as a big, empty (or scrambled) "warehouse" when the system first turns on. Interestingly, the **Z80** can be **reset** without turning the power off and on, meaning that all of the "cubbies" in **RAM** don't get erased or damaged. This **reset** tells the **Z80** to forget where it was and start again at the first instruction in the **SYSROM**.
 
-But the **SYSROM** and **RAM** are not the only locations where information can be retrieved (or sent). The **Z80** also communicates with **I/O devices** (**I**nput/**O**utput **devices**) like the keyboard, the screen, a data recorder or SD card, and joysticks or sound generators. To do this, a slightly different set of instructions are sent to the **Z80**, and these **I/O devices** must be configured to "speak the language" of the **Z80**. On the **Mattel Aquarius**, two specialized **PLA** (**P**rogrammable **L**ogic **A**rray) chips were used to control the interaction of devices on the system along with other circuitry to do things like display video, play sounds, and read the keyboard input.
+But the **SYSROM** and **RAM** are not the only locations where information can be retrieved (or sent). The **Z80** also communicates with **I/O devices** (**I**nput/**O**utput **devices**) like the keyboard, screen, data recorder, printer, and joysticks or sound generators. To do this, a slightly different set of instructions are sent to the **Z80**, and these **I/O devices** must be configured to "speak the language" of the **Z80**. On the **Mattel Aquarius**, two specialized **PLA** (**P**rogrammable **L**ogic **A**rray) chips were used to control the interaction of devices on the system along with other circuitry to do things like display video, play sounds, and read the keyboard input.
 
 ### 2022 Technology ###
-In creating the **Aquarius<sup>+</sup>** as a replacement for the original, a couple of problems exist...
+In creating the **Aquarius<sup>+</sup>** as a replacement for the original, a couple of problems existed...
 
-First, most of the chips on the **Mattel Aquarius** motherboard are no longer manufactured:
+First, most of the chips on the **Mattel Aquarius** motherboard were no longer manufactured:
 * **Zilog** ceased manufacture of the **Z80** in June 2024 after 48 years.
 * The **AY-3-8910** **PSG** (**P**rogrammable **S**ound **G**enerator) from **General Instruments** used in the **Aquarius Mini Expander** is available only on on eBay and at computer swap meets.
 * The **PLA** chips from Hitachi and Ferranti used exclusively in the **Mattel Aquarius** are only available by harvesting them from old motherboards.
 
-Next, in interfacing the **Aquarius<sup>+</sup>** with newer input devices (USB keyboards & mice, WiFi networking, Bluetooth controllers, SD card storage), a more complex management chip needs to be used.
+Next, in interfacing the **Aquarius<sup>+</sup>** with newer input devices (USB keyboards & mice, WiFi networking, Bluetooth controllers, SD card storage), a faster, more complex management chip needs to be used.
 
 Finally, to add new features (bitmap graphics, digital audio, sprites, tilemaps), a more modern and flexible **PLA**-like device needs to be used within which these features can be built.
 
