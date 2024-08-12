@@ -1,7 +1,7 @@
 **This page is work in progress**
 
 
-See also : [pseudo-var ERR](plusBASIC-Pseudo-Variables)
+See also : [ERR Pseudo-Variable](plusBASIC-Pseudo-Variables)
 
 
 The varies error messages one may encounter from plusBASIC will be documented here.
