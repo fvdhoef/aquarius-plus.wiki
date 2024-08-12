@@ -59,10 +59,12 @@ The difference between **RAM** and the **SYSROM** is that within **RAM**, inform
 But the **SYSROM** and **RAM** are not the only locations where information can be retrieved (or sent). The **Z80** also communicates with **I/O devices** (**I**nput/**O**utput **devices**) like the keyboard, the screen, a data recorder or SD card, and joysticks or sound generators. To do this, a slightly different set of instructions are sent to the **Z80**, and these **I/O devices** must be managed to ensure they "speak" the "language" of the **Z80**. On the **Mattel Aquarius**, two specialized **PLA** (**P**rogrammable **L**ogic **A**rray) chips were used to control the interaction of devices on the system along with other circuitry to do things like display video, play sounds, and read the keyboard input.
 
 ### 2022 Technology ###
-In creating the **Aquarius<sup>+</sup>** as a replacement for the original, a couple of problems exist. The first is that most of the original chips are no longer manufactured:
-* **Zilog** ceased manufacture of the **Z80** in June 2024 after 48 years
-* The **AY-3-8910** **PSG** (**P**rogrammable **S**ound **G**enerator) used in the **Aquarius Mini Expander** is available only on on eBay and at computer swap meets
-* The **PLA** chips from Hitachi and Ferranti used exclusively in the **Mattel Aquarius** are only available by harvesting them from old motherboards
+In creating the **Aquarius<sup>+</sup>** as a replacement for the original, a couple of problems exist...
+
+First, most of the chips on the **Mattel Aquarius** motherboard are no longer manufactured:
+* **Zilog** ceased manufacture of the **Z80** in June 2024 after 48 years.
+* The **AY-3-8910** **PSG** (**P**rogrammable **S**ound **G**enerator) from **General Instruments** used in the **Aquarius Mini Expander** is available only on on eBay and at computer swap meets.
+* The **PLA** chips from Hitachi and Ferranti used exclusively in the **Mattel Aquarius** are only available by harvesting them from old motherboards.
 
 Next, in interfacing the **Aquarius<sup>+</sup>** with newer input devices (USB keyboards & mice, WiFi networking, Bluetooth controllers, SD card storage), a more complex management chip needs to be used.
 
