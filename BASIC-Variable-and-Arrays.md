@@ -21,19 +21,30 @@ The characters used to form variable names are the alphabet and the numbers 0-9.
 A dollar sign `$` at the end of a variable name declares a string variable, otherwise the variable type is floating-point. 
 
 ***Examples:***
-Legal variable names
- + `A$="GROSS SALES"`
- + `MTH$="JAN"+A$`
- + `FP=12.5     `
- + `SUM=FP*CNT% `
-Illegal variable names
- + `FORT`
- + `BAND`
+ + Legal variable names
+   + `A$="GROSS SALES"`
+   + `MTH$="JAN"+A$`
+   + `FP=12.5     `
+   + `SUM=FP*CNT% `
+ + Illegal variable names
+   + `FORT`
+   + `BAND`
   
 ### _plusBASIC enhancement (v0.17)_
 
 A one or two character variable name may be followed with a tilde `~` followed by a series of letters, digits or tildes (and optional `$`).
-This series can include keywords, so space is required between a numeric tilde variable and following `AND` or `OR` operator.  :warning: The tilde notation does not work with arrays. :warning:
+This series can include keywords, so space is required between a numeric tilde variable and any following keyword, such as `AND`, `OR`, or `XOR`. 
+
+***Examples:***
+ + Legal tilde variable names
+   + `A~TITLE$="GROSS SALES"`
+   + `M1~MONTH$="JAN"+A$`
+   + `FP~FLOAT=12.5`
+   + `S~SUM=FP*CNT%`
+   + `T~TABLE(X)=D`
+ + Illegal tilde variable names
+   + `OR~OLDRANGE`
+   + `T(X)~TABLE`
 
 ## Floating-point and String Arrays
 
