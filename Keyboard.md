@@ -12,6 +12,7 @@ Some wired USB keyboards work, as indicated by the list below, but **_keyboard w
 | Wireless, USB Dongle | Logitech K400+ Wireless Keyboard with Touchpad  | Kaylor                     |
 | Wireless, USB Dongle | XBox s/x Keyboard (no ESC or modifier keys)     | Harrington                 |
 | Wireless, USB Dongle | Rii K22 Wireless Keyboard with Touchpad         | Harrington                 |
+| Wireless, USB Dongle | Tecknet E0WK013015 Wireless KBD/Mouse           | Wharton                    |
 | Wireless, USB Dongle | Tecknet X315 Wireless Keyboard                  | Wharton                    |
 | Wired                | DELL Keyboard, KB216t                           | Kaylor                     |
 | Wired                | DELL Keyboard, RT7D50                           | Templeman                  |
