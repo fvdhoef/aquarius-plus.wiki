@@ -59,7 +59,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :warning: **FILL** - Fill block of memory.
  - :warning: **FILL BITMAP** - Fill bitmap screen with specified color(s).
  - :warning: **FILL SCREEN** - Fill screen with character and/or colors.
- - :warning: **[FILL TILEMAP](BASIC-FILL-TILEMAP-Statement)** - Fill tilemap with specified tile, attributes and palette.
+ - **[FILL TILEMAP](BASIC-FILL-TILEMAP-Statement)** - Fill tilemap with specified tile, attributes and palette.
  - **FOR ... TO ... STEP and NEXT** - Initiate and end a _FOR_ loop.
  - **[FRE()](BASIC-FRE-Function)** - Return amount of unused variable and array or string space (after forcing garage collection).
  - **[GET SCREEN](BASIC-GET-SCREEN-Statement) and [GET TILEMAP](BASIC-GET-TILEMAP-Statement)** - Copy text screen or tilemap clip to array or string variable.
