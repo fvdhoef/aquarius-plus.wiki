@@ -22,7 +22,7 @@
   * [Command Line](AquariusPlus-User-Guide%3A-Using-the-System#Command-Line)
   * [Immediate Mode](AquariusPlus-User-Guide%3A-Using-the-System#Immediate-Mode)
   * [Programming Mode](AquariusPlus-User-Guide%3A-Using-the-System#Programming-Mode)
-    * [Organizing a **plusBASIC** Program](AquariusPlus-User-Guide:-Using-the-System#organizing-a-plusbasic-program)
+    * [Organizing a plusBASIC Program](AquariusPlus-User-Guide%3A-Using-the-System#organizing-a-plusbasic-program)
   * [Program Editors](AquariusPlus-User-Guide%3A-Using-the-System#Program-Editors)
 
 ## Foreword ##
