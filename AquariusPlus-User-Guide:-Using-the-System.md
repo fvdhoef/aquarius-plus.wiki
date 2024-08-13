@@ -46,7 +46,7 @@ DIR
 23-08-09 14:44 <DIR> roms
 Ok
 ``` 
-Notice that because we have used the ENTER/RETURN key twice, there are two `Ok` acknowledgements from the computer, letting us know each has been completed.
+Notice that because we have used the ENTER/RETURN key twice, there are two `Ok` acknowledgements from the computer, letting us know each has been completed. Commands issued in **immediate mode** DO modify variables, objects, and memory locations, but they are not SAVED as part of a program.
 
 And here are the two commands typed on the same line, separated using the `:` character, and followed again by ENTER/RETURN...
 
@@ -74,7 +74,7 @@ Like many other early implementations of BASIC, **plusBASIC** organizes its **co
 
 But we're doing this old school, so **line numbers** are going to become our best friend.
 
-A **plusBASIC** **program** can written and reviewed on both **Aquarius<sup>+</sup>** hardware and emulators on the **command line** by typing in the instructions character-by-character (using BKSP/DELETE to fix mistakes) via the keyboard, starting with a **line number** and a SPACE, continuing with one or more **plusBASIC** instructions (each "phrase" separated by a COLON), and completed by pressing the RETURN/ENTER key. Since the line of text started with a **line number**, it is considered to be part of a program, and the computer saves it to memory, sorting it among the other lines by the **line number**:
+A **plusBASIC** **program** can be written and reviewed on both **Aquarius<sup>+</sup>** hardware and emulators on the **command line** by typing in the instructions character-by-character (using `BACKSPACE` to fix mistakes) via the keyboard, starting with a **line number** and a SPACE, continuing with one or more **plusBASIC** instructions (each "phrase" separated by a COLON), and completed by pressing the RETURN/ENTER key. Since the line of text started with a **line number**, it is considered to be part of a program, and the computer saves it to memory, sorting it among the other lines by the **line number**:
 
 **Programming Mode Example**
 ```
@@ -90,7 +90,28 @@ Ok
 ```
 The above program does the same thing as the earlier, compound **immediate mode** example, but it does so in a single program that is easy to execute. Notice that the command `RUN` is used to execute the program. If we wanted to see the list of program commands, we would use the command `LIST`. If we wanted to change any of the lines, we could retype or edit them within a program, but that is covered a bit later. We could save this program for later use by entering the command `SAVE "FRE-DIR.BAQ"`, which saves the program to the current directory as a BASIC program file named "FRE-DIR.BAQ". We could then use the command `LOAD "FRE-DIR.BAQ"` to put the program into memory, and then again use the command `RUN` to execute it, or we could combine the two commands into `RUN "FRE-DIR.BAQ"` to load and run the program in one step.
 
-Again, if a **plusBASIC** instruction is typed into **command line** without a preceding **line number**, the computer executes the instructions **immediately** without saving them to memory. Commands issued in **Immediate Mode** without line numbers DO modify variables, objects, and memory locations, but they are not SAVED as part of the program.
+Note also that we changed things up a little bit: when we typed `PRINT FRE(0)` in the **immediate mode** examples, earlier, we typed it in **UPPER CASE**, but in this **program mode** example, we typed `print fre(0)` in **lower case**. Why? Is this something special we have to do in **program mode**?
+
+The truth is that **plusBASIC** doesn't care whether **commands** are typed in **UPPER CASE**, **lower case**, or **MiXeD CaSe**. The only time letter case matters is when it's used as part of a **string** of characters contained within quotation marks `"`...
+
+```
+print fre(0)
+-32291
+Ok
+
+PRINT FrE(0)
+-32291
+Ok
+
+PRINT "JOE"
+JOE
+Ok
+
+PRINT "Joe"
+Joe
+Ok
+```
+
 
 ### Organizing a plusBASIC Program ###
 
