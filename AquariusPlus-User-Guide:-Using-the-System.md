@@ -94,7 +94,7 @@ Again, if a **plusBASIC** instruction is typed into **command line** without a p
 
 ### Organizing a plusBASIC Program ###
 
-We established previously that **line numbers** dictate the order in which the program lines are stored and executed (generally), but they are also used as reference points for **plusBASIC** commands that control the flow of the programs: `GOTO`, `GOSUB`, `LIST`, `RUN`, and `RESTORE. This allows a **plusBASIC** to jump, loop, and repeat instructions when certain conditions (of the programmer's choosing) are met. 
+We established previously that **line numbers** dictate the order in which the program lines are stored and executed (generally), but they are also used as reference points for **plusBASIC** commands that control the flow of the programs: `GOTO`, `GOSUB`, `LIST`, `RUN`, and `RESTORE`. This allows a **plusBASIC** to jump, loop, and repeat instructions when certain conditions (of the programmer's choosing) are met. 
 
 Similarly, **line labels** are an alternate method of referencing lines. A **line label** must be placed at the beginning of a line immediately after the **line number**. It consists of an underscore `_` followed by one or more alphanumeric characters (cannot be plusBasic keywords), and is terminated by completing the line with the **ENTER/RETURN** key. While a colon `:` can be used to add additional **plusBASIC** "phrases" after the label, it is not advised. Line labels may be of any length, and unlike variable names, all characters are significant. 
 
