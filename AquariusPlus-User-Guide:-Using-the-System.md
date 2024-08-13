@@ -92,7 +92,7 @@ The above program does the same thing as the earlier, compound **immediate mode*
 
 Note also that we changed things up a little bit: when we typed `PRINT FRE(0)` in the **immediate mode** examples, earlier, we typed it in **UPPER CASE**, but in this **program mode** example, we typed `print fre(0)` in **lower case**. Why? Is this something special we have to do in **program mode**?
 
-The truth is that **plusBASIC** doesn't care whether **commands** are typed in **UPPER CASE**, **lower case**, or **MiXeD CaSe**. The only time letter case matters is when it's used as part of a **string** of characters contained within quotation marks `"`...
+No. The truth is that **plusBASIC** doesn't care whether **commands** are typed in **UPPER CASE**, **lower case**, or **MiXeD CaSe**. The only time letter case matters is when it's used as part of a **string** of characters contained within quotation marks `"`...
 
 ```
 print fre(0)
