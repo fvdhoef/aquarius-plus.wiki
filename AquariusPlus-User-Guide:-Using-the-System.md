@@ -100,7 +100,7 @@ Similarly, **line labels** are an alternate method of referencing lines. A **lin
 
 Why wouldn't you use **line labels** all the time? In general, **line numbers** will perform better than **line labels** when running a **plusBASIC** program, but **line labels** are more flexible when writing code, as they don't need to be updated when **line numbers** have to be refactored.
 
-Another useful command is the `REM` (**REM**ark) statement, which can be shortened to just the `'` character. `REM` allows the programmer to document, disable, and annotate **plusBASIC** code to make it more readable, useful, and functional. Make liberal use of the `REM` statement to make your code more readable, particularly when `GOSUB` or `GOTO` are used with **labels**:
+Another useful command is the `REM` (**REM**ark) statement, which can be shortened to just the **apostrophe** `'` character. `REM` allows the programmer to document, disable, and annotate **plusBASIC** code to make it more readable, useful, and functional. Make liberal use of the `REM` statement to make your code more readable, particularly when `GOSUB` or `GOTO` are used with **labels**:
 
 **Line Label and REM Example**
 ```
