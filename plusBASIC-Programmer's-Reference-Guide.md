@@ -49,7 +49,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[DEF TILELIST](BASIC-DEF-TILELIST-Statement)** - Create a string list of palatte indexes.
  - :x: **DEF USR** - _Not implemented_
  - **[DIM](BASIC-DIM-Statement)** - Create and allocates one or more arrays.
- - **[DIR](plusBASIC-DIR-Statement)** - Display disk directory.
+ - **[DIR](BASIC-DIR-Statement)** - Display disk directory.
  - :x: **EDIT** - _Not implemented_
  - **[END](BASIC-Flow-Control-Commands#end)** - Terminate program execution.
  - :warning: **ERASE** - Remove array from memory.
