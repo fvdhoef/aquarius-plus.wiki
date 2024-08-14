@@ -115,8 +115,8 @@ The _start_ value is placed in the _variable_ being used in the
 counter. In the example above, a I is placed in L.
 
 When the NEXT statement is reached, the _increment_ value is added to
-the _variable_. If a STEP was not included, the _increment_ is set to
-+ 1. The first time the program above hits line 120, 1 is added to L,
+the _variable_. If a STEP was not included, the _increment_ is set to +1. 
+The first time the program above hits line 120, 1 is added to L,
 so the new value of L is 2.
 
 Now the value in the _variable_ is compared to the _limit_. If the
