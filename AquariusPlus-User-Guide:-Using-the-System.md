@@ -21,9 +21,9 @@ plusBASIC v0.23x
 
 Ok
 ```
-You can now begin typing on your keyboard. As you do, letters and symbols will appear beneath the `Ok`. The **Aquarius<sup>+</sup>** is giving you the opportunity to give it instructions or **commands**, entered as a **line** of text, hence the term **command line**. A line is terminated by pressing the **ENTER/RETURN** key. If you give the **Aquarius<sup>+</sup>** an instruction it understands, it will perform or **execute** it for you, and then display `Ok`, letting you know it's complete.
+You can now begin typing on your keyboard. As you do, letters and symbols will appear beneath the `Ok`. The **Aquarius<sup>+</sup>** is giving you the opportunity to give it instructions or **commands**, entered as a **line** of text, hence the term **command line**. A line is terminated by pressing the **ENTER/RETURN** key. If you give the **Aquarius<sup>+</sup>** an instruction it understands, it will perform or **execute** it for you, and then display `Ok`, letting you know it's complete. But until we are familiar with some of the commands the system understands, we'll likely confuse it.
 
-But until we are familiar with some of the commands the system understands, we'll likely confuse it. For example, if you type `Hello` and **ENTER/RETURN**,  it responds with a `BEEP` and displays the [error message](plusBASIC-Error-Messages) `Syntax error`, followed by `Ok`:
+For example, if you type `Hello` and **ENTER/RETURN**,  the **Aquarius<sup>+</sup>** responds with a `BEEP` sound and displays the [error message](plusBASIC-Error-Messages) `Syntax error`, followed by `Ok`:
 
 ```
 Hello
@@ -37,7 +37,7 @@ There's no harm in this. [Errors are common](plusBASIC-Error-Messages) and usual
 When interacting with a **Command Line**-based system like the **Aquarius<sup>+</sup>**, there are common tasks that need to be completed quickly, without writing an entire program to execute them. This is known as **Immediate Mode**, where commands are entered in a single line with no **line numbers** preceding them.
 
 To begin we'll perform two tasks:
-* The first is the `FRE(0)` command, which returns the amount of **FRE**e RAM available for a BASIC program. It is just a number, so by itself, the system doesn't know what to do with it... there is a **noun** but no **verb** in the request... so to tell the **Aquarius<sup>+</sup>** to **display** it, type the `PRINT` command (and a `SPACE`) followed by the `FRE(0)` command, and then hit the **ENTER/RETURN** key.
+* The first is the `FRE(0)` command, which returns the amount of **FRE**e RAM available for a BASIC program. It is a numeric value, so by itself, the system doesn't know what to do with it... there is a **noun** but no **verb** in the request... so to tell the **Aquarius<sup>+</sup>** to **display** it, type the `PRINT` command (and a `SPACE`) followed by the `FRE(0)` command, and then hit the **ENTER/RETURN** key.
 * Next is the command to list the contents of the current **DIR**rectory on the SD card, `DIR`. It's job is to display the contents of a directory  (sometimes called a **folder**) to the screen. The VERB `PRINT` is already implied, so we don't have to add it in front of `DIR`... in fact, the **Aquarius<sup>+</sup>** will complain if we do! Type `DIR` and hit the **ENTER/RETURN** key.
 
 So, here are our two commands, each typed in on a line of its own, followed by an ENTER/RETURN:
@@ -129,7 +129,7 @@ Similarly, **line labels** are an alternate method of referencing lines. A **lin
 
 Why wouldn't you use **line labels** all the time? In general, **line numbers** will perform better than **line labels** when running a **plusBASIC** program, but **line labels** are more flexible when writing code, as they don't need to be updated when **line numbers** have to be refactored.
 
-Another useful command is the `REM` (**REM**ark) statement, which can be shortened to just the **apostrophe** `'` character. `REM` allows the programmer to document, disable, and annotate **plusBASIC** code to make it more readable, useful, and functional. Make liberal use of the `REM` statement to make your code more readable, particularly when `GOSUB` or `GOTO` are used with **labels**:
+Another useful command is the `REM` (**REM**ark) statement. `REM` allows the programmer to document, disable, and annotate **plusBASIC** code to make it more readable, useful, and functional. Make liberal use of the `REM` statement to make your code more readable, particularly when `GOSUB` or `GOTO` are used with **labels**:
 
 **Line Label and REM Example**
 ```
@@ -160,3 +160,7 @@ The best approach is to use a Windows, MacOS, or Linux-based text editor to crea
 
 By default, **plusBASIC** saves programs in a "tokenized" format when using the `SAVE "filename"` command. The tokenized format is only partially legible in a text editor, with line numbers and keywords replaced with odd characters (byte values), making the file uneditable. If the `SAVE "filename", ASC` command is used, **plusBASIC** saves the program as clear text ASCII, fully editable in a text editor. The default `SAVE` command can be set to always save in ASCII format if the command `SET SAVE ASC ON` is executed. This instruction can also be saved into the **autoexec** file to run at start-up and default the system to perform ASCII saves, even without using the `,ASC` parameter. This effect can be reversed with the command `SET SAVE ASC OFF`. Note that ASCII text files take slightly longer for **plusBASIC** to execute as they must first be tokenized within memory. The default tokenized format (commonly using the .BAQ extension) is faster, but again is not editable in a text editor.
 
+## plusBASIC Shortcuts ##
+We've used the `PRINT` and `REM` commands a couple of times so far in our examples, and as your programming skills improve, you'll probably use them more often than any other commands. In fact, they will become a bit tedious to type after a while. The good news is that there are **shortcuts** that can be used for some **plusBASIC** commands that will save you a few keystrokes over time:
+* **PRINT = ?** - The `PRINT` command can be shortened to a simple **question mark**, `?`.
+* **REM = '** - The `REM` command can be shortened to a simple **apostrophe**, `'`.
