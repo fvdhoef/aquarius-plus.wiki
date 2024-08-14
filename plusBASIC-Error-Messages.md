@@ -6,6 +6,8 @@ See also : [ERR Pseudo-Variable](plusBASIC-Pseudo-Variables)
 
 The varies error messages one may encounter from plusBASIC will be documented here.
 
+- `Syntax error` -- the command you entered was not recognized by the system, or the structure of the command parameters was incorrect/incomplete.
+
 - `File not found error` -- the path or file was not present on the SD card.  In some cases this error will be returned if the SD card itself is not present.
 
 - `Illegal Quantity` -- The value of an expression or the content of a string were invalid for the called function or statement.
