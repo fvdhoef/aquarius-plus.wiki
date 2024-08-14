@@ -33,8 +33,8 @@ There are a few methods to update your **Aquarius<sup>+</sup>** hardware to the 
   * Copy it to the root of your **Aquarius<sup>+</sup>** SD card.
   * Eject it properly and insert it into the **Aquarius<sup>+</sup>**.
   * On the **Aquarius<sup>+</sup>** type `RUN "esp:settings"` and hit ENTER/RETURN.
-    * Use `RUN "esp:settings.caq"` for older versions of the firmware.
-    * Use `RUN "esp:terminal.caq"` for very old prototype units that have not been updated.
+    * If this command doesn't work, try `RUN "esp:settings.caq"` (usually unupdated hardware acquired before March 2024).
+    * If these commands didn't work, use `RUN "esp:terminal.caq"` (usually unupdated prototype hardware acquired before September 2023).
   * Within the Settings program, type `UPDATE` and hit ENTER/RETURN.
   * The system should perform the update and notify you to turn the **Aquarius<sup>+</sup>** off and on again.
   * Ensure that the new version of the software is indicated at the top of the screen (after the startup screen).
