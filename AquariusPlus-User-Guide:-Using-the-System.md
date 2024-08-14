@@ -162,5 +162,5 @@ By default, **plusBASIC** saves programs in a "tokenized" format when using the 
 
 ## plusBASIC Shortcuts ##
 We've used the `PRINT` and `REM` commands a couple of times so far in our examples, and as your programming skills improve, you'll probably use them more often than any other commands. In fact, they will become a bit tedious to type after a while. The good news is that there are **shortcuts** that can be used for some **plusBASIC** commands that will save you a few keystrokes over time:
-* **PRINT = ?** - The `PRINT` command can be shortened to a simple **question mark**, `?`.
-* **REM = '** - The `REM` command can be shortened to a simple **apostrophe**, `'`.
+* **PRINT = ?** - The `PRINT` command can be shortened to a **question mark**, `?`.
+* **REM = '** - The `REM` command can be shortened to a **apostrophe**, `'`.
