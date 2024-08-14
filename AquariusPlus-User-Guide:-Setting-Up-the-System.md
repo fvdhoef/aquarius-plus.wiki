@@ -22,7 +22,27 @@ Rather than repeat information covered elsewhere in this Wiki, here are links to
 * [Quick Start Guide for Standard](Quick-Start)
 * [Quick Start Guide for Mini](Quick-Start-Mini)
 
+## Updating the System ##
+For the first year of its availability to the public from August 2023 to August 2024, the **Aquarius<sup>+</sup>** system software went from V0.8 to V0.33. This included many updates to both the capabilities of the system as well as improvements to **plusBASIC** commands. As such, the development team always recommends that users keep their system updated.
 
+### Hardware Updates ### 
+There are a few methods to update your **Aquarius<sup>+</sup>** hardware to the most current version:
+* **Update Via WiFi** - The easiest method is via Wi-fi, [**detailed here**](Wi%E2%80%90Fi), which involves connecting to a wireless network and having the system perform the work for you.
+* **Update Via SD Card** - Another method is to [download the firmware](https://github.com/fvdhoef/aquarius-plus/releases).
+  * Download the newest version of **aquarius-plus.bin** from the **Releases** page to your Windows, macOS, or Linux system.
+  * Copy it to the root of your **Aquarius<sup>+</sup>** SD card.
+  * Eject it properly and insert it into the **Aquarius<sup>+</sup>**.
+  * On the **Aquarius<sup>+</sup>** type `RUN "esp:settings"` and hit ENTER/RETURN.
+    * Use `RUN "esp:settings.caq"` for older versions of the firmware.
+    * Use `RUN "esp:terminal.caq"` for very old prototype units that have not been updated.
+  * Within the Settings program, type `UPDATE` and hit ENTER/RETURN.
+  * The system should perform the update and notify you to turn the **Aquarius<sup>+</sup>** off and on again.
+  * Ensure that the new version of the software is indicated at the top of the screen (after the startup screen).
+  * Delete the update file by typing `DEL "aquarius-rom.bin"`
+* **Temporary Updates** - If you are a developer and you need to work with unreleased features, [follow these instructions](Wi%E2%80%90Fi#soft-updating-the-system-rom) for temporarily updating the system.
+
+### Demo Software Updates ###
+Many versions of the **Aquarius<sup>+</sup>** came with [**starter software**](https://github.com/fvdhoef/aquarius-plus/tree/master/EndUser/sdcard) to try, either on an SD Card or bundled with an emulator install. But as the **plusBASIC** language evolves, so does the software in that repository. Users are encouraged to regularly download new versions of the [**starter software**](https://github.com/fvdhoef/aquarius-plus/tree/master/EndUser/sdcard) and refresh their SD Cards or their Emulator's AquariusPlusDisk folder. Take care to NOT overwrite any programs you have worked on. Using a folder comparison application like [Beyond Compare](https://www.scootersoftware.com/) can help you to more easily merge two sets of files.
 
 
 
