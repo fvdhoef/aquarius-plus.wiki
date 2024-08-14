@@ -27,6 +27,7 @@
   * [Programming Mode](AquariusPlus-User-Guide%3A-Using-the-System#Programming-Mode)
     * [Organizing a plusBASIC Program](AquariusPlus-User-Guide%3A-Using-the-System#organizing-a-plusbasic-program)
   * [Program Editors](AquariusPlus-User-Guide%3A-Using-the-System#Program-Editors)
+  * [plusBASIC Shortcuts](AquariusPlus-User-Guide%3A-Using-the-System#plusbasic-shortcuts)
 
 ## Foreword ##
 The **Aquarius<sup>+</sup>** is an open-source 8-bit Z80-based computer system developed as a successor to the **Mattel Aquarius** computer. It has two hardware implementations, the [Standard Edition](Quick-Start) and the [Mini Edition](Quick-Start-Mini), and also has emulators for Windows, MacOS, and Linux, all kept in parity with each other as system updates are released. In reimagining the system, it became apparent that new commands would be required to take advantage of the extended features of the **Aquarius<sup>+</sup>**, so a revised BASIC language, **plusBASIC**, was created to achieve backwards compatibility with original software, and so that new commands, functions, and objects could be incorporated into the lexicon.
