@@ -9,6 +9,7 @@
 **FORMAT:** CONT
 
 **Action:** 
+
 This command re-starts the execution of a program which was
 halted by a STOP or END statement or the <RUN/STOP> key being pressed.
 The program will re-start at the exact place from which it left off.
@@ -49,7 +50,7 @@ Then use CONT to resume from where the Aquarius left off.
 
 **Action:** 
 
-Action: This finishes a program's execution and displays the `Ok`
+This finishes a program's execution and displays the `Ok`
 message, returning control to the person operating the computer. There
 may be any number of `END` statements within a program. While it is not
 necessary to include any `END` statements at all, it is recommended that
@@ -81,7 +82,7 @@ _EXAMPLES of END Statement:_
 
 **Action:** 
 
-Action: This is a special BASIC statement that lets you easily use a
+This is a special BASIC statement that lets you easily use a
 variable as a counter. You must specify certain parameters: the
 floating-point variable name, its starting value, the limit of the count,
 and how much to add during each cycle.
@@ -143,5 +144,54 @@ _EXAMPLES of FOR...TO...STEP... Statement:_
 `100 FOR L = PI TO 6* {pi} STEP .01`
 
 `100 FOR AA = 3 TO 3`
+
+---
+
+# NEXT
+
+**TYPE:** [BASIC Statement - Program Flow Statement](BASIC-Statement-and-Function-Types)
+
+**FORMAT:** NEXT [_counter_][,_counter_]...
+
+**Action:** 
+
+The NEXT statement is used with FOR to establish the end of a
+FOR...NEXT loop. The NEXT need not be physically the last statement
+in the loop, but it is always the last statement executed in a loop. The
+_counter_ is the loop index's variable name used with FOR to start the
+loop. A single NEXT can stop several nested loops when it is followed by
+each FOR's _counter>_ variable name(s). To do this each name must appear
+in the order of inner-most nested loop first, to outer-most nested loop
+last. When using a single NEXT to increment and stop several variable
+names, each variable name must be separated by commas. Loops can be
+nested to 9 levels. If the counter variable(s) are omitted, the counter
+associated with the FOR of the current level (of the nested loops) is
+incremented.
+
+When the NEXT is reached, the counter value is incremented by 1 or by
+an optional STEP value. It is then tested against an end-value to see if
+it's time to stop the loop. A loop will be stopped when a NEXT is found
+which has its counter value greater than the end-value.
+
+_EXAMPLES of NEXT Statement:_
+
+```
+10 FOR J=1 TO 5: FOR K=10 TO 20: FOR N=5 TO -5 STEP - 1
+20 NEXT N,K,J            (Stopping Nested Loops)
+```
+
+```
+10 FOR L=1 TO 100
+20 FOR M=1 TO 10
+30 NEXT M
+400 NEXT L               (Note how the loops do NOT cross each other)
+```
+
+```
+10 FOR A=1 TO 10
+20 FOR B=1 TO 20
+30 NEXT
+40 NEXT                  (Notice that no variable names are needed)
+```
 
 ---
