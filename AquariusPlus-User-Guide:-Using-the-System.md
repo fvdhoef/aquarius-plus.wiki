@@ -26,7 +26,7 @@ You can now begin typing on your keyboard. As you do, letters and symbols will a
 But until we are familiar with the commands the system understands, we'll likely confuse it, so it will respond with a `BEEP` and display an error message, typically `Syntax error`. There's no harm in this: you won't damage or break the system. But to perform useful tasks on the **Aquarius<sup>+</sup>**, you'll need to understand **plusBASIC** and the different modes of operation it has.
 
 ## Immediate Mode ##
-When interacting with a **Command Line**-based system like the **Aquarius<sup>+</sup>**, there are mundane tasks that need to be completed quickly, without writing an entire program to execute them. This is known as **Immediate Mode**, where commands are entered in a single line with no **line numbers** preceding them.
+When interacting with a **Command Line**-based system like the **Aquarius<sup>+</sup>**, there are common tasks that need to be completed quickly, without writing an entire program to execute them. This is known as **Immediate Mode**, where commands are entered in a single line with no **line numbers** preceding them.
 
 To begin we'll perform two tasks:
 * The first is the `FRE(0)` command, which returns the amount of **FRE**e RAM available for a BASIC program. It is just a number, so by itself, the system doesn't know what to do with it... there is a **noun** but no **verb** in the request... so to tell the **Aquarius<sup>+</sup>** to **display** it, type the `PRINT` command (and a `SPACE`) followed by the `FRE(0)` command, and then hit the **ENTER/RETURN** key.
