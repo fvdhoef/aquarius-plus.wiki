@@ -74,7 +74,7 @@ _EXAMPLES of END Statement:_
 ---
 
 
-# FOR ... TO ... [STEP] ... [NEXT]()
+# FOR ... TO ... [STEP] ... [NEXT](BASIC-Flow-Control-Commands#next)
 
 **TYPE:** [BASIC Statement - Flow Control](BASIC-Statement-and-Function-Types)
 
