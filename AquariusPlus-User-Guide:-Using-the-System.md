@@ -161,6 +161,16 @@ The best approach is to use a Windows, MacOS, or Linux-based text editor to crea
 By default, **plusBASIC** saves programs in a "tokenized" format when using the `SAVE "filename"` command. The tokenized format is only partially legible in a text editor, with line numbers and keywords replaced with odd characters (byte values), making the file uneditable. If the `SAVE "filename", ASC` command is used, **plusBASIC** saves the program as clear text ASCII, fully editable in a text editor. The default `SAVE` command can be set to always save in ASCII format if the command `SET SAVE ASC ON` is executed. This instruction can also be saved into the **autoexec** file to run at start-up and default the system to perform ASCII saves, even without using the `,ASC` parameter. This effect can be reversed with the command `SET SAVE ASC OFF`. Note that ASCII text files take slightly longer for **plusBASIC** to execute as they must first be tokenized within memory. The default tokenized format (commonly using the .BAQ extension) is faster, but again is not editable in a text editor.
 
 ## plusBASIC Shortcuts ##
-We've used the `PRINT` and `REM` commands a couple of times so far in our examples, and as your programming skills improve, you'll probably use them more often than any other commands. In fact, they will become a bit tedious to type after a while. The good news is that there are **shortcuts** that can be used for some **plusBASIC** commands that will save you a few keystrokes over time:
+### Command Shortcuts ###
+We've used the `PRINT` and `REM` commands a couple of times so far in our examples, and as your programming skills improve, you'll probably use them more often than any other commands. In fact, they will become a bit tedious to type after a while. The good news is that there are a few **command shortcuts** that can be used for some **plusBASIC** commands that will save you a few keystrokes over time. These can be used either in **immediate mode** or **program mode**:
 * **PRINT = ?** - The `PRINT` command can be shortened to a **question mark**, `?`.
 * **REM = '** - The `REM` command can be shortened to a **apostrophe**, `'`.
+### Control Key Shortcuts ###
+In addition to **command shortcuts** the system also has shortcuts that can be typed holding down the **CTRL** (control) key and typing another character. A complete list of [these **control shortcuts** are listed here](Keyboard#plusbasic-control-keys), but here are a few examples:
+* **CTRL+C** - causes a running program to end. Works the same as `ESC`.
+* **CTRL+G** - plays a `BEEP` sound.
+* **CTRL+M** - same as the **ENTER/RETURN** key.
+### Compose Characters ###
+The Aquarius<sup>+</sup> can type more characters than are shown on most keyboards. These are typed by holding down the `LeftAlt` key, then typing two characters to create an extended character. This list of [**compose keys**](Keyboard#compose-keys) shows the complete list, but here are a few examples:
+* **LeftAlt+O+C** - Copyright © character
+* **LeftAlt+Hyphen+L** - Pounds sterling £ character
