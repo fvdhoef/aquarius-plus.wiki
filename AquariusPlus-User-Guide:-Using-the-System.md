@@ -21,9 +21,17 @@ plusBASIC v0.23x
 
 Ok
 ```
-You can now begin typing on your keyboard. As you do, letters and symbols will appear beneath the `Ok`. The **Aquarius<sup>+</sup>** is giving you the opportunity to give it instructions or **commands**, entered as a **line** of text, hence the term **command line**. A line is terminated by pressing the **ENTER/RETURN** key. If you gave the **Aquarius<sup>+</sup>** an instruction it understands, it will perform or **execute** it for you and then display `Ok`, letting you know it's complete.
+You can now begin typing on your keyboard. As you do, letters and symbols will appear beneath the `Ok`. The **Aquarius<sup>+</sup>** is giving you the opportunity to give it instructions or **commands**, entered as a **line** of text, hence the term **command line**. A line is terminated by pressing the **ENTER/RETURN** key. If you give the **Aquarius<sup>+</sup>** an instruction it understands, it will perform or **execute** it for you, and then display `Ok`, letting you know it's complete.
 
-But until we are familiar with the commands the system understands, we'll likely confuse it, so it will respond with a `BEEP` and display an error message, typically `Syntax error`. There's no harm in this: you won't damage or break the system. But to perform useful tasks on the **Aquarius<sup>+</sup>**, you'll need to understand **plusBASIC** and the different modes of operation it has.
+But until we are familiar with some of the commands the system understands, we'll likely confuse it. For example, if you type `Hello` and **ENTER/RETURN**,  it responds with a `BEEP` and displays the [error message](plusBASIC-Error-Messages) `Syntax error`, followed by `Ok`:
+
+```
+Hello
+Syntax error
+Ok
+```
+
+There's no harm in this. [Errors are common](plusBASIC-Error-Messages) and usually quite frustrating. Rest assured you won't damage or break the system. But to perform useful tasks on the **Aquarius<sup>+</sup>**, you'll need to understand **plusBASIC** and the different **modes of operation** it uses.
 
 ## Immediate Mode ##
 When interacting with a **Command Line**-based system like the **Aquarius<sup>+</sup>**, there are common tasks that need to be completed quickly, without writing an entire program to execute them. This is known as **Immediate Mode**, where commands are entered in a single line with no **line numbers** preceding them.
