@@ -3,11 +3,11 @@
 
 ### [Home](Home)
 ### Users
+  - [Aquarius<sup>+</sup> User Guide](AquariusPlus-User-Guide)
+    - [Table of Contents](AquariusPlus-User-Guide#Table-of-Contents)
   - [Quick Start](Quick-Start)
     - [Standard Edition](Quick-Start)
     - [Mini Edition](Quick-Start-Mini)
-  - [Aquarius<sup>+</sup> User Guide](AquariusPlus-User-Guide)
-    - [Table of Contents](AquariusPlus-User-Guide#Table-of-Contents)
   - Hardware
     - [Keyboard](Keyboard)
     - [Wi-Fi Configuration and Capabilities](Wi%E2%80%90Fi)
