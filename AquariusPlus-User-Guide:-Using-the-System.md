@@ -170,7 +170,10 @@ In addition to **command shortcuts** the system also has shortcuts that can be t
 * **CTRL+C** - causes a running program to end. Works the same as `ESC`.
 * **CTRL+G** - plays a `BEEP` sound.
 * **CTRL+M** - same as the **ENTER/RETURN** key.
+* **CTRL+N** - changes the characters to the extended Latin-1 character set.
+* **CTRL+O** - changes the characters to the original Aquarius character set.
 ### Compose Characters ###
-The Aquarius<sup>+</sup> can type more characters than are shown on most keyboards. These are typed by holding down the `LeftAlt` key, then typing two characters to create an extended character. This list of [**compose keys**](Keyboard#compose-keys) shows the complete list, but here are a few examples:
+The **Aquarius<sup>+</sup>** can type more characters than are shown on most keyboards. These are typed by holding down the `LeftAlt` key, then typing two characters to create an extended character. ***Note that you will have to use the **CTRL+N** control key shortcut to see these characters!*** This list of [**compose keys**](Keyboard#compose-keys) shows the complete list, but here are a few examples:
 * **LeftAlt+O+C** - Copyright © character
 * **LeftAlt+Hyphen+L** - Pounds sterling £ character
+You can use the **CTRL+O** control key shortcut to switch back to the Aquarius character set when you're done.
