@@ -4,7 +4,7 @@
 See also : [ERR Pseudo-Variable](plusBASIC-Pseudo-Variables)
 
 
-The varies error messages one may encounter from plusBASIC will be documented here.
+Below are the various error messages one may encounter from **plusBASIC**:
 
 - `Syntax error` -- the command you entered was not recognized by the system, or the structure of the command parameters was incorrect/incomplete.
 
