@@ -254,7 +254,7 @@ Here is the same program using GOSUB:
 
 Each time the program executes a GOSUB, 5 bytes (including a GOSUB token,
 the line number, and the position in the program line are saved in a 
-special area called the :warning: "stack", :warning: which takes up :warning: *FIGURE THIS OUT* :warning: bytes 
+special area called the :warning: "stack," which takes up :warning: *FIGURE THIS OUT* :warning: bytes 
 of your memory. This limits the amount of data that can be stored in the 
 stack. Therefore, the number of subroutine return addresses that can be 
 stored is limited, and care should be taken to make sure every GOSUB hits 
