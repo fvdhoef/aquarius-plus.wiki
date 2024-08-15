@@ -22,6 +22,7 @@
     - [Fixes](Fixes)
 ### [Artists & Designers Guide](Artist-Tools)
 ### [Developers](Developer-Guide)
+
   - plusBASIC
     - [plusBASIC QuickRef](plusBASIC-Quick-Reference)
     - [plusBASIC Programmer's Reference Guide](plusBASIC-Programmer's-Reference-Guide)
@@ -29,6 +30,8 @@
     - [plusBASIC Statement and Function Types](BASIC-Statement-and-Function-Types)
     - [plusBASIC Error Messages](plusBASIC-Error-Messages)
     - [plusBASIC Glossary of Terms](plusBASIC-Glossary-of-Terms)
+    - [plusBASIC Optimization Examples](plusBASIC-Optimization-Examples)
+
   - C Language Development Resources
     - [Aquarius DevStudio](Aquarius-DevStudio)
     - SDCC
