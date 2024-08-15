@@ -221,6 +221,10 @@ space. In this way, GOSUB is similar to DEF FN. DEF FN lets you save
 space when using a formula, while GOSUB saves space when using a several-
 line routine. Here is an inefficient program that doesn't use GOSUB:
 
+_EXAMPLES of GOSUB Statement:_
+
+
+
 ```
 100 PRINT "THIS PROGRAM PRINTS"
 110 FOR L = 1 TO 500:NEXT
@@ -256,5 +260,41 @@ stack. Therefore, the number of subroutine return addresses that can be
 stored is limited, and care should be taken to make sure every GOSUB hits 
 the corresponding RETURN, or else you'll run out of memory even though you 
 have plenty of bytes free.
+
+---
+
+# GOTO
+
+**TYPE:** [BASIC Statement - Flow Control](BASIC-Statement-and-Function-Types)
+
+**FORMAT:** GOTO _line_number_ 
+
+**FORMAT:** GOTO _label_ 
+
+**FORMAT:** GO TO _line_number_ 
+
+**FORMAT:** GO TO _label_ 
+
+
+**Action:** 
+
+This statement allows the BASIC program to execute lines out
+of numerical order. The word GOTO followed by a number will make the
+program jump to the line with that number. :warning: GOTO NOT followed by a number
+equals GOTO 0. It must have the line number after the word GOTO. :warning:
+
+It is possible to create loops with GOTO that will never end. The
+simplest example of this is a line that GOes TO itself, like 10 GOTO 10.
+These loops can be stopped using the _RUN/STOP_ key or _CTRL-C_ on the keyboard.
+
+_EXAMPLES of GOTO Statement:_
+
+
+`GOTO 100`
+
+`10 GO TO 50`
+
+`20 GOTO 999`
+
 
 ---
