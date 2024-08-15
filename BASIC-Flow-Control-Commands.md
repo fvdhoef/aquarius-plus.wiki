@@ -271,11 +271,6 @@ have plenty of bytes free.
 
 **FORMAT:** GOTO _label_ 
 
-**FORMAT:** GO TO _line_number_ 
-
-**FORMAT:** GO TO _label_ 
-
-
 **Action:** 
 
 This statement allows the BASIC program to execute lines out
