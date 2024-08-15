@@ -65,7 +65,8 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[GET SCREEN](BASIC-GET-SCREEN-Statement) and [GET TILEMAP](BASIC-GET-TILEMAP-Statement)** - Copy text screen or tilemap clip to array or string variable.
  - :warning: **GETKEY and GETKEY$** - Wait for key and return as ASCII code or string.
  - **[GETPALETTE$](BASIC-GET-TILEMAP-Statement), [GETSPRITE$](BASIC-GETSPRITE-Function), and [GETTILE$](BASIC-GETTILE-Function)** - Return palette contents, sprite attributes, or return tile data.
- - **GOSUB and GOTO** - Branch to subroutine or line.
+ - **[GOSUB](BASIC-Flow-Control-Commands#gosub)** Branch to subroutine or label.
+ - **[GOTO](BASIC-Flow-Control-Commands#goto)** - Branch to line or label.
  - **[HEX$()](BASIC-HEX-Function)** and **DEC()** - Convert byte, integer or ASCII string into hexadecimal string or hexadecimal string into integer,
  - **IF ... THEN** - Branch to line or execute statements if expression evaluates to true.
  - **[IN()](BASIC-IN-Function)** and **[OUT](BASIC-OUT-Statement)** - Read or write one or more bytes from or to one or more Z80 ports.
