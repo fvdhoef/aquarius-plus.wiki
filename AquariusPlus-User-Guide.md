@@ -43,7 +43,7 @@ As enthusiasm for the **Aquarius<sup>+</sup>** grows, it is important to acknowl
 * **Mike Hogsett** - Technical writer and contributing editor of **Aquarius<sup>+</sup> Programmer's Reference Guide**
 * **Roy Templeman** - Developer and software publisher, contributor to **plusBASIC programmers** working group
 * **Jay Mundy** - Developer and software publisher, contributor to **plusBASIC programmers** working group
-* **Sean Harrington** - **Aquarius<sup>+</sup>** system evangelist, contributing editor of the **plusBASIC User Guide**, cheerleader, and sometimes developer
+* **Sean Harrington** - **Aquarius<sup>+</sup>** system evangelist, contributing editor of the **AquariusPlus User Guide**, cheerleader, and sometimes developer
 
 ## Colophon ##
 This section describes the processes, standards, and accommodations used in editing this document.
