@@ -1,0 +1,1 @@
+`If the target line number higher than the current line number, then it starts searching at the next line, otherwise it starts at the first line of the program`
