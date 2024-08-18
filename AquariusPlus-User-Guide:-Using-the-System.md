@@ -125,9 +125,11 @@ Ok
 
 We established previously that **line numbers** dictate the order in which the program lines are stored and executed (generally), but they are also used as reference points for **plusBASIC** commands that control the flow of the programs: `GOTO`, `GOSUB`, `LIST`, `RUN`, and `RESTORE`. This allows a **plusBASIC** to jump, loop, and repeat instructions when certain conditions (of the programmer's choosing) are met. 
 
-Similarly, **line labels** are an alternate method of referencing lines. A **line label** must be placed at the beginning of a line immediately after the **line number**. It consists of an underscore `_` followed by one or more alphanumeric characters (cannot be plusBasic keywords), and is terminated by completing the line with the **ENTER/RETURN** key. While a colon `:` can be used to add additional **plusBASIC** "phrases" after the label, it is not advised. Line labels may be of any length, and unlike variable names, all characters are significant. 
+Similarly, **line labels** are an alternate method of referencing lines. A **line label** must be placed at the beginning of a line immediately after the **line number**. It consists of an underscore `_` followed by one or more alphanumeric characters (cannot be plusBasic keywords), and is terminated by completing the line with the **ENTER/RETURN** key. Line labels may be of any length, and unlike variable names, all characters are significant. 
 
-Why wouldn't you use **line labels** all the time? In general, **line numbers** will perform better than **line labels** when running a **plusBASIC** program, but **line labels** are more flexible when writing code, as they don't need to be updated when **line numbers** have to be refactored.
+Why wouldn't you use **line labels** all the time?
+
+When the **plusBASIC** interpreter searches for a **line label**, it has to start from the very beginning of the program to search for it as a **text string**, whereas **line numbers** are stored in order as **bytes**, so the interpreter can more easily find these values. But **line labels** are more flexible when writing code, as they don't need to be updated when **line numbers** have to be refactored. An approach we'll cover later in detail is the concept of a **Label Jump Table**: a series of lines of code at the very beginning of the program that feature a **line label** followed by a `GOTO` statement with a specific **line number** as its destination. That offers a compromise where the **Label Jump Table** is the only location a subroutine **line number** needs to be updated, but all **line labels** can remain the same.
 
 Another useful command is the `REM` (**REM**ark) statement. `REM` allows the programmer to document, disable, and annotate **plusBASIC** code to make it more readable, useful, and functional. Make liberal use of the `REM` statement to make your code more readable, particularly when `GOSUB` or `GOTO` are used with **labels**:
 
@@ -146,12 +148,12 @@ Another useful command is the `REM` (**REM**ark) statement. `REM` allows the pro
 **Line numbers** are typically assigned by the programmer at intervals of 10, 100, or 1000. This allows extra "room" between lines to add additional code without having to completely **refactor** (renumber) the program instructions. The programmer is also free to type in lines of **code** out-of-order, allowing them to add new instructions in earlier sections of the program even after parts closer to the end are finished. The computer will know to sort them by **line number** even if line 100 is typed into the system AFTER line 500. 
 
 When writing **plusBASIC** code, some programmers find that it's easier to read and write code if **line numbers** are the same length (four or five digits) so that similar lines of code line up. Another practice is to use consistent ranges of **line numbers** for standard parts of the program. The following is an example:
-  * 1000 - 1199 : Program header and system flag setting
-  * 1200 - 1499 : Initialization of variables
-  * 1500 - 1999 : Setup for routines
-  * 2000 - 3999 : Main loop
-  * 4000 - 8999 : Program routines
-  * 9000 - 9999 : Closeout routines
+* 1000 - 1299 : Program header and Label Jump Table
+* 1300 - 1599 : Set system flags and initialize variables
+* 1600 - 1999 : Setup routines
+* 2000 - 3999 : Main loop
+* 4000 - 8999 : Program routines
+* 9000 - 9999 : Closeout routines
 
 ## Program Editors ##
 While editing on the **command line** is useful for short programs and for troubleshooting or testing, a better practice is to use a text editor to modify and arrange the **plusBASIC** code. The **Aquarius<sup>+</sup>** has an included text editor, **AQDS** (**AQ**uarius **D**evelopment **S**ystem) that allows more effective editing of a program than the **Immediate Mode** method. Like many text editors and word processors, it uses cursor keys for navigation and allows selection of blocks of text for copying and pasting elsewhere in the document. **Line numbers** are still needed for each line of instructions with colons separating "phrases", **but the programmer must manually sort them by line number**, otherwise any line number lower than a previously higher one will discontinue loading of the file. There are Python utilities that can automatically renumber a file, but this can't be done on **Aquarius<sup>+</sup>** hardware.
