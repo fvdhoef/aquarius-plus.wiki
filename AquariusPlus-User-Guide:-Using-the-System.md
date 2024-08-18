@@ -180,3 +180,5 @@ The **Aquarius<sup>+</sup>** can type more characters than are shown on most key
 * **LeftAlt+Hyphen+L** - Pounds sterling £ character
 
 You can use the **CTRL+O** control key shortcut to switch back to the Aquarius character set when you're done.
+
+### The Panic Buttons ###
