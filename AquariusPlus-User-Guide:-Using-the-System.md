@@ -167,6 +167,7 @@ By default, **plusBASIC** saves programs in a "tokenized" format when using the 
 We've used the `PRINT` and `REM` commands a couple of times so far in our examples, and as your programming skills improve, you'll probably use them more often than any other commands. In fact, they will become a bit tedious to type after a while. The good news is that there are a few **command shortcuts** that can be used for some **plusBASIC** commands that will save you a few keystrokes over time. These can be used either in **immediate mode** or **program mode**:
 * **PRINT = ?** - The `PRINT` command can be shortened to a **question mark**, `?`.
 * **REM = '** - The `REM` command can be shortened to a **apostrophe**, `'`.
+
 ### Control Key Shortcuts ###
 In addition to **command shortcuts** the system also has shortcuts that can be typed holding down the **CTRL** (control) key and typing another character. A complete list of [these **control shortcuts** are listed here](Keyboard#plusbasic-control-keys), but here are a few examples:
 * **CTRL+C** - causes a running program to end. Works the same as `ESC`.
@@ -174,6 +175,7 @@ In addition to **command shortcuts** the system also has shortcuts that can be t
 * **CTRL+M** - same as the **ENTER/RETURN** key.
 * **CTRL+N** - changes the characters to the extended Latin-1 character set.
 * **CTRL+O** - changes the characters to the original Aquarius character set.
+
 ### Compose Characters ###
 The **Aquarius<sup>+</sup>** can type more characters than are shown on most keyboards. These are typed by holding down the `LeftAlt` key, then typing two characters to create an extended character. ***Note that you will have to use the **CTRL+N** control key shortcut to see these characters!*** This list of [**compose keys**](Keyboard#compose-keys) shows the complete list, but here are a few examples:
 * **LeftAlt+O+C** - Copyright © character
@@ -181,4 +183,13 @@ The **Aquarius<sup>+</sup>** can type more characters than are shown on most key
 
 You can use the **CTRL+O** control key shortcut to switch back to the Aquarius character set when you're done.
 
-### The Panic Buttons ###
+### The Panic Button(s) ###
+There are some situations where the **Aquarius<sup>+</sup>** will either appear to be unresponsive, or will be doing things that make absolutely no sense, and there's no way you can make it come back to reality. Fortunately, there are steps you can take to get back to "normal":
+* **CTRL+S** - Sometimes a command or program is waiting for keyboard input, and it is not clear about it's needs. `CTRL+S` (STOP/PAUSE) discontinues the current program or command.
+* **CTRL+C** - If you're running a program, and it seems unresponsive to any keystrokes or is just stuck, try this **Control Key** shortcut. It causes any **plusBASIC** command or program to stop, and go back to **Immediate Mode**, often with a printout of what **line number** in the program it stopped.
+* **ESC** - This key does the same thing as `CTRL+C` and can be used in the same situations.
+* **CTRL+O** - Sometimes a custom **CHRSET** (Character Set) is being used, and is displaying garbage on the screen. Using this **Control Key** shortcut will force the original **Aquarius Character Set** -- **AQUASCII** -- to be used instead.
+* **CTRL+T** - In some instances, the system is stuck in an odd **SCREEN** mode that cannot be seen. This combination switches back to the primary 40 column character mode.
+* **CLS + ENTER/RETURN** - Occasionally, the foreground and background screen colors can get set to the same value, so characters are "invisible". Using this **clear screen** command sets it back to the default black text on cyan background.
+* **SHIFT+ESC** - This forces the **Aquarius<sup>+</sup>** to reset. While your **plusBASIC** program will be lost (ALWAYS **SAVE** your program before running it!), the other parts of memory (graphics, sounds/songs, character sets, etc.) are usually preserved.
+* **Power Off & On** - This completely resets the **Aquarius<sup>+</sup>** and wipes it's memory. The SD Card contents are not usually harmed, but if a files was being written to the SD Card during the power, it could be damaged.
