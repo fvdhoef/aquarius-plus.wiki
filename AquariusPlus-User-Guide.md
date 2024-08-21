@@ -67,4 +67,4 @@ This section describes the processes, standards, and accommodations used in edit
 * For consistency, the following standards for common terms shall used in this document:
   * **Bluetooth** and **Bluetooth LE** *(not BlueTooth, BT, or BTLE)*
   * **Wi-Fi** *(not Wifi or WiFi)*
-
+* On each content page, a **Summary** section should be included that VERY BRIEFLY summarizes the page's content, along with anchor links to those major sections. These **Summary** sections should NOT be included as a link in the [**Table of Contents**](#table-of-contents).
