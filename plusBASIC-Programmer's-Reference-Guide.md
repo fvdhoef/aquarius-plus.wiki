@@ -70,7 +70,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[HEX$()](BASIC-HEX-Function)** and **DEC()** - Convert byte, integer or ASCII string into hexadecimal string or hexadecimal string into integer,
  - **[IF ... THEN](BASIC-Flow-Control-Commands#if--then-)** - Branch to line or execute statements if expression evaluates to true.
  - **[IN()](BASIC-IN-Function)** and **[OUT](BASIC-OUT-Statement)** - Read or write one or more bytes from or to one or more Z80 ports.
- - **INDEX(), INMEM(), and INSTR()** - Search for string in array, memory, or string.
+ - :warning: **INDEX(), INMEM(), and INSTR()** - Search for string in array, memory, or string.
  - **INT()** - Return expression rounded down to nearest integer.
  - **INKEY and INKEY$** - Return most recently pressed key as integer or string.
  - **INPUT** - Prompt for keyboard input and assigns entries to variables.
