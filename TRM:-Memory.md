@@ -5,12 +5,12 @@
 
 There are 4 banks of 16k of ram available to the z80’s address space.   Each of of four banks can be independently* switched out to point at different 16k portions of the 512k of ram.
 
-| Bank |  Hexadecimal  |    Decimal    |
-| :--: | :-----------: | ------------: |
-|  0   | $0000 - $3FFF |     0 - 16383 |
-|  1   | $4000 - $7FFF | 16384 - 32767 |
-|  2   | $8000 - $BFFF | 32768 - 49151 |
-|  3   | $C000 - $FFFF | 49152 - 65535 |
+| Bank |  Hexadecimal  |    Decimal    | I/O Port | Hex |
+| :--: | :-----------: | ------------: | :------: | :-: |
+|  0   | $0000 - $3FFF |     0 - 16383 |   240    | $F0 |
+|  1   | $4000 - $7FFF | 16384 - 32767 |   241    | $F1 |
+|  2   | $8000 - $BFFF | 32768 - 49151 |   242    | $F2 |
+|  3   | $C000 - $FFFF | 49152 - 65535 |   243    | $F3 |
 
 ## RAM Pages
 
