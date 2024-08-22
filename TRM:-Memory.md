@@ -21,3 +21,25 @@ There are 4 banks of 16k of ram available to the z80’s address space.   Each o
 |   20    |    $14    | Video RAM       |
 |   21    |    $15    | Character RAM   |
 | 32 - 63 | $20 - $3F | 512K System RAM |
+
+- Pages 32 - 49 are free for use by programs.
+- Pages 50 - 63 are reserved for use by the system ROM.
+
+### plusBASIC RAM Allocation
+
+| Page | Hex | Description     |
+| :--: | :-: | :-------------- |
+|  50  | $32 | Transient buffers  |     |
+|  51  | $33 | Boot ROM work area |
+|  52  | $34 | Screen buffers     |
+|  53  | $35 | Video RAM shadow buffer  |
+|  54  | $36 | plusBASIC system buffers |
+|  55  | $37 | PT3 Player code and data |
+|  56  | $38 | Bank 0 RAM               |
+|  57  | $39 | Bank 1 RAM               |
+|  58  | $3A | Bank 2 RAM               |
+|  59  | $3B | Bank 3 RAM               |
+|  60  | $3C | Main System ROM (Bank 0)      |
+|  61  | $3D | Extended System ROM (Bank 3)  |
+|  62  | $3E | Auxiliary System ROM (Bank 3) |
+|  63  | $3F | Cartridge Image               |
