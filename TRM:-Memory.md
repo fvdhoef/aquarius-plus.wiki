@@ -12,7 +12,7 @@ There are 4 banks of 16k of ram available to the z80’s address space.   Each o
 |  2   | $8000 - $BFFF | 32768 - 49151 |   242    | $F2 |
 |  3   | $C000 - $FFFF | 49152 - 65535 |   243    | $F3 |
 
-## RAM Pages
+## Memory Pages
 
 |  Page   |  Hex      | Description     |
 | :-----: | :-------: | :-------------- |
