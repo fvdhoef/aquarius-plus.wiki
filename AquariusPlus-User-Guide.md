@@ -60,7 +60,7 @@ This section describes the processes, standards, and accommodations used in edit
   * **Mattel Aquarius** = `**Mattel Aquarius**`
   * **plusBASIC** = `**plusBASIC**`
   * **SPRITE** = `**SPRITE**`
-  * **PALLETTE** = `**PALETTE**`
+  * **PALETTE** = `**PALETTE**`
 * For key Aquarius<sup>+</sup> **documents** or **concepts** that are mentioned in the body of a page which are explained in detail on another page in this Wiki, use the following markdown examples as a guide:
   * [**plusBASIC Programmer's Reference Guide**](plusBASIC-Programmer's-Reference-Guide) = `[**plusBASIC Programmer's Reference Guide**](plusBASIC-Programmer's-Reference-Guide)`
   * [**Quick Start**](Quick-Start) = `[**Quick Start**](Quick-Start)`
