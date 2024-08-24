@@ -12,5 +12,5 @@
 
 ***Examples:***
 
-` T$ = GETCOLOR$(13) `
+` T$ = GETTILE$(13) `
 > Populates string variable T$ with the pixel data from tile 13.
