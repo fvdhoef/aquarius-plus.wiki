@@ -15,5 +15,3 @@ CC$ = "AQUARIUS+ COMPUTER": PRINT LEN(CC$)
 
   18
 ```
-
----
