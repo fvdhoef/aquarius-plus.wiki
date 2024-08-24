@@ -79,7 +79,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[JOY()](BASIC-JOY-Function)** - Read one or both game controllers.
  - **[KEY()](BASIC-KEY-Function)** - Check if key is currently pressed.
  - **[LEFT$()](BASIC-LEFT$-Function)** - Return or replace substring.
- - **LEN()** - Return length of string.
+ - **[LEN()](BASIC-LEN-Function)** - Return length of string.
  - **LET** - Define and assigns value to variable.
  - :x: **LINE, LINEH, and LINEV** - Not implemented
  - **LIST and LLIST** - Print program lines to screen or printer.
