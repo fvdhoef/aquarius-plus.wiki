@@ -76,7 +76,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[INT()](BASIC-INT-Function)** - Return expression rounded down to nearest integer.
  - **[JOY()](BASIC-JOY-Function)** - Read one or both game controllers.
  - **[KEY()](BASIC-KEY-Function)** - Check if key is currently pressed.
- - **LEFT()** - Return or replace substring.
+ - **[LEFT()](BASIC-LEFT-Function)** - Return or replace substring.
  - **LEN()** - Return length of string.
  - **LET** - Define and assigns value to variable.
  - :x: **LINE, LINEH, and LINEV** - Not implemented
