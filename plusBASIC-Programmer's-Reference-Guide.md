@@ -64,7 +64,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[FRE()](BASIC-FRE-Function)** - Return amount of unused variable and array or string space (after forcing garage collection).
  - **[GET SCREEN](BASIC-GET-SCREEN-Statement) and [GET TILEMAP](BASIC-GET-TILEMAP-Statement)** - Copy text screen or tilemap clip to array or string variable.
  - :warning: **GETKEY and GETKEY$** - Wait for key and return as ASCII code or string.
- - **[GETPALETTE$](BASIC-GET-GETPALETTE$-Function), [GETSPRITE$](BASIC-GETSPRITE-Function), and [GETTILE$](BASIC-GETTILE-Function)** - Return palette contents, sprite attributes, or return tile data.
+ - **[GETPALETTE$](BASIC-GETPALETTE$-Function), [GETSPRITE$](BASIC-GETSPRITE-Function), and [GETTILE$](BASIC-GETTILE-Function)** - Return palette contents, sprite attributes, or return tile data.
  - **[GOSUB](BASIC-Flow-Control-Commands#gosub)** - Branch to subroutine or label.
  - **[GOTO](BASIC-Flow-Control-Commands#goto)** - Branch to line or label.
  - **[HEX$()](BASIC-HEX-Function)** and **DEC()** - Convert byte, integer or ASCII string into hexadecimal string or hexadecimal string into integer,
