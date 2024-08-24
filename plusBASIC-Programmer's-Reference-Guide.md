@@ -28,7 +28,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[CD](BASIC-CD-Statement#cd) and [CD$](BASIC-CD-Statement#cd-1)** - Set or display, and return current directory.
  - **[CHR$()](BASIC-CHR$-Function)** - Convert ASCII value to string.
  - :x: **CIRCLE** - Not implemented
- - **[CLEAR](BASIC-CLEAR-Statement)** - Clear BASIC workspace or array data.
+ -     **[CLEAR](BASIC-CLEAR-Statement)** - Clear BASIC workspace or array data.
  - :warning: **CLEAR BITMAP** - Clear bloxel or bitmap screens.
  - **[CLOAD](BASIC-CLOAD-Statement) and CSAVE** - Load, verify or save program or load array data from or to cassette.
  - :x: **CLOSE** - _Not implemented_
