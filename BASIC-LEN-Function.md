@@ -11,9 +11,9 @@ Returns the number of characters in the string expression.  Non-printed characte
 _EXAMPLES of LEN Function:_
 
 ```
-CC$ = "AQUARIUS COMPUTER": PRINT LEN(CC$)
+CC$ = "AQUARIUS+ COMPUTER": PRINT LEN(CC$)
 
-  17
+  18
 ```
 
 ---
