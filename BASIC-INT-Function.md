@@ -14,11 +14,12 @@ negative, any fraction causes the next lower integer to be returned.
 _EXAMPLES of INT Function:_
 
 
-`A = INT(A+.5)     (Round A to nearest whole number)`
+`A = INT(A+.5)`
 
+Round A to nearest whole number
 
-```
-120 PRINT INT(99.4343), INT(-12.34)
+`120 PRINT INT(99.4343), INT(-12.34)`
 
-  99       -13
-```
+Prints  `99` and `-13`
+
+---
