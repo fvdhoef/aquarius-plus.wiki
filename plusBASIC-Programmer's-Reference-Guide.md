@@ -65,7 +65,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[GET SCREEN](BASIC-GET-SCREEN-Statement) and [GET TILEMAP](BASIC-GET-TILEMAP-Statement)** - Copy text screen or tilemap clip to array or string variable.
  - :warning: **GETKEY and GETKEY$** - Wait for key and return as ASCII code or string.
  - **[GETPALETTE$](BASIC-GETPALETTE$-Function)** - Return palette content.
- - **[GETSPRITE$](BASIC-GETSPRITE-Function)** - Return sprite attributes. 
+ - **[GETSPRITE$](BASIC-GETSPRITE$-Function)** - Return sprite attributes. 
  - **[GETTILE$](BASIC-GETTILE$-Function)** - Return tile data.
  - **[GOSUB](BASIC-Flow-Control-Commands#gosub)** - Branch to subroutine or label.
  - **[GOTO](BASIC-Flow-Control-Commands#goto)** - Branch to line or label.
