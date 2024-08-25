@@ -13,7 +13,7 @@ Action: The PEEK function is used to read a one-byte (8-bit) binary value from a
 
   10 PRINT PEEK(13312) AND 15   (Prints the value of screen border color)
 
-***
+
 _plusBASIC enhancement_
 
 **FORMAT:** PEEK ( @ _page_ , _address_ )
