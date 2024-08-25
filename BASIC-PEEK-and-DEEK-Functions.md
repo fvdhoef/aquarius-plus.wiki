@@ -25,7 +25,7 @@ Action: This syntax reads a one-byte (8-bit) binary value from a given memory lo
  - The return value will be an integer in the range 0 - 255.  
  - An _Illegal Quantity_ error occurs if any argument is out of its respective range.
 
-See Also : **[PEEK$()](BASIC-PEEK-and-DEEK-Functions#peek-1)**, **[DEEK()](BASIC-PEEK-and-DEEK-Functions#deek)**, 
+See Also :  **[DEEK()](BASIC-PEEK-and-DEEK-Functions#deek)**, **[PEEK$()](BASIC-PEEK-and-DEEK-Functions#peek-1)**
 
 ---
 
@@ -49,7 +49,7 @@ _plusBASIC enhancement_
 
 Action: As above, but reads a series of bytes from the specified page and returns a string.
 
-See Also : **[PEEK()](BASIC-PEEK-and-DEEK-Functions#peek)**, **[DEEK()](BASIC-PEEK-and-DEEK-Functions#deek)**, 
+See Also : **[DEEK()](BASIC-PEEK-and-DEEK-Functions#deek)**, **[PEEK()](BASIC-PEEK-and-DEEK-Functions#peek)**
 
 ---
 
