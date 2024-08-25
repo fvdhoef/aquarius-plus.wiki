@@ -98,7 +98,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[LOG()](BASIC-Math-Functions#log)** - Return natural logarithm of argument.
  - :warning: **LOOP PT3** - Play specified or previously loaded PT3 track repeatedly.
  - **LPOS** - Return current column position of printer.
- - :x: **LPRINT** - Not Implemented
+ - **[LPRINT](BASIC-PRINT-Statement)** - 
  - :x: **MENU** - Not implemented
  - **MID$(), LEFT$(), and RIGHT$()** - Return or replace substring.
  - **MKDIR** - Create directory.
