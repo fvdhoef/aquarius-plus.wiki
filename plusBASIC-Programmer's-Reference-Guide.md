@@ -14,7 +14,8 @@
 
 ## plusBASIC Statements and Functions ##
 
-:x: denotes functions and statements that have not yet been implemented.  ***NOTE THESE HAVE BEEN MOVED TO THE END OF THE LIST***
+:x: denotes functions and statements that have not yet been implemented.  
+***PLEASE NOTE THESE HAVE BEEN MOVED TO THE END OF THE LIST***
 
 :warning: denotes functions and statements that require detailed documentation created.
 
