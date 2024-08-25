@@ -24,10 +24,11 @@ Action: This syntax reads a one-byte (8-bit) binary value from a given memory lo
  - The return value will be an integer in the range 0 - 255.  
  - An _Illegal Quantity_ error occurs if any argument is out of its respective range.
 
-***
+---
+
 # PEEK$
 **TYPE:** _plusBASIC_ System Function
-***
+
 **FORMAT:** PEEK$ ( _address_ , _length_ )
 
 Action: As above, but reads a series of bytes and returns a string.
@@ -39,12 +40,14 @@ Action: As above, but reads a series of bytes and returns a string.
 ` C$=PEEK$($16C,22) `
 > Sets C$ to the text "1982 by Microsoft Inc."
 
-***
+---
+
 **FORMAT:** PEEK$ ( @ _page , _address_ , _length_ )
 
 Action: As above, but reads a series of bytes from the specified page and returns a string.
 
-***
+---
+
 # DEEK
 **TYPE:** _plusBASIC_ System Function
 ***
