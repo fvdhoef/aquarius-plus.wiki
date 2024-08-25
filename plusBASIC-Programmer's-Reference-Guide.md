@@ -137,11 +137,11 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **RND()** - Return new or previous psuedo-random number or seeds the random number generator.
  - **RUN** - Execute current basic program or load and execute program, cartridge image, or FPGA core.
  - **[SAVE](BASIC-SAVE-Statement)** - Write BASIC program, memory, or array data to file.
- - **SAVE BITMAP** - 
+ - **SAVE BITMAP** - Save bitmap screen data from Video RAM to file.
  - **SAVE FNKEYS _filespec_** - Save function key definitions to file.
  - **[SAVE PALETTE](BASIC-SAVE-PALETTE-Statement)** - Save palette contents to file.
- - **SAVE SCREEN** - 
- - **SAVE TILEMAP** - 
+ - **SAVE SCREEN** - Save text screen to file.
+ - **SAVE TILEMAP** - Save tilemap to file.  
  - **[SCREEN](BASIC-SCREEN-Statement)** - Set screen mode.
  - **SET CHRDEF and GETCHRDEF()** - Redifine character or get character definition.
  - **[SET COLOR](BASIC-SET-COLOR-Statement)** - Enable or disable color printing mode
