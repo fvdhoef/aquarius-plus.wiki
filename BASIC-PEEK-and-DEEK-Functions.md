@@ -52,12 +52,12 @@ _plusBASIC enhancement_
 Action: As above, but reads a series of bytes from the specified page and returns a string.
 
 See Also : **[DEEK()](BASIC-PEEK-and-DEEK-Functions#deek)**, **[PEEK()](BASIC-PEEK-and-DEEK-Functions#peek)**
+:warning: poke, doke
 
 ---
 
 # DEEK
 **TYPE:** _plusBASIC_ System Function
-***
 
 **FORMAT:** DEEK ( _address_ )
 
@@ -80,3 +80,4 @@ Action: Same as above, but reads a two-byte (16-bits) binary value from a given 
  - An _Illegal_ Quantity error occurs if any argument is out of its respective range.
 
 See Also : **[PEEK()](BASIC-PEEK-and-DEEK-Functions#peek)**, **[PEEK$()](BASIC-PEEK-and-DEEK-Functions#peek-1)**
+:warning: poke, doke
