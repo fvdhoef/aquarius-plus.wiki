@@ -10,7 +10,8 @@ The NEW command is used to delete the program currently in memory and clear all 
 should be used in direct mode to clear memory.  NEW can also be used in a program, but you should be aware of the fact that it will erase
 everything that has gone before and is still in the computer's memory.  This can be particularly troublesome when you're trying to debug your program.
 
-:warning: BE CAREFUL: Not clearing out an old program before typing a new one can result in a confusing mix of the two programs. :warning:
+:warning:BE CAREFUL::warning:
+Not clearing out an old program before typing a new one can result in a confusing mix of the two programs.
 
 _EXAMPLES of NEW Command:_
 
