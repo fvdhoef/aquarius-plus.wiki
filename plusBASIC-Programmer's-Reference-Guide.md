@@ -134,7 +134,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :x: **RESTORE BITMAP|TILEMAP|PALETTE _palette_{,...}** - _Not implemented_
  - **RETURN** - Resume program execution after GOSUB, optionally returning results.
  - **[RGB$()](BASIC-RGB-Function)** - Return string representing a single palette entry.
- - **RIGHT$()** - Return or replace substring.
+ - **[RIGHT$()](BASIC-RIGHT$-Function)** - Return or replace substring.
  - **RND()** - Return new or previous psuedo-random number or seeds the random number generator.
  - **RUN** - Execute current basic program or load and execute program, cartridge image, or FPGA core.
  - **[SAVE](BASIC-SAVE-Statement)** - Write BASIC program, memory, or array data to file.
