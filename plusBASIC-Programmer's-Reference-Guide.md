@@ -38,7 +38,9 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[COPY](BASIC-COPY-Statement)** - Copy text screen to serial printer or bytes from one block of memory to another.
  - **[COS()](BASIC-Math-Functions#cos)** - Return cosine of argument.
  - **[DATA](BASIC-Data-Statement)** - Define data for `READ` statement.
- - **[DATE$ and DATETIME$](BASIC-DATE-and-TIME-Functions)** - Return the current date or date and time
+ - **[DATE$](BASIC-DATE-and-TIME-Functions)** - Return the current date or date.
+ - **[DATETIME$](BASIC-DATE-and-TIME-Functions)** - Return the current date and time.
+ - **[DEEK](BASIC-PEEK-and-DEEK-Functions#deek)** - Read integer from memory.
  - **[DEF ATTRLIST](BASIC-DEF-ATTRLIST-Statement)** - Create a string list of sprite and/or tile attributes.
  - :warning: **DEF FN** - Define user-defined function.
  - :warning: **DEF INTLIST** - Create a string list of integers.
