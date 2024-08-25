@@ -100,7 +100,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :warning: **LPOS** - Return current column position of printer.
  - **[LPRINT](BASIC-PRINT-Statement#lprint)** - print text to the attached serial printer.
  - :x: **MENU** - Not implemented
- - **MID$(), LEFT$(), and RIGHT$()** - Return or replace substring.
+ - **[MID$()]()** - Return or replace substring.
  - **MKDIR** - Create directory.
  - **MOUSEB, MOUSEW, MOUSEX, and MOUSEY** - Return mouse button status, wheel delta, and position.
  - **NEW** - Delete program and clears all variables.
@@ -133,7 +133,8 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **RESTORE** - Reset READ/DATA pointer to beginning of program or specified line.
  - :x: **RESTORE BITMAP|TILEMAP|PALETTE _palette_{,...}** - _Not implemented_
  - **RETURN** - Resume program execution after GOSUB, optionally returning results.
- - **[RGB$()](BASIC-RGB-Function)** - Return string representing a single palette entry
+ - **[RGB$()](BASIC-RGB-Function)** - Return string representing a single palette entry.
+ - **RIGHT$()** - Return or replace substring.
  - **RND()** - Return new or previous psuedo-random number or seeds the random number generator.
  - **RUN** - Execute current basic program or load and execute program, cartridge image, or FPGA core.
  - **[SAVE](BASIC-SAVE-Statement)** - Write BASIC program, memory, or array data to file.
