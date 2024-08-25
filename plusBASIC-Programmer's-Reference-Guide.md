@@ -106,7 +106,8 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[PEEK(), PEEK$(), DEEK()](BASIC-PEEK-and-DEEK-Functions)** - Read byte, string, or integer from memory.
  - :warning: **PEEKCOLOR(), PEEKCOLOR$()** - Read byte or string from color RAM.
  - :warning: **PEEKSCREEN(), and PEEKSCREEN$()** - Read byte or string from screen RAM.
- - **[PLAY PT3](BASIC-PLAY-PT3-Statement) and [PLAY SAMPLE](BASIC-PLAY-SAMPLE-Statement)** - Play PT3 or digitized sound.
+ - **[PLAY PT3](BASIC-PLAY-PT3-Statement)** - Play PT3 sound.
+ - **[PLAY SAMPLE](BASIC-PLAY-SAMPLE-Statement)** - Play digitized sound.
  - **[POKE and DOKE](BASIC-POKE-and-DOKE-Statements)** - Write byte, integer, or string to memory.
  - **[POKE COLOR and POKE SCREEN](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements)** - Write byte or string to screen or color RAM.
  - **POS(_expression_)** - Return current cursor column.
