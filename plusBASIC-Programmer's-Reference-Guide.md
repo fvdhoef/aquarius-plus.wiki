@@ -140,8 +140,8 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **SAVE BITMAP** - Save bitmap screen data from Video RAM to file.
  - **SAVE FNKEYS _filespec_** - Save function key definitions to file.
  - **[SAVE PALETTE](BASIC-SAVE-PALETTE-Statement)** - Save palette contents to file.
- - **SAVE SCREEN** - Save text screen to file.
- - **SAVE TILEMAP** - Save tilemap to file.  
+ - :warning: **SAVE SCREEN** - Save text screen to file.
+ - :warning: **SAVE TILEMAP** - Save tilemap to file.  
  - **[SCREEN](BASIC-SCREEN-Statement)** - Set screen mode.
  - **SET CHRDEF and GETCHRDEF()** - Redifine character or get character definition.
  - **[SET COLOR](BASIC-SET-COLOR-Statement)** - Enable or disable color printing mode
