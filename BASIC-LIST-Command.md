@@ -2,7 +2,7 @@
 
 **TYPE:** [BASIC Command](BASIC-Statement-and-Function-Types)
 
-**FORMAT:** LIST [[ _first_line ]-[ _last_line_ ]]
+**FORMAT:** LIST [[ _first_line_ ]-[ _last_line_ ]]
 
 **Action:** 
 
