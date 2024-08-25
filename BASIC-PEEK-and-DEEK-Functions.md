@@ -26,6 +26,8 @@ Action: This syntax reads a one-byte (8-bit) binary value from a given memory lo
  - An _Illegal Quantity_ error occurs if any argument is out of its respective range.
 
 See Also :  **[DEEK()](BASIC-PEEK-and-DEEK-Functions#deek)**, **[PEEK$()](BASIC-PEEK-and-DEEK-Functions#peek-1)**
+:warning: poke, doke
+
 
 ---
 
