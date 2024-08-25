@@ -99,7 +99,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[ON GOSUB, ON GOTO, and ON ERROR](BASIC-ON-Statement)** - Branch to line or subroutine specified by expression or error condition.
  - **[PAD$()](BASIC-PAD-Function)** - Return padded string.
  - **[PAUSE](BASIC-PAUSE-Statement)** - Halt program execution until key is pressed.
- - **PAUSE PT3** - Pause currently playing PT3 track.
+ - :warning: **PAUSE PT3** - Pause currently playing PT3 track.
  - **[PEEK(), PEEK$(), DEEK()](BASIC-PEEK-and-DEEK-Functions)** - Read byte, string, or integer from memory.
  - **PEEKCOLOR(), PEEKCOLOR$(), PEEKSCREEN(), and PEEKSCREEN$()** - Read byte or string from screen or color RAM.
  - **[PLAY PT3](BASIC-PLAY-PT3-Statement) and [PLAY SAMPLE](BASIC-PLAY-SAMPLE-Statement)** - Play PT3 or digitized sound.
