@@ -24,6 +24,8 @@ Action: This syntax reads a one-byte (8-bit) binary value from a given memory lo
  - The return value will be an integer in the range 0 - 255.  
  - An _Illegal Quantity_ error occurs if any argument is out of its respective range.
 
+See Also : **[PEEK$()](BASIC-PEEK-and-DEEK-Functions#peek-1)**, **[DEEK()](BASIC-PEEK-and-DEEK-Functions#deek)**, 
+
 ---
 
 # PEEK$
@@ -45,6 +47,8 @@ _plusBASIC enhancement_
 **FORMAT:** PEEK$ ( @ _page , _address_ , _length_ )
 
 Action: As above, but reads a series of bytes from the specified page and returns a string.
+
+See Also : **[PEEK()](BASIC-PEEK-and-DEEK-Functions#peek)**, **[DEEK()](BASIC-PEEK-and-DEEK-Functions#deek)**, 
 
 ---
 
@@ -71,3 +75,5 @@ Action: Same as above, but writes a two-byte (16-bits) binary value.
  - If _address_ is 16383 (the last byte of the page), the high byte is read from address 0 of the following page.
  - An _Overflow_ error occurs on an attempt to read from the last address of pages 20, 21, and 63.
  - An _Illegal_ Quantity error occurs if any argument is out of its respective range.
+
+See Also : **[PEEK()](BASIC-PEEK-and-DEEK-Functions#peek)**, **[PEEK$()](BASIC-PEEK-and-DEEK-Functions#peek-1)**
