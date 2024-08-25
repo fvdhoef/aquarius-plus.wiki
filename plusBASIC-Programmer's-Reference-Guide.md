@@ -97,7 +97,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[LOCATE](BASIC-LOCATE-Statement)** - Move text cursor to specified position.
  - **[LOG()](BASIC-Math-Functions#log)** - Return natural logarithm of argument.
  - :warning: **LOOP PT3** - Play specified or previously loaded PT3 track repeatedly.
- - **LPOS** - Return current column position of printer.
+ - :warning: **LPOS** - Return current column position of printer.
  - **[LPRINT](BASIC-PRINT-Statement#lprint)** - print text to the attached serial printer.
  - :x: **MENU** - Not implemented
  - **MID$(), LEFT$(), and RIGHT$()** - Return or replace substring.
