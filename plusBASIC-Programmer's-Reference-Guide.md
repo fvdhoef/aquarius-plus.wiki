@@ -96,8 +96,9 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :x: **LOAD TILEMAP** - _Not implemented_
  - **[LOCATE](BASIC-LOCATE-Statement)** - Move text cursor to specified position.
  - **[LOG()](BASIC-Math-Functions#log)** - Return natural logarithm of argument.
- - **LOOP PT3** - Play specified or previously loaded PT3 track repeatedly.
+ - :warning: **LOOP PT3** - Play specified or previously loaded PT3 track repeatedly.
  - **LPOS** - Return current column position of printer.
+ - :x: **LPRINT** - Not Implemented
  - :x: **MENU** - Not implemented
  - **MID$(), LEFT$(), and RIGHT$()** - Return or replace substring.
  - **MKDIR** - Create directory.
