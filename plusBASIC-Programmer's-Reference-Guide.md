@@ -100,6 +100,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[NEW](BASIC-NEW-Command)** - Delete program and clears all variables.
  - **[NOT](BASIC-NOT-Operator)** - Bitwise NOT _or_ logical NOT operator.
  - **[ON GOSUB, ON GOTO, and ON ERROR](BASIC-ON-Statement)** - Branch to line or subroutine specified by expression or error condition.
+ - **[OR](BASIC-OR-Operator)** - Bitwise OR _or_ logical OR operator.
  - **[PAD$()](BASIC-PAD-Function)** - Return padded string.
  - **[PAUSE](BASIC-PAUSE-Statement)** - Halt program execution until key is pressed.
  - :warning: **PAUSE PT3** - Pause currently playing PT3 track.
