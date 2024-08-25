@@ -12,7 +12,11 @@ other words, the NOT is really saying, "if it isn't. When working with a floatin
 
 _EXAMPLES of NOT Operator:_
 
-`10 IF NOT AA = BB AND NOT(BB = CC) THEN...`
+```
+10 IF NOT AA = BB AND NOT(BB = CC) THEN...`
+```
+
+
 
 ```
 NN = NOT 96: PRINT NN
