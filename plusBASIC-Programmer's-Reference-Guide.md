@@ -104,8 +104,8 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[PAD$()](BASIC-PAD-Function)** - Return padded string.
  - **[PAUSE](BASIC-PAUSE-Statement)** - Halt program execution until key is pressed.
  - :warning: **PAUSE PT3** - Pause currently playing PT3 track.
- - **[PEEK()](BASIC-PEEK-and-DEEK-Functions#peek) - Read byte from memory.
- - **[PEEK$()](BASIC-PEEK-and-DEEK-Functions#peek-1) - Read string from memory.
+ - **[PEEK()](BASIC-PEEK-and-DEEK-Functions#peek)** - Read byte from memory.
+ - **[PEEK$()](BASIC-PEEK-and-DEEK-Functions#peek-1)** - Read string from memory.
  - :warning: **PEEKCOLOR(), PEEKCOLOR$()** - Read byte or string from color RAM.
  - :warning: **PEEKSCREEN(), and PEEKSCREEN$()** - Read byte or string from screen RAM.
  - **[PLAY PT3](BASIC-PLAY-PT3-Statement)** - Play PT3 sound.
