@@ -95,6 +95,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :warning: **MKDIR** - Create directory.
  - :warning: **MOUSEB, MOUSEW, MOUSEX, and MOUSEY** - Return mouse button status, wheel delta, and position.
  - **[NEW](BASIC-NEW-Command)** - Delete program and clears all variables.
+ - **[NOT](BASIC-NOT-Operator)** - Bitwise NOT _or_ logical NOT operator.
  - **[ON GOSUB, ON GOTO, and ON ERROR](BASIC-ON-Statement)** - Branch to line or subroutine specified by expression or error condition.
  - **[PAD$()](BASIC-PAD-Function)** - Return padded string.
  - **[PAUSE](BASIC-PAUSE-Statement)** - Halt program execution until key is pressed.
