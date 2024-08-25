@@ -95,7 +95,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :warning: **LOAD SCREEN** - Load file data screen.
  - :x: **LOAD TILEMAP** - _Not implemented_
  - **[LOCATE](BASIC-LOCATE-Statement)** - Move text cursor to specified position.
- - **LOG()** - Return natural logarithm of argument.
+ - **[LOG()](BASIC-LOG-Function)** - Return natural logarithm of argument.
  - **LOOP PT3** - Play specified or previously loaded PT3 track repeatedly.
  - **LPOS** - Return current column position of printer.
  - :x: **MENU** - Not implemented
