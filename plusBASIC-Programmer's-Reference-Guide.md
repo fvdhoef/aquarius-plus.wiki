@@ -90,8 +90,8 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :warning: **LOAD DIR** - Load disk directory into string array.
  - **[LOAD FNKEYS](BASIC-LOAD-FNKEYS-Statement)** - Load function key definitions from file.
  - **[LOAD PALETTE](BASIC-LOAD-PALETTE-Statement)** - Load file data ino palette.
- - **LOAD PT3** - Load PT3 track into PT player buffer.
- - **LOAD SCREEN** - Load file data screen.
+ - :warning: **LOAD PT3** - Load PT3 track into PT player buffer.
+ - :warning: **LOAD SCREEN** - Load file data screen.
  - :x: **LOAD TILEMAP** - _Not implemented_
  - **[LOCATE](BASIC-LOCATE-Statement)** - Move text cursor to specified position.
  - **LOG()** - Return natural logarithm of argument.
