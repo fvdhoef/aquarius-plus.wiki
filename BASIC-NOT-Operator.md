@@ -23,6 +23,6 @@ NN = NOT 96: PRINT NN
 -97
 ```
 
-NOTE: TO find the value of NOT use the expression X=(-(X+1)). The two's complement of any integer is the bit complement plus one.
+NOTE: To find the value of NOT use the expression X=(-(X+1)). The two's complement of any integer is the bit complement plus one.
 
 ---
