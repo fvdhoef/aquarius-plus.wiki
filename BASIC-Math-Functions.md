@@ -2,7 +2,7 @@
 
 **TYPE:** [_BASIC_ Function - Numeric](BASIC-Statement-and-Function-Types)
 
-**FORMAT:** ABS ( _number_ )
+**FORMAT:** ABS(_number_)
 
 **Action:** Returns the [absolute value](https://en.wikipedia.org/wiki/Absolute_value) of a number (the number alone, without a plus or minus sign).  The value returned is always positive.
   - _expr_ is the numeric expression to be evaluated.
@@ -29,7 +29,7 @@
 
 **TYPE:** [_Extended BASIC_ Trigonometric Function](BASIC-Statement-and-Function-Types)
 
-**FORMAT:** ATN ( _number_ )
+**FORMAT:** ATN(_number_)
 
 **Action:** Returns the [arc tangent](https://en.wikipedia.org/wiki/Inverse_trigonometric_functions) of the numeric _float_ argument.
   - _float_ is floating number to be evaluated.
@@ -47,7 +47,7 @@
 
 **TYPE:** [_BASIC_ Function - Numeric](BASIC-Statement-and-Function-Types)
 
-**FORMAT:** COS ( _number_ )
+**FORMAT:** COS(_number_)
 
 **Action:** 
 
@@ -67,11 +67,11 @@ where the number is an angle in radians.
 
 **TYPE:** [_BASIC_ Function - Numeric](BASIC-Statement-and-Function-Types)
 
-**FORMAT:** EXP ( _number_ )
+**FORMAT:** EXP(_number_)
 
 **Action:** 
 
-Action: This mathematical function calculates the [constant e
+This mathematical function calculates the [constant e
 (2.71828)](https://en.wikipedia.org/wiki/E_(mathematical_constant))
 raised to the power of the number given. A values greater
 than approximately 87.33655 cause an [Overflow Error](plusBASIC-Error-Messages) to occur.
@@ -82,5 +82,33 @@ than approximately 87.33655 cause an [Overflow Error](plusBASIC-Error-Messages) 
 10 PRINT EXP ( 1 )
 20 X = Y * EXP ( Z * Q )
 ```
+
+---
+
+# LOG
+
+**TYPE:** [_BASIC_ Function - Floating-Point](BASIC-Statement-and-Function-Types)
+
+**FORMAT:** LOG(_numeric_)
+
+**Action:** 
+
+Returns the [natural logarithm](https://en.wikipedia.org/wiki/Natural_logarithm) (log to the base of e) of the
+argument. If the value of the argument is zero or negative the BASIC
+error message [?ILLEGAL QUANTITY](plusBASIC-Error-Messages) will occur.
+
+
+***EXAMPLES of LOG Function:***
+
+```
+25 PRINT LOG(45/7)
+   1.86075
+```
+
+
+Calculates the LOG of ARG to the base 10 :
+`10 NUM=LOG(ARG)/LOG(10)`  
+
+
 
 ---
