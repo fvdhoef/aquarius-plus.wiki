@@ -1,6 +1,7 @@
 # PEEK
+
 **TYPE:** [_BASIC_ System Function](BASIC-Statement-and-Function-Types)
-***
+
 **FORMAT:** PEEK ( _address_ )
 
 Action: The PEEK function is used to read a one-byte (8-bit) binary value from a given memory location. 
