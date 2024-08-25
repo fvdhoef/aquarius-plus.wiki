@@ -40,8 +40,6 @@ Action: As above, but reads a series of bytes and returns a string.
 ` C$=PEEK$($16C,22) `
 > Sets C$ to the text "1982 by Microsoft Inc."
 
----
-
 _plusBASIC enhancement_
 
 **FORMAT:** PEEK$ ( @ _page , _address_ , _length_ )
