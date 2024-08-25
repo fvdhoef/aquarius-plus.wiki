@@ -101,7 +101,8 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[PAUSE](BASIC-PAUSE-Statement)** - Halt program execution until key is pressed.
  - :warning: **PAUSE PT3** - Pause currently playing PT3 track.
  - **[PEEK(), PEEK$(), DEEK()](BASIC-PEEK-and-DEEK-Functions)** - Read byte, string, or integer from memory.
- - **PEEKCOLOR(), PEEKCOLOR$(), PEEKSCREEN(), and PEEKSCREEN$()** - Read byte or string from screen or color RAM.
+ - :warning: **PEEKCOLOR(), PEEKCOLOR$()** - Read byte or string from color RAM.
+ - :warning: **PEEKSCREEN(), and PEEKSCREEN$()** - Read byte or string from screen RAM.
  - **[PLAY PT3](BASIC-PLAY-PT3-Statement) and [PLAY SAMPLE](BASIC-PLAY-SAMPLE-Statement)** - Play PT3 or digitized sound.
  - **[POKE and DOKE](BASIC-POKE-and-DOKE-Statements)** - Write byte, integer, or string to memory.
  - **[POKE COLOR and POKE SCREEN](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements)** - Write byte or string to screen or color RAM.
