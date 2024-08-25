@@ -19,6 +19,7 @@ _plusBASIC enhancement_
 **FORMAT:** PEEK ( @ _page_ , _address_ )
 
 Action: This syntax reads a one-byte (8-bit) binary value from a given memory location in a specified page. 
+
  - _page_ specifies the RAM page to read from. It is an expression which can be reduced to an 8-bit integer in the range 0 - 63.
  - _address_ is a numeric expression which must be in the range of 0 to 16383.
  - The return value will be an integer in the range 0 - 255.  
@@ -69,7 +70,8 @@ Action: As above, but reads a two-byte (16-bit) value.
 
 **FORMAT:** DEEK ( @ _page_ , _address_ )
 
-Action: Same as above, but writes a two-byte (16-bits) binary value.
+Action: Same as above, but reads a two-byte (16-bits) binary value from a given memory location in a specified page.
+
  - The low byte of value is read from the specified address and the high byte is read from the following address.
  - If _address_ is 16383 (the last byte of the page), the high byte is read from address 0 of the following page.
  - An _Overflow_ error occurs on an attempt to read from the last address of pages 20, 21, and 63.
