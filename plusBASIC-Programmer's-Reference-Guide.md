@@ -84,6 +84,8 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[LIST](BASIC-LIST-Command#list)** - Print program lines to screen.
  - **[LLIST](BASIC-LIST-Command#llist)** - Print program lines to printer.
  - **[LOAD](BASIC-LOAD-Statement)** - Load BASIC program, binary file, or array data into memory.
+ - :warning: **LOAD BITMAP** - 
+ - :warning: **LOAD TILEMAP** - 
  - :warning: **LOAD DIR** - Load disk directory into string array.
  - **[LOAD FNKEYS](BASIC-LOAD-FNKEYS-Statement)** - Load function key definitions from file.
  - **[LOAD PALETTE](BASIC-LOAD-PALETTE-Statement)** - Load file data ino palette.
@@ -182,8 +184,6 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :x: **LINE** - _Not implemented_
  - :x: **LINEH** - _Not implemented_
  - :x: **LINEV** - _Not implemented_
- - :x: **LOAD BITMAP** - _Not implemented_
- - :x: **LOAD TILEMAP** - _Not implemented_
  - :x: **MENU** - _Not implemented_
  - :x: **OPEN** - _Not implemented_
  - :x: **RESTORE BITMAP|TILEMAP|PALETTE _palette_{,...}** - _Not implemented_
