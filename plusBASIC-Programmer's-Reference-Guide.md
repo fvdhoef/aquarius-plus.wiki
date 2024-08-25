@@ -84,8 +84,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :x: **LINE** - Not implemented.
  - :x: **LINEH** - Not implemented.
  - :x: **LINEV** - Not implemented.
- - **[LIST](BASIC-LIST-Command#list)** - Print program lines to screen.
- - **[LLIST](BASIC-LIST-Command#llist)** - Print program lines to printer.
+ - **[LIST](BASIC-LIST-Command#list)** and **[LLIST](BASIC-LIST-Command#llist)** - Print program lines to screen or printer.
  - **[LOAD](BASIC-LOAD-Statement)** - Load BASIC program, binary file, or array data into memory.
  - :x: **LOAD BITMAP** - _Not implemented_
  - **LOAD DIR** - Load disk directory into string array.
