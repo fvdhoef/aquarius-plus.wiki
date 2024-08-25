@@ -19,6 +19,6 @@ _EXAMPLES of LEFT$ Function:_
   AQUARIUS
 ```
 
-See Also : **[MID$()](BASIC-MID$-Function)**, **[RIGHT$()](BASIC-RIGHT$-Function)**
+See Also : **[LEN()](BASIC-LEN-Function), **[MID$()](BASIC-MID$-Function)**, **[RIGHT$()](BASIC-RIGHT$-Function)**
 
 ---
