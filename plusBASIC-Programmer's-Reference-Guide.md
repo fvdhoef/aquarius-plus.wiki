@@ -84,8 +84,8 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[LIST](BASIC-LIST-Command#list)** - Print program lines to screen.
  - **[LLIST](BASIC-LIST-Command#llist)** - Print program lines to printer.
  - **[LOAD](BASIC-LOAD-Statement)** - Load BASIC program, binary file, or array data into memory.
- - :warning: **LOAD BITMAP** - 
- - :warning: **LOAD TILEMAP** - 
+ - **[LOAD BITMAP](BASIC-LOAD-Statement#load-bitmap)** - Loads bitmap file into Video RAM.
+ - :warning: **LOAD TILEMAP** - Loads timemap file into RAM.
  - :warning: **LOAD DIR** - Load disk directory into string array.
  - **[LOAD FNKEYS](BASIC-LOAD-FNKEYS-Statement)** - Load function key definitions from file.
  - **[LOAD PALETTE](BASIC-LOAD-PALETTE-Statement)** - Load file data ino palette.
