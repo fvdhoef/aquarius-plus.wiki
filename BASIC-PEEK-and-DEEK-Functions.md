@@ -42,6 +42,8 @@ Action: As above, but reads a series of bytes and returns a string.
 
 ---
 
+_plusBASIC enhancement_
+
 **FORMAT:** PEEK$ ( @ _page , _address_ , _length_ )
 
 Action: As above, but reads a series of bytes from the specified page and returns a string.
