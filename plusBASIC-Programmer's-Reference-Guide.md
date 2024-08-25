@@ -101,9 +101,9 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[LPRINT](BASIC-PRINT-Statement#lprint)** - print text to the attached serial printer.
  - :x: **MENU** - Not implemented
  - **[MID$()](BASIC-MID$-Function)** - Return or replace substring.
- - **MKDIR** - Create directory.
- - **MOUSEB, MOUSEW, MOUSEX, and MOUSEY** - Return mouse button status, wheel delta, and position.
- - **NEW** - Delete program and clears all variables.
+ - :warning: **MKDIR** - Create directory.
+ - :warning: **MOUSEB, MOUSEW, MOUSEX, and MOUSEY** - Return mouse button status, wheel delta, and position.
+ - **[NEW](BASIC-NEW-Command)** - Delete program and clears all variables.
  - **[ON GOSUB, ON GOTO, and ON ERROR](BASIC-ON-Statement)** - Branch to line or subroutine specified by expression or error condition.
  - :x: **OPEN** - _Not implemented_
  - **[PAD$()](BASIC-PAD-Function)** - Return padded string.
