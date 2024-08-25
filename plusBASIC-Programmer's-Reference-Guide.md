@@ -166,8 +166,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **VARPTR()** - Return address of variable, array element, or array
  - **VER() and VER$()** - Return System or plusBASIC version as integer or printable string.
 
---
-
+---
  - :x: **CIRCLE** - _Not implemented_
  - :x: **CLOSE** - _Not implemented_
  - :x: **DEF USR** - _Not implemented_
@@ -181,7 +180,6 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :x: **OPEN** - _Not implemented_
  - :x: **RESTORE BITMAP|TILEMAP|PALETTE _palette_{,...}** - _Not implemented_
  - :x: **SAVE BITMAP** - _Not implemented_
-
  - :x: **SAVE SCREEN** - _Not implemented_
  - :x: **SAVE TILEMAP** - _Not implemented_
  - :x: **STASH BITMAP|TILEMAP|PALETTE _palette_{,...}** - _Not implemented_
