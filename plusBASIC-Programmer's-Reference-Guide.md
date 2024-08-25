@@ -81,7 +81,8 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[LEFT$()](BASIC-LEFT$-Function)** - Return or replace substring.
  - **[LEN()](BASIC-LEN-Function)** - Return length of string.
  - **[LET](BASIC-LET-Statement)** - Define and assigns value to variable.
- - **[LIST](BASIC-LIST-Command#list)** and **[LLIST](BASIC-LIST-Command#llist)** - Print program lines to screen or printer.
+ - **[LIST](BASIC-LIST-Command#list)** - Print program lines to screen.
+ - **[LLIST](BASIC-LIST-Command#llist)** - Print program lines to printer.
  - **[LOAD](BASIC-LOAD-Statement)** - Load BASIC program, binary file, or array data into memory.
  - :warning: **LOAD DIR** - Load disk directory into string array.
  - **[LOAD FNKEYS](BASIC-LOAD-FNKEYS-Statement)** - Load function key definitions from file.
