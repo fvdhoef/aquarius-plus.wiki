@@ -67,7 +67,6 @@ Action: As above, but reads a two-byte (16-bit) value.
 ` A=DEEK(14550) `
 > Sets A to the address of BASIC variable table
 
-***
 **FORMAT:** DEEK ( @ _page_ , _address_ )
 
 Action: Same as above, but writes a two-byte (16-bits) binary value.
