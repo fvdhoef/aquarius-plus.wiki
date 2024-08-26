@@ -22,10 +22,11 @@ There are 4 banks of 16k of ram available to the z80’s address space.   Each o
 |   20    |    $14    | Video RAM       |
 |   21    |    $15    | Character RAM   |
 | 22 - 31 | $16 - $1F | Undefined       |
-| 32 - 63 | $20 - $3F | 512K System RAM |
+| 32 - 47 | $20 - $2F | User Programs   |
+| 48 - 49 | $30 - $31 | Reserved        |
+| 50 - 63 | $32 - $3F | System ROM Use  | 
 
-- Pages 32 - 49 are free for use by programs.
-- Pages 50 - 63 are reserved for use by the system ROM.
+- Pages 32 through 63 are reserved the 512K of System RAM.
 
 ### plusBASIC RAM Allocation
 
