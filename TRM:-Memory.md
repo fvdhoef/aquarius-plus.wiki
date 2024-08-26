@@ -3,7 +3,7 @@
 
 ## Memory Banks
 
-There are 4 banks of 16k of ram available to the z80’s address space.   Each of of four banks can be independently* switched out to point at different 16k portions of the 512k of ram.
+There are 4 banks of 16k of ram available to the z80’s address space.   Each of of four banks can be independently switched out to point at different 16k portions of the 512k of ram.  
 
 | Bank |  Hexadecimal  |    Decimal    | I/O Port | Hex |
 | :--: | :-----------: | ------------: | :------: | :-: |
