@@ -30,7 +30,8 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[ATN()](BASIC-Math-Functions#atn)** - Return arctangent of argument.
  - :warning: **BIT** - Return status of bit in integer.
  - **[CALL](BASIC-CALL-Statement)** - Execute machine language routine at address, optionally passing arguments into the associated registers.
- - **[CD](BASIC-CD-Statement#cd) and [CD$](BASIC-CD-Statement#cd-1)** - Set or display, and return current directory.
+ - **[CD](BASIC-CD-Statement#cd)** - Change directory, or display current directory.
+ - **[CD$](BASIC-CD-Statement#cd-1)** - Return a string containing the current directory.
  - **[CHR$()](BASIC-CHR$-Function)** - Convert ASCII value to string.
  - **[CLEAR](BASIC-CLEAR-Statement)** - Clear BASIC workspace or array data.
  - :warning: **CLEAR BITMAP** - Clear bloxel or bitmap screens.
