@@ -60,7 +60,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :warning: **FILL BITMAP** - Fill bitmap screen with specified color(s).
  - :warning: **FILL SCREEN** - Fill screen with character and/or colors.
  - **[FILL TILEMAP](BASIC-FILL-TILEMAP-Statement)** - Fill tilemap with specified tile, attributes and palette.
- - **[FOR ... TO ... STEP](BASIC-Flow-Control-Commands#for--to--step--next) and [NEXT](BASIC-Flow-Control-Commands#next)** - Initiate, iterate, and end a _FOR_ loop.
+ - **[FOR ... TO ... STEP](BASIC-Flow-Control-Commands#for--to--step--next)** and **[NEXT](BASIC-Flow-Control-Commands#next)** - Initiate, iterate, and end a _FOR_ loop.
  - **[FRE()](BASIC-FRE-Function)** - Return amount of unused variable and array or string space (after forcing garage collection).
  - **[GET ARGS](BASIC-ARGS-Statements-and-Functions)** - Get passed arguments.
  - **[GET SCREEN](BASIC-GET-SCREEN-Statement) and [GET TILEMAP](BASIC-GET-TILEMAP-Statement)** - Copy text screen or tilemap clip to array or string variable.
@@ -101,6 +101,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :warning: **MKDIR** - Create directory.
  - :warning: **MOUSEB, MOUSEW, MOUSEX, and MOUSEY** - Return mouse button status, wheel delta, and position.
  - **[NEW](BASIC-NEW-Command)** - Delete program and clears all variables.
+ - **[NEXT](BASIC-Flow-Control-Commands#next)** - Iterate the next increment for the matching FOR statement.
  - **[NOT](BASIC-NOT-Operator)** - Bitwise NOT _or_ logical NOT operator.
  - **[ON GOSUB, ON GOTO, and ON ERROR](BASIC-ON-Statement)** - Branch to line or subroutine specified by expression or error condition.
  - **[OR](BASIC-OR-Operator)** - Bitwise OR _or_ logical OR operator.
