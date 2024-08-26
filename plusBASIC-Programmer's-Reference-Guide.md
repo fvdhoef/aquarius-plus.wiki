@@ -134,7 +134,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :warning: **POSX** - Return last draw position. 
  - :warning: **POSY** - Return last draw position.
  - **[PSET, PRESET, and POINT](BASIC-PSET-and-PRESET-Statements-and-POINT-Function)** - Draw, erase, or return status of bloxel or pixel.
- - **[PRINT](BASIC-PRINT-Statement), TAB(), and SPC().** - Print text to screen or printer.
+ - **[PRINT](BASIC-PRINT-Statement)** - Print text to screen.
  - **PSG** - Write bytes to PSG register
  - **PT3FAST, PT3LOOP and PT3STATUS** - Return PT3 player loop flag and play/pause status.
  - **[PUT SCREEN](BASIC-PUT-SCREEN-Statement)** - Copy clip from array or string variable to text screen.
@@ -174,6 +174,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **SGN()** - Return signum of expression.
  - **SIN()** - Return sine of argument.
  - **SOUND ()** - Generate a tone through the television speaker.
+ - **SPC()** - 
  - **SPLIT and JOIN** - Split delimited string into string array elements and vice-versa.
  - **SQR()** - Return square root of argument.
  - **STASH SCREEN, RESTORE SCREEN, and SWAP SCREEN** - Copy current text screen to or from or swap with respective screen buffer.
@@ -183,6 +184,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[STRING$()](BASIC-STRING-Function)** - Create string of repeated character.
  - **STRPTR()** - Return address of text for string variable.
  - **SWAP VARS** - Swap contents of two variables.
+ - **TAB()** - 
  - **TAN()** - Return tangent of argument.
  - **TILEMAP, TILEMAPX and TILEMAPY** - Return tilemap cell propreties or X-offset and Y-offset of tilemap.
  - **[TIME$](BASIC-DATE-and-TIME-Functions)** - Return the current time.
