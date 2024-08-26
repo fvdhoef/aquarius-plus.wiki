@@ -64,7 +64,6 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :warning: **FILL BYTE** - Fill block of memory with byte.
  - :warning: **FILL WORD** - Fill block of memory with two-byte integer.
  - :warning: **FILL COLORMAP** - Fill color map with specified bytes.
- - **FILL 
  - :warning: **FILL SCREEN** - Fill screen with character and/or colors.
  - **[FILL TILEMAP](BASIC-FILL-TILEMAP-Statement)** - Fill tilemap with specified tile, attributes and palette.
  - **[FOR ... TO ... STEP](BASIC-Flow-Control-Commands#for--to--step--next)** and **[NEXT](BASIC-Flow-Control-Commands#next)** - Initiate, iterate, and end a _FOR_ loop.
