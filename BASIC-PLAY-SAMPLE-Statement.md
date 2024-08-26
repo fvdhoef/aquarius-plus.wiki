@@ -5,8 +5,8 @@
 **FORMAT:** PLAY SAMPLE _@page_ , address
 
 Action: The PLAY SAMPLE statement is used to play an 8-bit digital sample stored at a specific memory address.
- - _@page_ is a number in the range 0 through 255 that specified the memory page on which the sample data resides.
- - _address_ is a number in the range 0 through 16383 that specified the starting address of the sample data.
+ - _@page_ is a number in the range 0 through 255 that specifies the memory page on which the sample data resides.
+ - _address_ is a number in the range 0 through 16383 that specifies the starting address of the sample data.
 
 **Notes:** To create a file in .SAQ (Sample for AQuarius) format:
 
