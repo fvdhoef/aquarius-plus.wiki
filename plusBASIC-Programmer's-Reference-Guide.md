@@ -50,6 +50,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[DEF TILELIST](BASIC-DEF-TILELIST-Statement)** - Create a string list of palatte indexes.
  - **[DIM](BASIC-DIM-Statement)** - Create and allocates one or more arrays.
  - **[DIR](BASIC-DIR-Statement)** - Display disk directory.
+ - **[DOKE](BASIC-POKE-and-DOKE-Statements#doke)** - Write integer to memory.
  - **[END](BASIC-Flow-Control-Commands#end)** - Terminate program execution.
  - :warning: **ERASE** - Remove array from memory.
  - :warning: **EVAL()** - Evaluate expression in string.
