@@ -56,7 +56,7 @@ Action: As above, but reads a series of bytes from the specified page and return
 See Also : 
 **[DEEK()](BASIC-PEEK-and-DEEK-Functions#deek)**, 
 **[PEEK()](BASIC-PEEK-and-DEEK-Functions#peek)**
-:warning: :warning: peekcolor, peekcolor$, peekscreen, peekscreen$, poke, doke
+:warning: peekcolor, peekcolor$, peekscreen, peekscreen$, poke, doke
 
 ---
 
