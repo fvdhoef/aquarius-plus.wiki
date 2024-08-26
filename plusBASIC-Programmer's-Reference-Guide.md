@@ -115,7 +115,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :warning: **PEEKSCREEN$()** - Read string from screen RAM.
  - **[PLAY PT3](BASIC-PLAY-PT3-Statement)** - Play PT3 sound.
  - **[PLAY SAMPLE](BASIC-PLAY-SAMPLE-Statement)** - Play digitized sound.
- - **[POKE and DOKE](BASIC-POKE-and-DOKE-Statements)** - Write byte, integer, or string to memory.
+ - **[POKE](BASIC-POKE-and-DOKE-Statements#poke)** - Write byte or string to memory.
  - **[POKE COLOR and POKE SCREEN](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements)** - Write byte or string to screen or color RAM.
  - **POS(_expression_)** - Return current cursor column.
  - **POSX and POSY** - Return last draw position.
