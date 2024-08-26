@@ -26,7 +26,7 @@ There are 4 banks of 16k of ram available to the z80’s address space.   Each o
 | 48 - 49 | $30 - $31 | Reserved           |
 | 50 - 63 | $32 - $3F | System ROM Use     | 
 
-- Pages 32 through 63 are reserved the 512K of System RAM.
+- Pages 32 through 63 are the 512K of System RAM.
 
 ### plusBASIC RAM Allocation
 
