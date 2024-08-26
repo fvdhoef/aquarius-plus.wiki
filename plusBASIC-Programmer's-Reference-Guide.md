@@ -118,7 +118,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[POKE](BASIC-POKE-and-DOKE-Statements#poke)** - Write byte or string to memory.
  - **[POKE COLOR](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements#poke-color)** - Write byte or string to color RAM.
  - **[POKE SCREEN](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements#poke-screen)** - Write byte or string to screen RAM.
- - **POS(_expression_)** - Return current cursor column.
+ - **[POS()](BASIC-POS-Function)** - Return current cursor column.
  - **POSX and POSY** - Return last draw position.
  - **[PSET, PRESET, and POINT](BASIC-PSET-and-PRESET-Statements-and-POINT-Function)** - Draw, erase, or return status of bloxel or pixel.
  - **PRINT, LPRINT, TAB(), and SPC().** - Print text to screen or printer.
