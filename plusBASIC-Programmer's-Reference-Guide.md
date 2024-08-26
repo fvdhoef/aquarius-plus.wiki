@@ -172,7 +172,6 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **STR$()** - Convert floating point number to ASCII string.
  - **[STRING$()](BASIC-STRING-Function)** - Create string of repeated character.
  - **STRPTR()** - Return address of text for string variable.
- - **SWAP BITMAP|TILEMAP** - _Not implemented_
  - **SWAP VARS** - Swap contents of two variables.
  - **TAN()** - Return tangent of argument.
  - **TILEMAP, TILEMAPX and TILEMAPY** - Return tilemap cell propreties or X-offset and Y-offset of tilemap.
@@ -199,4 +198,5 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :x: **OPEN** - _Not implemented_
  - :x: **RESTORE BITMAP|TILEMAP|PALETTE _palette_{,...}** - _Not implemented_
  - :x: **STASH BITMAP|TILEMAP|PALETTE _palette_{,...}** - _Not implemented_
+ - :x: **SWAP BITMAP|TILEMAP** - _Not implemented_
  - :x: **WRITE** - _Not implemented_
