@@ -8,19 +8,7 @@
 
 ***Examples:***
 
-***
-
-# ARGS$
-
-**TYPE:** [_plusBASIC_ system function](BASIC-Statement-and-Function-Types)
-
-**FORMAT:** ARGS$(argnum)
-
-**Action:** Returns specified argument of the last RUN statement.
-
-***Examples:***
-
-***
+---
 
 # ARGS
 
@@ -32,7 +20,19 @@
 
 ***Examples:***
 
-***
+---
+
+# ARGS$
+
+**TYPE:** [_plusBASIC_ system function](BASIC-Statement-and-Function-Types)
+
+**FORMAT:** ARGS$(argnum)
+
+**Action:** Returns specified argument of the last RUN statement.
+
+***Examples:***
+
+---
 
 # GETARGS
 
