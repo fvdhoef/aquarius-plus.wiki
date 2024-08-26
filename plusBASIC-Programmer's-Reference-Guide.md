@@ -23,8 +23,8 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
 
  - **[ABS()](BASIC-Math-Functions#abs)** - Return absolute value of expression.
  - **[ARGS](BASIC-ARGS-Statements-and-Functions#args)** - Get the number of arguments to RUN or GOSUB.
- - **[ARGS$()](BASIC-ARGS-Statements-and-Functions#args-1)** - Get the argument strings passed to RUN or GOSUB
- - **[GET ARGS](BASIC-ARGS-Statements-and-Functions)** - Pass arguments into RUN or GOSUB.
+ - **[ARGS](BASIC-ARGS-Statements-and-Functions#args-1)** - Pass arguments to RUN or GOSUB.
+ - **[ARGS$()](BASIC-ARGS-Statements-and-Functions#args-2)** - Get argument string at index.
  - **[ASC()](BASIC‐ASC‐Function)** and **[ASC$()](BASIC‐ASC$‐Function)** - Convert string to ASCII code or Convert hex_string to an ASCII string.
  - **[ATN()](BASIC-Math-Functions#atn)** - Return arctangent of argument.
  - **[CALL](BASIC-CALL-Statement)** - Execute machine language routine at address, optionally passing arguments into the associated registers.
@@ -64,7 +64,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[FILL TILEMAP](BASIC-FILL-TILEMAP-Statement)** - Fill tilemap with specified tile, attributes and palette.
  - **[FOR ... TO ... STEP](BASIC-Flow-Control-Commands#for--to--step--next)** and **[NEXT](BASIC-Flow-Control-Commands#next)** - Initiate, iterate, and end a _FOR_ loop.
  - **[FRE()](BASIC-FRE-Function)** - Return amount of unused variable and array or string space (after forcing garage collection).
- - **[GET ARGS](BASIC-ARGS-Statements-and-Functions)** - Get passed arguments.
+ - **[GETARGS](BASIC-ARGS-Statements-and-Functions)** - Get passed arguments.
  - **[GET SCREEN](BASIC-GET-SCREEN-Statement) and [GET TILEMAP](BASIC-GET-TILEMAP-Statement)** - Copy text screen or tilemap clip to array or string variable.
  - :warning: **GETKEY and GETKEY$** - Wait for key and return as ASCII code or string.
  - **[GETPALETTE$](BASIC-GETPALETTE$-Function)** - Return palette content.
