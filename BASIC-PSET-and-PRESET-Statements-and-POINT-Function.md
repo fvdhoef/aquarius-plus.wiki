@@ -49,6 +49,8 @@
 
 **Action:** As above, but erases a bloxel or pixel at the specified position on the screen.
 
+---
+
 # POINT
 
 **TYPE:** [_plusBASIC_ graphics function](BASIC-Statement-and-Function-Types)
