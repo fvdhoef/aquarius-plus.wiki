@@ -84,7 +84,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[IN()](BASIC-IN-Function)** and **[OUT](BASIC-OUT-Statement)** - Read or write one or more bytes from or to one or more Z80 ports.
  - :warning: **INDEX(), INMEM(), and INSTR()** - Search for string in array, memory, or string.
  - :warning: **INKEY and INKEY$** - Return most recently pressed key as integer or string.
- - **[INPUT](BASIC-INPUT-Statement)(( - Prompt for keyboard input and assigns entries to variables.
+ - **[INPUT](BASIC-INPUT-Statement) - Prompt for keyboard input and assigns entries to variables.
  - **[INT()](BASIC-INT-Function)** - Return expression rounded down to nearest integer.
  - **[JOY()](BASIC-JOY-Function)** - Read one or both game controllers.
  - :warning: **[JOY$()](BASIC-JOY-Function)** - Read X-box controller.
