@@ -177,7 +177,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **TAN()** - Return tangent of argument.
  - **TILEMAP, TILEMAPX and TILEMAPY** - Return tilemap cell propreties or X-offset and Y-offset of tilemap.
  - **[TIME$](BASIC-DATE-and-TIME-Functions)** - Return the current time.
- - **[TIMER](BASIC-TIMER-Function)** - Set and start jiffy timer or eeturn timer count.
+ - **[TIMER](BASIC-TIMER-Function)** - Set and start jiffy timer or return timer count.
  - **TRIM$(), TRIML$(), and TRIMR$()** - Remove characters from left, right, or both ends of string.
  - **TRIMDIR$() and TRIMEXT$()** - Remove path or extension from filespec.
  - **TRON and TROFF** - Enable or disable line number tracing.
