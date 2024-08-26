@@ -23,7 +23,7 @@
 ### [Artists & Designers Guide](Artist-Tools)
 ### [Developers](Developer-Guide)
 
-  - plusBASIC
+  - [plusBASIC](Developer-Guide#plusbasic)
     - [plusBASIC QuickRef](plusBASIC-Quick-Reference)
     - [plusBASIC Programmer's Reference Guide](plusBASIC-Programmer's-Reference-Guide)
     - [plusBASIC Tutorials](plusBASIC-Tutorials)
