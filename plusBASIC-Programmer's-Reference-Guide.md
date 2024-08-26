@@ -64,7 +64,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[FILL TILEMAP](BASIC-FILL-TILEMAP-Statement)** - Fill tilemap with specified tile, attributes and palette.
  - **[FOR ... TO ... STEP](BASIC-Flow-Control-Commands#for--to--step--next)** and **[NEXT](BASIC-Flow-Control-Commands#next)** - Initiate, iterate, and end a _FOR_ loop.
  - **[FRE()](BASIC-FRE-Function)** - Return amount of unused variable and array or string space (after forcing garage collection).
- - **[GETARGS](BASIC-ARGS-Statements-and-Functions)** - Get passed arguments.
+ - **[GETARGS](BASIC-ARGS-Statements-and-Functions#getargs)** - Parses arguments passed into subroutine.
  - **[GET SCREEN](BASIC-GET-SCREEN-Statement) and [GET TILEMAP](BASIC-GET-TILEMAP-Statement)** - Copy text screen or tilemap clip to array or string variable.
  - :warning: **GETKEY and GETKEY$** - Wait for key and return as ASCII code or string.
  - **[GETPALETTE$](BASIC-GETPALETTE$-Function)** - Return palette content.
