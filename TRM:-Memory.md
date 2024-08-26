@@ -14,17 +14,17 @@ There are 4 banks of 16k of ram available to the z80’s address space.   Each o
 
 ## Memory Pages
 
-|  Page   |  Hex      | Description     |
-| :-----: | :-------: | :-------------- |
-|   0     |    $00    | Startup ROM     |
-| 1 - 18  | $01 - $12 | Undefined       |
-|   19    |    $13    | Cartridge port  |
-|   20    |    $14    | Video RAM       |
-|   21    |    $15    | Character RAM   |
-| 22 - 31 | $16 - $1F | Undefined       |
+|  Page   |  Hex      | Description        |
+| :-----: | :-------: | :----------------: |
+|   0     |    $00    | Startup ROM        |
+| 1 - 18  | $01 - $12 | Undefined          |
+|   19    |    $13    | Cartridge port     |
+|   20    |    $14    | Video RAM          |
+|   21    |    $15    | Character RAM      |
+| 22 - 31 | $16 - $1F | Undefined          |
 | 32 - 47 | $20 - $2F | Usable by Programs |
-| 48 - 49 | $30 - $31 | Reserved        |
-| 50 - 63 | $32 - $3F | System ROM Use  | 
+| 48 - 49 | $30 - $31 | Reserved           |
+| 50 - 63 | $32 - $3F | System ROM Use     | 
 
 - Pages 32 through 63 are reserved the 512K of System RAM.
 
