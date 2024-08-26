@@ -134,7 +134,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :warning: **POSX** - Return last draw position. 
  - :warning: **POSY** - Return last draw position.
  - **[PSET, PRESET, and POINT](BASIC-PSET-and-PRESET-Statements-and-POINT-Function)** - Draw, erase, or return status of bloxel or pixel.
- - **PRINT, LPRINT, TAB(), and SPC().** - Print text to screen or printer.
+ - **[PRINT](BASIC-PRINT-Statement), TAB(), and SPC().** - Print text to screen or printer.
  - **PSG** - Write bytes to PSG register
  - **PT3FAST, PT3LOOP and PT3STATUS** - Return PT3 player loop flag and play/pause status.
  - **[PUT SCREEN](BASIC-PUT-SCREEN-Statement)** - Copy clip from array or string variable to text screen.
