@@ -22,7 +22,9 @@
 Note:  This is a work in progress.  Please mind the dust while we flesh out these reference materials.
 
  - **[ABS()](BASIC-Math-Functions#abs)** - Return absolute value of expression.
- - **[ARGS](BASIC-ARGS-Statements-and-Functions)**, **[ARGS$()](BASIC-ARGS-Statements-and-Functions)**, and **[GET ARGS](BASIC-ARGS-Statements-and-Functions)** - Pass arguments into RUN or GOSUB.
+ - **[ARGS](BASIC-ARGS-Statements-and-Functions#args)** - Get the number of arguments to RUN or GOSUB.
+ - **[ARGS$()](BASIC-ARGS-Statements-and-Functions#args-1)** - Get the argument strings passed to RUN or GOSUB
+ - **[GET ARGS](BASIC-ARGS-Statements-and-Functions)** - Pass arguments into RUN or GOSUB.
  - **[ASC()](BASIC‐ASC‐Function)** and **[ASC$()](BASIC‐ASC$‐Function)** - Convert string to ASCII code or Convert hex_string to an ASCII string.
  - **[ATN()](BASIC-Math-Functions#atn)** - Return arctangent of argument.
  - **[CALL](BASIC-CALL-Statement)** - Execute machine language routine at address, optionally passing arguments into the associated registers.
