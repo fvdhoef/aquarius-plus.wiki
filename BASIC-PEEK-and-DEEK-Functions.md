@@ -28,7 +28,7 @@ Action: This syntax reads a one-byte (8-bit) binary value from a given memory lo
 See Also : 
 **[DEEK()](BASIC-PEEK-and-DEEK-Functions#deek)**, 
 **[PEEK$()](BASIC-PEEK-and-DEEK-Functions#peek-1)**
-:warning: poke, doke
+:warning: peekcolor, peekcolor$, peekscreen, peekscreen$, poke, doke
 
 
 ---
@@ -56,7 +56,7 @@ Action: As above, but reads a series of bytes from the specified page and return
 See Also : 
 **[DEEK()](BASIC-PEEK-and-DEEK-Functions#deek)**, 
 **[PEEK()](BASIC-PEEK-and-DEEK-Functions#peek)**
-:warning: poke, doke
+:warning: :warning: peekcolor, peekcolor$, peekscreen, peekscreen$, poke, doke
 
 ---
 
@@ -86,4 +86,4 @@ Action: Same as above, but reads a two-byte (16-bits) binary value from a given 
 See Also : 
 **[PEEK()](BASIC-PEEK-and-DEEK-Functions#peek)**, 
 **[PEEK$()](BASIC-PEEK-and-DEEK-Functions#peek-1)**
-:warning: poke, doke
+:warning: peekcolor, peekcolor$, peekscreen, peekscreen$, poke, doke
