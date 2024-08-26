@@ -2,7 +2,7 @@
 
 **TYPE:** [_plusBASIC_ graphics statement](BASIC-Statement-and-Function-Types)
 
-***
+---
 
 **FORMAT:** POKE SCREEN _offset_ , _byte_ 
 
@@ -19,7 +19,13 @@
 ` POKE SCREEN 499,64 `
 > Displays `@` in the center of the screen in 40 column mode. 
 
-***
+---
+
+# POKE COLOR
+
+**TYPE:** [_plusBASIC_ graphics statement](BASIC-Statement-and-Function-Types)
+
+---
 
 **FORMAT:** POKE COLOR _offset_ , _byte_ 
 
