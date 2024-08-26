@@ -22,22 +22,25 @@
 Note:  This is a work in progress.  Please mind the dust while we flesh out these reference materials.
 
  - **[ABS()](BASIC-Math-Functions#abs)** - Return absolute value of expression.
+ - :warning: **APPEND** - Append memory, array, or string to a file.
  - **[ARGS](BASIC-ARGS-Statements-and-Functions#args)** - Get the number of arguments to RUN or GOSUB.
  - **[ARGS](BASIC-ARGS-Statements-and-Functions#args-1)** - Pass arguments to RUN or GOSUB.
  - **[ARGS$()](BASIC-ARGS-Statements-and-Functions#args-2)** - Get argument string at index.
  - **[ASC()](BASIC‐ASC‐Function)** and **[ASC$()](BASIC‐ASC$‐Function)** - Convert string to ASCII code or Convert hex_string to an ASCII string.
  - **[ATN()](BASIC-Math-Functions#atn)** - Return arctangent of argument.
+ - :warning: **BIT** - Return status of bit in integer.
  - **[CALL](BASIC-CALL-Statement)** - Execute machine language routine at address, optionally passing arguments into the associated registers.
  - **[CD](BASIC-CD-Statement#cd) and [CD$](BASIC-CD-Statement#cd-1)** - Set or display, and return current directory.
  - **[CHR$()](BASIC-CHR$-Function)** - Convert ASCII value to string.
  - **[CLEAR](BASIC-CLEAR-Statement)** - Clear BASIC workspace or array data.
  - :warning: **CLEAR BITMAP** - Clear bloxel or bitmap screens.
+ - :warning: **CLEAR CURSOR** - Temporarily remove cursor from screen.
  - **[CLOAD](BASIC-CLOAD-Statement) and CSAVE** - Load, verify or save program or load array data from or to cassette.
  - **[CLS](BASIC-CLS-Statement)** - Clear the text screen.
  - **[COLOR](BASIC-COLOR-Statement-and-Function)** - Set or return default bitmap colors.
  - **[COMPARE()](BASIC-COMPARE-Function)** - Compare numeric arrays or blocks of memory.
  - **[CONT](BASIC-Flow-Control-Commands#cont)** - Resume program execution after STOP, Ctrl-C/Escape, or error.
- - **[COPY](BASIC-COPY-Statement)** - Copy text screen to serial printer or bytes from one block of memory to another.
+ - **[COPY](BASIC-COPY-Statement)** - Copy text screen to serial printer or memory, or bytes from one block of memory to another.
  - **[COS()](BASIC-Math-Functions#cos)** - Return cosine of argument.
  - **[DATA](BASIC-Data-Statement)** - Define data for `READ` statement.
  - **[DATE$](BASIC-DATE-and-TIME-Functions)** - Return the current date or date.
@@ -58,12 +61,14 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :warning: **EVAL()** - Evaluate expression in string.
  - **[EXP()](BASIC-Math-Functions#exp)** - Return argument to the power of mathematical constant _e_.
  - :warning: **FILEDIR$() and FILEEXT$()** - Extract path or extension from filespec.
- - :warning: **FILL** - Fill block of memory.
- - :warning: **FILL BITMAP** - Fill bitmap screen with specified color(s).
+ - :warning: **FILL BYTE** - Fill block of memory with byte.
+ - :warning: **FILL WORD** - Fill block of memory with two-byte integer.
+ - :warning: **FILL COLORMAP** - Fill color map with specified bytes.
+ - **FILL 
  - :warning: **FILL SCREEN** - Fill screen with character and/or colors.
  - **[FILL TILEMAP](BASIC-FILL-TILEMAP-Statement)** - Fill tilemap with specified tile, attributes and palette.
  - **[FOR ... TO ... STEP](BASIC-Flow-Control-Commands#for--to--step--next)** and **[NEXT](BASIC-Flow-Control-Commands#next)** - Initiate, iterate, and end a _FOR_ loop.
- - **[FRE()](BASIC-FRE-Function)** - Return amount of unused variable and array or string space (after forcing garage collection).
+ - :warning: **[FRE()](BASIC-FRE-Function)** - Return amount of unused variable and array or string space (after forcing garage collection).
  - **[GETARGS](BASIC-ARGS-Statements-and-Functions#getargs)** - Parses arguments passed into subroutine.
  - **[GET SCREEN](BASIC-GET-SCREEN-Statement) and [GET TILEMAP](BASIC-GET-TILEMAP-Statement)** - Copy text screen or tilemap clip to array or string variable.
  - :warning: **GETKEY and GETKEY$** - Wait for key and return as ASCII code or string.
@@ -77,9 +82,10 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[IN()](BASIC-IN-Function)** and **[OUT](BASIC-OUT-Statement)** - Read or write one or more bytes from or to one or more Z80 ports.
  - :warning: **INDEX(), INMEM(), and INSTR()** - Search for string in array, memory, or string.
  - :warning: **INKEY and INKEY$** - Return most recently pressed key as integer or string.
- - [**INPUT**](BASIC-INPUT-Statement) - Prompt for keyboard input and assigns entries to variables.
+ - **[INPUT](BASIC-INPUT-Statement)(( - Prompt for keyboard input and assigns entries to variables.
  - **[INT()](BASIC-INT-Function)** - Return expression rounded down to nearest integer.
  - **[JOY()](BASIC-JOY-Function)** - Read one or both game controllers.
+ - :warning: **[JOY$()](BASIC-JOY-Function)** - Read X-box controller.
  - **[KEY()](BASIC-KEY-Function)** - Check if key is currently pressed.
  - **[LEFT$()](BASIC-LEFT$-Function)** - Return or replace substring.
  - **[LEN()](BASIC-LEN-Function)** - Return length of string.
@@ -88,12 +94,13 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[LLIST](BASIC-LIST-Command#llist)** - Print program lines to printer.
  - **[LOAD](BASIC-LOAD-Statement)** - Load BASIC program, binary file, or array data into memory.
  - **[LOAD BITMAP](BASIC-LOAD-Statement#load-bitmap)** - Loads bitmap file into Video RAM.
- - :warning: **LOAD TILEMAP** - Loads timemap file into RAM.
+ - :warning: **LOAD CHRSET** - Load character RAM from file.
  - :warning: **LOAD DIR** - Load disk directory into string array.
  - **[LOAD FNKEYS](BASIC-LOAD-FNKEYS-Statement)** - Load function key definitions from file.
  - **[LOAD PALETTE](BASIC-LOAD-PALETTE-Statement)** - Load file data ino palette.
  - :warning: **LOAD PT3** - Load PT3 track into PT player buffer.
- - :warning: **LOAD SCREEN** - Load file data screen.
+ - :warning: **LOAD SCREEN** - Load text screen, character matrix, or color matrix from file.
+ - :warning: **LOAD TILEMAP** - Loads timemap file into RAM.
  - **[LOCATE](BASIC-LOCATE-Statement)** - Move text cursor to specified position.
  - **[LOG()](BASIC-Math-Functions#log)** - Return natural logarithm of argument.
  - :warning: **LOOP PT3** - Play specified or previously loaded PT3 track repeatedly.
@@ -127,7 +134,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[PSET, PRESET, and POINT](BASIC-PSET-and-PRESET-Statements-and-POINT-Function)** - Draw, erase, or return status of bloxel or pixel.
  - **PRINT, LPRINT, TAB(), and SPC().** - Print text to screen or printer.
  - **PSG** - Write bytes to PSG register
- - **PT3LOOP and PT3STATUS** - Return PT3 player loop flag and play/pause status.
+ - **PT3FAST, PT3LOOP and PT3STATUS** - Return PT3 player loop flag and play/pause status.
  - **[PUT SCREEN](BASIC-PUT-SCREEN-Statement)** - Copy clip from array or string variable to text screen.
  - **[PUT TILEMAP](BASIC-PUT-TILEMAP-Statement)** - Copy clip from array or string variable to tilemap.
  - **READ** - Read values from data statements into variables.
@@ -157,7 +164,8 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[SET FNKEY](BASIC-SET-FNKEY-Statement)** - Set auto-typed text when function key is pressed.
  - **SET KEY** - Set alternate keyboard port mode.
  - **[SET PALETTE](BASIC-SET-PALETTE-Statement)** - Set palette entries.
- - **[SET SAVE ASC ON|OFF](BASIC-SET-SAVE-Statement)** - Enable or disable forced saving of BASIC programs in ASCII format.
+ - :warning: **SET PT3** - Set PT3 player options.
+ - **[SET SAVE](BASIC-SET-SAVE-Statement)** - Enable or disable forced saving of BASIC programs in ASCII format.
  - **[SET SPRITE](BASIC-SETSPRITE-Statement)** - Set sprite properties.
  - **[SET TILE](BASIC-SET-TILE-Statement)** - Write tile definition video RAM.
  - **[SET TILEMAP and SET TILEMAP OFFSET](BASIC-SET-TILEMAP-Statement)** - Set tilemap cell attributes or scroll tilemap.
@@ -191,6 +199,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :x: **CLOSE** - _Not implemented_
  - :x: **DEF USR** - _Not implemented_
  - :x: **EDIT** - _Not implemented_
+ - :x: **FILL BITMAP** - _Syntax changing soon_
  - :x: **LINE** - _Not implemented_
  - :x: **LINEH** - _Not implemented_
  - :x: **LINEV** - _Not implemented_
