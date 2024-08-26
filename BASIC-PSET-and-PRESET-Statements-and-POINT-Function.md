@@ -1,10 +1,6 @@
 # PSET, PRESET, and POINT
 
-**_Syntax Pending_**
-
 # PSET
-
-***
 
 **TYPE:** [_plusBASIC_ graphics statement](BASIC-Statement-and-Function-Types)
 
@@ -25,9 +21,7 @@
     - 71 in 40 or 80 column text mode
     - 199 in 1bpp or 4bpp bitmap mode
 
-
-
-***
+---
 
 **FORMAT:** PSET ( _x-coordinate_ , _y-coordinate_ ), _color_
 
@@ -45,13 +39,11 @@
   - In 40 or 80 column text mode, `Syntax error` results.
   - In 4bpp bitmap mode, `Too many operands error` results.
 
-***
+---
 
 # PRESET
 
 **TYPE:** [_plusBASIC_ graphics statement](BASIC-Statement-and-Function-Types)
-
-***
 
 **FORMAT:** PRESET ( _x-coordinate_ , _y-coordinate_ )
 
@@ -61,11 +53,11 @@
 
 **TYPE:** [_plusBASIC_ graphics function](BASIC-Statement-and-Function-Types)
 
-***
-
 **FORMAT:** POINT ( _x-coordinate_ , _y-coordinate_ )
 
 **Action:** As above, but returns the status of the bloxel or pixel at the specified position on the screen.
   - In 40 and 80 text mode, returns `1` if the bloxel is set, or `0` if it is reset.
   - In 1bpp bitmap mode, returns `1` if the pixel is set, or `0` if it is reset.
   - In 4bpp bitmap mode, returns the color of the pixel (`0` if it is reset).
+
+---
