@@ -196,9 +196,9 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :warning: **TRON and TROFF** - Enable or disable line number tracing.
  - **[USE CHRSET, GETCHRSET, LOAD CHRSET, and SAVE CHRSET](BASIC-CHRSET-and-CHRDEF-Statements)** - Load character, acivate and query current character set.
  - **[USR()](BASIC-USR-Function)** - Call user-defined machine language routine passing argument and returning result.
- - **VAL()** - Convert ASCII string to floating point number.
- - **VARPTR()** - Return address of variable, array element, or array
- - **VER() and VER$()** - Return System or plusBASIC version as integer or printable string.
+ - **[VAL()](BASIC-VAL-Function)** - Convert ASCII string to floating point number.
+ - :warning: **VARPTR()** - Return address of variable, array element, or array
+ - :warning: **VER() and VER$()** - Return System or plusBASIC version as integer or printable string.
 
 ---
  - :x: **CIRCLE** - _Not implemented_
