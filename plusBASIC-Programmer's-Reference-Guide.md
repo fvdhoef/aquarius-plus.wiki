@@ -86,7 +86,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :warning: **INKEY and INKEY$** - Return most recently pressed key as integer or string.
  - **[INPUT](BASIC-INPUT-Statement)** - Prompt for keyboard input and assigns entries to variables.
  - **[INT()](BASIC-INT-Function)** - Return expression rounded down to nearest integer.
- - :warning: **JOIN** - John strings into a string array.
+ - :warning: **JOIN** - Join strings into a string array.
  - **[JOY()](BASIC-JOY-Function)** - Read one or both game controllers.
  - :warning: **[JOY$()](BASIC-JOY-Function)** - Read X-box controller.
  - **[KEY()](BASIC-KEY-Function)** - Check if key is currently pressed.
