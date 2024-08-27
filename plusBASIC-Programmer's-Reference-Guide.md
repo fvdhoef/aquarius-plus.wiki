@@ -152,7 +152,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[RGB$()](BASIC-RGB-Function)** - Return string representing a single palette entry.
  - **[RIGHT$()](BASIC-RIGHT$-Function)** - Return or replace substring.
  - **[RND()](BASIC-RND-Function)** - Return new or previous psuedo-random number or seeds the random number generator.
- - **RUN** - Execute current basic program or load and execute program, cartridge image, or FPGA core.
+ - **[RUN]()** - Execute current basic program or load and execute program, cartridge image, or FPGA core.
  - **[SAVE](BASIC-SAVE-Statement)** - Write BASIC program, memory, or array data to file.
  - :warning: **SAVE BITMAP** - Save bitmap screen data from Video RAM to file.
  - **SAVE FNKEYS _filespec_** - Save function key definitions to file.
