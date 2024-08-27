@@ -140,11 +140,12 @@ Jump to 100 if DV=negative, 200 if DV=0, 300 if DV=positive:
 
 SIN gives you the [sine](https://en.wikipedia.org/wiki/Sine_and_cosine) of the _numeric_ argument, in [radians](https://en.wikipedia.org/wiki/Radian).  The value of `COS(X)` is equal to `SIN(x+3.14159265/2)`.
 
-
-
-
 ***EXAMPLES of SIN Function:***
 
+```
+  235 AA=SIN(1.5):PRINT AA
+   .997494987
+```
 
 ---
 
