@@ -9,9 +9,9 @@
 The READ statement is used to fill variable names from constants in DATA statements. The data actually read must agree with the
 variable types specified or the BASIC message ?SN error will result. Variables in the DATA input-list must be separated by commas.
 
-A single READ statement can access one or more DATA statements, which will be accessed in order (see [DATA](BASIC-DATA-Statement), or several READ statements can access the same DATA statement. If more READ statements are executed than the number of elements in DATA statements(s) in the program, the BASIC message [?OD error](BASIC-Error-Messages) is printed. If the number of variables specified is fewer than the number of elements in the DATA statement(s), subsequent READ statements will continue reading at the next data element. (See RESTORE.)
+A single READ statement can access one or more DATA statements, which will be accessed in order (see [DATA](BASIC-DATA-Statement), or several READ statements can access the same DATA statement. If more READ statements are executed than the number of elements in DATA statements(s) in the program, the BASIC message [?OD error](plusBASIC-Error-Messages) is printed. If the number of variables specified is fewer than the number of elements in the DATA statement(s), subsequent READ statements will continue reading at the next data element. (See RESTORE.)
 
-:warning: Note: The [?SN error](BASIC-Error-Messages) will appear with the line number from the DATA statement, NOT the READ statement.                               
+:warning: Note: The [?SN error](plusBASIC-Error-Messages) will appear with the line number from the DATA statement, NOT the READ statement.                               
 
 _EXAMPLES of READ Statement:_
 
