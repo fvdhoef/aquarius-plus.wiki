@@ -129,3 +129,22 @@ Jump to 100 if DV=negative, 200 if DV=0, 300 if DV=positive:
 `90 ON SGN(DV)+2 GOTO 100, 200, 300`
 
 ---
+
+# SIN
+
+**TYPE:** [_BASIC_ Floating-Point Function](BASIC-Statement-and-Function-Types)
+
+**FORMAT:** SIN(_numeric_)
+
+**Action:** 
+
+SIN gives you the [sine](https://en.wikipedia.org/wiki/Sine_and_cosine) of the _numeric_ argument, in [radians](https://en.wikipedia.org/wiki/Radian).  The value of `COS(X)` is equal to `SIN(x+3.14159265/2)`.
+
+
+
+
+***EXAMPLES of SIN Function:***
+
+
+---
+
