@@ -178,7 +178,8 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[SPC()](BASIC-SPC-Function)** - Output a number of space characters.
  - :warning: **SPLIT** - Split delimited string into string array elements..
  - **[SQR()](BASIC-Math-Functions#sqr)** - Return square root of argument.
- - **STASH SCREEN, RESTORE SCREEN, and SWAP SCREEN** - Copy current text screen to or from or swap with respective screen buffer.
+ - :warning: **STASH SCREEN, RESTORE SCREEN, and SWAP SCREEN** - Copy current text screen to or from or swap with respective screen buffer.
+ - **[STEP](BASIC-Flow-Control-Commands#for--to--step--next)** - 
  - **STOP** - Interrupt program execution.
  - **STOP PT3** - Stop currently playing PT3 track.
  - **STR$()** - Convert floating point number to ASCII string.
