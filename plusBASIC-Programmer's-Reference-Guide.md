@@ -182,7 +182,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[STEP](BASIC-Flow-Control-Commands#for--to--step--next)** - Define the `FOR` loop increment.
  - **[STOP](BASIC-Flow-Control-Commands#stop)** - Interrupt program execution.
  - :warning: **STOP PT3** - Stop currently playing PT3 track.
- - **STR$()** - Convert floating point number to ASCII string.
+ - **[STR$()](BASIC-STR$-Function)** - Convert floating point number to ASCII string.
  - **[STRING$()](BASIC-STRING-Function)** - Create string of repeated character.
  - **STRPTR()** - Return address of text for string variable.
  - **SWAP VARS** - Swap contents of two variables.
