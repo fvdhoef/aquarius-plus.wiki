@@ -188,14 +188,14 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :warning: **SWAP VARS** - Swap contents of two variables.
  - **[TAB()](BASIC-TAB-Function)** - Moves cursor to a relative position on screen.
  - **[TAN()](BASIC-Math-Functions#tan)** - Return tangent of argument in radians.
- - **TILEMAP, TILEMAPX and TILEMAPY** - Return tilemap cell propreties or X-offset and Y-offset of tilemap.
+ - :warning: **TILEMAP, TILEMAPX and TILEMAPY** - Return tilemap cell propreties or X-offset and Y-offset of tilemap.
  - **[TIME$](BASIC-DATE-and-TIME-Functions)** - Return the current time.
  - **[TIMER](BASIC-TIMER-Function)** - Set and start jiffy timer or return timer count.
- - **TRIM$(), TRIML$(), and TRIMR$()** - Remove characters from left, right, or both ends of string.
- - **TRIMDIR$() and TRIMEXT$()** - Remove path or extension from filespec.
- - **TRON and TROFF** - Enable or disable line number tracing.
+ - :warning: **TRIM$(), TRIML$(), and TRIMR$()** - Remove characters from left, right, or both ends of string.
+ - :warning: **TRIMDIR$() and TRIMEXT$()** - Remove path or extension from filespec.
+ - :warning: **TRON and TROFF** - Enable or disable line number tracing.
  - **[USE CHRSET, GETCHRSET, LOAD CHRSET, and SAVE CHRSET](BASIC-CHRSET-and-CHRDEF-Statements)** - Load character, acivate and query current character set.
- - **USR()** - Call user-defined machine language routine passing argument and returning result.
+ - **[USR()](BASIC-USR-Function)** - Call user-defined machine language routine passing argument and returning result.
  - **VAL()** - Convert ASCII string to floating point number.
  - **VARPTR()** - Return address of variable, array element, or array
  - **VER() and VER$()** - Return System or plusBASIC version as integer or printable string.
