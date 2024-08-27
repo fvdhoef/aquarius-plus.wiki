@@ -86,6 +86,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :warning: **INKEY and INKEY$** - Return most recently pressed key as integer or string.
  - **[INPUT](BASIC-INPUT-Statement)** - Prompt for keyboard input and assigns entries to variables.
  - **[INT()](BASIC-INT-Function)** - Return expression rounded down to nearest integer.
+ - :warning: **JOIN** - John strings into a string array.
  - **[JOY()](BASIC-JOY-Function)** - Read one or both game controllers.
  - :warning: **[JOY$()](BASIC-JOY-Function)** - Read X-box controller.
  - **[KEY()](BASIC-KEY-Function)** - Check if key is currently pressed.
@@ -175,7 +176,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[SIN()](BASIC-Math-Functions#sin)** - Return sine of argument.
  - :warning: **SOUND ()** - Generate a tone through the television speaker.
  - **[SPC()](BASIC-SPC-Function)** - Output a number of space characters.
- - **SPLIT and JOIN** - Split delimited string into string array elements and vice-versa.
+ - :warning: **SPLIT** - Split delimited string into string array elements..
  - **SQR()** - Return square root of argument.
  - **STASH SCREEN, RESTORE SCREEN, and SWAP SCREEN** - Copy current text screen to or from or swap with respective screen buffer.
  - **STOP** - Interrupt program execution.
