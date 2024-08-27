@@ -143,8 +143,8 @@ SIN gives you the [sine](https://en.wikipedia.org/wiki/Sine_and_cosine) of the _
 ***EXAMPLES of SIN Function:***
 
 ```
-  235 AA=SIN(1.5):PRINT AA
-   .997494987
+235 AA=SIN(1.5):PRINT AA
+.997494987
 ```
 
 ---
