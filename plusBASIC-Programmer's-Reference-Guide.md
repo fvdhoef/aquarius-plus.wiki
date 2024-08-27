@@ -148,7 +148,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[RESTORE](BASIC-RESTORE-Statement)** - Reset READ/DATA pointer to beginning of program or specified line.
  - **RESUME** - Clear error condition and continues program execution at specified line
  - **RESUME PT3** - Resume playing paused PT3 track.
- - **RETURN** - Resume program execution after GOSUB, optionally returning results.
+ - **[RETURN](BASIC-RETURN-Statement)** - Resume program execution after GOSUB, optionally returning results.
  - **[RGB$()](BASIC-RGB-Function)** - Return string representing a single palette entry.
  - **[RIGHT$()](BASIC-RIGHT$-Function)** - Return or replace substring.
  - **RND()** - Return new or previous psuedo-random number or seeds the random number generator.
