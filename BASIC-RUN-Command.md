@@ -22,4 +22,7 @@ Starts at line-number 500:
 
 `RUN 500`
 
+:warning: TODO : 
+Examples of running a core or program from SD card.
+
 ---
