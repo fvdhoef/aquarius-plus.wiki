@@ -171,8 +171,8 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[SET SPRITE](BASIC-SETSPRITE-Statement)** - Set sprite properties.
  - **[SET TILE](BASIC-SET-TILE-Statement)** - Write tile definition video RAM.
  - **[SET TILEMAP and SET TILEMAP OFFSET](BASIC-SET-TILEMAP-Statement)** - Set tilemap cell attributes or scroll tilemap.
- - **SGN()** - Return signum of expression.
- - **SIN()** - Return sine of argument.
+ - **[SGN()](BASIC-Math-Functions#sgn)** - Return signum of expression.
+ - **[SIN()](BASIC-Math-Functions#sin)** - Return sine of argument.
  - **SOUND ()** - Generate a tone through the television speaker.
  - **SPC()** - 
  - **SPLIT and JOIN** - Split delimited string into string array elements and vice-versa.
