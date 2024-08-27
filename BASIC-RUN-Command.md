@@ -3,6 +3,8 @@
 **TYPE:** [BASIC Command](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** RUN [_line_number_]
+**FORMAT:** RUN _filespec_
+
 
 **Action:** 
 
