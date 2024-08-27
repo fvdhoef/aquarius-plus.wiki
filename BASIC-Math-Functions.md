@@ -176,3 +176,18 @@ READY
 
 ---
 
+# TAN
+
+**TYPE:** [BASIC Floating-Point Function](BASIC-Statement-and-Function-Types)
+
+**FORMAT:** TAN(_numeric_)
+
+**Action:** 
+
+Returns the [tangent](https://en.wikipedia.org/wiki/Tangent) of the value of the _numeric_ expression in [radians](https://en.wikipedia.org/wiki/Radian). If the `TAN` function overflows, the BASIC error message [?DIVISION BY ZERO](plusBASIC-Error-Messages) is displayed.
+
+_EXAMPLE of TAN Function:_
+
+`10 XX=.785398163: YY=TAN(XX):PRINT YY`
+
+---
