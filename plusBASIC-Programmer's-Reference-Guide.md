@@ -187,7 +187,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :warning: **STRPTR()** - Return address of text for string variable.
  - :warning: **SWAP VARS** - Swap contents of two variables.
  - **[TAB()](BASIC-TAB-Function)** - Moves cursor to a relative position on screen.
- - **TAN()** - Return tangent of argument.
+ - **[TAN()](BASIC-Math-Functions#tan)** - Return tangent of argument in radians.
  - **TILEMAP, TILEMAPX and TILEMAPY** - Return tilemap cell propreties or X-offset and Y-offset of tilemap.
  - **[TIME$](BASIC-DATE-and-TIME-Functions)** - Return the current time.
  - **[TIMER](BASIC-TIMER-Function)** - Set and start jiffy timer or return timer count.
