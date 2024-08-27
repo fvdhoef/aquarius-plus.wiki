@@ -17,18 +17,23 @@ function to be re-seeded with each function call.
 _EXAMPLES of RND Function:_
 
 Return random integers 0-49:
+
 `220 PRINT INT(RND(1)*50)`
 
 Simulates 2 dice:
+
 `100 X=INT(RND(1)*6)+INT(RND(1)*6)+2`
 
 Random integers from 1-1000:
+
 `100 X=INT(RND(1)*1000)+1`
 
 Random numbers from 100-249:
+
 `100 X=INT(RND(1)*150)+100`
 
 Random numbers between upper (U) and lower (L) limits:
+
 `100 X=RND(1)*(U-L)+L`
 
 ---
