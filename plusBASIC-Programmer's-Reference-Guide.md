@@ -139,7 +139,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :warning: **PT3FAST, PT3LOOP and PT3STATUS** - Return PT3 player loop flag and play/pause status.
  - **[PUT SCREEN](BASIC-PUT-SCREEN-Statement)** - Copy clip from array or string variable to text screen.
  - **[PUT TILEMAP](BASIC-PUT-TILEMAP-Statement)** - Copy clip from array or string variable to tilemap.
- - **READ** - Read values from data statements into variables.
+ - **[READ](BASIC-READ-Statement)** - Read values from data statements into variables.
  - **REM** - Denotes comment.
  - **RENAME** - Rename file or directory
  - **RESUME** - Clear error condition and continues program execution at specified line
