@@ -10,18 +10,12 @@
 
 **Action:** 
 
-This command re-starts the execution of a program which was
-halted by a STOP or END statement or the <RUN/STOP> key being pressed.
-The program will re-start at the exact place from which it left off.
+This command re-starts the execution of a program which was halted by a `STOP` or `END` statement or the `RUN/STOP` key being pressed. The program will re-start at the exact place from which it left off.
 
-While the program is stopped, the user can inspect or change any
-variables or look at the program. When debugging or examining a program,
-STOP statements can be placed at strategic locations to allow examination
-of variables and to check the flow of the program.
+While the program is stopped, the user can inspect or change any variables or look at the program. When debugging or examining a program,
+`STOP` statements can be placed at strategic locations to allow examination of variables and to check the flow of the program.
 
-The [?CN](plusBASIC-Error-Messages) error message will result from editing the program or if
-the program halted due to an error, or if you caused an error before
-typing CONT to re-start the program.
+The [?CN](plusBASIC-Error-Messages) error message will result from editing the program or if the program halted due to an error, or if you caused an error before typing `CONT` to re-start the program.
 
 _Examples:_
 
@@ -32,13 +26,11 @@ _Examples:_
 40 C=C+4:GOTO 20
 ```
 
-This program calculates the value of PI. RUN this program, and after
-a short while hit the <RUN/STOP> key. You will see the display:
+This program calculates the value of PI. `RUN` this program, and after a short while hit the `RUN/STOP` key. You will see the display:
                
   `BREAK IN 20`  *NOTE: Might be different number.*
 
-Type the command PRINT C to see how far the Aquarius has gotten.
-Then use CONT to resume from where the Aquarius left off.
+Type the command `PRINT C` to see how far the Aquarius has gotten.  Then use `CONT` to resume from where the Aquarius left off.
 
 ---
 
@@ -50,16 +42,9 @@ Then use CONT to resume from where the Aquarius left off.
 
 **Action:** 
 
-This finishes a program's execution and displays the `Ok`
-message, returning control to the person operating the computer. There
-may be any number of `END` statements within a program. While it is not
-necessary to include any `END` statements at all, it is recommended that
-a program does conclude with one, rather than just running out of lines.
+This finishes a program's execution and displays the `Ok` message, returning control to the person operating the computer. There may be any number of `END` statements within a program. While it is not necessary to include any `END` statements at all, it is recommended that a program does conclude with one, rather than just running out of lines.
 
-The `END` statement is similar to the `STOP` statement. The only difference
-is that STOP causes the computer to display the message `BREAK IN LINE XX`
-and `END` just displays `Ok`. Both statements allow the computer to resume
-execution by typing the CONT command.
+The `END` statement is similar to the `STOP` statement. The only difference is that STOP causes the computer to display the message `BREAK IN LINE XX` and `END` just displays `Ok`. Both statements allow the computer to resume execution by typing the `CONT` command.
 
 _EXAMPLES of END Statement:_
 
@@ -82,13 +67,9 @@ _EXAMPLES of END Statement:_
 
 **Action:** 
 
-This is a special BASIC statement that lets you easily use a
-variable as a counter. You must specify certain parameters: the
-floating-point variable name, its starting value, the limit of the count,
-and how much to add during each cycle.
+This is a special BASIC statement that lets you easily use a variable as a counter. You must specify certain parameters: the floating-point variable name, its starting value, the limit of the count, and how much to add during each cycle.
 
-Here is a simple BASIC program that counts from 1 to 10, PRINTing
-each number and ENDing when complete, and using no FOR statements:
+Here is a simple BASIC program that counts from 1 to 10, PRINTing each number and ENDing when complete, and using no `FOR` statements:
 
 ```
 100 L = 1
@@ -98,7 +79,7 @@ each number and ENDing when complete, and using no FOR statements:
 140 END
 ```
 
-Using the FOR statement, here is the same program:
+Using the `FOR` statement, here is the same program:
 
 ```
 100 FOR L = 1 TO 10
@@ -107,37 +88,25 @@ Using the FOR statement, here is the same program:
 130 END
 ```
 
-As you can see, the program is shorter and easier to understand using
-the FOR statement.
+As you can see, the program is shorter and easier to understand using the `FOR` statement.
 
-When the FOR statement is executed, several operations take place.
-The _start_ value is placed in the _variable_ being used in the
+When the `FOR` statement is executed, several operations take place. The _start_ value is placed in the _variable_ being used in the
 counter. In the example above, a I is placed in L.
 
-When the NEXT statement is reached, the _increment_ value is added to
-the _variable_. If a STEP was not included, the _increment_ is set to +1. 
-The first time the program above hits line 120, 1 is added to L,
-so the new value of L is 2.
+When the `NEXT` statement is reached, the _increment_ value is added to the _variable_. If a `STEP` was not included, the _increment_ is set to +1.   The first time the program above hits line 120, 1 is added to L, so the new value of L is 2.
 
-Now the value in the _variable_ is compared to the _limit_. If the
-_limit_ has not been reached yet, the program G0es TO the line after
-the original FOR statement. In this case, the value of 2 in L is less
-than the limit of 10, so it GOes TO line 110.
+Now the value in the _variable_ is compared to the _limit_. If the _limit_ has not been reached yet, the program G0es TO the line after
+the original FOR statement. In this case, the value of 2 in L is less than the limit of 10, so it GOes TO line 110.
 
-Eventually, the value of _limit_ is exceeded by the _variable_. At
-that time, the loop is concluded and the program continues with the line
-following the NEXT statement. In our example, the value of L reaches
-11, which exceeds the limit of 10, and the program goes on with line
+Eventually, the value of _limit_ is exceeded by the _variable_. At that time, the loop is concluded and the program continues with the line
+following the `NEXT` statement. In our example, the value of L reaches 11, which exceeds the limit of 10, and the program goes on with line
 130.
 
-When the value of _increment_ is positive, the _variable_ must
-exceed the _limit_, and when it is negative it must become less than
-the _limit_.
+When the value of _increment_ is positive, the _variable_ must exceed the _limit_, and when it is negative it must become less than the _limit_.
 
 NOTE: A loop always executes at least once.
 
 _EXAMPLES of FOR...TO...STEP... Statement:_
-
 
 `100 FOR L = 100 TO 0 STEP -1`
 
@@ -158,23 +127,13 @@ _EXAMPLES of FOR...TO...STEP... Statement:_
 
 **Action:** 
 
-This is a specialized form of the [GOTO](BASIC-Flow-Control-Commands#goto) statement, with one
-important difference: GOSUB remembers where it came from. When the
-[RETURN](BASIC-Flow-Control-Commands#return) statement (different from the _RETURN_ key on the keyboard)
-is reached in the program, the program jumps back to the statement
-immediately following the original GOSUB statement.
+This is a specialized form of the `GOTO` statement, with one important difference: `GOSUB` remembers where it came from. When the
+`RETURN` statement (different from the `RETURN` key on the keyboard) is reached in the program, the program jumps back to the statement
+immediately following the original `GOSUB` statement.
 
-The major use of a subroutine (GOSUB really means GO to a SUBroutine)
-is when a small section of program is used by different sections of the
-program. By using subroutines rather than repeating the same lines over
-and over at different places in the program, you can save lots of program
-space. In this way, GOSUB is similar to DEF FN. DEF FN lets you save
-space when using a formula, while GOSUB saves space when using a several-
-line routine. Here is an inefficient program that doesn't use GOSUB:
+The major use of a subroutine (`GOSUB` really means GO to a SUBroutine) is when a small section of program is used by different sections of the program. By using subroutines rather than repeating the same lines over and over at different places in the program, you can save lots of program space. In this way, `GOSUB` is similar to `DEF FN`. `DEF FN` lets you save space when using a formula, while GOSUB saves space when using a several-line routine. Here is an inefficient program that doesn't use `GOSUB`:
 
 _EXAMPLES of GOSUB Statement:_
-
-
 
 ```
 100 PRINT "THIS PROGRAM PRINTS"
@@ -203,14 +162,7 @@ Here is the same program using GOSUB:
 210 RETURN
 ```
 
-Each time the program executes a GOSUB, 5 bytes (including a GOSUB token,
-the line number, and the position in the program line are saved in a 
-special area called the "stack," which takes up :warning: *FIGURE THIS OUT* :warning: bytes 
-of your memory. This limits the amount of data that can be stored in the 
-stack. Therefore, the number of subroutine return addresses that can be 
-stored is limited, and care should be taken to make sure every GOSUB hits 
-the corresponding RETURN, or else you'll run out of memory even though you 
-have plenty of bytes free.
+Each time the program executes a `GOSUB`, 5 bytes (including a `GOSUB` token, the line number, and the position in the program line are saved in a special area called the "stack," which takes up :warning: *FIGURE THIS OUT* :warning: bytes of your memory. This limits the amount of data that can be stored in the stack. Therefore, the number of subroutine return addresses that can be stored is limited, and care should be taken to make sure every `GOSUB` hits the corresponding `RETURN`, or else you'll run out of memory even though you have plenty of bytes free.
 
 ---
 
@@ -224,14 +176,10 @@ have plenty of bytes free.
 
 **Action:** 
 
-This statement allows the BASIC program to execute lines out
-of numerical order. The word GOTO followed by a number will make the
-program jump to the line with that number. :warning: GOTO NOT followed by a number
-equals GOTO 0. It must have the line number after the word GOTO. :warning:
+This statement allows the BASIC program to execute lines out of numerical order. The word `GOTO` followed by a number will make the
+program jump to the line with that number. :warning: `GOTO` NOT followed by a number equals GOTO 0. It must have the line number after the word `GOTO`. :warning:
 
-It is possible to create loops with GOTO that will never end. The
-simplest example of this is a line that GOes TO itself, like 10 GOTO 10.
-These loops can be stopped using the _RUN/STOP_ key or _CTRL-C_ on the keyboard.
+It is possible to create loops with `GOTO` that will never end. The simplest example of this is a line that GOes TO itself, like `10 GOTO 10`.  These loops can be stopped using the `RUN/STOP` key or `CTRL-C` on the keyboard.
 
 _EXAMPLES of GOTO Statement:_
 
