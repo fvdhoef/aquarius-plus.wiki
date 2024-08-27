@@ -109,6 +109,22 @@ error message [?ILLEGAL QUANTITY](plusBASIC-Error-Messages) will occur.
 Calculates the LOG of ARG to the base 10 :
 `10 NUM=LOG(ARG)/LOG(10)`  
 
+---
 
+# SGN
+
+**TYPE:** [_BASIC_ Integer Function](BASIC-Statement-and-Function-Types)
+
+**FORMAT:** SGN(_numeric_)
+
+**Action:** 
+
+SGN gives you an integer value depending upon the sign of the _numeric_ argument. If the argument is positive the result is 1, if zero
+the result is also 0, if negative the result is -1.
+
+***EXAMPLES of SGN Function:***
+
+Jump to 100 if DV=negative, 200 if DV=0, 300 if DV=positive:
+`90 ON SGN(DV)+2 GOTO 100, 200, 300`
 
 ---
