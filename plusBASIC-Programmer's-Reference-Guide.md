@@ -140,7 +140,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[PUT SCREEN](BASIC-PUT-SCREEN-Statement)** - Copy clip from array or string variable to text screen.
  - **[PUT TILEMAP](BASIC-PUT-TILEMAP-Statement)** - Copy clip from array or string variable to tilemap.
  - **[READ](BASIC-READ-Statement)** - Read values from data statements into variables.
- - **REM** - Denotes comment.
+ - **[REM](BASIC-REM-Statement)** - Denotes comment.
  - **RENAME** - Rename file or directory
  - **RESUME** - Clear error condition and continues program execution at specified line
  - **RESUME PT3** - Resume playing paused PT3 track.
