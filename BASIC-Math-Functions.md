@@ -149,3 +149,30 @@ SIN gives you the [sine](https://en.wikipedia.org/wiki/Sine_and_cosine) of the _
 
 ---
 
+
+# SQR
+
+**TYPE:** [_BASIC_ Floating-Point Function](BASIC-Statement-and-Function-Types)
+
+**FORMAT:** SQR(_numeric_)
+
+**Action:** 
+
+SQR gives you the value of the square root of the _numeric_ argument. The value of the argument must not be negative, or the BASIC
+error message [?ILLEGAL QUANTITY](plusBASIC-Error-Messages) will happen.
+
+***EXAMPLES of SQR Function:***
+
+```
+FOR J = 2 TO 5: PRINT J*5, SQR(J*5): NEXT
+
+10   3.16227766
+15   3.87298335
+20   4.47213595
+25   5
+
+READY
+```
+
+---
+
