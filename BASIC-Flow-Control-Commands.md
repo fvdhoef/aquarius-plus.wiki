@@ -358,3 +358,27 @@ _EXAMPLES of NEXT Statement:_
 ```
 
 ---
+
+# STOP
+
+**TYPE:** [BASIC Statement](BASIC-Statement-and-Function-Types)
+
+**FORMAT:** STOP
+
+**Action:** 
+
+The `STOP` statement is used to halt execution of the current program and return to direct mode. Typing the `RUN/STOP` key on the keyboard has the same effect as a `STOP` statement. The BASIC error message [?BREAK IN LINE nnnnn](plusBASIC-Error-Messages) is displayed on the screen, followed by READY. The "nnnnn" is the line-number where the `STOP` occurs. Any open files remain open and all variables are 
+ reserved and can be examined. The program can be restarted by using `CONT` or `GOTO` statements.
+
+_EXAMPLES of STOP Statement:_
+
+```
+  10 INPUT#1,AA,BB,CC
+  20 IF AA=BB AND BB=CC THEN STOP
+  30 STOP
+                  
+BREAK IN LINE 20    (If the variable AA is -1 and BB is equal to CC then:)
+BREAK IN LINE 30    (For any other data values)
+```
+
+---
