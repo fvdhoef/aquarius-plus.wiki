@@ -173,8 +173,8 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[SET TILEMAP and SET TILEMAP OFFSET](BASIC-SET-TILEMAP-Statement)** - Set tilemap cell attributes or scroll tilemap.
  - **[SGN()](BASIC-Math-Functions#sgn)** - Return signum of expression.
  - **[SIN()](BASIC-Math-Functions#sin)** - Return sine of argument.
- - **SOUND ()** - Generate a tone through the television speaker.
- - **SPC()** - 
+ - :warning: **SOUND ()** - Generate a tone through the television speaker.
+ - **[SPC()](BASIC-SPC-Function)** - Output a number of space characters.
  - **SPLIT and JOIN** - Split delimited string into string array elements and vice-versa.
  - **SQR()** - Return square root of argument.
  - **STASH SCREEN, RESTORE SCREEN, and SWAP SCREEN** - Copy current text screen to or from or swap with respective screen buffer.
