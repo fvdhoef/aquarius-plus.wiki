@@ -145,7 +145,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :warning: **RESET** - Set all array elements to 0 or empty string and collect garbage if string array.
  - :warning: **RESET PALETTE** - Reset palette to default RGB values.
  - :warning: **RESET SCREEN** - Reset current text screen to default settings.
- - **RESTORE** - Reset READ/DATA pointer to beginning of program or specified line.
+ - **[RESTORE](BASIC-RESTORE-Statement)** - Reset READ/DATA pointer to beginning of program or specified line.
  - **RESUME** - Clear error condition and continues program execution at specified line
  - **RESUME PT3** - Resume playing paused PT3 track.
  - **RETURN** - Resume program execution after GOSUB, optionally returning results.
