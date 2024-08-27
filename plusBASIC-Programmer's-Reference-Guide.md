@@ -141,13 +141,13 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[PUT TILEMAP](BASIC-PUT-TILEMAP-Statement)** - Copy clip from array or string variable to tilemap.
  - **[READ](BASIC-READ-Statement)** - Read values from data statements into variables.
  - **[REM](BASIC-REM-Statement)** - Denotes comment.
- - **RENAME** - Rename file or directory
+ - :warning: **RENAME** - Rename file or directory
+ - :warning: **RESET** - Set all array elements to 0 or empty string and collect garbage if string array.
+ - :warning: **RESET PALETTE** - Reset palette to default RGB values.
+ - :warning: **RESET SCREEN** - Reset current text screen to default settings.
+ - **RESTORE** - Reset READ/DATA pointer to beginning of program or specified line.
  - **RESUME** - Clear error condition and continues program execution at specified line
  - **RESUME PT3** - Resume playing paused PT3 track.
- - **RESET** - Set all array elements to 0 or empty string and collect garbage if string array.
- - **RESET PALETTE** - Reset palette to default RGB values.
- - **RESET SCREEN** - Reset current text screen to default settings.
- - **RESTORE** - Reset READ/DATA pointer to beginning of program or specified line.
  - **RETURN** - Resume program execution after GOSUB, optionally returning results.
  - **[RGB$()](BASIC-RGB-Function)** - Return string representing a single palette entry.
  - **[RIGHT$()](BASIC-RIGHT$-Function)** - Return or replace substring.
