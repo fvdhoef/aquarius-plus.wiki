@@ -23,6 +23,7 @@ Fills the two arrays with identical data :
 4100 DATA 5.08, 5.55, 4.00, 3.16, 3.37
 ```
 
+Prints the data twice:
 ```
 10 DATA 1,2,3,4
 20 DATA 5,6,7,8
@@ -35,6 +36,7 @@ Fills the two arrays with identical data :
 90 NEXT
 ```
 
+Prints "LAST":
 ```
 10 RESTORE 50
 20 READ A$
