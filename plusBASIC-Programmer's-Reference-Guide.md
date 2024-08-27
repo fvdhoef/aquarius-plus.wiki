@@ -186,7 +186,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[STRING$()](BASIC-STRING-Function)** - Create string of repeated character.
  - :warning: **STRPTR()** - Return address of text for string variable.
  - :warning: **SWAP VARS** - Swap contents of two variables.
- - **[TAB()](BASIC-TAB-Function)** - 
+ - **[TAB()](BASIC-TAB-Function)** - Moves cursor to a relative position on screen.
  - **TAN()** - Return tangent of argument.
  - **TILEMAP, TILEMAPX and TILEMAPY** - Return tilemap cell propreties or X-offset and Y-offset of tilemap.
  - **[TIME$](BASIC-DATE-and-TIME-Functions)** - Return the current time.
