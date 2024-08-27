@@ -125,6 +125,7 @@ the result is also 0, if negative the result is -1.
 ***EXAMPLES of SGN Function:***
 
 Jump to 100 if DV=negative, 200 if DV=0, 300 if DV=positive:
+
 `90 ON SGN(DV)+2 GOTO 100, 200, 300`
 
 ---
