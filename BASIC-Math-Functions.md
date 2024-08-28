@@ -87,7 +87,7 @@ than approximately 87.33655 cause an [Overflow Error](plusBASIC-Error-Messages) 
 
 # LOG
 
-**TYPE:** [_BASIC_ Function - Floating-Point](BASIC-Statement-and-Function-Types)
+**TYPE:** [_BASIC_ Floating-Point Function](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** LOG(_numeric_)
 
