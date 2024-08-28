@@ -22,7 +22,7 @@
 Note:  This is a work in progress.  Please mind the dust while we flesh out these reference materials.
 
  - **[ABS()](BASIC-Math-Functions#abs)** - Return absolute value of expression.
- - **[AND](BASIC-AND-Operator) - Bitwise AND _or_ logical AND operator.
+ - :exclamation: **[AND](BASIC-AND-Operator)** - Bitwise AND _or_ logical AND operator.
  - :warning: **APPEND** - Append memory, array, or string to a file.
  - **[ARGS](BASIC-ARGS-Statements-and-Functions#args)** - Get the number of arguments to RUN or GOSUB.
  - **[ARGS](BASIC-ARGS-Statements-and-Functions#args-1)** - Pass arguments to RUN or GOSUB.
