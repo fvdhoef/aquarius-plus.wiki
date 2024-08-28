@@ -1,6 +1,6 @@
 # LET
 
-**TYPE:** [BASIC Statement - Variables](BASIC-Statement-and-Function-Types)
+**TYPE:** [_BASIC_ Variable Statement](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** [LET] _variable_ = _expression_
 
