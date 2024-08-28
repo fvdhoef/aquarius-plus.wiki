@@ -61,7 +61,7 @@ _EXAMPLES of END Statement:_
 
 # FOR ... TO ... [STEP] ... [NEXT](BASIC-Flow-Control-Commands#next)
 
-**TYPE:** [BASIC Statement - Flow Control](BASIC-Statement-and-Function-Types)
+**TYPE:** [BASIC Flow Control Statement](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** FOR _variable_ = _start_ TO _limit_ [ STEP _increment_ ]
 
