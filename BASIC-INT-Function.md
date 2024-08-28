@@ -1,6 +1,6 @@
 # INT
 
-**TYPE:** [BASIC Function - Integer](BASIC-Statement-and-Function-Types)
+**TYPE:** [_BASIC_ Integer Function](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** INT(_numeric_)
 
