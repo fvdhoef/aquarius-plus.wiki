@@ -1,6 +1,6 @@
 # NOT
 
-**TYPE:** [BASIC Logical Operator](BASIC-Statement-and-Function-Types)
+**TYPE:** [_BASIC_ Logical Operator](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** NOT _numeric_
 
