@@ -1,6 +1,6 @@
 # NEW
 
-**TYPE:** [BASIC Direct Command](BASIC-Statement-and-Function-Types)
+**TYPE:** [BASIC Command](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** NEW
 
