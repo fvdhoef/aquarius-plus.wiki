@@ -27,7 +27,8 @@
 
 # ATN
 
-**TYPE:** [_Extended BASIC_ Trigonometric Function](BASIC-Statement-and-Function-Types)
+**TYPE:** [Floating-Point Function](BASIC-Statement-and-Function-Types)
+**Introduced In:*** _Extended BASIC_ 
 
 **FORMAT:** ATN(_number_)
 
