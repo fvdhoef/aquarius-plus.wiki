@@ -45,7 +45,7 @@
 
 # COS
 
-**TYPE:** [_BASIC_ Function - Numeric](BASIC-Statement-and-Function-Types)
+**TYPE:** [_BASIC_ Floating-Point Function](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** COS(_number_)
 
