@@ -1,6 +1,6 @@
 # CHR$
 
-**TYPE:** [BASIC String FunctionsFunction - String
+**TYPE:** [_BASIC_ String Function]
 
 ***
 
