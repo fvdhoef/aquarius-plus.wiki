@@ -195,9 +195,7 @@ _EXAMPLES of GOTO Statement:_
 
 # IF ... THEN ...
 
-**TYPE:** [Statement - Flow Control](BASIC-Statement-and-Function-Types)
-
----
+**TYPE:** [_BASIC_ Flow Control Statement](BASIC-Statement-and-Function-Types)
 
 **FORMAT:**  IF _numeric_ THEN _line number_ or _label_
 **FORMAT:**  IF _numeric_ GOTO _line number_ or _label_
