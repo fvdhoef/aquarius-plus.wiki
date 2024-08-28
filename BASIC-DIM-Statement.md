@@ -1,6 +1,6 @@
 # DIM
 
-**TYPE:** [BASIC variable statement](BASIC-Statement-and-Function-Types)
+**TYPE:** [_BASIC_ variable statement](BASIC-Statement-and-Function-Types)
 
 ---
 
