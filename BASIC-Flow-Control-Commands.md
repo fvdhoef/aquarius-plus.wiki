@@ -168,7 +168,7 @@ Each time the program executes a `GOSUB`, 5 bytes (including a `GOSUB` token, th
 
 # GOTO
 
-**TYPE:** [BASIC Statement - Flow Control](BASIC-Statement-and-Function-Types)
+**TYPE:** [BASIC Flow Control Statement](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** GOTO _line_number_ 
 
