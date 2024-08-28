@@ -4,7 +4,7 @@
 
 # CONT
 
-**TYPE:** [BASIC Command - Flow Control](BASIC-Statement-and-Function-Types)
+**TYPE:** [BASIC Flow Control Command](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** CONT
 
