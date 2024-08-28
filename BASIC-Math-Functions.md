@@ -1,6 +1,6 @@
 # ABS
 
-**TYPE:** [_BASIC_ Function - Numeric](BASIC-Statement-and-Function-Types)
+**TYPE:** [_BASIC_ Numeric Function](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** ABS(_number_)
 
