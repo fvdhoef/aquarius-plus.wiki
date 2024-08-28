@@ -36,7 +36,7 @@ Type the command `PRINT C` to see how far the Aquarius has gotten.  Then use `CO
 
 # END
 
-**TYPE:** [BASIC Statement - Flow Control](BASIC-Statement-and-Function-Types)
+**TYPE:** [BASIC Flow Control Statement](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** END
 
