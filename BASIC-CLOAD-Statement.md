@@ -1,6 +1,6 @@
 # CLOAD
 
-**TYPE:** [BASIC statement](BASIC-Statement-and-Function-Types)
+**TYPE:** [_BASIC_ Statement](BASIC-Statement-and-Function-Types)
 
 ***
 
