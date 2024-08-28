@@ -1,6 +1,6 @@
 # DATA
 
-**TYPE:** [BASIC variable statement](BASIC-Statement-and-Function-Types)
+**TYPE:** [_BASIC_ Variable Statement](BASIC-Statement-and-Function-Types)
 
 ---
 
