@@ -1,6 +1,6 @@
 # MID$
 
-**TYPE:** [BASIC String Function](BASIC-Statement-and-Function-Types)
+**TYPE:** [_BASIC_ String Function](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** MID$(_string_,_numeric-1_[,_numeric-2_])
 
