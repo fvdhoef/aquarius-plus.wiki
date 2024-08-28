@@ -162,7 +162,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :warning: **SAVE SCREEN** - Save text screen to file.
  - :warning: **SAVE TILEMAP** - Save tilemap to file.  
  - **[SCREEN](BASIC-SCREEN-Statement)** - Set screen mode.
- - **SET CHRDEF and GETCHRDEF()** - Redifine character or get character definition.
+ - :warning: **SET CHRDEF and GETCHRDEF()** - Redifine character or get character definition.
  - **[SET COLOR](BASIC-SET-COLOR-Statement)** - Enable or disable color printing mode
  - **[SET FAST](BASIC-SET-FAST-Statement)** - Enable or disables turbo mode.
  - **[SET FNKEY](BASIC-SET-FNKEY-Statement)** - Set auto-typed text when function key is pressed.
