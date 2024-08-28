@@ -1,10 +1,6 @@
-[ insert descriptive overview  of basic flow control mechanisms ]
-
-***
-
 # CONT
 
-**TYPE:** [BASIC Flow Control Command](BASIC-Statement-and-Function-Types)
+**TYPE:** [_BASIC_ Flow Control Command](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** CONT
 
@@ -36,7 +32,7 @@ Type the command `PRINT C` to see how far the Aquarius has gotten.  Then use `CO
 
 # END
 
-**TYPE:** [BASIC Flow Control Statement](BASIC-Statement-and-Function-Types)
+**TYPE:** [_BASIC_ Flow Control Statement](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** END
 
@@ -61,7 +57,7 @@ _EXAMPLES of END Statement:_
 
 # FOR ... TO ... [STEP] ... [NEXT](BASIC-Flow-Control-Commands#next)
 
-**TYPE:** [BASIC Flow Control Statement](BASIC-Statement-and-Function-Types)
+**TYPE:** [_BASIC_ Flow Control Statement](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** FOR _variable_ = _start_ TO _limit_ [ STEP _increment_ ]
 
@@ -118,7 +114,7 @@ _EXAMPLES of FOR...TO...STEP... Statement:_
 
 # GOSUB
 
-**TYPE:** [BASIC Flow Control Statement](BASIC-Statement-and-Function-Types)
+**TYPE:** [_BASIC_ Flow Control Statement](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** GOSUB _line_number_ 
 
@@ -168,7 +164,7 @@ Each time the program executes a `GOSUB`, 5 bytes (including a `GOSUB` token, th
 
 # GOTO
 
-**TYPE:** [BASIC Flow Control Statement](BASIC-Statement-and-Function-Types)
+**TYPE:** [_BASIC_ Flow Control Statement](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** GOTO _line_number_ 
 
@@ -258,7 +254,7 @@ next statement, line 120.
 
 # NEXT
 
-**TYPE:** [BASIC Statement - Program Flow Statement](BASIC-Statement-and-Function-Types)
+**TYPE:** [_BASIC_ Flow Control Statement](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** NEXT [_counter_][,_counter_]...
 
@@ -307,7 +303,7 @@ _EXAMPLES of NEXT Statement:_
 
 # STOP
 
-**TYPE:** [BASIC Statement](BASIC-Statement-and-Function-Types)
+**TYPE:** [_BASIC_ Flow Control Statement](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** STOP
 
