@@ -1,6 +1,6 @@
 # RESTORE
 
-**TYPE:** [BASIC Statement](BASIC-Statement-and-Function-Types)
+**TYPE:** [_BASIC_ Statement](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** RESTORE [_line_number_]
 
