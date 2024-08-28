@@ -27,9 +27,7 @@
 
 # ATN
 
-**TYPE:** [_BASIC_ Floating-Point Function](BASIC-Statement-and-Function-Types)
-
-**Introduced In:** _Extended BASIC_ 
+**TYPE:** [_Extended BASIC_ Floating-Point Function](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** ATN(_number_)
 
