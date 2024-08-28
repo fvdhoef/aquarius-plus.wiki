@@ -61,7 +61,7 @@ See Also :
 ---
 
 # DEEK
-**TYPE:** _plusBASIC_ System Function
+**TYPE:** [_plusBASIC_ System Function](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** DEEK ( _address_ )
 
