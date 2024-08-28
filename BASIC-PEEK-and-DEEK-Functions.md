@@ -34,7 +34,7 @@ See Also :
 ---
 
 # PEEK$
-**TYPE:** _plusBASIC_ System Function
+**TYPE:** [_plusBASIC_ System Function](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** PEEK$ ( _address_ , _length_ )
 
