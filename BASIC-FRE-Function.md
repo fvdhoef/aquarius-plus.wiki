@@ -1,6 +1,6 @@
 # FRE
 
-**TYPE:** [_BASIC_ Function](BASIC-Statement-and-Function-Types)
+**TYPE:** [_BASIC_ System Function](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** FRE ( _number_ )
 
