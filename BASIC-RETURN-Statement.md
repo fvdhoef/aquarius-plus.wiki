@@ -1,6 +1,6 @@
 # RETURN
 
-**TYPE:** [BASIC Statement](BASIC-Statement-and-Function-Types)
+**TYPE:** [_BASIC_ Flow Control Statement](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** RETURN
 
