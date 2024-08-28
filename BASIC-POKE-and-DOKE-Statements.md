@@ -45,7 +45,7 @@ _plusBASIC enhancement_
 **Action:** As above but writes string expression _string_ to memory starting at _address_.
 
 # DOKE
-**TYPE:** _BASIC_ System statement
+**TYPE:** [_BASIC_ System Statement](BASIC-Statement-and-Function-Types)
 ***
 
 **FORMAT:** DOKE _address_ , _word_
