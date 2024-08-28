@@ -1,6 +1,6 @@
 # ASC
 
-**TYPE:** [_BASIC_ conversion function](BASIC-Statement-and-Function-Types)
+**TYPE:** [_BASIC_ Numeric Function](BASIC-Statement-and-Function-Types)
 
 ***
 
