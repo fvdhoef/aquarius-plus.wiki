@@ -1,6 +1,6 @@
 # RIGHT$
 
-**TYPE:** [BASIC String Function](BASIC-Statement-and-Function-Types)
+**TYPE:** [_BASIC_ String Function](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** RIGHT$(_string_,_numeric_)
 
