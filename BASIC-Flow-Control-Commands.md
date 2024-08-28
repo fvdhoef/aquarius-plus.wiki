@@ -118,7 +118,7 @@ _EXAMPLES of FOR...TO...STEP... Statement:_
 
 # GOSUB
 
-**TYPE:** [BASIC Statement - Flow Control](BASIC-Statement-and-Function-Types)
+**TYPE:** [BASIC Flow Control Statement](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** GOSUB _line_number_ 
 
