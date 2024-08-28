@@ -1,6 +1,6 @@
 # OR
 
-**TYPE:** [BASIC Logical Operator](BASIC-Statement-and-Function-Types)
+**TYPE:** [_BASIC_ Logical Operator](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** _operand_ OR _operand_
 
