@@ -18,7 +18,7 @@ A key point is that _MX_ _BASIC_ and earlier run on the original Aquarius hardwa
 ## Statement and Function Types
 
 - BASIC Numeric Functions
--- ABS
+  - ABS
 
 - BASIC conversion function
 
