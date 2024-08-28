@@ -65,7 +65,7 @@ where the number is an angle in radians.
 
 # EXP
 
-**TYPE:** [_BASIC_ Function - Numeric](BASIC-Statement-and-Function-Types)
+**TYPE:** [_BASIC_ Floating-Point Function](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** EXP(_number_)
 
