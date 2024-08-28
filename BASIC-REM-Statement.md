@@ -1,6 +1,6 @@
 # REM
 
-**TYPE:** [BASIC Statement](BASIC-Statement-and-Function-Types)
+**TYPE:** [_BASIC_ Statement](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** REM [_remark_]
 
