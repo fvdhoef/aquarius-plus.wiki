@@ -5,3 +5,5 @@ The Y-axis is the first digit of a two digit HEX code, and the X-axis is the sec
 
 ![Aquarius+ ASCII Table](http://aquarius.plus/images/chrset/charset.bmp)
 
+
+<img src=himages/chrset/charset.bmp wide=544 height=550>
