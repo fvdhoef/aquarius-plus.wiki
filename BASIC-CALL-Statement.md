@@ -8,7 +8,7 @@
 
 **Action:** Causes Z80 to jump from it's current instruction location to _address_. 
  - *address* must be a 16 bit signed integer in the range -32768 and 32767.
- - There must be valid machine language at _address, or the Aquarius<sup>+</sup> will crash.
+ - There must be valid machine language at _address_, or the Aquarius<sup>+</sup> will crash.
 
 ***Examples of CALL type:***
 
