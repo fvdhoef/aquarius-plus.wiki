@@ -29,6 +29,7 @@
     - [plusBASIC Tutorials](plusBASIC-Tutorials)
     - [plusBASIC Statement and Function Types](BASIC-Statement-and-Function-Types)
     - [plusBASIC Error Messages](plusBASIC-Error-Messages)
+    - [plusBASIC ASCII TAble](plusBASIC-ASCII-Table)
     - [plusBASIC Glossary of Terms](plusBASIC-Glossary-of-Terms)
     - [plusBASIC Optimization Examples](plusBASIC-Optimization-Examples)
 
