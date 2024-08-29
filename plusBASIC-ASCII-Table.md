@@ -9,4 +9,4 @@ In the diagram below, the Y-axis (left) is the first digit of a two digit HEX co
   <img src=http://aquarius.plus/images/chrset/charset.bmp wide=544 height=550>
 </p>
 
-If you want to try your hand at drawing pictures with **AQUASCII** graphics, try the free online **Aquarius** screen editor, [Aquarius Draw](https://aquarius.mattpilz.com/draw/) by Matt Pilz.
+If you want to try your hand at drawing pictures with **AQUASCII** graphics, try the free online **Aquarius** screen editor, [**Aquarius Draw**](https://aquarius.mattpilz.com/draw/) by Matt Pilz.
