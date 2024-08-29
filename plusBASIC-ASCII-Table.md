@@ -1,0 +1,1 @@
+![Aquarius+ ASCII Table](http://aquarius.plus/images/chrset/charset.bmp)
