@@ -5,6 +5,8 @@ The **Aquarius<sup>+</sup>** uses its own version of [**ASCII**](https://en.wiki
 
 In the diagram below, the Y-axis is the first digit of a two digit HEX code, and the X-axis is the second digit. For example, `SPACE` is character code `$20`, while capital `A` is character code `$41`.
 
-<img src=http://aquarius.plus/images/chrset/charset.bmp wide=544 height=550>
+<p align="center">
+  <img src=http://aquarius.plus/images/chrset/charset.bmp wide=544 height=550>
+</p>
 
 If you want to try your hand at drawing pictures with **AQUASCII** graphics, try the free online **Aquarius** screen editor, [Aquarius Draw](https://aquarius.mattpilz.com/draw/) by Matt Pilz.
