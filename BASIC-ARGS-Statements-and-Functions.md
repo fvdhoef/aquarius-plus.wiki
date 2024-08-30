@@ -16,9 +16,21 @@
 
 **FORMAT:** ARGS arg { , arg ... }
 
-**Action:** Specifies arguments to pass into a subroutine.
+**Action:** Specifies arguments to pass into a subroutine.  This must appear on the same line as, and immediately follow the the GOSUB call.
 
 ***Examples:***
+
+```
+10 GOSUB 1000:ARGS 10,20,30,40
+20 END
+1000 GET ARGS A,B,C,D
+1010 PRINT A;B;C;D
+1020 RETURN
+
+run
+ 10 20 30 40
+Ok
+```
 
 ---
 
