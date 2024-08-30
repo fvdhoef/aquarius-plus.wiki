@@ -16,7 +16,7 @@
 
 **FORMAT:** ARGS arg { , arg ... }
 
-**Action:** Specifies arguments to pass into a subroutine.  This must appear on the same line as, and immediately follow the the GOSUB call.
+**Action:** Specifies arguments to pass into a GOSUB subroutine.  This must appear on the same line as, and immediately follow the GOSUB call.
 
 ***Examples:***
 
