@@ -119,8 +119,8 @@ The **_tile map scroll registers_** determine which part of the **_tile map_** i
 </table>
 
 If the **_Priority_** bit is set, the tile is displayed in front of sprites (if sprite priority bit is not set as well).  
-If **_V-flip_** bit is set, the sprite is vertically mirrored.  
-If **_H-flip_** bit is set, the sprite is horizontally mirrored.
+If **_V-flip_** bit is set, the tile is vertically mirrored.  
+If **_H-flip_** bit is set, the tile is horizontally mirrored.
 
 ## Tile data
 
