@@ -12,8 +12,8 @@
    - Each attribute values is calculated by adding the following numbers for each attribute to be set:
       - 64 - Priority (Sprite only)
       - 8 - Double Height (sprite only)
-      - 2 - Vertical Flip
-      - 1 = Horizontal Flip
+      - 4 - Vertical Flip
+      - 2 = Horizontal Flip
 ***Example:***
 
 ` DEF ATTRLIST A$ = 64, 64, 65 `
