@@ -193,3 +193,10 @@ There are some situations where the **Aquarius<sup>+</sup>** will either appear 
 * **CLS + ENTER/RETURN** - Occasionally, the foreground and background screen color combination can't be read, so characters are "invisible". Typing this, even if the characters can't be seen as they are typed, sets it back to the default black text on cyan background.
 * **SHIFT+ESC** - This forces the **Aquarius<sup>+</sup>** to reset. While your **plusBASIC** program will be lost (ALWAYS **SAVE** your program before running it!), the other parts of memory (graphics, sounds/songs, character sets, etc.) are usually preserved.
 * **Power Off & On** - This completely resets the **Aquarius<sup>+</sup>** and wipes it's memory. The SD Card contents are not usually harmed, but if a files was being written to the SD Card during the power, it could be damaged.
+
+## Summary ##
+In this section on **Using the System** we talked about the [**Command Line**](#command-line). Then we discussed both [**Immediate Mode**](#immediate-mode) and [**Programming Mode**](#programming-mode), where we covered [organizing a **plusBASIC program**](#organizing-a-plusbasic-program) and how to use [**Program Editors**](#program-editors). Finally, we offered some [**plusBASIC Shortcuts**](#plusbasic-shortcuts) to make using the **Aquarius<sup>+</sup>** easier.
+
+In the [**next section**](AquariusPlus-User-Guide%3A-Writing-a-plusBASIC-Program), we'll take what we've learned here and we'll start [writing a **plusBASIC** program](AquariusPlus-User-Guide%3A-Writing-a-plusBASIC-Program).
+
+If you want to go to another section, visit the [**Table of Contents**](AquariusPlus-User-Guide#Table-of-Contents).
