@@ -8,7 +8,7 @@
 
 Append string to file.
 
-_EXAMPLES of INT Function:_
+_EXAMPLES of APPEND Function:_
 
 
 
