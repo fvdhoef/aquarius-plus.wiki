@@ -14,13 +14,14 @@
 
 ## plusBASIC Statements and Functions ##
 
-:x: denotes functions and statements that have not yet been implemented.  
-***PLEASE NOTE THESE HAVE BEEN MOVED TO THE END OF THE LIST***
+Note:  This is a work in progress.  Please mind the dust while we flesh out these reference materials.
 
 :warning: denotes functions and statements that require detailed documentation created.
+
 :orange_circle: marks functions and statements that have had their stub page create, but requires documentation.
 
-Note:  This is a work in progress.  Please mind the dust while we flesh out these reference materials.
+:x: denotes functions and statements that have not yet been implemented.  
+***PLEASE NOTE THESE HAVE BEEN MOVED TO THE END OF THE LIST***
 
  - **[ABS()](BASIC-Math-Functions#abs)** - Return absolute value of expression.
  - **[AND](BASIC-AND-Operator)** - Bitwise AND _or_ logical AND operator.
