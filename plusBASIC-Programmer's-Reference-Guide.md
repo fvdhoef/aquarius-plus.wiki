@@ -18,6 +18,7 @@
 ***PLEASE NOTE THESE HAVE BEEN MOVED TO THE END OF THE LIST***
 
 :warning: denotes functions and statements that require detailed documentation created.
+:orange_circle: marks functions and statements that have had their stub page create, but requires documentation.
 
 Note:  This is a work in progress.  Please mind the dust while we flesh out these reference materials.
 
