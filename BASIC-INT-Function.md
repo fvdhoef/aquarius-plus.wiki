@@ -6,9 +6,7 @@
 
 **Action:** 
 
-Returns the integer value of the expression. If the expression
-is positive, the fractional part is left off. If the expression is
-negative, any fraction causes the next lower integer to be returned.
+Returns the integer value of the expression. If the expression is positive, the fractional part is left off. If the expression is negative, any fraction causes the next lower integer to be returned.
 
 
 _EXAMPLES of INT Function:_
