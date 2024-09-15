@@ -46,11 +46,11 @@ Video RAM used by tile / bitmap / sprite engine.
 
 As seen in above table, the address ranges overlap. Since bitmap mode and tile mode are mutually exclusive, this doesn't pose a problem. The amount of available tile data that can be used for sprites is dependent on the selected mode.
 
-**_Bitmap mode (1bpp)_** uses the _bitmap RAM_ (@ $0000). It uses 1 bit per pixel to determine if a pixel is set or clear. The actual color index is determined by the _bitmap color RAM_ (@ $2000), which specifies the foreground/background color index per 8x8 pixels (similar to text color RAM). This color index is used to lookup the actual color in the tile/bitmap palette.
+**_Bitmap mode (1bpp)_** uses the _bitmap RAM_ (@ offset $0000). It uses 1 bit per pixel to determine if a pixel is set or clear. The actual color index is determined by the _bitmap color RAM_ (@ $2000), which specifies the foreground/background color index per 8x8 pixels (similar to text color RAM). This color index is used to lookup the actual color in the tile/bitmap palette.
 
-**_Bitmap mode (4bpp)_** uses the _bitmap RAM_ (@ $0000). It uses 4 bits per pixel to determine the pixel color index. This color index is used to lookup the actual color in the tile/bitmap palette.
+**_Bitmap mode (4bpp)_** uses the _bitmap RAM_ (@ offset $0000). It uses 4 bits per pixel to determine the pixel color index. This color index is used to lookup the actual color in the tile/bitmap palette.
 
-**_Tile mode_** uses the _tile map_ (@ $0000) to determine which 8x8 pattern to display. This pattern is identified by an index which specifies a base address in video RAM: `vram_address = tile_idx * 32`. Each tile pattern uses 4 bits per pixel to specify the color index for each pixel. This color index is used to lookup the actual color in the tile/bitmap palette.
+**_Tile mode_** uses the _tile map_ (@ offset $0000) to determine which 8x8 pattern to display. This pattern is identified by an index which specifies a base address in video RAM: `vram_address = tile_idx * 32`. Each tile pattern uses 4 bits per pixel to specify the color index for each pixel. This color index is used to lookup the actual color in the tile/bitmap palette.
 
 **_Sprites_** use the parameters set via the sprite IO registers. The sprites use the same tile map data format as the tile mode, but the color index lookup is performed using the sprite palette instead.
 
