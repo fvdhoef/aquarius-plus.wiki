@@ -32,7 +32,7 @@ When setting the **_Overlay RAM_** bit of the **BANK**x registers, the memory at
 |          32-39 | plusBASIC Reserved RAM (128KB)                |
 |          40-63 | Available User RAM (384KB)                    |
 
-### Page 20
+### Page 20 (Video RAM)
 
 Video RAM used by tile / bitmap / sprite engine.
 
@@ -54,7 +54,7 @@ As seen in above table, the address ranges overlap. Since bitmap mode and tile m
 
 **_Sprites_** use the parameters set via the sprite IO registers. The sprites use the same tile map data format as the tile mode, but the color index lookup is performed using the sprite palette instead.
 
-### Page 21
+### Page 21 (Character RAM)
 
 | Offset        | Description       |
 | ------------- | ----------------- |
