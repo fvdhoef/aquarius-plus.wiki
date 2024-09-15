@@ -44,7 +44,7 @@ Video RAM used by tile / bitmap / sprite engine.
 | $0000 - $0FFF | 4KB Tile map 64x32                  |
 | $0000 - $3FFF | 16KB Tile data (max 512 patterns)   |
 
-As seen in above table, the address ranges overlap. Since bitmap mode and tile mode are mutual exclusive, this doesn't pose a problem. The amount of available tile data that can be used for sprites is dependent on the selected mode.
+As seen in above table, the address ranges overlap. Since bitmap mode and tile mode are mutually exclusive, this doesn't pose a problem. The amount of available tile data that can be used for sprites is dependent on the selected mode.
 
 **_Bitmap mode (1bpp)_** uses the _bitmap RAM_ (@ $0000). It uses 1 bit per pixel to determine if a pixel is set or clear. The actual color index is determined by the _bitmap color RAM_ (@ $2000), which specifies the foreground/background color index per 8x8 pixels (similar to text color RAM). This color index is used to lookup the actual color in the tile/bitmap palette.
 
