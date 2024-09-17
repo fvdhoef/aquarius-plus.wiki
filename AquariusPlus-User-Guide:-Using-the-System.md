@@ -10,6 +10,8 @@ Press RETURN key to start
 ```
 This is an invitation from the system letting you know it's waiting for you to begin. Very polite, right? So let's do what it's asking and press the `RETURN` key. 
 
+***Note:*** *This startup screen may have been turned off in the ***Settings*** app, and your machine may go straight to the ***copyright screen*** shown below. Additionally, there may be a file named ***autoexec*** in the root of your SD card that takes you to a program set to automatically run at boot up. If this is the case, you can remove the SD card before you turn the system on to get to the ***copyright screen***.*
+
 Now, the keyboard that you're using with the **Aquarius<sup>+</sup>** probably doesn't have a `RETURN` key, but it probably does have an `ENTER` key. For inclusivity, we'll refer to it as the **ENTER/RETURN** from now on. After you press the **ENTER/RETURN** key, the screen changes to a light blue/cyan, and displays the message below... or something very similar, depending on the version you're using or how your system is configured...
 
 ```
