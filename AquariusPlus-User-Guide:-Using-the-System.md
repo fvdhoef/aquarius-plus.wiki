@@ -134,6 +134,7 @@ When the **plusBASIC** interpreter searches for a **line label**, it has to star
 Another useful command is the `REM` (**REM**ark) statement. `REM` allows the programmer to document, disable, and annotate **plusBASIC** code to make it more readable, useful, and functional. Make liberal use of the `REM` statement to make your code more readable, particularly when `GOSUB` or `GOTO` are used with **labels**:
 
 **Line Label and REM Example**
+<!--basic-->
 ```
 2000 _main
 2001 REM Main Body
@@ -144,6 +145,7 @@ Another useful command is the `REM` (**REM**ark) statement. `REM` allows the pro
 4100 REM Do timer stuff here
 4199 RETURN
 ```
+<!--/basic-->
 
 **Line numbers** are typically assigned by the programmer at intervals of 10, 100, or 1000. This allows extra "room" between lines to add additional code without having to completely **refactor** (renumber) the program instructions. The programmer is also free to type in lines of **code** out-of-order, allowing them to add new instructions in earlier sections of the program even after parts closer to the end are finished. The computer will know to sort them by **line number** even if line 100 is typed into the system AFTER line 500. 
 
