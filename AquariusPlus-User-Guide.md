@@ -59,6 +59,7 @@ This section describes the processes, standards, and accommodations used in edit
 * For key Aquarius<sup>+</sup> **documents** or **concepts** that are mentioned in the body of a page which are explained in detail on another page in this Wiki, use the following markdown examples as a guide:
   * [**plusBASIC Programmer's Reference Guide**](plusBASIC-Programmer's-Reference-Guide) = `[**plusBASIC Programmer's Reference Guide**](plusBASIC-Programmer's-Reference-Guide)`
   * [**Quick Start**](Quick-Start) = `[**Quick Start**](Quick-Start)`
+* When adding **plusBASIC** code in a block of sample code, contain it within `<!--basic-->` and `<!--/basic-->` tags so that it can later be identified when updates to the **plusBASIC** language are made. These tags will not be visible to the reader.
 * For consistency, the following standards for common terms shall used in this document:
   * **Bluetooth** and **Bluetooth LE** *(not BlueTooth, BT, or BTLE)*
   * **Wi-Fi** *(not Wifi or WiFi)*
