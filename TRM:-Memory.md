@@ -1,11 +1,11 @@
 > [!WARNING]
-> BASIC programs (machine language subroutines) should never write to the memory banking I/O ports. The plusBASIC interpreter requires memory to be in a specific configuration and will crash if the expected RAM page is not mapped into each memory bank. plusBASIC automatically manages page swapping and all memory related statements and functions have options to access paged RAM. 
+> BASIC programs (machine language subroutines) should never write to the memory banking I/O ports. The plusBASIC interpreter requires memory to be in a specific configuration and will crash if the expected RAM page is not mapped into each memory bank. plusBASIC automatically manages page swapping and all memory related statements and functions have options to access paged RAM.
 
 ## Memory Banks
 
-There are 4 banks of 16k of ram available to the z80’s address space.   Each of of four banks can be independently switched out to point at different 16k portions of the 512k of ram.  
+There are 4 banks of 16k of ram available to the z80’s address space. Each of of four banks can be independently switched out to point at different 16k portions of the 512k of ram.
 
-| Bank |  Hexadecimal  |    Decimal    | I/O Port | Hex |
+| Bank |  Hexadecimal  |       Decimal | I/O Port | Hex |
 | :--: | :-----------: | ------------: | :------: | :-: |
 |  0   | $0000 - $3FFF |     0 - 16383 |   240    | $F0 |
 |  1   | $4000 - $7FFF | 16384 - 32767 |   241    | $F1 |
@@ -14,15 +14,15 @@ There are 4 banks of 16k of ram available to the z80’s address space.   Each o
 
 ## Memory Pages
 
-|  Page   |  Hex      | Description        |
-| :-----: | :-------: | :----------------: |
-|   0     |    $00    | Startup ROM        |
-| 1 - 18  | $01 - $12 | Undefined          |
-|   19    |    $13    | Cartridge port     |
-|   20    |    $14    | Video RAM          |
-|   21    |    $15    | Character RAM      |
-| 22 - 31 | $16 - $1F | Reserved           |
-| 32 - 63 | $20 - $3F | 512KB RAM
+|  Page   |    Hex    |  Description   |
+| :-----: | :-------: | :------------: |
+|    0    |    $00    |  Startup ROM   |
+| 1 - 18  | $01 - $12 |   Undefined    |
+|   19    |    $13    | Cartridge port |
+|   20    |    $14    |   Video RAM    |
+|   21    |    $15    | Character RAM  |
+| 22 - 31 | $16 - $1F |    Reserved    |
+| 32 - 63 | $20 - $3F |   512KB RAM    |
 
 - Pages 32 through 47 is _User RAM_ and is free for use by BASIC programs.
 - Pages 48 through 63 is reserved for plusBASIC and is read-only from BASIC programs.

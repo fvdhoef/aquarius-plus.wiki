@@ -8,38 +8,34 @@ Writing a 1 to _Transmit break_ will transmit a BREAK condition to indicate the 
 
 ## Commands
 
-| Value | Function          | Description                                | Category                    |
-| ----: | ----------------- | ------------------------------------------ | --------------------------- |
-|   $01 | RESET             | Indicate to ESP that system has been reset | General                     |
-|   $02 | VERSION           | Get version string                         | General                     |
-|   $03 | GETDATETIME       | Get current date/time                      | General                     |
-|   $08 | KEYMODE           | Set keyboard buffer mode                   | Keyboard                    |
-|   $0C | GETMOUSE          | Get mouse state                            | Mouse                       |
-|   $0E | GETGAMECTRL       | Get game controller state                  | Game Controller             |
-|   $10 | OPEN              | Open / create file                         | File                        |
-|   $11 | CLOSE             | Close open file                            | File                        |
-|   $12 | READ              | Read from file                             | File                        |
-|   $13 | WRITE             | Write to file                              | File                        |
-|   $14 | SEEK              | Move read/write pointer                    | File                        |
-|   $15 | TELL              | Get current read/write                     | File                        |
-|   $16 | OPENDIR           | Open directory                             | Directory                   |
-|   $17 | CLOSEDIR          | Close open directory                       | Directory                   |
-|   $18 | READDIR           | Read from directory                        | Directory                   |
-|   $19 | DELETE            | Remove file or directory                   | File / Directory management |
-|   $1A | RENAME            | Rename / move file or directory            | File / Directory management |
-|   $1B | MKDIR             | Create directory                           | File / Directory management |
-|   $1C | CHDIR             | Change directory                           | File / Directory management |
-|   $1D | STAT              | Get file status                            | File / Directory management |
-|   $1E | GETCWD            | Get current working directory              | File / Directory management |
-|   $1F | CLOSEALL          | Close any open file/directory descriptor   | File / Directory            |
-|   $20 | OPENDIR83         | Open directory in 8.3 filename mode        | Directory                   |
-|   $21 | READLINE          | Read line from file                        | File                        |
-|   $22 | OPENDIREXT        | Open directory with extended options       | Directory                   |
-|   $40 | LOADFPGA          | Load FPGA bitstream                        | FPGA                        |
-|   $50 | WIFI_STATUS       | _(to be implemented)_ Get WiFi status      | WiFi                        |
-|   $51 | WIFI_SCAN         | _(to be implemented)_ Scan for WiFi APs    | WiFi                        |
-|   $52 | WIFI_CONFIG       | _(to be implemented)_ Configure WiFi       | WiFi                        |
-|   $53 | WIFI_SET_HOSTNAME | _(to be implemented)_ Set hostname         | WiFi                        |
+| Value | Function    | Description                                | Category                    |
+| ----: | ----------- | ------------------------------------------ | --------------------------- |
+|   $01 | RESET       | Indicate to ESP that system has been reset | General                     |
+|   $02 | VERSION     | Get version string                         | General                     |
+|   $03 | GETDATETIME | Get current date/time                      | General                     |
+|   $08 | KEYMODE     | Set keyboard buffer mode                   | Keyboard                    |
+|   $0C | GETMOUSE    | Get mouse state                            | Mouse                       |
+|   $0E | GETGAMECTRL | Get game controller state                  | Game Controller             |
+|   $10 | OPEN        | Open / create file                         | File                        |
+|   $11 | CLOSE       | Close open file                            | File                        |
+|   $12 | READ        | Read from file                             | File                        |
+|   $13 | WRITE       | Write to file                              | File                        |
+|   $14 | SEEK        | Move read/write pointer                    | File                        |
+|   $15 | TELL        | Get current read/write                     | File                        |
+|   $16 | OPENDIR     | Open directory                             | Directory                   |
+|   $17 | CLOSEDIR    | Close open directory                       | Directory                   |
+|   $18 | READDIR     | Read from directory                        | Directory                   |
+|   $19 | DELETE      | Remove file or directory                   | File / Directory management |
+|   $1A | RENAME      | Rename / move file or directory            | File / Directory management |
+|   $1B | MKDIR       | Create directory                           | File / Directory management |
+|   $1C | CHDIR       | Change directory                           | File / Directory management |
+|   $1D | STAT        | Get file status                            | File / Directory management |
+|   $1E | GETCWD      | Get current working directory              | File / Directory management |
+|   $1F | CLOSEALL    | Close any open file/directory descriptor   | File / Directory            |
+|   $20 | OPENDIR83   | Open directory in 8.3 filename mode        | Directory                   |
+|   $21 | READLINE    | Read line from file                        | File                        |
+|   $22 | OPENDIREXT  | Open directory with extended options       | Directory                   |
+|   $40 | LOADFPGA    | Load FPGA bitstream                        | FPGA                        |
 
 ## Error codes
 
@@ -490,82 +486,6 @@ Buttons:
 | ------ | -------------------- |
 | 0      | $40                  |
 | 1-n    | Zero-terminated path |
-
-#### Response
-
-| Offset | Value                          |
-| ------ | ------------------------------ |
-| 0      | 0 on success / error code (<0) |
-
-### WIFI_STATUS
-
-#### Request
-
-| Offset | Value |
-| ------ | ----- |
-| 0      | $50   |
-| 1      | 0     |
-
-#### Response
-
-| Offset | Length | Value                                                                                                                                                                          |
-| ------ | ------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| 0      | 1      | Status:<br><0: error code (no other fields will follow)<br>0: disconnected<br>1: disconnected (no config)<br>2: connecting<br>3: connected<br>4: auth error<br>5: AP not found |
-| 1      | 6      | MAC address                                                                                                                                                                    |
-| 7      | 33     | SSID (string, zero-terminated, zero-padded)                                                                                                                                    |
-| 40     | 1      | Channel                                                                                                                                                                        |
-| 41     | 1      | RSSI (signed 8 bit)                                                                                                                                                            |
-| 42     | 32     | Hostname (string, zero-terminated, zero-padded)                                                                                                                                |
-| 74     | 4      | IP address                                                                                                                                                                     |
-| 78     | 4      | Netmask                                                                                                                                                                        |
-| 82     | 4      | Gateway IP address                                                                                                                                                             |
-| 86     | 4      | DNS main (all zero if unused)                                                                                                                                                  |
-| 90     | 4      | DNS backup (all zero if unused)                                                                                                                                                |
-| 94     | 4      | DNS fallback (all zero if unused)                                                                                                                                              |
-
-### WIFI_SCAN
-
-Note: Scanning the WiFi network will take a few seconds, so the response will not come immediately.
-
-#### Request
-
-| Offset | Value                                    |
-| ------ | ---------------------------------------- |
-| 0      | $51                                      |
-| 1      | Maximum number of APs to return (max 20) |
-
-#### Response
-
-| Offset       | Length | Value                                               |
-| ------------ | ------ | --------------------------------------------------- |
-| 0            | 1      | Number of APs returned on success / error code (<0) |
-| 1 + (34\*x)  | 1      | RSSI                                                |
-| 2 + (34\*x)  | 33     | SSID (string, zero-terminated, zero-padded)         |
-| (next entry) | (1+33) | (next entry)                                        |
-| ...          | ...    | ...                                                 |
-
-### WIFI_CONFIG
-
-| Offset  | Value                      |
-| ------- | -------------------------- |
-| 0       | $52                        |
-| 1-n     | SSID (zero-terminated)     |
-| (n+1)-m | Password (zero-terminated) |
-
-#### Response
-
-| Offset | Value                          |
-| ------ | ------------------------------ |
-| 0      | 0 on success / error code (<0) |
-
-Note: success on this command only means the SSID and password have been stored correctly. Use the WIFI_STATUS command to get the actual connection status.
-
-### WIFI_SET_HOSTNAME
-
-| Offset | Value                                         |
-| ------ | --------------------------------------------- |
-| 0      | $53                                           |
-| 1-n    | Hostname (zero-terminated, max 31 characters) |
 
 #### Response
 
