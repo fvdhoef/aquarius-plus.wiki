@@ -4,7 +4,7 @@ The Aq+ has an interface to communicate with an ESP32 module. This interface is 
 
 Communication is done via 2 IO registers: ESPCTRL and ESPDATA.
 
-Writing a 1 to _Transmit break_ will transmit a BREAK condition to indicate the start of a new command.
+Writing a 1 to _Transmit start-of-message_ will transmit a start-of-message to indicate the start of a new command.
 
 ## Commands
 
