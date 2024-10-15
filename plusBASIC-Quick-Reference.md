@@ -127,7 +127,7 @@
  - **EXP(_float_)** - Return argument to the power of mathematical constant _e_.
  - **FILEDATETIME$(_filespec_)** - Return file timestamp.
  - **FILEATTR(_filespec_)** - Return file attribute byte.
- - **FILEDIR$(_filespec_)** - Extract path from filespec.
+ - **FILEDIR$(_filespec_)** - Extract path from filespec. 
  - **FILEEXT$(_filespec_)** - Extract extension from filespec.
  - **FILELEN(_filespec_)** - Return file length.
  - **FILESTATUS$(_filespec_)** - Return file information as binary string.
