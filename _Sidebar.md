@@ -20,6 +20,8 @@
     - [Bluetooth](Bluetooth)
       - [Xbox Controller](Bluetooth#using-an-xbox-series-sx-controller-with-the-aquarius)
     - [Fixes](Fixes)
+  - Software
+    - [Applications](Applications-List)
 ### [Artists & Designers Guide](Artist-Tools)
 ### [Developers](Developer-Guide)
 
