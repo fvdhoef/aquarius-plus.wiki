@@ -2,7 +2,7 @@ Below is a list of software designed to run on the **Aquarius<sup>+</sup>**.
 
 *Software for the original Aquarius is not included.*
 
-| Name | Description | Year | Author | Category | Media | Link |
+| Name | Description | Released | Author | Category | Media | Link |
 | ---- | ----------- | ---- | ------ | -------- | ----- | ---- |
 | **JetPac**| Pilot your astronaut to collect components to escape an alien planet. | 2024 | Mack Warton | Game | Download | [GitHub](https://github.com/fvdhoef/aquarius-plus/tree/master/EndUser/sdcard/games/JetPac) |
 | **Castle Escape+** | Guide Wee Knight through the castle, collecting gold along the way and avoiding enemies. | 2024 | Iratahack | Game | Download | [itch.io](https://iratahack.itch.io/castle-escape-aquarius) |
