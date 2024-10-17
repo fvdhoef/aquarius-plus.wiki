@@ -1,0 +1,12 @@
+Below is a list of software designed to run on the **Aquarius<sup>+</sup>**.
+
+*Software for the original Aquarius is not included.*
+
+| Name | Description | Year | Author | Category | Media | Link |
+| ---- | ----------- | ---- | ------ | -------- | ----- | ---- |
+| Jetpack | Pilot your astronaut to collect components to escape an alien planet. | 2024 | Mack Warton | Game | Download | SD > games |
+| Castle Escape+ | Guide Wee Knight through the castle, collecting gold along the way and avoiding enemies. | 2024 | Iratahack | Game | Download | Twitch.io |
+| Forest Escape+ | Wee Knight returns, in search of keys within a dark forest. | 2024 | Iratahack | Game | Download | Twitch.io |
+| Pyramid Escape+ | Join Wee Knight on his third adventure through an ancient tomb. | TBD | Iratahack | Game | Download | Twitch.io |
+
+More coming soon!
