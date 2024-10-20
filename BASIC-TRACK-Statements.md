@@ -30,6 +30,6 @@
 
 ` RESUME TRACK `
 
-> Resumes playing of the currently loaded PT3 file from the point at which is was previously paused.
+> Resumes playing of the currently loaded track file from the point at which is was previously paused.
 
 
