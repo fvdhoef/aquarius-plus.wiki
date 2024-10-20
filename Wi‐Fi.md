@@ -20,7 +20,7 @@ To set up Wi-Fi...
 
 ## Hostname
 
-The default `Hostname` for the **Aquarius<sup>+</sup>** is `aqplus`, but you can update it within the Wi-Fi section of the **Settings** overlay by selecting `Hostname aqplus` and then deleting the old name and typing a new one, followed by `ENTER/RETURN` to save the setting, or `ESC` to go back and not change the setting.
+The default `Hostname` for the **Aquarius<sup>+</sup>** is `aqplus`, but you can update it within the Wi-Fi section of the **Settings** overlay by selecting `Hostname aqplus` and then deleting the old name with `BKSP` and typing a new one, followed by `ENTER/RETURN` to save the setting, or `ESC` to go back and not change the setting.
 
 ## Wi-Fi Functions
 
