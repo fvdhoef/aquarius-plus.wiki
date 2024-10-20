@@ -1,7 +1,10 @@
 # plusBASIC Quick Reference Guide
-<!-- ToDo: BASIC-System-Statements-and-Functions -->
-
 <!-- Do not edit this page. Contents are copied from generated file quickref_wiki.md -->
+
+<!-- ToDo:
+  Move ASC, ASC$, CHR$, HEX$, add BYTE$, DEC, WORD, WORD$ to page BASIC-Conversion-Functions
+  Move IN, IN$, OUT, add DEF USR, GETSPEED, PAUSE, SET FASTSET, WAIT to BASIC-System-Statements-and-Functions
+-->
 
 ## Literals
   - _Numeric literals_ evaluate to floating point or integer numbers.
@@ -152,6 +155,7 @@
  - **GETKEY** - Wait for key an return ASCII code.
  - **GETKEY$**  - Wait for key and return as string.
  - **[GETPALETTE$(_palette_)](BASIC-GETPALETTE$-Function)** - Return palette contents.
+ - **[GETSPEED](BASIC-System-Statements-and-Functions)** - Return current turbo setting.
  - **[GETSPRITE$(_spritedef_)](BASIC-GETSPRITE$-Function)** - Return attributes of each spritle in the spritedef.
  - **[GETTILE$(_tileno_)](BASIC-GETTILE$-Function)** - Return tile pixels.
  - **[GOSUB _lineref_{:ARGS _expression_{,...} {RETURN _var_{,...}}](BASIC-Flow-Control-Commands)** - Branch to subroutine with optional call and return arguments.
@@ -301,6 +305,7 @@
  - **[SET TRACK FAST {ON|OFF}](BASIC-TRACK-Statements)** - Set tracker playback to 50Hz or 60Hz mode.
  - **[SET TRACK LOOP {ON|OFF}](BASIC-TRACK-Statements)** - Set loop status of active or paused track.
  - **[SET SAVE ASC ON|OFF](BASIC-SET-SAVE-Statement)** - Enable or disable forced saving of BASIC programs in ASCII format.
+ - **[SET SPEED _speed_](BASIC-System-Statements-and-Functions)** - Set turbo mode.
  - **[SET SPRITE _spritedef_ {ON|OFF} {POS _x_,_y_} {TILE _tilelist_} {PALETTE _palettelist_} {ATTR _attrlist_}](BASIC-SETSPRITE-Statement)** - Set sprite properties.
  - **[SET SPRITE _spritedef_ TILECLIP \*_array_|^_strvar_](BASIC-SETSPRITE-Statement)** - Set sprite to tile indexes and properties in tilemap clip.
  - **[SET SPRITE _spritedef_ TO _proplist_](BASIC-SETSPRITE-Statement)** - Set sprite properties from combined properties list.
