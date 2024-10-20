@@ -61,18 +61,18 @@
  - **ARGS** - Return number of RUN arguments
  - **ARGS$(_argno_)** - Return RUN argument number _index_.
  - **[ASC(_string_{,_pos_})](BASIC-ASC-Function)** - Return ASCII value of specified character in _string_.
- - **[ASC$(_hexstring_)](BASIC-ASC-Function)** - Convert _hex_string_ to an ASCII string.
+ - **[ASC$(_hexstring_)](BASIC-ASC-Function)** - Convert hexadecimal string to ASCII string.
  - **[ATN(_float_)](BASIC-Math-Functions)** - Return arctangent of argument.
  - **ATTR(_fgcolor_,_bgcolor_)** - Build color attribute byte.
  - **ATTR$(_fgcolor_,_bgcolor_,_count_)** - Build color attributes string.
  - **BIT(_integer_,_bit#_)** - Return status of bit in integer.
  - **BIT$()** - _Not implemented_
- - **BYTE(_string_{,_pos_})** - Return signed byte value of specified character in _string_.
+ - **[BYTE(_string_{,_pos_})](BASIC-Conversion-Functions)** - Return signed byte value of specified character in _string_.
  - **[CALL _address_ {ARGS _hl_,_de_,_bc_,_a_}](BASIC-CALL-Statement)** - Executes machine language routine at address, optionally passing arguments into the associated registers.
  - **CALL MODULE** - _Proposed enhancement._
  - **CD {_dirname_}** - Display current path or change directory.
  - **CD$** - Return current path.
- - **CHR$(_byte_)** - Convert ASCII value to string.
+ - **[CHR$(_byte_)](BASIC-Conversion-Functions)** - Convert ASCII value to string.
  - **CIRCLE (_x_,_y_),_radius_{,{_color_}{,{_start_},{_end_}{,_aspect_}}}** - _Not implemented._
  - **[CLEAR {_integer_{,_address_}}](BASIC-CLEAR-Statement)** - Clear all variables, optionally allocating string text space and top of BASIC RAM.
  - **[CLEAR \*_array_{,...}](BASIC-CLEAR-Statement)** - Clear numeric or string array data.
@@ -163,7 +163,7 @@
  - **[IN$(_port_,_length_)](BASIC-IN-Function)** - Read multiple bytes from Z80 I/O port.
  - **INDEX(\*_array_,_string_)** - Search for string in element of array
  - **INMEM({@_page_,}_address_,_string_)** - Search for string in memory.
- - **INT(_expression_)** - Return expression rounded down to nearest integer.
+ - **[INT(_expression_)](BASIC-Math-Functions)** - Return expression rounded down to nearest integer.
  - **INKEY** - Return ASCII code of most recently pressed key.
  - **INKEY$** - Return most recently pressed key as string.
  - **INPUT {_stringliteral_;}_var_{,...}** - Prompt for keyboard input and assigns entries to variables.
@@ -173,7 +173,7 @@
  - **[JOY(_stick_)](BASIC-JOY-Function)** - Read one or both game controllers.
  - **[JOY$(_id_)](BASIC-JOY-Function)** - Read wireless game controller.
  - **[KEY({_keycode_|_string_})](BASIC-KEY-Functions)** - Check if key is currently pressed.
- - **LEFT$(_string_,_len_)** - Return the first up to _len_ characters of string.
+ - **[LEFT$(_string_,_len_)](BASIC-String-Functions)** - Return the first up to _len_ characters of string.
  - **LEN(_string_)** - Return length of string.
  - **\{LET} _var_=_expression_** - Define and assigns value to variable.
  - **LINE {(_x1_,_y1_)}-(_x2_,_y2_){,{_color_}{,B{F}}}}** - _Not implemented._
@@ -209,8 +209,8 @@
  - **LPOS(_expression__)** - Return current column position of printer.
  - **[LPRINT TAB(_integer_)|SPC(_integer_)|_expression_|;|,{...}](BASIC-PRINT-Statements)** - Output data to printer.
  - **MENU** - _Not implemented._
- - **MID$(_string_,_start_{,_len_})** - Return first up to _len_ or all remaining characters starting at character _start_ of string.
- - **MID$(_strvar_,_start__{,_len_})=_string_** - Replace text in string variable.
+ - **[MID$(_string_,_start_{,_len_})](BASIC-String-Functions)** - Return first up to _len_ or all remaining characters starting at character _start_ of string.
+ - **[MID$(_strvar_,_start__{,_len_})=_string_](BASIC-String-Functions)** - Replace text in string variable.
  - **MKDIR _dirname_** - Create directory.
  - **[MOUSEB](BASIC-MOUSE-Functions)** - Return mouse button state
  - **[MOUSEW](BASIC-MOUSE-Functions)** - Return mouse wheel delta
@@ -267,7 +267,7 @@
  - **[RETURN {_expression_{,...}}](BASIC-Flow-Control-Commands)** - Resume program execution after GOSUB, optionally returning results.
  - **[RGB(_r_,_g_,_b_)](BASIC-RGB-Functions)** - Return integer representing a single palette entry.
  - **[RGB$(_r_,_g_,_b_)](BASIC-RGB-Functions)** - Return string representing a single palette entry.
- - **RIGHT$(_string_,_len_)** - Return the last up to _byte_ characters of string.
+ - **[RIGHT$(_string_,_len_)](BASIC-String-Functions)** - Return the last up to _byte_ characters of string.
  - **[RND(_integer_)](BASIC-Math-Functions)** - Return new or previous psuedo-random number or seeds the random number generator.
  - **RUN {_lineref_}** - Start program execution at first or specified line.
  - **RUN _filespec_** - Load and runs specified program, cartridge image, or FPGA core.
@@ -337,11 +337,11 @@
  - **[TRACKFAST](BASIC-TRACK-Statements)** - Return -1 if tracker playback is set to fast, else 0.
  - **[TRACKLOOP](BASIC-TRACK-Statements)** - Return -1 if tracker playback is set to loop, else 0.
  - **[TRACKSTATUS](BASIC-TRACK-Statements)** - Return -1 if track is playing, else 0.
- - **TRIM$(_string_{,_string_})** - Remove characters from both ends of string.
+ - **[TRIM$(_string_{,_string_})](BASIC-String-Functions)** - Remove characters from both ends of string.
  - **TRIMDIR$(_filespec_)** - Remove path from filespec.
  - **TRIMEXT$(_filespec_)** - Remove extension from filespec.
- - **TRIML$(_string_{,_string_})** - Remove characters from left end of string.
- - **TRIMR$(_string_{,_string_})** - Remove characters from right end of string.
+ - **[TRIML$(_string_{,_string_})](BASIC-String-Functions)** - Remove characters from left end of string.
+ - **[TRIMR$(_string_{,_string_})](BASIC-String-Functions)** - Remove characters from right end of string.
  - **TRON** - Enable line tracing.
  - **TROFF** - Disable line tracing.
  - **USE CHRSET _0_|_1_|_filespec_** - Copy specified character set to character RAM.
@@ -352,6 +352,6 @@
  - **VER(_expression_)** - Return System or plusBASIC version as integer.
  - **VER$(_expression_)** - Return System or plusBASIC version as printable string.
  - **WAIT _port_,_xor_mask_{,_and_mask_}** - Pause until specifie bit pattern received from IO port.
- - **WORD(_string_{,_offset_})** - Convert two consecutive bytes in string to unsigned word.
- - **WORD$(_integer_)** - Convert integer to unsigned two byte binary string.
+ - **[WORD(_string_{,_offset_})](BASIC-Conversion-Functions)** - Convert two consecutive bytes in string to unsigned word.
+ - **[WORD$(_integer_)](BASIC-Conversion-Functions)** - Convert integer to unsigned two byte binary string.
  - **WRITE** - _Not implemented._
