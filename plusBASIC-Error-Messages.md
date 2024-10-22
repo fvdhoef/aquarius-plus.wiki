@@ -20,7 +20,18 @@ Below are the various error messages one may encounter from **plusBASIC**:
 
 - `Overflow error` -- The calculation generated a result too large to be represented by the floating-point variable.
 
-- `Undefined line number error` -- The BASIC interpreter encountered an out of sequence line number.  While line numbers may be discontiguous, they must always increase.  Check that there are none out of order.
+- `Undefined line number error` -- The **plusBASIC** interpreter encountered an out of sequence line number:
+  - Line numbers must be in order:
+    - ✅ 100, 110, 111, 200, 251
+    - 🚫 300, 150, 500, ~~**20**~~
+  - Line numbers may be contiguous OR discontiguous:
+    - ✅ 100, 101, 102, 103
+    - ✅ 100, 257, 3001, 8699
+  - Line numbers must always increase:
+    - ✅ 100, 200, 500, 700
+    - 🚫 300, ~~**299**~~, ~~**298**~~, ~~**297**~~
+  - Line numbers may not be duplicated:
+    - 🚫 100, 110, 120, ~~**110**~~, 500, ~~**120**~~
 
 ---
 
