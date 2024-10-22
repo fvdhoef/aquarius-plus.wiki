@@ -7,12 +7,3 @@ asfdasdf
 ## ASC$
 
 fsadfasdf
-
-## ASC%
-
-pfsadfasd
-
-## ASC
-
-rasfdasdf
-
