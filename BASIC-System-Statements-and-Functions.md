@@ -1,38 +1,105 @@
-In development
+# DEF USR
 
-## DEF
+Coming soon.
 
-sdfasfd
+# GETSPEED
 
-## GETSPEED
+Coming soon.
 
-asasfd
+# IN
 
-## IN
+**TYPE:** [_USB BASIC_ system function](BASIC-Statement-and-Function-Types)
 
-asasdffd
+***
 
-## IN$
+**FORMAT:** IN ( _port_ )
 
-asdfasdf
+**Action:** Reads a byte from the I/O port specified by _port_.
+  - _port_ is an expression that reduces to an integer value in the range 0 to 255.
 
-## OUT
+***Examples of IN:***
 
-asddfdsaf
+` PRINT IN(252) `
+> Prints cassette port input status
 
-## PAUSE
+` S=IN(254) `
+> Sets variable S to Printer Ready status
 
-asdfasfasdf
+***
 
-## SET FASTSET
+**FORMAT:** IN ( _address_ )
 
-asdfdasas
+**Action:** Reads a byte from the I/O port specified by the least significant byte of *address*.
+  - _address_ is an expression that reduces to an integer value in the range -32768 to 32767.
+  - Advanced: During the read, _address_ is put on the Z80 address bus.
 
-## USR
+***
 
-asdfsadf
+_plusBASIC enhancement_
 
-## WAIT
+ - _address_ can be an integer value in the range -65535 and 65535 ($0000 to $FFFF).
 
-asdfasfdsfasd
 
+# IN$
+
+Coming soon.
+
+# OUT
+
+**TYPE:** [_USB BASIC_ system statement](BASIC-Statement-and-Function-Types)
+
+***
+**FORMAT:**  OUT _port_ , _byte_
+
+**Action:** Sends _byte_ to the I/O port _port_.
+ - _port_ is an integer expression specifying  the I/O port the byte is to be sent to.
+   - If _port_ is in the range 0 through 255, it directly corresponds to the I/O port number.
+   - If _port_ is in the ranges -32768 through -1 or 256 through 32767.
+     - The the low byte specifies the I/O port to be written to.
+     - The high byte is placed on lines 7 through 15 of the address bus.
+ - _byte_ is an integer between 0 and 255 specifying the value to be sent to the port.
+
+***Examples of OUT:***
+
+` OUT 246, 12 `
+> Send a value of 12 to the SOUND chip
+
+` 10 X=14:OUT 254, X `
+> Send a value of 14 to the Cassette sound port
+
+***
+plusBASIC _v0.22w_ enhancements
+
+**TYPE:** [_plusBASIC_ system statement](BASIC-Statement-and-Function-Types)
+
+***
+**FORMAT:**  OUT _port_ , _bytes_ { ; _port_ , _bytes_ ...}
+
+**Action:** Sends one or more bytes to one or more Z80 I/O ports.
+ - _port_ is an integer in the range -65536 through 65535.
+   - The low byte of _port_ specifies the I/O port to be written to
+   - The high byte of _port_ is place on lines 7 through 15 of the address bus.
+ - _bytes_ is is a list of one or more byte values and/or strings, separated by commas.
+
+***Examples of OUT:***
+
+` P$="ABCD":OUT 252,P$ `
+> Send bytes with values 64, 65, 66, and 67 to cassette port
+
+` 10 OUT 254,0,$"010203",4 `
+> Sends bytes with values 0, 1, 2, 3, and 4, to the printer port.
+
+` OUT $EA,17;$EB,$"0468" `
+> Sets the second color of palette 1 to RGB values 6, 4, and 8, respectively.
+
+# PAUSE
+
+Coming soon.
+
+# SET FASTSET
+
+Coming soon.
+
+# WAIT
+
+Coming soon.
