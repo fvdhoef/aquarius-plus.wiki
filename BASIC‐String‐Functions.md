@@ -1,2 +1,0 @@
-# BASIC String Functions
-
