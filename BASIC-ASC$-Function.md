@@ -1,3 +1,5 @@
+**# DEPRECATED**
+
 # ASC$
 
 **TYPE:** [_plusBASIC_ String Function](BASIC-Statement-and-Function-Types)
