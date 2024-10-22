@@ -113,7 +113,8 @@
  - **[DEF SPRITE _strvar_= _spritle_, _x-offset_, y-offset;...](BASIC-DEF-SPRITE-Statement#DEF-SPRITE)** - Create a sprite definition.
  - **[DEF SPRITE _strvar_= [_spritle_,...],...](BASIC-DEF-SPRITE-Statement#DEF-SPRITE)** - Create a sprite definition.
  - **[DEF TILELIST _strvar_=_tileno_,...](BASIC-DEF-TILELIST-Statement#DEF-TILELIST)** - Create a string list of tile indexes.
- - **DEF USR=_address_** - Set USR() machine language routine address.
+ - **[DEF USR=_address_](BASIC-System-Statements-and-Functions#DEF-USR)** - Set USR() machine language routine address.
+ - **[DEF USRINT=_address_](BASIC-System-Statements-and-Functions#DEF-USRINT)** - Set user interupt machine language routine address.
  - **DEL _filespec_** - Delete file or directory.
  - **[DIM _array_(_dim_{,...}),...](BASIC-DIM-Statement#DIM)** - Create and allocate one or more arrays.
  - **[DIM _array_(_dim_{,...})=expr,...](BASIC-DIM-Statement#DIM)** - Create and populate array.
@@ -315,6 +316,7 @@
  - **[SET TILEMAP (_x_,_y_) TO TILE _tileno_ {ATTR _attrs_} {PALETTE _palette_}](BASIC-SET-TILEMAP-Statement#SET-TILEMAP)** - Set tilemap cell to tile index, attributes, and palette.
  - **[SET TILEMAP (_x_,_y_) TO _integer_](BASIC-SET-TILEMAP-Statement#SET-TILEMAP)** - Set tilemap cell to integer represeting combined tile index, attributes, and palette.
  - **[SET TILEMAP OFFSET _x_,_y_](BASIC-SET-TILEMAP-Statement#SET-TILEMAP-OFFSET)** - Scroll tilemap to specified position.
+ - **[SET USRINT ON|OFF](BASIC-System-Statements-and-Functions#SET-USRINT)** - Enable disable user interrupt.
  - **[SGN(_expression_)](BASIC-Math-Functions#SGN)** - Return signum of expression.
  - **[SIN(_float_)](BASIC-Math-Functions#SIN)** - Return sine of argument.
  - **SOUND (_duration_,_frequency_)** - Generate a tone through the television speaker.
