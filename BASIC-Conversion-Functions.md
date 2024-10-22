@@ -1,33 +1,145 @@
-Under development
+# ASC
 
-## ASC
+**TYPE:** [_BASIC_ Numeric Function](BASIC-Statement-and-Function-Types)
 
-asfdasdf
+***
 
-## ASC$
+**FORMAT:** ASC ( _string_ )
 
-fsadfasdf
+**Action:** Returns a number from 0 to 255 which corresponding to the ASCII value of the first character in the string.
+  - _string_ is the string to be evaluated.
+  - Illegal quantity results if the length of _string_ is zero.
 
-## BYTE$
+***Examples:***
 
-asfasfasf
+` PRINT ASC("Z") `
+> Prints `90` (the ASCII value of "Z")
 
-## CHR$
+` X = ASC("zebra") `
+> Sets X to 122 (the ASCII value of "z")
 
-sdfasdfasd
+` J = ASC(J$) `
+> Sets J to the ASCII value of the first character of J$
 
-## DEC
+***
+_plusBASIC v0.23h enhancement_
 
-asdfasf
+**FORMAT:** ASC ( _string_ , _pos_ )
 
-## HEX$
+**Action:** Returns a number from 0 to 255 which corresponding to the ASCII value of the specified character in the string.
+  - _string_ is the string to be evaluated.
+  - _pos_ is the position of the character.
+  - Illegal quantity results if _pos_ is less than one or greater than the length of _string_.
 
-asdfasfd
+***Examples:***
 
-## WORD
+` PRINT ASC("ABCDE",3) `
+> Prints `67` (the ASCII value of "C")
 
-asdfasdf
+# ASC$
 
-## WORD$
+**TYPE:** [_plusBASIC_ String Function](BASIC-Statement-and-Function-Types)
 
-asfasfdasdf
+***
+
+**FORMAT:** ASC$ ( _hexstring_ )
+
+**Action:** Convert hex_string to an ASCII string.
+  - _hexstring_ is a string containing an even number of hexadecimal digits.
+    - Returns a string of length 0 if the length of _hexstring_ is 0.
+    - [Illegal Quantity](plusBASIC-Error-Messages) results if _hexstring_ contains an odd number of characters or any character is not a hexadecimal digit.
+
+***Examples:***
+
+
+``` 
+10 READ H$ 
+20 A$=ASC$(H$)
+30 DATA FF
+```
+
+> Sets A$ to a ASCII character 255.
+
+```
+PRINT ASC$("30313233")
+```
+
+> Prints `0123` -- the ascii characters for hex values 30, 31, 32, and 33.
+
+---
+
+# BYTE$
+
+Coming soon.
+
+# CHR$
+
+**TYPE:** [_BASIC_ String Function](BASIC-Statement-and-Function-Types)
+
+***
+
+**FORMAT:** CHR$ (_number_)
+
+**Action:** This function converts an Aquarius ASCII code to its character
+equivalent. See [plusBASIC ASCII Table](plusBASIC-ASCII-Table) for a list of characters and their codes. The
+number must have a value between 0 and 255, or an [Illegal Quantity error](plusBASIC-Error-Messages) error message results.
+
+***EXAMPLES***
+
+```
+10 PRINT CHR$(65) : REM 65 = UPPER CASE A
+20 A$=CHR$(13) : REM 13 = RETURN KEY
+50 A=ASC(A$) : A$ = CHR$(A) : REM CONVERTS TO ASCII CODE AND BACK
+```
+
+# DEC
+
+Coming soon.
+
+# HEX$
+
+**TYPE:** [_USB BASIC_ string function](BASIC-Statement-and-Function-Types)
+
+***
+
+**FORMAT:** HEX$ ( _number_ )
+
+**Action:** Returns string containing *number* in two-byte hexadecimal format.
+  - _number_ is an expression that reduces to in integer in the range -32768 to 32767.
+
+***Examples:***
+
+` PRINT HEX$(1) `
+> Prints "01"
+
+` 10 PRINT HEX$(PEEK(12288)) `
+> Prints the HEX value of the border char (usually "20", SPACE character)
+
+***
+_plusBASIC enhancement_
+
+**TYPE:** [_plusBASIC_ string function](BASIC-Statement-and-Function-Types)
+
+ - _address_ can be in the range -65535 and 65535 ($0000 to $FFFF).
+
+**FORMAT:** HEX$ ( _string_ )
+
+**Action:** Returns string containing a list of two-character hexadecimal numbers corresponding to the characters in _string_.
+  - _string_ is an expression that evaluates to a string no more than 127 characters long.
+  - The returned string will be twice as long as the argument string.
+
+***Examples:***
+
+` PRINT HEX$("ABC") `
+> Prints ` 414243 `
+
+` 10 PRINT HEX$(STR$(10)) `
+> Prints ` 203132 `
+
+# WORD
+
+Coming soon.
+
+# WORD$
+
+Coming soon.
