@@ -1,3 +1,5 @@
+**# DEPRECATED**
+
 # OUT
 
 **TYPE:** [_USB BASIC_ system statement](BASIC-Statement-and-Function-Types)
