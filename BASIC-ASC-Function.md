@@ -1,3 +1,5 @@
+**# DEPRECATED**
+
 # ASC
 
 **TYPE:** [_BASIC_ Numeric Function](BASIC-Statement-and-Function-Types)
