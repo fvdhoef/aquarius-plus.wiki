@@ -61,7 +61,7 @@ The use of modern, international USB keyboards on the **Aquarius<sup>+</sup>**, 
 | `CTRL+R`         | Retypes current line (Direct Mode and INPUT)                                                     |
 | `CTRL+S`         | Pauses running program, DIR, or LIST, cancels line entry in Direct Mode                          |
 | `CTRL+T`         | Switches to the primary 40 column text screen (in Direct Mode)                                   |
-| `CTRL+U`         | Clears input buffer and starts over (Direct Mode and INPUT)                                      |
+| `CTRL+U`         | Clears input buffer and starts over (Direct Mode and INPUT)<br>Enables unlimited turbo mode (while a program is running)|
 | `CTRL+W`         | Switches to the 80 column text screen (in Direct Mode)                                           |
 | `CTRL+X`         | Clears input buffer and starts over (Direct Mode and INPUT)                                      |
 | `CTRL+Y`         | Switches to the secondary 40 column text screen (in Direct Mode)                                 |
