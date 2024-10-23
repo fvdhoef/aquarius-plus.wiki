@@ -1,7 +1,7 @@
 Below is a list of software designed specifically for the **Aquarius<sup>+</sup>**.
 
 Here are the qualifications:
-- Must be developed and released for the Aquarius+ with features specific to the platform. Games written for the original Aquarius which don't use Aq+ features do not qualify.
+- Must be developed and released for the **Aquarius<sup>+</sup>** with features specific to the platform. Games written for the original **Aquarius** which don't use **Aq<sup>+</sup>** features do not qualify.
 - Must have a link to download or purchase outside of Facebook.
 - Cannot have been released or available before 2022.
 
