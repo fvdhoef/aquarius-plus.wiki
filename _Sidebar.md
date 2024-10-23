@@ -35,8 +35,8 @@
     - [plusBASIC Glossary of Terms](plusBASIC-Glossary-of-Terms)
     - [plusBASIC Optimization Examples](plusBASIC-Optimization-Examples)
 
-  - C Language Development Resources
-    - [Aquarius DevStudio](Aquarius-DevStudio)
+  - Other Development Resources
+    - [Aquarius DevStudio (Cb)](Aquarius-DevStudio)
     - SDCC
       - [SDCC on MacOS](SDK%3A-Getting-started-on-MacOS)
       - [SDCC on Windows](SDK%3A-Getting-started-on-Windows)
