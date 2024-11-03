@@ -1,5 +1,7 @@
 Below is a list of the common resource filetypes used on the Aquarius+ :
 
+* **AQX**, Aquarius<sup>+</sup> executable file; includes a short BASIC program that can be used either as `LOAD "filename.aqx`" and `RUN`, or `RUN "filename.aqx"`.
+* **AQEX**, Executable machine language program; can only be used as `RUN "filename.aqex"'. Using `LOAD "filename.aqex"` will result in an error.
 * **BAQ**, Aquarius<sup>+</sup> plusBASIC file - This is the LOAD, RUN, and SAVE format for a plusBASIC program file. It is structurally identical to the legacy BAS and CAQ file formats, but it contains plusBASIC keyword tokens that will likely NOT run on legacy Aquarius systems or emulators. _Replaces **CAQ**_.
 * **BMP1**, Aquarius<sup>+</sup> 2-bit Bitmap file - This 8k file stores a 320 x 200 pixel black and white bitmap file. When used in conjunction with the 1k of COLRAM, the black pixels take on the foreground color (ink), and the white pixels take on the background color (paper) within that 8x8 block of pixels. _Replaces **BIT**_.
 * **BMP4**, Aquarius<sup>+</sup> 4-bit color Bitmap file - This file defines a 160 x 200 bitmap file with 2:1 horizontal stretching (presents as 320 x 200) with 16 indexed colors. _Replaces **BM4**_.
@@ -13,7 +15,6 @@ Below is a list of the common resource filetypes used on the Aquarius+ :
 * **TILE**, Tile Data file - This files stores 8x8 tiles in 2-pixel pairs, with the upper 4 bits referencing the palette entry of the left pixel, and the lower 4 bits referencing the palette entry of the right pixel, four bytes per row top to bottom, for each tile entry proceeding through all 512 tiles. _Replaces **TIL**_.
 
 Future file types:
-* **AQX**, Executable machine language program.
 * **AQP**, Reserved for future use
 
 All other file suffixes are treated as raw binary data.
