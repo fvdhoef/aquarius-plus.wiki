@@ -60,7 +60,7 @@ Now that we know where all the ports are and what they do, it's time to plug eve
     - Wait until instructed (below) before turning on the **Aquarius<sup>+</sup> Mini**.
 4. **USB Keyboard** - Connect your wired [USB Keyboard](Keyboard) (or dongle-based wireless keyboard).
     - Note that keyboards with internal USB hubs will not work at this time.
-    - Devices other than keyboards (mice, controllers, etc.) are not currently supported.
+    - Wired USB devices such as mice, hubs, or joysticks are not currently supported.
 5. **SD Card** - Typically, your **Aquarius<sup>+</sup> Mini** will ship with a pre-formatted SD card that contains starter files from the [**sdcard**](https://github.com/fvdhoef/aquarius-plus/tree/master/EndUser/sdcard) section of this repository.
     - The SD card port features a click-in/click-out port that more carefully "ejects" the media.
     - Make sure the SD card LOCK is not turned on, otherwise you will not be able to `SAVE` files.
