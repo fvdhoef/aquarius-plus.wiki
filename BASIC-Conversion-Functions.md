@@ -138,7 +138,24 @@ _plusBASIC enhancement_
 
 # WORD
 
-Coming soon.
+**TYPE:** [_BASIC_ Numeric Function](BASIC-Statement-and-Function-Types)
+
+***
+
+**FORMAT:** WORD ( _string_ )
+
+**Action:** Returns a number from 0 to 65535 corresponding to the binary value of the first two bytes of a string expression.
+  - _string_ is the string to be evaluated.
+  - Illegal quantity results if the length of _string_ is less than 2.
+
+***
+
+**FORMAT:** WORD ( _string_ , _pos_ )
+
+**Action:** Returns a number from 0 to 65535 corresponding to the binary value of the first two bytes starting at character _pos_ of a string.
+  - _string_ is the string to be evaluated.
+  - Illegal quantity results if the length of _string_ is less than or equal to _pos_.
+
 
 # WORD$
 
