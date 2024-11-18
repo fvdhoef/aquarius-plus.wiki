@@ -6,7 +6,7 @@
 
 **FORMAT:** ASC ( _string_ )
 
-**Action:** Returns a number from 0 to 255 which corresponding to the ASCII value of the first character in the string.
+**Action:** Returns a number from 0 to 255 corresponding to the ASCII value of the first character in the string.
   - _string_ is the string to be evaluated.
   - Illegal quantity results if the length of _string_ is zero.
 
@@ -26,7 +26,7 @@ _plusBASIC v0.23h enhancement_
 
 **FORMAT:** ASC ( _string_ , _pos_ )
 
-**Action:** Returns a number from 0 to 255 which corresponding to the ASCII value of the specified character in the string.
+**Action:** Returns a number from 0 to 255 corresponding to the ASCII value of the specified character in the string.
   - _string_ is the string to be evaluated.
   - _pos_ is the position of the character.
   - Illegal quantity results if _pos_ is less than one or greater than the length of _string_.
@@ -51,7 +51,6 @@ _plusBASIC v0.23h enhancement_
 
 ***Examples:***
 
-
 ``` 
 10 READ H$ 
 20 A$=ASC$(H$)
@@ -68,9 +67,30 @@ PRINT ASC$("30313233")
 
 ---
 
-# BYTE$
+# BYTE
 
-Coming soon.
+**TYPE:** [_plusBASIC_ Numeric Function](BASIC-Statement-and-Function-Types)
+
+***
+
+**FORMAT:** BYTE ( _string_ )
+
+**Action:** Returns a number from -128 to 127 corresponding to the binary value of the first character in a string.
+  - _string_ is the string to be evaluated.
+  - Illegal quantity results if the length of _string_ is zero.
+
+---
+
+**FORMAT:** ASC ( _string_ , _pos_ )
+
+**Action:** Returns a number from -128 to 127 corresponding to the binary value of the specified character in the string.
+  - _string_ is the string to be evaluated.
+  - _pos_ is the position of the character.
+  - Illegal quantity results if _pos_ is less than one or greater than the length of _string_.
+
+
+
+***
 
 # CHR$
 
@@ -80,9 +100,11 @@ Coming soon.
 
 **FORMAT:** CHR$ (_number_)
 
-**Action:** This function converts an Aquarius ASCII code to its character
-equivalent. See [plusBASIC ASCII Table](plusBASIC-ASCII-Table) for a list of characters and their codes. The
-number must have a value between 0 and 255, or an [Illegal Quantity error](plusBASIC-Error-Messages) error message results.
+**Action:** Converts an ASCII code to a character string.
+   - The string will contain a single character with the ASCII value _number_,
+  -  [Illegal Quantity error](plusBASIC-Error-Messages) results if _number_ is not in the range 0 through 255,
+
+*Note: See [plusBASIC ASCII Table](plusBASIC-ASCII-Table) for a list of characters and their codes.*
 
 ***EXAMPLES***
 
@@ -91,6 +113,12 @@ number must have a value between 0 and 255, or an [Illegal Quantity error](plusB
 20 A$=CHR$(13) : REM 13 = RETURN KEY
 50 A=ASC(A$) : A$ = CHR$(A) : REM CONVERTS TO ASCII CODE AND BACK
 ```
+
+***
+_plusBASIC v??? enhancement_
+
+_number_ may be in the range -255 to 255.
+  - Numbers less than 0 are treated as twos-complement, resulting in an ASCII value of 256 + _number_.
 
 # DEC
 
@@ -140,7 +168,7 @@ _plusBASIC enhancement_
 
 **TYPE:** [_BASIC_ Numeric Function](BASIC-Statement-and-Function-Types)
 
-***
+---
 
 **FORMAT:** WORD ( _string_ )
 
