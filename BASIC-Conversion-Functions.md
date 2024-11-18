@@ -102,7 +102,7 @@ PRINT ASC$("30313233")
 
 **Action:** Converts an ASCII code to a character string.
    - The string will contain a single character with the ASCII value _number_,
-  -  [Illegal Quantity error](plusBASIC-Error-Messages) results if _number_ is not in the range 0 through 255,
+  -  [Illegal Quantity error](plusBASIC-Error-Messages) results if _number_ is not in the range 0 through 255.
 
 *Note: See [plusBASIC ASCII Table](plusBASIC-ASCII-Table) for a list of characters and their codes.*
 
@@ -122,7 +122,16 @@ _number_ may be in the range -255 to 255.
 
 # DEC
 
-Coming soon.
+**TYPE:** [_USB BASIC_ Numeric Function](BASIC-Statement-and-Function-Types)
+
+***
+
+**FORMAT:** DEC ( _string_ )
+
+**Action:** Returns a number from ??? to ??? corresponding to the binary hexadecimal digits in a string.
+  - _string_ is the string to be evaluated.
+
+***
 
 # HEX$
 
@@ -187,4 +196,9 @@ _plusBASIC enhancement_
 
 # WORD$
 
-Coming soon.
+**FORMAT:** WORD$ (_number_)
+
+**Action:** Converts an integer to a binary character string.
+   - The string will contain two characters representing the binary value _number_,
+  -  [Illegal Quantity error](plusBASIC-Error-Messages) results if _number_ is not in the range -65535 through 65535.
+  - Numbers less than 0 are treated as twos-complement, resulting in binary value of 65536 + _number_.
