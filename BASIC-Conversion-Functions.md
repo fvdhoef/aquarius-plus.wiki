@@ -147,7 +147,7 @@ _number_ may be in the range -255 to 255.
   - _string_ is the string to be evaluated.
   - Value of 0 will be returned if the first character is not a valid hexadecimal digit: 0-9, A-F/a-f .
   - Hexadecimal digits must be contiguous from the beginning of the string. Any non-hexadecimal digit will "end" the evaluation.
-  - [Illegal Overflow error](plusBASIC-Error-Messages) results if the hexadecimal digits evaluate to a value greater than 65535 (usually because there are five or more valid hexadecimal characters at the beginning of the string).
+  - [Overflow error](plusBASIC-Error-Messages) results if the hexadecimal digits evaluate to a value greater than 65535 (usually because there are five or more valid hexadecimal characters at the beginning of the string).
 
 ***Examples:***
 
