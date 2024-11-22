@@ -31,7 +31,7 @@ _plusBASIC v0.23h enhancement_
   - _pos_ is the position of the character.
   - Illegal quantity results if _pos_ is less than one or greater than the length of _string_.
 
-***Examples:***
+***Example:***
 
 ` PRINT ASC("ABCDE",3) `
 > Prints `67` (the ASCII value of "C")
@@ -79,16 +79,31 @@ PRINT ASC$("30313233")
   - _string_ is the string to be evaluated.
   - Illegal quantity results if the length of _string_ is zero.
 
----
+***Example:***
 
-**FORMAT:** ASC ( _string_ , _pos_ )
+``` 
+10 H$="Hello!" 
+20 A=BYTE(H$)
+30 PRINT A
+```
+> Sets A to 72, the signed integer value of the first character in `Hello!` (`H`), then prints it.
+---
+FORMAT: BYTE ( string , pos )
 
 **Action:** Returns a number from -128 to 127 corresponding to the binary value of the specified character in the string.
+
   - _string_ is the string to be evaluated.
   - _pos_ is the position of the character.
   - Illegal quantity results if _pos_ is less than one or greater than the length of _string_.
 
+***Example:***
 
+``` 
+10 Z$="Amazing!" 
+20 Q=BYTE(Z$,4)
+30 PRINT Q
+```
+> Sets Q to 112, the signed integer value of the fourth character in `Amazing!` (`z`), then prints it.
 
 ***
 
