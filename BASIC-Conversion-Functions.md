@@ -121,7 +121,7 @@ FORMAT: BYTE ( string , pos )
 
 *Note: See [plusBASIC ASCII Table](plusBASIC-ASCII-Table) for a list of characters and their codes.*
 
-***EXAMPLES***
+***Example:***
 
 ```
 10 PRINT CHR$(65) : REM 65 = UPPER CASE A
@@ -143,9 +143,25 @@ _number_ may be in the range -255 to 255.
 
 **FORMAT:** DEC ( _string_ )
 
-**Action:** Returns a number from ??? to ??? corresponding to the binary hexadecimal digits in a string.
+**Action:** Returns a number from 0 to 65535 corresponding to the hexadecimal digits at the beginning of a string.
   - _string_ is the string to be evaluated.
+  - Value of 0 will be returned if the first character is not a valid hexadecimal digit: 0-9, A-F/a-f .
+  - Hexadecimal digits must be contiguous from the beginning of the string. Any non-hexadecimal digit will "end" the evaluation.
+  - [Illegal Overflow error](plusBASIC-Error-Messages) results if the hexadecimal digits evaluate to a value greater than 65535 (usually because there are five or more valid hexadecimal characters at the beginning of the string).
 
+***Examples:***
+
+```
+10 H$ = "a0b1jzqt"
+20 A = DEC(H$)
+30 PRINT A
+```
+> Sets A to 41137, the integer value of the hexadecimal equivalent of the first four characters in `a0b1jzqt` (`#A0B1`), then prints it.
+
+```
+PRINT DEC("fffff")
+```
+> Returns `Overflow error` because all five characters at the beginning of the string are valid hexadecimal digits (`#FFFFF`), but their value exceeds 65535.
 ***
 
 # HEX$
