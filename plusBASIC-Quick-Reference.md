@@ -91,12 +91,13 @@
  - **[COMPARE (_filespec_,_filespec_)](BASIC-COMPARE-Function#COMPARE)** - _Not implemented._
  - **[CONT](BASIC-Flow-Control-Commands#CONT)** - Resume program execution after STOP, Ctrl-C/Escape, or error.
  - **[COPY](BASIC-COPY-Statement#COPY)** - Copy text screen to serial printer.
- - **[COPY \*_array_ TO \*array](BASIC-COPY-Statement#COPY)** - _Not implemented._
+ - **[COPY \*_array_ TO \*array](BASIC-COPY-Statement#COPY)** - Copy contents of one numeric array to another.
+ - **[COPY \*_array_ TO «!_ext_addr_»|«{@_page_,}_address_» {FAST}](BASIC-COPY-Statement#COPY)** - Copy numeric array contents to memory.
  - **[COPY «!_ext_addr_»|«{@_page_,}_address_»,_length_ TO «!_ext_addr_»|«{@_page_,}_address_» {FAST}](BASIC-COPY-Statement#COPY)** - Copy bytes from one section of memory to another.
- - **[COPY «!_ext_addr_»|«@_page_,_address_»,_length_ TO SCREEN {FAST}](BASIC-COPY-Statement#COPY)** - Copy bytes from one section of memory to another.
+ - **COPY «!_ext_addr_»|«{@_page_,}_address_»{,_length(=_} TO \*_array_** - Copy memory to array contents.
+ - **COPY «!_ext_addr_»|«@_page_,_address_» TO SCREEN {CHR|ATTR}** - Copy paged memory to screen.
  - **[COPY FILE _filespec_ TO _filespec_](BASIC-COPY-Statement#COPY-FILE)** - Copy file.
  - **COPY SCREEN {CHR|ATTR} TO «!_ext_addr_»|«@_page_,_address_» {FAST}** - Copy screen to paged memory.
- - **COPY «!_ext_addr_»|«@_page_,_address_» TO SCREEN {CHR|ATTR}** - Copy paged memory to screen.
  - **[COS(_float_)](BASIC-Math-Functions#COS)** - Return cosine of argument.
  - **CSAVE _filename_|\*_array_** - Save program or array data to cassette.
  - **[DATA _literal_{,...}](BASIC-DATA-Statement#DATA)** - Define data for `READ` statement.
@@ -109,7 +110,7 @@
  - **DEF FN _var_(_var_) = _expression_** - Define user-defined function.
  - **[DEF INTLIST _strvar_=_integer_,...](BASIC-DEF-INTLIST-Statement#DEF-INTLIST)** - Create a string list of integers.
  - **[DEF PALETTELIST _strvar_=_palette_,...](BASIC-DEF-PALETTELIST-Statement#DEF-PALETTELIST)** - Create a string list of palette numbers.
- - **[DEF RGBLIST _strvar_=_r_,_g_,_b_;...](BASIC-DEF-RGBLIST-Statement#DEF-RGBLIST)** - Create a string list of RGB values.
+ - **[DEF RGBLIST _strvar_=_r_,_g_,_b_|_rgbstr_;...](BASIC-DEF-RGBLIST-Statement#DEF-RGBLIST)** - Create a string list of RGB values.
  - **[DEF SPRITE _strvar_= _spritle_, _x-offset_, y-offset;...](BASIC-DEF-SPRITE-Statement#DEF-SPRITE)** - Create a sprite definition.
  - **[DEF SPRITE _strvar_= [_spritle_,...],...](BASIC-DEF-SPRITE-Statement#DEF-SPRITE)** - Create a sprite definition.
  - **[DEF TILELIST _strvar_=_tileno_,...](BASIC-DEF-TILELIST-Statement#DEF-TILELIST)** - Create a string list of tile indexes.
@@ -169,6 +170,7 @@
  - **INDEX(\*_array_,_string_)** - Search for string in element of array
  - **INMEM({@_page_,}_address_,_string_)** - Search for string in memory.
  - **[INT(_expression_)](BASIC-Math-Functions#INT)** - Return expression rounded down to nearest integer.
+ - **[INT(_string_{,_offset_})](BASIC-Conversion-Functions#INT)** - Convert two consecutive bytes in string to signed integer.
  - **INKEY** - Return ASCII code of most recently pressed key.
  - **INKEY$** - Return most recently pressed key as string.
  - **INPUT {_stringliteral_;}_var_{,...}** - Prompt for keyboard input and assigns entries to variables.
@@ -228,7 +230,7 @@
  - **[ON ERROR GOTO _lineref_](BASIC-ON-Statement#ON-ERROR-GOTO)** - Enable or disable error trapping.
  - **OPEN** - _Not implemented._
  - **[OUT _port_,_byte_|_string_{,...}{;...}](BASIC-OUT-Statement#OUT)** - Write to a Z80 port.
- - **[PAD$(string,length{,char})](BASIC-PAD-Function#PAD)** - Pad string on left or right.
+ - **[PAD$(_string_|_number_,_length_{,_char_})](BASIC-PAD-Function#PAD)** - Pad string on left or right with optional fill character.
  - **[PAUSE](BASIC-PAUSE-Statement#PAUSE)** - Halt program execution until key is pressed.
  - **[PAUSE _jiffies_](BASIC-PAUSE-Statement#PAUSE)** - _Not implemented._
  - **[PAUSE TRACK](BASIC-TRACK-Statements#PAUSE-TRACK)** - Pause currently playing track.
@@ -270,8 +272,8 @@
  - **RESTORE BITMAP|TILEMAP** - _Not implemented._
  - **RESTORE SCREEN** - Copy respective screen buffer to current text screen.
  - **[RETURN {_expression_{,...}}](BASIC-Flow-Control-Commands#RETURN)** - Resume program execution after GOSUB, optionally returning results.
- - **[RGB(_r_,_g_,_b_)](BASIC-RGB-Functions#RGB)** - Return integer representing a single palette entry.
- - **[RGB$(_r_,_g_,_b_)](BASIC-RGB-Functions#RGB-1)** - Return string representing a single palette entry.
+ - **[RGB(_r_,_g_,_b_|_rgbstr_)](BASIC-RGB-Functions#RGB)** - Return integer representing a single palette entry.
+ - **[RGB$(_r_,_g_,_b_|_rgbstr_)](BASIC-RGB-Functions#RGB-1)** - Return string representing a single palette entry.
  - **[RIGHT$(_string_,_len_)](BASIC-String-Functions#RIGHT)** - Return the last up to _byte_ characters of string.
  - **[RND(_integer_)](BASIC-Math-Functions#RND)** - Return new or previous psuedo-random number or seeds the random number generator.
  - **RUN {_lineref_}** - Start program execution at first or specified line.
@@ -305,6 +307,7 @@
  - **[SET PALETTE _palette {INDEX _index_} TO _rgblist_](BASIC-SET-PALETTE-Statement#SET-PALETTE)** - Set palette entries.
  - **[SET TRACK FAST {ON|OFF}](BASIC-TRACK-Statements#SET-TRACK-FAST)** - Set tracker playback to 50Hz or 60Hz mode.
  - **[SET TRACK LOOP {ON|OFF}](BASIC-TRACK-Statements#SET-TRACK-LOOP)** - Set loop status of active or paused track.
+ - **[SET TRACK SPEED _hertz_](BASIC-TRACK-Statements#SET-TRACK-SPEED)** - Set tracker playback rate.
  - **[SET SAVE ASC ON|OFF](BASIC-SET-SAVE-Statement#SET-SAVE-ASC)** - Enable or disable forced saving of BASIC programs in ASCII format.
  - **[SET SPEED _speed_](BASIC-System-Statements-and-Functions#SET-SPEED)** - Set turbo mode.
  - **[SET SPRITE _spritedef_ {ON|OFF} {POS _x_,_y_} {TILE _tilelist_} {PALETTE _palettelist_} {ATTR _attrlist_}](BASIC-SETSPRITE-Statement#SET-SPRITE)** - Set sprite properties.
@@ -345,6 +348,7 @@
  - **[TIMER = _long_](BASIC-TIMER-Functions#TIMER)** - Set and start jiffy timer.
  - **[TRACKFAST](BASIC-TRACK-Statements#TRACKFAST)** - Return -1 if tracker playback is set to fast, else 0.
  - **[TRACKLOOP](BASIC-TRACK-Statements#TRACKLOOP)** - Return -1 if tracker playback is set to loop, else 0.
+ - **[TRACKSPEED](BASIC-TRACK-Statements#TRACKSPEED)** - Return tracker playback speed in Hertz.
  - **[TRACKSTATUS](BASIC-TRACK-Statements#TRACKSTATUS)** - Return -1 if track is playing, else 0.
  - **[TRIM$(_string_{,_string_})](BASIC-String-Functions#TRIM)** - Remove characters from both ends of string.
  - **TRIMDIR$(_filespec_)** - Remove path from filespec.
@@ -361,6 +365,6 @@
  - **VER(_expression_)** - Return System or plusBASIC version as integer.
  - **VER$(_expression_)** - Return System or plusBASIC version as printable string.
  - **WAIT _port_,_xor_mask_{,_and_mask_}** - Pause until specifie bit pattern received from IO port.
- - **[WORD(_string_{,_offset_})](BASIC-Conversion-Functions#WORD)** - Convert two consecutive bytes in string to unsigned word.
+ - **[WORD(_string_{,_offset_})](BASIC-Conversion-Functions#WORD)** - Convert two consecutive bytes in string to unsigned integer.
  - **[WORD$(_integer_)](BASIC-Conversion-Functions#WORD-1)** - Convert integer to unsigned two byte binary string.
- - **WRITE** - _Not implemented._
+ - **WRITE KEYS _string_** - Write string to auto-type buffer.
