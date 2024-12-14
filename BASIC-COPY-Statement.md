@@ -18,7 +18,7 @@
 ***
 _plusBASIC enhancements_
 
-**TYPE:** [_plusBASIC_ I/O Statement](BASIC-Statement-and-Function-Types)
+**TYPE:** [_plusBASIC_ System Statement](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** COPY *source* , *length* TO *destination*
 
