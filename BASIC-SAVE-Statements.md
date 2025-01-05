@@ -1,6 +1,6 @@
 # SAVE
 
-**TYPE:** [_USB BASIC_ disk statement](BASIC-Statement-and-Function-Types)
+**TYPE:** [_plusBASIC_ disk statement](BASIC-Statement-and-Function-Types)
 
 ***
 
@@ -53,16 +53,14 @@
 ` SAVE "source.bas",TOK `
 
 ***
-
-**FORMAT:** SAVE *filespec* , * *arrayvar*
+**FORMAT:** SAVE *filespec* , \* *arrayvar*
 
 **Action:** Saves a BASIC array to a file on the SD card.
  - *filespec* is a string expression containing an optional path and the full file name.
  - *arrayvar* is the array variable name with no subscripts.
-   - The array must be a numeric array. 
-     - `Type mismatch` results if a string array is specified/
-     - The array must be **explicitly declared** with a DIM statement before saving it.
-     - An array contains binary data with a length of 4 times the total number of elements bytes.
+   - The array must be **explicitly declared** with a DIM statement before saving it.
+   - A numeric array contains binary data with a length of 4 times the total number of elements bytes.
+   - A string array is saved as a series of one byte string lengths each followed by the string text (if any).
  
 ***Examples:***
 ```
@@ -75,7 +73,14 @@ SAVE "data.arry",*A
 DIM G$(2,12)
 SAVE "text.arry",*G$
 ```
-> Saves contents of string array `G$()` from memory to file `text.arry` to SD card.
+>  Saves contents of string array `G$()` from memory to file `text.arry` to SD card.
+
+***
+**FORMAT:** SAVE *filespec* , \* *arrayvar*, ASC
+
+**Action:** As above but saves a string array as an ASCII file.
+  - Type mismatch error results if *arrayvar* is not a string array.
+  - The lines in the file are delimited with carriage return followed by line feed.
 
 ***
 **FORMAT:** SAVE *filespec* , *address*, *length*
