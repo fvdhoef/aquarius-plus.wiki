@@ -92,7 +92,22 @@ SAVE "text.arry",*G$
 ***
 **FORMAT:** SAVE *filespec* , @*page* , *address*, *length*
 
-**Action:** As above, but loads the file into paged memory.
+**Action:** As above, but saves paged memory to a file.
  - *page* is a number in the range 0 through 255 that specified the memory page to save the file from.
  - *address* is a number in the range 0 through 16383 that specified the starting address in the page.
  - *length* is the number of bytes to save.
+
+***
+**FORMAT:** SAVE *filespec* , !*ext_addr*
+
+**Action:** As above, but saves paged memory to a file.
+ - *ext_addr* is a number in the range 0 through 524288 that specified the starting address in paged memory.
+ - *length* is the number of bytes to save.
+
+***
+**FORMAT:** SAVE SCREEN *filespec*
+
+**Action:** As above, but saves the current text screen to a file.
+  - In 40 column mode, the 1024 bytes each of screen RAM and color RAM are saved to the file.
+  - In 80 column mode, the 2048 bytes each of screen RAM and color RAM are saved to the file.
+  - Palette 0 and the border flag are also saved to the file.
