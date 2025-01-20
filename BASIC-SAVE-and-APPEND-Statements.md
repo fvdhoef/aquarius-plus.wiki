@@ -1,4 +1,4 @@
-# SAVE
+# SAVE and APPEND
 
 **TYPE:** [_plusBASIC_ disk statement](BASIC-Statement-and-Function-Types)
 
@@ -83,9 +83,21 @@ SAVE "text.arry",*G$
   - The lines in the file are delimited with carriage return followed by line feed.
 
 ***
+**FORMAT:** SAVE *filespec* , \^ *stringvar*
+
+**Action:** Writes the contents of the specified string variable to a file.
+ - *filespec* is a string expression containing an optional path and the full file name.
+ - *stringvar* is the string variable name.
+
+***
+**FORMAT:** APPEND *filespec* , \^ *stringvar*
+
+**Action:** As above but appends the contents of the string variable to the end of the file.
+
+***
 **FORMAT:** SAVE *filespec* , *address*, *length*
 
-**Action:** Saves contents of memory to binary file on SD card into memory.
+**Action:** Saves contents of memory to a binary file.
  - *filespec* is a string expression containing an optional path and the full file name.
  - *address* is the starting location in memory that the file will be saved from.
  - *length* is the number of bytes to save.
@@ -93,6 +105,11 @@ SAVE "text.arry",*G$
 ***Example:***
 ` SAVE"capture.scr",12288, 2048 `
 > Saves the SCREEN/COLOR RAM to a file named `capture.scr` on the SD card.
+
+***
+**FORMAT:** APPEND *filespec* , *address*, *length*
+
+**Action:** As above, but appends the contents of memory to the end of the binary file.
 
 ***
 **FORMAT:** SAVE *filespec* , @*page* , *address*, *length*
@@ -109,6 +126,10 @@ SAVE "text.arry",*G$
  - *ext_addr* is a number in the range 0 through 524288 that specified the starting address in paged memory.
  - *length* is the number of bytes to save.
 
+# SAVE SCREEN
+
+**TYPE:** [_plusBASIC_ disk statement](BASIC-Statement-and-Function-Types)
+
 ***
 **FORMAT:** SAVE SCREEN *filespec*
 
@@ -116,3 +137,5 @@ SAVE "text.arry",*G$
   - In 40 column mode, the 1024 bytes each of screen RAM and color RAM are saved to the file.
   - In 80 column mode, the 2048 bytes each of screen RAM and color RAM are saved to the file.
   - Palette 0 and the border flag are also saved to the file.
+
+
