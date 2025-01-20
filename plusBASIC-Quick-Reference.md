@@ -59,7 +59,7 @@
 
 ## Statements and Functions
  - **[ABS(_float_)](BASIC-Math-Functions#ABS)** - Return absolute value of expression.
- - **[APPEND _filespec_,^_strvar_](BASIC-SAVE-Statement#APPEND)** - Append string to file.
+ - **[APPEND _filespec_,^_strvar_](BASIC-SAVE-and-APPEND-Statements#APPEND)** - Append string to file.
  - **ARGS  _arg_{,...} {RETURN _var_{,...}}** - Specify subroutine arguments and return variables.
  - **ARGS** - Return number of RUN arguments
  - **ARGS$(_argno_)** - Return RUN argument number _index_.
@@ -286,10 +286,10 @@
  - **[RND(_integer_)](BASIC-Math-Functions#RND)** - Return new or previous psuedo-random number or seeds the random number generator.
  - **RUN {_lineref_}** - Start program execution at first or specified line.
  - **RUN _filespec_** - Load and runs specified program, cartridge image, or FPGA core.
- - **[SAVE _filespec_{,ASC|CAQ|BIN}](BASIC-SAVE-Statement#SAVE)** - Save BASIC program to CAQ or ASCII or raw tokenized file.
- - **[SAVE _filespec_,{@_page_,}_address_,_length_](BASIC-SAVE-Statement#SAVE)** - Save memory to binary file.
- - **[SAVE _filespec_,\*_array_](BASIC-SAVE-Statement#SAVE)** - Save numeric or string array data to file.
- - **[SAVE _filespec_,^_strvar_](BASIC-SAVE-Statement#SAVE)** - Save string to file.
+ - **[SAVE _filespec_{,ASC|CAQ|BIN}](BASIC-SAVE-and-APPEND-Statements#SAVE)** - Save BASIC program to CAQ or ASCII or raw tokenized file.
+ - **[SAVE _filespec_,{@_page_,}_address_,_length_](BASIC-SAVE-and-APPEND-Statements#SAVE)** - Save memory to binary file.
+ - **[SAVE _filespec_,\*_array_](BASIC-SAVE-and-APPEND-Statements#SAVE)** - Save numeric or string array data to file.
+ - **[SAVE _filespec_,^_strvar_](BASIC-SAVE-and-APPEND-Statements#SAVE)** - Save string to file.
  - **SAVE BITMAP _filespec_** - Save bitmap screen data from Video RAM to file.
  - **[SAVE CHRSET _filespec_](BASIC-CHRSET-and-CHRDEF-Statements#SAVE-CHRSET)** - Save curent character set to file.
  - **SAVE FNKEYS _filespec_** - Save function key definitions to file.
