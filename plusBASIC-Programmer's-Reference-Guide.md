@@ -92,7 +92,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[INT()](BASIC-Math-Functions#INT)** - Return expression rounded down to nearest integer.
  - :warning: **JOIN** - Join strings into a string array.
  - **[JOY()](BASIC-JOY-Function)** - Read one or both game controllers.
- - :warning: **[JOY$()](BASIC-JOY-Function)** - Read X-box controller.
+ - :orange_circle: **[JOY$()](BASIC-JOY-Function)** - Read X-box controller.
  - **[KEY()](BASIC-KEY-Functions#KEY)** - Check if key is currently pressed.
  - **[LEFT$()](BASIC-LEFT$-Function)** - Return or replace substring.
  - **[LEN()](BASIC-LEN-Function)** - Return length of string.
