@@ -130,8 +130,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[POKE COLOR](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements#poke-color)** - Write byte or string to color RAM.
  - **[POKE SCREEN](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements#poke-screen)** - Write byte or string to screen RAM.
  - **[POS()](BASIC-POS-Function)** - Return current cursor column.
- - :warning: **POSX** - Return last draw position. 
- - :warning: **POSY** - Return last draw position.
+ - :orange_circle: **[POSX](BASIC-Bloxel-and-Pixel-Functions#POSX) and [POSY](BASIC-Bloxel-and-Pixel-Functions#POSY)** - Return last draw position. 
  - **[PSET](BASIC-Bloxel-and-Pixel-Functions#PSET), [PRESET](BASIC-Bloxel-and-Pixel-Functions#PRESET), and [POINT](BASIC-Bloxel-and-Pixel-Functions#POINT)** - Draw, erase, or return status of bloxel or pixel.
  - **[PRINT](BASIC-PRINT-Statements#PRINT) and [LPRINT](BASIC-PRINT-Statements#LPRINT)** - Print text to screen or printer.
  - :warning: **PSG** - Write bytes to PSG register
