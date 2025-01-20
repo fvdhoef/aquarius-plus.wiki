@@ -105,12 +105,12 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :warning: **LOAD DIR** - Load disk directory into string array.
  - **[LOAD FNKEYS](BASIC-LOAD-FNKEYS-Statement)** - Load function key definitions from file.
  - **[LOAD PALETTE](BASIC-LOAD-PALETTE-Statement)** - Load file data ino palette.
- - :warning: **LOAD PT3** - Load PT3 track into PT player buffer.
+ - :warning: **LOAD TRACK** - Load tracker file into PT player buffer.
  - :warning: **LOAD SCREEN** - Load text screen, character matrix, or color matrix from file.
  - :warning: **LOAD TILEMAP** - Loads timemap file into RAM.
  - **[LOCATE](BASIC-LOCATE-Statement)** - Move text cursor to specified position.
  - **[LOG()](BASIC-Math-Functions#log)** - Return natural logarithm of argument.
- - :warning: **LOOP PT3** - Play specified or previously loaded PT3 track repeatedly.
+ - :warning: **LOOP TRACK** - Play specified or previously loaded track repeatedly.
  - :warning: **LPOS** - Return current column position of printer.
  - **[MID$()](BASIC-String-Functions#MID)** - Return or replace substring.
  - :warning: **MKDIR** - Create directory.
@@ -122,10 +122,10 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[OR](BASIC-OR-Operator)** - Bitwise OR _or_ logical OR operator.
  - **[PAD$()](BASIC-PAD-Function)** - Return padded string.
  - **[PAUSE](BASIC-PAUSE-Statement)** - Halt program execution until key is pressed.
- - :warning: **PAUSE PT3** - Pause currently playing PT3 track.
+ - :warning: **PAUSE TRACK** - Pause currently playing track.
  - **[PEEK()](BASIC-PEEK-and-DEEK-Functions#peek), [PEEK$()](BASIC-PEEK-and-DEEK-Functions#peek-1), and [DEEK()](BASIC-PEEK-and-DEEK-Functions#deek)** - Read byte, string, or word from memory.
  - :orange_circle: **[PEEKSCREEN()](BASIC-PEEK-and-DEEK-Functions#peekscceen), [PEEKSCREEN$()](BASIC-PEEK-and-DEEK-Functions#peekscreen-1), [PEEKCOLOR()](BASIC-PEEK-and-DEEK-Functions#peekcolor), and [PEEKCOLOR$()](BASIC-PEEK-and-DEEK-Functions#peekcolor-1)** - Read byte or string from screen or color RAM.
- - **[PLAY PT3](BASIC-PLAY-PT3-Statement)** - Play PT3 sound.
+ - **[PLAY TRACK](BASIC-PLAY-PT3-Statement)** - Play music track.
  - **[PLAY SAMPLE](BASIC-PLAY-SAMPLE-Statement)** - Play digitized sound.
  - **[POKE](BASIC-POKE-and-DOKE-Statements#poke) and [DOKE](BASIC-POKE-and-DOKE-Statements#doke)** - Write byte, integer, or string to memory.
  - **[POKE COLOR](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements#poke-color)** - Write byte or string to color RAM.
@@ -135,7 +135,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[PSET](BASIC-Bloxel-and-Pixel-Functions#PSET), [PRESET](BASIC-Bloxel-and-Pixel-Functions#PRESET), and [POINT](BASIC-Bloxel-and-Pixel-Functions#POINT)** - Draw, erase, or return status of bloxel or pixel.
  - **[PRINT](BASIC-PRINT-Statements#PRINT) and [LPRINT](BASIC-PRINT-Statements#LPRINT)** - Print text to screen or printer.
  - :warning: **PSG** - Write bytes to PSG register
- - :warning: **PT3FAST, PT3LOOP and PT3STATUS** - Return PT3 player loop flag and play/pause status.
+ - :warning: **TRACKFAST, TRACKLOOP and TRACKSTATUS** - Return track player loop flag and play/pause status.
  - **[PUT SCREEN](BASIC-PUT-SCREEN-Statement)** - Copy clip from array or string variable to text screen.
  - **[PUT TILEMAP](BASIC-PUT-TILEMAP-Statement)** - Copy clip from array or string variable to tilemap.
  - **[READ](BASIC-READ-Statement)** - Read values from data statements into variables.
@@ -146,7 +146,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :warning: **RESET SCREEN** - Reset current text screen to default settings.
  - **[RESTORE](BASIC-RESTORE-Statement)** - Reset READ/DATA pointer to beginning of program or specified line.
  - **RESUME** - Clear error condition and continues program execution at specified line
- - **RESUME PT3** - Resume playing paused PT3 track.
+ - **RESUME TRACK** - Resume playing paused track.
  - **[RGB()](BASIC-RGB-Functions#RGB) and [RGB$()](BASIC-RGB-Functions#RGB-1)** - Return integer or string representing a single palette entry.
  - **[RIGHT$()](BASIC-String-Functions#RIGHT)** - Return or replace substring.
  - **[RND()](BASIC-Math-Functions#RND)** - Return new or previous psuedo-random number or seeds the random number generator.
@@ -163,7 +163,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[SET FNKEY](BASIC-SET-FNKEY-Statement)** - Set auto-typed text when function key is pressed.
  - **SET KEY** - Set alternate keyboard port mode.
  - **[SET PALETTE](BASIC-SET-PALETTE-Statement)** - Set palette entries.
- - :warning: **SET PT3** - Set PT3 player options.
+ - :warning: **SET TRACK** - Set track player options.
  - **[SET SAVE](BASIC-SET-SAVE-Statement)** - Enable or disable forced saving of BASIC programs in ASCII format.
  - :orange_circle: **[SET SPEED](BASIC-System-Statements-and-Functions#SET-SPEED) and [SET FAST](BASIC-System-Statements-and-Functions#SET-FAST)** - Enable or disables turbo mode.
  - **[SET SPRITE](BASIC-SETSPRITE-Statement)** - Set sprite properties.
@@ -178,7 +178,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[SQR()](BASIC-Math-Functions#sqr)** - Return square root of argument.
  - :warning: **STASH SCREEN, RESTORE SCREEN, and SWAP SCREEN** - Copy current text screen to or from or swap with respective screen buffer.
  - **[STOP](BASIC-Flow-Control-Statements#stop)** - Interrupt program execution.
- - :warning: **STOP PT3** - Stop currently playing PT3 track.
+ - :warning: **STOP TRACK** - Stop currently playing track.
  - **[STR$()](BASIC-STR$-Function)** - Convert floating point number to ASCII string.
  - **[STRING$()](BASIC-STRING-Function)** - Create string of repeated character.
  - :warning: **STRPTR()** - Return address of text for string variable.
