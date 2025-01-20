@@ -2,11 +2,9 @@
 
 **TYPE:** [BASIC Command](BASIC-Statement-and-Function-Types)
 
-**FORMAT:** LIST [[_first_line_]-[_last_line_]]
+**FORMAT:** LIST [[_first_line_]
 
-**Action:** 
-
-The LIST command allows you to look at lines of the BASIC
+**Action:** The LIST command allows you to look at lines of the BASIC
 program currently in the memory of your Aquarius+. 
 
 The LIST system command displays all or part of the program that is
@@ -39,4 +37,15 @@ LIST used in Program Mode:
   20 LIST
   30 PRINT "THIS  IS LINE 30"
 ```
----
+***
+
+# LIST$()
+
+**TYPE:** [BASIC System Command](BASIC-Statement-and-Function-Types)
+
+***
+
+# LLIST
+
+**TYPE:** [BASIC Command](BASIC-Statement-and-Function-Types)
+
