@@ -226,16 +226,16 @@
  - **LWRKEY$**  - Wait for key and return as lowercased string.
  - **MENU** - _Not implemented._
  - **[MID$(_string_,_start_{,_len_})](BASIC-String-Functions#MID)** - Return first up to _len_ or all remaining characters starting at character _start_ of string.
- - **[MID$(_strvar_,_start__{,_len_})=_string_](BASIC-String-Functions#MID)** - Replace text in string variable.
+ - **MID$(_strvar_,_start__{,_len_})=_string_** - Replace text in string variable.
  - **MKDIR _dirname_** - Create directory.
- - **[MOUSEB](BASIC-MOUSE-Functions#MOUSEB)** - Return mouse button state
- - **[MOUSEW](BASIC-MOUSE-Functions#MOUSEW)** - Return mouse wheel delta
- - **[MOUSEX](BASIC-MOUSE-Functions#MOUSEX)** - Return mouse x-position
- - **[MOUSEY](BASIC-MOUSE-Functions#MOUSEY)** - Return mouse y-position
+ - **MOUSEB** - Return mouse button state
+ - **MOUSEW** - Return mouse wheel delta
+ - **MOUSEX** - Return mouse x-position
+ - **MOUSEY** - Return mouse y-position
  - **[NEXT {_var_,...}](BASIC-Flow-Control-Statements#NEXT)** - Terminate one or more _FOR_ loops.
  - **NEW** - Delete program and clears all variables.
- - **[ON _integer_ GOSUB _lineref_,...](BASIC-ON-Statement#ON)** - `GOSUB` one of several line numbers based on _expression_.
- - **[ON _integer_ GOTO _lineref_,...](BASIC-ON-Statement#ON)** - `GOTO` one of several line numbers based on _expression_.
+ - **[ON _integer_ GOSUB _lineref_,...](BASIC-ON-Statement#ON--GOSUB)** - `GOSUB` one of several line numbers based on _expression_.
+ - **[ON _integer_ GOTO _lineref_,...](BASIC-ON-Statement#ON--GOTO)** - `GOTO` one of several line numbers based on _expression_.
  - **[ON ERROR GOTO _lineref_](BASIC-ON-Statement#ON-ERROR-GOTO)** - Enable or disable error trapping.
  - **OPEN** - _Not implemented._
  - **[OUT _port_,_byte_|_string_{,...}{;...}](BASIC-OUT-Statement#OUT)** - Write to a Z80 port.
