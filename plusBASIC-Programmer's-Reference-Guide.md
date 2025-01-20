@@ -148,7 +148,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **RESUME PT3** - Resume playing paused PT3 track.
  - **[RGB$()](BASIC-RGB-Function)** - Return string representing a single palette entry.
  - **[RIGHT$()](BASIC-String-Functions#RIGHT)** - Return or replace substring.
- - **[RND()](BASIC-RND-Function)** - Return new or previous psuedo-random number or seeds the random number generator.
+ - **[RND()](BASIC-Math-Functions#RND)** - Return new or previous psuedo-random number or seeds the random number generator.
  - **[RUN](BASIC-RUN-Command)** - Execute current basic program or load and execute program, cartridge image, or FPGA core.
  - **[SAVE](BASIC-SAVE-and-APPEND-Statements)** - Write BASIC program, memory, or array data to file.
  - :warning: **SAVE BITMAP** - Save bitmap screen data from Video RAM to file.
