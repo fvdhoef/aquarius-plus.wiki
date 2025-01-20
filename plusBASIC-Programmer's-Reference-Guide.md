@@ -44,7 +44,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :orange_circle: **[CLS](BASIC-Screen-Statements-and-Functions)** - Clear the text screen.
  - **[COLOR](BASIC-COLOR-Statement-and-Function)** - Set or return default bitmap colors.
  - **[COMPARE()](BASIC-COMPARE-Function)** - Compare numeric arrays or blocks of memory.
- - **[CONT](BASIC-Flow-Control-Commands#cont)** - Resume program execution after STOP, Ctrl-C/Escape, or error.
+ - **[CONT](BASIC-Flow-Control-Statements#cont)** - Resume program execution after STOP, Ctrl-C/Escape, or error.
  - **[COPY](BASIC-COPY-Statement)** - Copy text screen to serial printer or memory, or bytes from one block of memory to another.
  - **[COS()](BASIC-Math-Functions#cos)** - Return cosine of argument.
  - **[DATA](BASIC-Data-Statement)** - Define data for `READ` statement.
@@ -61,7 +61,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[DIM](BASIC-DIM-Statement)** - Create and allocates one or more arrays.
  - **[DIR](BASIC-DIR-Statement)** - Display disk directory.
  - **[DOKE](BASIC-POKE-and-DOKE-Statements#doke)** - Write integer to memory.
- - **[END](BASIC-Flow-Control-Commands#end)** - Terminate program execution.
+ - **[END](BASIC-Flow-Control-Statements#end)** - Terminate program execution.
  - :warning: **ERASE** - Remove array from memory.
  - :warning: **EVAL()** - Evaluate expression in string.
  - **[EXP()](BASIC-Math-Functions#exp)** - Return argument to the power of mathematical constant _e_.
@@ -71,7 +71,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :warning: **FILL COLORMAP** - Fill color map with specified bytes.
  - :warning: **FILL SCREEN** - Fill screen with character and/or colors.
  - **[FILL TILEMAP](BASIC-FILL-TILEMAP-Statement)** - Fill tilemap with specified tile, attributes and palette.
- - **[FOR ... TO ... STEP](BASIC-Flow-Control-Commands#for--to--step--next)** and **[NEXT](BASIC-Flow-Control-Commands#next)** - Initiate, iterate, and end a _FOR_ loop.
+ - **[FOR ... TO ... STEP](BASIC-Flow-Control-Statements#for--to--step--next)** and **[NEXT](BASIC-Flow-Control-Statements#next)** - Initiate, iterate, and end a _FOR_ loop.
  - :warning: **[FRE()](BASIC-FRE-Function)** - Return amount of unused variable and array or string space (after forcing garage collection).
  - **[GET SCREEN](BASIC-GET-SCREEN-Statement)** - Copy text screen to array of string variable.
  - **[GET TILEMAP](BASIC-GET-TILEMAP-Statement)** - Copy tilemap clip to array or string variable.
@@ -80,10 +80,10 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[GETPALETTE$](BASIC-GETPALETTE$-Function)** - Return palette content.
  - **[GETSPRITE$](BASIC-GETSPRITE$-Function)** - Return sprite attributes. 
  - **[GETTILE$](BASIC-GETTILE$-Function)** - Return tile data.
- - **[GOSUB](BASIC-Flow-Control-Commands#gosub)** - Branch to subroutine or label.
- - **[GOTO](BASIC-Flow-Control-Commands#goto)** - Branch to line or label.
+ - **[GOSUB](BASIC-Flow-Control-Statements#gosub)** - Branch to subroutine or label.
+ - **[GOTO](BASIC-Flow-Control-Statements#goto)** - Branch to line or label.
  - **[HEX$()](BASIC-HEX-Function)** and **DEC()** - Convert byte, integer or ASCII string into hexadecimal string or hexadecimal string into integer,
- - **[IF ... THEN](BASIC-Flow-Control-Commands#if--then-)** - Branch to line or execute statements if expression evaluates to true.
+ - **[IF ... THEN](BASIC-Flow-Control-Statements#if--then-)** - Branch to line or execute statements if expression evaluates to true.
  - **[IN()](BASIC-IN-Function)** and **[OUT](BASIC-OUT-Statement)** - Read or write one or more bytes from or to one or more Z80 ports.
  - :warning: **INDEX(), INMEM(), and INSTR()** - Search for string in array, memory, or string.
  - :warning: **INKEY and INKEY$** - Return most recently pressed key as integer or string.
@@ -116,7 +116,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :warning: **MKDIR** - Create directory.
  - :warning: **MOUSEB, MOUSEW, MOUSEX, and MOUSEY** - Return mouse button status, wheel delta, and position.
  - **[NEW](BASIC-NEW-Command)** - Delete program and clears all variables.
- - **[NEXT](BASIC-Flow-Control-Commands#next)** - Iterate the next increment for the matching FOR statement.
+ - **[NEXT](BASIC-Flow-Control-Statements#next)** - Iterate the next increment for the matching FOR statement.
  - **[NOT](BASIC-NOT-Operator)** - Bitwise NOT _or_ logical NOT operator.
  - **[ON GOSUB, ON GOTO, and ON ERROR](BASIC-ON-Statement)** - Branch to line or subroutine specified by expression or error condition.
  - **[OR](BASIC-OR-Operator)** - Bitwise OR _or_ logical OR operator.
@@ -182,8 +182,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :warning: **SPLIT** - Split delimited string into string array elements..
  - **[SQR()](BASIC-Math-Functions#sqr)** - Return square root of argument.
  - :warning: **STASH SCREEN, RESTORE SCREEN, and SWAP SCREEN** - Copy current text screen to or from or swap with respective screen buffer.
- - **[STEP](BASIC-Flow-Control-Commands#for--to--step--next)** - Define the `FOR` loop increment.
- - **[STOP](BASIC-Flow-Control-Commands#stop)** - Interrupt program execution.
+ - **[STOP](BASIC-Flow-Control-Statements#stop)** - Interrupt program execution.
  - :warning: **STOP PT3** - Stop currently playing PT3 track.
  - **[STR$()](BASIC-STR$-Function)** - Convert floating point number to ASCII string.
  - **[STRING$()](BASIC-STRING-Function)** - Create string of repeated character.
