@@ -123,7 +123,7 @@
  - **[DIM(\*_array_)](BASIC-DIM-Statement#DIM)** - Return number of dimensions in array.
  - **[DIM(\*_array_,_dim_)](BASIC-DIM-Statement#DIM)** - Return size of array dimension.
  - **DIR {_dirspec_}** - Display disk directory.
- - **[DOKE {«!_ext_addr_»|«@_page_,_address_»,_integer_{;...}](BASIC-POKE-and-DOKE-Statement#DOKE)** - Write one or more integers to memory.
+ - **[DOKE {«!_ext_addr_»|«@_page_,_address_»,_integer_{;...}](BASIC-POKE-and-DOKE-Statements#DOKE)** - Write one or more integers to memory.
  - **DRAW _command_string_** - _Not implemented._
  - **DRAW TEXT (_col_,_row)_),_string_** - _Not implemented._
  - **EDIT {_lineref_}** - _Not implemented._
