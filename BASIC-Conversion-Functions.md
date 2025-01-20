@@ -204,6 +204,32 @@ _plusBASIC enhancement_
 ` 10 PRINT HEX$(STR$(10)) `
 > Prints ` 203132 `
 
+# LWR
+
+**TYPE:** [_BASIC_ Numeric Function](BASIC-Statement-and-Function-Types)
+
+***
+
+**FORMAT:** LWR (_number_)
+
+**Action:** Returns the ASCII code of the lower case equivalent of the specified character.
+
+- _number_ is an expression evaluating to the ASCII code of the character to be converted.
+-  [Illegal Quantity error](plusBASIC-Error-Messages) results if _number_ is not in the range -256 through 255.
+  - Values in the range -256 through -1 are evaluated as 0 through 255, respectively.
+ - ASCII codes 65 through 90 (`A` - `Z`) are converted to 97 through 122 (`a` - `z`), respectively,
+   - No other characters are changed.
+
+**FORMAT:** LWR (_string_)
+
+**Action:** Returns the ASCII code of the lower case equivalent of the first character of the specified string.
+
+ - _string_ is a string expression containing the character to be converted.
+ -  [Illegal Quantity error](plusBASIC-Error-Messages) results if _string_ has a length of 0.
+ - ASCII codes 65 through 90 (`A` - `Z`) are converted to 97 through 122 (`a` - `z`), respectively,
+   - No other characters are changed.
+
+
 # WORD
 
 **TYPE:** [_BASIC_ Numeric Function](BASIC-Statement-and-Function-Types)
