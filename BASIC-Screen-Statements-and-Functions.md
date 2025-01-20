@@ -1,3 +1,15 @@
+# CLS
+
+**TYPE:** [_extended BASIC graphics statement](BASIC-Statement-and-Function-Types)
+
+***
+
+# CLS COLOR
+
+**TYPE:** [_plusBASIC graphics statement](BASIC-Statement-and-Function-Types)
+
+***
+
 # SCREEN
 
 **TYPE:** [_plusBASIC v0.16d_ graphics statement](BASIC-Statement-and-Function-Types)
