@@ -12,6 +12,18 @@
 
 ***
 
+# GETKEY$
+
+**TYPE:** _plusBASIC_ system function
+
+***
+
+**FORMAT:** GETKEY$
+
+**Action:** As above, but returns a string containing the ASCII character or scan code.
+
+***
+
 # KEY
 
 **TYPE:** [_BASIC_ system function](BASIC-Statement-and-Function-Types)
