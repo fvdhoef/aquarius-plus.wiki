@@ -85,12 +85,12 @@
  - **CLOAD {{?}_filename_}|\*_array_** - Load or verify program or load array data from cassette.
  - **CLOSE** - _Not implemented._
  - **[CLS {_fgcolor_,_bgcolor_}](BASIC-CLS-Function#CLS)** - Clear the text screen.
- - **CLEAR COLOR** - Fill Color RAM with current or specified foreground and background colors.
+ - **CLS COLOR** - Fill Color RAM with current or specified foreground and background colors.
  - **[COLOR _fgcolor_{,_bgcolor_}](BASIC-COLOR-Statement-and-Function#COLOR)** - Set or get bitmap default color(s).
  - **[COMPARE (*_array_,*_array_)](BASIC-COMPARE-Function#COMPARE)** - Compare the binary contents of two numeric arrays.
  - **[COMPARE ({«!_ext_addr_»|«{@_page_,}_address_»,«!_ext_addr_»|«{@_page_,}_address_»,_length_)](BASIC-COMPARE-Function#COMPARE)** - Compare two blocks of memory.
  - **[COMPARE (_filespec_,_filespec_)](BASIC-COMPARE-Function#COMPARE)** - _Not implemented._
- - **[CONT](BASIC-Flow-Control-Commands#CONT)** - Resume program execution after STOP, Ctrl-C/Escape, or error.
+ - **[CONT](BASIC-Flow-Control-Statements#CONT)** - Resume program execution after STOP, Ctrl-C/Escape, or error.
  - **[COPY](BASIC-COPY-Statement#COPY)** - Copy text screen to serial printer.
  - **[COPY \*_array_ TO \*array](BASIC-COPY-Statement#COPY)** - Copy contents of one numeric array to another.
  - **[COPY \*_array_ TO «!_ext_addr_»|«{@_page_,}_address_» {FAST}](BASIC-COPY-Statement#COPY)** - Copy numeric array contents to memory.
@@ -127,7 +127,7 @@
  - **DRAW _command_string_** - _Not implemented._
  - **DRAW TEXT (_col_,_row)_),_string_** - _Not implemented._
  - **EDIT {_lineref_}** - _Not implemented._
- - **[END](BASIC-Flow-Control-Commands#END)** - Terminate program execution.
+ - **[END](BASIC-Flow-Control-Statements#END)** - Terminate program execution.
  - **ENDKEY** - Return key used to exit enhanced INPUT.
  - **ERASE _\*array_{,_\*array_...}** - Delete arrays.
  - **EVAL(_string_)** - Evaluate expression in string.
@@ -147,7 +147,7 @@
  - **[FILL TILEMAP {(_x_,y_)-(_x_,_y_)} TILE _tileno_ { ATTR _attrs_} { PALETTE _palette_}](BASIC-FILLTILEMAP-Statement#FILL-TILEMAP)** - Fill tilemap with specified tile, attributes and palette.
  - **[FLOAT(_string_{,_offset_})](BASIC-Conversion-Functions#FLOAT)** - Convert four consecutive bytes in string to float.
  - **[FLOAT$(_long_)](BASIC-Conversion-Functions#FLOAT-1)** - Convert float to four byte binary string.
- - **[FOR _var_=_expression_ TO _expression_ {STEP _expression_]](BASIC-Flow-Control-Commands#FOR)** - Initiate a _FOR_ loop.
+ - **[FOR _var_=_expression_ TO _expression_ {STEP _expression_]](BASIC-Flow-Control-Statements#FOR)** - Initiate a _FOR_ loop.
  - **FRE(_float_|_string_)** - Return amount of unused variable and array or string space (after forcing garage collection).
  - **GET ARGS _var_{,...}** - Read arguments from argument list after `GOSUB`.
  - **[GET SCREEN (_x_,y_)-(_x_,_y_) \*_array_|^_strvar_](BASIC-GETSCREEN-Statement#GET-SCREEN)** - Copy text screen clip to array or string variable.
@@ -163,11 +163,11 @@
  - **[GETSPEED](BASIC-System-Statements-and-Functions#GETSPEED)** - Return current turbo setting.
  - **[GETSPRITE$(_spritedef_)](BASIC-GETSPRITE$-Function#GETSPRITE)** - Return attributes of each spritle in the spritedef.
  - **[GETTILE$(_tileno_)](BASIC-GETTILE$-Function#GETTILE)** - Return tile pixels.
- - **[GOSUB _lineref_{:ARGS _expression_{,...} {RETURN _var_{,...}}](BASIC-Flow-Control-Commands#GOSUB)** - Branch to subroutine with optional call and return arguments.
- - **[GOTO _lineref_](BASIC-Flow-Control-Commands#GOTO)** - Branch to line specified by line number or label.
+ - **[GOSUB _lineref_{:ARGS _expression_{,...} {RETURN _var_{,...}}](BASIC-Flow-Control-Statements#GOSUB)** - Branch to subroutine with optional call and return arguments.
+ - **[GOTO _lineref_](BASIC-Flow-Control-Statements#GOTO)** - Branch to line specified by line number or label.
  - **[HEX$(_number_)](BASIC-HEX-Function#HEX)** - Convert byte or integer into hexadecimal string.
  - **[HEX$(_string_)](BASIC-HEX-Function#HEX)** - Convert ASCII string into hexadecimal string.
- - **[IF _expression_ GOTO _linefref_|THEN _lineno_|_statement_](BASIC-Flow-Control-Commands#IF)** - Branch to line or execute statements if expression evaluates to true.
+ - **[IF _expression_ GOTO _linefref_|THEN _lineno_|_statement_](BASIC-Flow-Control-Statements#IF)** - Branch to line or execute statements if expression evaluates to true.
  - **[IN(_port_)](BASIC-IN-Function#IN)** - Read byte from Z80 I/O port.
  - **[IN$(_port_,_length_)](BASIC-IN-Function#IN-1)** - Read multiple bytes from Z80 I/O port.
  - **INDEX(\*_array_,_string_)** - Search for string in element of array
@@ -232,7 +232,7 @@
  - **[MOUSEW](BASIC-MOUSE-Functions#MOUSEW)** - Return mouse wheel delta
  - **[MOUSEX](BASIC-MOUSE-Functions#MOUSEX)** - Return mouse x-position
  - **[MOUSEY](BASIC-MOUSE-Functions#MOUSEY)** - Return mouse y-position
- - **[NEXT {_var_,...}](BASIC-Flow-Control-Commands#NEXT)** - Terminate one or more _FOR_ loops.
+ - **[NEXT {_var_,...}](BASIC-Flow-Control-Statements#NEXT)** - Terminate one or more _FOR_ loops.
  - **NEW** - Delete program and clears all variables.
  - **[ON _integer_ GOSUB _lineref_,...](BASIC-ON-Statement#ON)** - `GOSUB` one of several line numbers based on _expression_.
  - **[ON _integer_ GOTO _lineref_,...](BASIC-ON-Statement#ON)** - `GOTO` one of several line numbers based on _expression_.
@@ -280,7 +280,7 @@
  - **[RESTORE {_lineref_}](BASIC-RESTORE-Statement#RESTORE)** - Reset READ/DATA pointer to beginning of program or specified line.
  - **RESTORE BITMAP|TILEMAP** - _Not implemented._
  - **RESTORE SCREEN** - Copy respective screen buffer to current text screen.
- - **[RETURN {_expression_{,...}}](BASIC-Flow-Control-Commands#RETURN)** - Resume program execution after GOSUB, optionally returning results.
+ - **[RETURN {_expression_{,...}}](BASIC-Flow-Control-Statements#RETURN)** - Resume program execution after GOSUB, optionally returning results.
  - **[RGB(_r_,_g_,_b_|_rgbstr_)](BASIC-RGB-Functions#RGB)** - Return integer representing a single palette entry.
  - **[RGB$(_r_,_g_,_b_|_rgbstr_)](BASIC-RGB-Functions#RGB-1)** - Return string representing a single palette entry.
  - **[RIGHT$(_string_,_len_)](BASIC-String-Functions#RIGHT)** - Return the last up to _byte_ characters of string.
@@ -337,7 +337,7 @@
  - **STASH BITMAP** - _Not implemented._
  - **STASH SCREEN** - Copy current text screen to respective screen buffer.
  - **STASH TILEMAP** - _Not implemented._
- - **[STOP](BASIC-Flow-Control-Commands#STOP)** - Interrupt program execution.
+ - **[STOP](BASIC-Flow-Control-Statements#STOP)** - Interrupt program execution.
  - **[STOP TRACK](BASIC-TRACK-Statements#STOP-TRACK)** - Stop currently playing track.
  - **[STR$(_float_)](BASIC-Conversion-Functions#STR)** - Convert floating point number to ASCII string.
  - **[STRING$(_length_{,_byte_|_string_})](BASIC-STRING-Function#STRING)** - Create string of repeated character.
