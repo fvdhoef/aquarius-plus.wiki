@@ -229,6 +229,29 @@ _plusBASIC enhancement_
  - ASCII codes 65 through 90 (`A` - `Z`) are converted to 97 through 122 (`a` - `z`), respectively,
    - No other characters are changed.
 
+# LWR$
+
+**TYPE:** [_BASIC_ String Function](BASIC-Statement-and-Function-Types)
+
+***
+
+**FORMAT:** LWR$ (_number_)
+
+**Action:** Returns a one character string containing the lower case equivalent of the specified character.
+
+- _number_ is an expression evaluating to the ASCII code of the character to be converted.
+-  [Illegal Quantity error](plusBASIC-Error-Messages) results if _number_ is not in the range -256 through 255.
+  - Values in the range -256 through -1 are evaluated as 0 through 255, respectively.
+ - ASCII codes 65 through 90 (`A` - `Z`) are converted to 97 through 122 (`a` - `z`), respectively,
+   - No other characters are changed.
+
+**FORMAT:** LWR$ (_string_)
+
+**Action:** Returns a string in which all the upper case characters or replaced with their lower case equivalents.
+
+ - _string_ is a string expression containing the string to be converted.
+ - ASCII codes 65 through 90 (`A` - `Z`) are converted to 97 through 122 (`a` - `z`), respectively,
+   - No other characters are changed.
 
 # WORD
 
