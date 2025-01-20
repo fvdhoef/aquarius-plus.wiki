@@ -60,6 +60,7 @@
 ## Statements and Functions
  - **[ABS(_float_)](BASIC-Math-Functions#ABS)** - Return absolute value of expression.
  - **[APPEND _filespec_,^_strvar_](BASIC-SAVE-and-APPEND-Statements#APPEND)** - Append string to file.
+ - **[APPEND _filespec_,_address_,_length_](BASIC-SAVE-and-APPEND-Statements#APPEND)** - Append memory to binary file.
  - **ARGS  _arg_{,...} {RETURN _var_{,...}}** - Specify subroutine arguments and return variables.
  - **ARGS** - Return number of RUN arguments
  - **ARGS$(_argno_)** - Return RUN argument number _index_.
