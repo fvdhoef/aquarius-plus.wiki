@@ -84,7 +84,7 @@
  - **CLEAR CURSOR** - Temporarily remove cursor from screen.
  - **CLOAD {{?}_filename_}|\*_array_** - Load or verify program or load array data from cassette.
  - **CLOSE** - _Not implemented._
- - **[CLS {_fgcolor_,_bgcolor_}](BASIC-CLS-Function#CLS)** - Clear the text screen.
+ - **CLS {_fgcolor_,_bgcolor_}** - Clear the text screen.
  - **CLS COLOR** - Fill Color RAM with current or specified foreground and background colors.
  - **[COLOR _fgcolor_{,_bgcolor_}](BASIC-COLOR-Statement-and-Function#COLOR)** - Set or get bitmap default color(s).
  - **[COMPARE (*_array_,*_array_)](BASIC-COMPARE-Function#COMPARE)** - Compare the binary contents of two numeric arrays.
@@ -294,13 +294,13 @@
  - **SAVE BITMAP _filespec_** - Save bitmap screen data from Video RAM to file.
  - **[SAVE CHRSET _filespec_](BASIC-CHRSET-and-CHRDEF-Statements#SAVE-CHRSET)** - Save curent character set to file.
  - **SAVE FNKEYS _filespec_** - Save function key definitions to file.
- - **[SAVE PALETTE _p_,_filespec_{,ASC}](BASIC-SAVEPALETTE-Statement#SAVE-PALETTE)** - Save palette contents to file.
+ - **[SAVE PALETTE _p_,_filespec_{,ASC}](BASIC-SAVE-PALETTE-Statement#SAVE-PALETTE)** - Save palette contents to file.
  - **SAVE SCREEN _filespec_** - Save text screen to file.
  - **SAVE SCREEN ATTR _filespec_** - _Not implemented_
  - **SAVE SCREEN CHR _filespec_** - _Not implemented_
  - **SAVE TILEMAP _filespec_** - _Save tile map to file.
  - **SAVE TILESET _tileno_,_tilecount_,_filespec_** - Save tile definitions to disk.
- - **[SCREEN {_text_mode_},{_gfx_mode_},{_sprites_},{_priority_},{_remap_}](BASIC-SCREEN-Statement#SCREEN)** - Set screen mode.
+ - **[SCREEN {_text_mode_},{_gfx_mode_},{_sprites_},{_priority_},{_remap_}](BASIC-Screen-Statements-and-Functions#SCREEN)** - Set screen mode.
  - **SCROLL BITMAP** - Not implemented.
  - **SCROLL SCREEN** - Not implemented.
  - **SET BIT** - _Not implemented_
