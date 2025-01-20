@@ -79,7 +79,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[GETPALETTE$](BASIC-GETPALETTE$-Function)** - Return palette content.
  - **[GETSPRITE$](BASIC-GETSPRITE$-Function)** - Return sprite attributes. 
  - **[GETTILE$](BASIC-GETTILE$-Function)** - Return tile data.
- - **[GOSUB](BASIC-Flow-Control-Statements#gosub)** - Branch to subroutine or label.
+ - **[GOSUB](BASIC-Flow-Control-Statements#gosub) and [RETURN](BASIC-Flow-Control-Statements#return)** - Execute subroutine.
  - **[GOTO](BASIC-Flow-Control-Statements#goto)** - Branch to line or label.
  - **[HEX$()](BASIC-HEX-Function)** and **DEC()** - Convert byte, integer or ASCII string into hexadecimal string or hexadecimal string into integer,
  - **[IF ... THEN](BASIC-Flow-Control-Statements#if--then-)** - Branch to line or execute statements if expression evaluates to true.
@@ -146,7 +146,6 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[RESTORE](BASIC-RESTORE-Statement)** - Reset READ/DATA pointer to beginning of program or specified line.
  - **RESUME** - Clear error condition and continues program execution at specified line
  - **RESUME PT3** - Resume playing paused PT3 track.
- - **[RETURN](BASIC-RETURN-Statement)** - Resume program execution after GOSUB, optionally returning results.
  - **[RGB$()](BASIC-RGB-Function)** - Return string representing a single palette entry.
  - **[RIGHT$()](BASIC-String-Functions#RIGHT)** - Return or replace substring.
  - **[RND()](BASIC-RND-Function)** - Return new or previous psuedo-random number or seeds the random number generator.
