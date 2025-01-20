@@ -94,7 +94,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[JOY()](BASIC-JOY-Function)** - Read one or both game controllers.
  - :orange_circle: **[JOY$()](BASIC-JOY-Function)** - Read X-box controller.
  - **[KEY()](BASIC-KEY-Functions#KEY)** - Check if key is currently pressed.
- - **[LEFT$()](BASIC-LEFT$-Function)** - Return or replace substring.
+ - **[LEFT$()](BASIC-String-Functions#LEFT)** - Return or replace substring.
  - **[LEN()](BASIC-LEN-Function)** - Return length of string.
  - **[LET](BASIC-LET-Statement)** - Define and assigns value to variable.
  - **[LIST](BASIC-LIST-Command#list)** - Print program lines to screen.
@@ -113,7 +113,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :warning: **LOOP PT3** - Play specified or previously loaded PT3 track repeatedly.
  - :warning: **LPOS** - Return current column position of printer.
  - **[LPRINT](BASIC-PRINT-Statement#lprint)** - print text to the attached serial printer.
- - **[MID$()](BASIC-MID$-Function)** - Return or replace substring.
+ - **[MID$()](BASIC-String-Functions#MID)** - Return or replace substring.
  - :warning: **MKDIR** - Create directory.
  - :warning: **MOUSEB, MOUSEW, MOUSEX, and MOUSEY** - Return mouse button status, wheel delta, and position.
  - **[NEW](BASIC-NEW-Command)** - Delete program and clears all variables.
@@ -155,7 +155,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **RESUME PT3** - Resume playing paused PT3 track.
  - **[RETURN](BASIC-RETURN-Statement)** - Resume program execution after GOSUB, optionally returning results.
  - **[RGB$()](BASIC-RGB-Function)** - Return string representing a single palette entry.
- - **[RIGHT$()](BASIC-RIGHT$-Function)** - Return or replace substring.
+ - **[RIGHT$()](BASIC-String-Functions#RIGHT)** - Return or replace substring.
  - **[RND()](BASIC-RND-Function)** - Return new or previous psuedo-random number or seeds the random number generator.
  - **[RUN](BASIC-RUN-Command)** - Execute current basic program or load and execute program, cartridge image, or FPGA core.
  - **[SAVE](BASIC-SAVE-and-APPEND-Statements)** - Write BASIC program, memory, or array data to file.
