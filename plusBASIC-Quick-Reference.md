@@ -189,9 +189,9 @@
  - **LINE {(_x1_,_y1_)}-(_x2_,_y2_){,{_color_}{,B{F}}}}** - _Not implemented._
  - **LINEH _x_,_y1_,_y2_** - _Not implemented._
  - **LINEV _x1_,_x2_,_y_** - _Not implemented._
- - **[LIST {_lineref_}](BASIC-LIST-Commands#LIST)** - Display program lines starting at beginning of program or specified line.
- - **[LIST$(_lineno_|NEXT)](BASIC-LIST-Commands#LIST-1)** - Detokenize program line.
- - **[LLIST {_lineref_}](BASIC-LIST-Commands#LLIST)** - Outputs program lines to printer starting at beginning of program or specified line.
+ - **[LIST {_lineref_}](BASIC-LIST-Statements-and-Functions#LIST)** - Display program lines starting at beginning of program or specified line.
+ - **[LIST$(_lineno_|NEXT)](BASIC-LIST-Statements-and-Functions#LIST-1)** - Detokenize program line.
+ - **[LLIST {_lineref_}](BASIC-LIST-Statements-and-Functions#LLIST)** - Outputs program lines to printer starting at beginning of program or specified line.
  - **[LOAD _filespec_](BASIC-LOAD-Statement#LOAD)** - Load BASIC program into memory.
  - **[LOAD _filespec_,«!_ext_addr_»|«{@_page_,}_address_»](BASIC-LOAD-Statement#LOAD)** - Load binary file into memory.
  - **[LOAD _filespec_,\*_array_](BASIC-LOAD-Statement#LOAD)** - Load binary file data into numeric or string array.
