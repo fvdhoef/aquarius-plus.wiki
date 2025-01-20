@@ -41,7 +41,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :warning: **CLEAR BITMAP** - Clear bloxel or bitmap screens.
  - :warning: **CLEAR CURSOR** - Temporarily remove cursor from screen.
  - **[CLOAD](BASIC-CLOAD-Statement) and CSAVE** - Load, verify or save program or load array data from or to cassette.
- - **[CLS](BASIC-CLS-Statement)** - Clear the text screen.
+ - **[CLS](BASIC-Screen-Statements-and-Functions)** - Clear the text screen.
  - **[COLOR](BASIC-COLOR-Statement-and-Function)** - Set or return default bitmap colors.
  - **[COMPARE()](BASIC-COMPARE-Function)** - Compare numeric arrays or blocks of memory.
  - **[CONT](BASIC-Flow-Control-Commands#cont)** - Resume program execution after STOP, Ctrl-C/Escape, or error.
@@ -163,7 +163,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[SAVE PALETTE](BASIC-SAVE-PALETTE-Statement)** - Save palette contents to file.
  - **[SAVE SCREEN](BASIC-SAVE-and-APPEND-Statements)** - Save text screen to file.
  - :warning: **SAVE TILEMAP** - Save tilemap to file.  
- - **[SCREEN](BASIC-SCREEN-Statement)** - Set screen mode.
+ - **[SCREEN](BASIC-Screen-Statements-and-Functions)** - Set screen mode.
  - :warning: **SET CHRDEF and GETCHRDEF()** - Redifine character or get character definition.
  - **[SET COLOR](BASIC-SET-COLOR-Statement)** - Enable or disable color printing mode
  - **[SET FAST](BASIC-SET-FAST-Statement)** - Enable or disables turbo mode.
