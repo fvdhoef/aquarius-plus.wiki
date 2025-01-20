@@ -77,6 +77,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[GETARGS](BASIC-ARGS-Statements-and-Functions#getargs)** - Parses arguments passed into subroutine.
  - **[GETKEY and GETKEY$](BASIC-KEY-Functions#GETKEY)** - Wait for key and return as ASCII code or string.
  - **[GETPALETTE$](BASIC-GETPALETTE$-Function)** - Return palette content.
+ - :orange_circle: **[GETSPEED](BASIC-System-Statements-and-Functions#GETSPEED)** - Return turbo mode status.
  - **[GETSPRITE$](BASIC-GETSPRITE$-Function)** - Return sprite attributes. 
  - **[GETTILE$](BASIC-GETTILE$-Function)** - Return tile data.
  - **[GOSUB](BASIC-Flow-Control-Statements#gosub) and [RETURN](BASIC-Flow-Control-Statements#return)** - Execute subroutine.
