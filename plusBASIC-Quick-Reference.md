@@ -306,8 +306,8 @@
  - **SET BIT** - _Not implemented_
  - **SET BREAK ON|OFF** - _Not functioning_ Enable or disable control-c checking.
  - **[SET CHRDEF _ascii_code_,_string_](BASIC-CHRSET-and-CHRDEF-Statements#SET-CHRDEF)** - Redefine character.
- - **[SET COLOR _fgcolor_,_bgcolor_](BASIC-COLOR-Statement-and-Function#SET-COLOR)** - Enable color printing mode.
- - **[SET COLOR OFF](BASIC-COLOR-Statement-and-Function#SET-COLOR-OFF)** - Disable color printing mode.
+ - **[SET COLOR _fgcolor_,_bgcolor_](BASIC-SET-COLOR-Statement#SET-COLOR)** - Enable color printing mode.
+ - **[SET COLOR OFF](BASIC-SET-COLOR-Statement#SET-COLOR-OFF)** - Disable color printing mode.
  - **SET CURSOR ON|OFF** - _Not implemented_.
  - **[SET FAST ON|OFF](BASIC-SET-FAST-Statement#SET-FAST)** - Enable or disable turbo mode.
  - **SET FILE ERROR ON|OFF** - Enable or disable file operations generating BASIC errors.
