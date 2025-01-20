@@ -18,7 +18,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
 
 :warning: denotes functions and statements that require detailed documentation created.
 
-:orange_circle: marks functions and statements that have had their stub page create, but requires documentation.
+:orange_circle: marks functions and statements that have had stubs created, but requires documentation.
 
 :x: denotes functions and statements that have not yet been implemented.  
 ***PLEASE NOTE THESE HAVE BEEN MOVED TO THE END OF THE LIST***
@@ -41,7 +41,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :warning: **CLEAR BITMAP** - Clear bloxel or bitmap screens.
  - :warning: **CLEAR CURSOR** - Temporarily remove cursor from screen.
  - **[CLOAD](BASIC-CLOAD-Statement) and CSAVE** - Load, verify or save program or load array data from or to cassette.
- - **[CLS](BASIC-Screen-Statements-and-Functions)** - Clear the text screen.
+ - :orange_circle: **[CLS](BASIC-Screen-Statements-and-Functions)** - Clear the text screen.
  - **[COLOR](BASIC-COLOR-Statement-and-Function)** - Set or return default bitmap colors.
  - **[COMPARE()](BASIC-COMPARE-Function)** - Compare numeric arrays or blocks of memory.
  - **[CONT](BASIC-Flow-Control-Commands#cont)** - Resume program execution after STOP, Ctrl-C/Escape, or error.
