@@ -144,7 +144,7 @@
  - **FILL COLORMAP (_x_,y_)-(_x_,_y_) COLOR _fgcolor_, _bgcolor_** - Fill rectangular section of 1bpp colormap.
  - **[FILL SCREEN {CHR} {(_x_,y_)-(_x_,_y_)} _character_](BASIC-FILL-SCREEN-Statement#FILL-SCREEN)** - Fill screen with character and/or colors.
  - **[FILL SCREEN COLOR {(_x_,y_)-(_x_,_y_)} _fgcolor_,_bgcolor_](BASIC-FILL-SCREEN-Statement#FILL-SCREEN-COLOR)** - Fill screen with character and/or colors.
- - **[FILL TILEMAP {(_x_,y_)-(_x_,_y_)} TILE _tileno_ { ATTR _attrs_} { PALETTE _palette_}](BASIC-FILLTILEMAP-Statement#FILL-TILEMAP)** - Fill tilemap with specified tile, attributes and palette.
+ - **[FILL TILEMAP {(_x_,y_)-(_x_,_y_)} TILE _tileno_ { ATTR _attrs_} { PALETTE _palette_}](BASIC-FILL-TILEMAP-Statement#FILL-TILEMAP)** - Fill tilemap with specified tile, attributes and palette.
  - **[FLOAT(_string_{,_offset_})](BASIC-Conversion-Functions#FLOAT)** - Convert four consecutive bytes in string to float.
  - **[FLOAT$(_long_)](BASIC-Conversion-Functions#FLOAT-1)** - Convert float to four byte binary string.
  - **[FOR _var_=_expression_ TO _expression_ {STEP _expression_]](BASIC-Flow-Control-Statements#FOR)** - Initiate a _FOR_ loop.
