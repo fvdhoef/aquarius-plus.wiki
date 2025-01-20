@@ -159,12 +159,12 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[SCREEN](BASIC-Screen-Statements-and-Functions)** - Set screen mode.
  - :warning: **SET CHRDEF and GETCHRDEF()** - Redifine character or get character definition.
  - **[SET COLOR](BASIC-SET-COLOR-Statement)** - Enable or disable color printing mode
- - **[SET FAST](BASIC-SET-FAST-Statement)** - Enable or disables turbo mode.
  - **[SET FNKEY](BASIC-SET-FNKEY-Statement)** - Set auto-typed text when function key is pressed.
  - **SET KEY** - Set alternate keyboard port mode.
  - **[SET PALETTE](BASIC-SET-PALETTE-Statement)** - Set palette entries.
  - :warning: **SET PT3** - Set PT3 player options.
  - **[SET SAVE](BASIC-SET-SAVE-Statement)** - Enable or disable forced saving of BASIC programs in ASCII format.
+ - **[SET SPEED](BASIC-System-Statements-and-Functions#SET-SPEED) and [SET FAST](BASIC-System-Statements-and-Functions#SET-FAST)** - Enable or disables turbo mode.
  - **[SET SPRITE](BASIC-SETSPRITE-Statement)** - Set sprite properties.
  - **[SET TILE](BASIC-SET-TILE-Statement)** - Write tile definition video RAM.
  - **[SET TILEMAP and SET TILEMAP OFFSET](BASIC-SET-TILEMAP-Statement)** - Set tilemap cell attributes or scroll tilemap.
