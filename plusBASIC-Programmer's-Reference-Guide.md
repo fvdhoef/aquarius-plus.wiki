@@ -132,7 +132,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[POS()](BASIC-POS-Function)** - Return current cursor column.
  - :warning: **POSX** - Return last draw position. 
  - :warning: **POSY** - Return last draw position.
- - **[PSET, PRESET, and POINT](BASIC-PSET-and-PRESET-Statements-and-POINT-Function)** - Draw, erase, or return status of bloxel or pixel.
+ - **[PSET](BASIC-Bloxel-and-Pixel-Functions#PSET), [PRESET](BASIC-Bloxel-and-Pixel-Functions#PRESET), and [POINT](BASIC-Bloxel-and-Pixel-Functions#POINT)** - Draw, erase, or return status of bloxel or pixel.
  - **[PRINT](BASIC-PRINT-Statements#PRINT) and [LPRINT](BASIC-PRINT-Statements#LPRINT)** - Print text to screen or printer.
  - :warning: **PSG** - Write bytes to PSG register
  - :warning: **PT3FAST, PT3LOOP and PT3STATUS** - Return PT3 player loop flag and play/pause status.
