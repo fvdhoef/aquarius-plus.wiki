@@ -219,7 +219,7 @@
  - **[LONG$(_long_)](BASIC-Conversion-Functions#LONG-1)** - Convert long to unsigned four byte binary string.
  - **[LOOP TRACK {_filespec_}](BASIC-TRACK-Statements#LOOP-TRACK)** - Play specified or previously loaded tracker file repeatedly.
  - **LPOS(_expression__)** - Return current column position of printer.
- - **[LPRINT TAB(_integer_)|SPC(_integer_)|_expression_|;|,{...}](BASIC-PRINT-Statements#LPRINT-TAB)** - Output data to printer.
+ - **[LPRINT TAB(_integer_)|SPC(_integer_)|_expression_|;|,{...}](BASIC-PRINT-Statements#LPRINT)** - Output data to printer.
  - **LWR(_expression_)** - Lowercases numeric ASCII code or ASCII code of first character of string
  - **LWR$(_expression_)** - Lowercases argument string or argument ASCII code converted to string.
  - **LWRKEY** - Wait for key and return lowercased ASCII code.
@@ -259,7 +259,7 @@
  - **[POSX](BASIC-Bloxel-and-Pixel-Functions#POSX)** - Return 1bpp bitmap last x-position.
  - **[POSY](BASIC-Bloxel-and-Pixel-Functions#POSY)** - Return 1bpp bitmap last y-position.
  - **[PRESET (_x_,_y_)](BASIC-Bloxel-and-Pixel-Functions#PRESET)** - Erase bloxel or pixel.
- - **[PRINT TAB(_integer_)|SPC(_integer_)|_expression_|;|,{...}](BASIC-PRINT-Statements#PRINT-TAB)** - Display data on screen.
+ - **[PRINT TAB(_integer_)|SPC(_integer_)|_expression_|;|,{...}](BASIC-PRINT-Statements#PRINT)** - Display data on screen.
  - **PSG _register_,_byte_{,...}** - Write bytes to PSG register
  - **PSG _register_,_byte_{;...}** - Not implemented
  - **[PSET (_x_,_y_)](BASIC-Bloxel-and-Pixel-Functions#PSET)** - Draw bloxel or pixel.
