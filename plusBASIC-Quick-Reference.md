@@ -202,9 +202,9 @@
  - **LOAD DIR \{_filespec_,}\*_array_** - Load disk directory filenames into string array.
  - **LOAD DIR \{_filespec_,}}\*_array_,ASC** - Load formatted disk directory into string array.
  - **LOAD DIR \{_filespec_,}\*_array_**,BIN - Load binary disk directory into string array.
- - **[LOAD FNKEYS _filespec_](BASIC-LOADFNKEYS-Statement#LOAD-FNKEYS)** - Load function key definitions from file.
+ - **[LOAD FNKEYS _filespec_](BASIC-LOAD-FNKEYS-Statement#LOAD-FNKEYS)** - Load function key definitions from file.
  - **LOAD MODULE** - _Proposed enhancement._
- - **[LOAD PALETTE _p_,_filespec_{,ASC}](BASIC-LOADPALETTE-Statement#LOAD-PALETTE)** - Load file data ino palette.
+ - **[LOAD PALETTE _p_,_filespec_{,ASC}](BASIC-LOAD-PALETTE-Statement#LOAD-PALETTE)** - Load file data ino palette.
  - **LOAD SCREEN _filespec_** - Load text screen from file.
  - **LOAD SCREEN ATTR _filespec_** - Load text colors from file.
  - **LOAD SCREEN CHR _filespec_** - _Not implemented_
@@ -259,7 +259,7 @@
  - **[POSX](BASIC-Bloxel-and-Pixel-Functions#POSX)** - Return 1bpp bitmap last x-position.
  - **[POSY](BASIC-Bloxel-and-Pixel-Functions#POSY)** - Return 1bpp bitmap last y-position.
  - **[PRESET (_x_,_y_)](BASIC-Bloxel-and-Pixel-Functions#PRESET)** - Erase bloxel or pixel.
- - **PRINT TAB(_integer_)|SPC(_integer_)|_expression_|;|,{...}** - Display data on screen.
+ - **[PRINT TAB(_integer_)|SPC(_integer_)|_expression_|;|,{...}](BASIC-PRINT-Statements#PRINT-TAB)** - Display data on screen.
  - **PSG _register_,_byte_{,...}** - Write bytes to PSG register
  - **PSG _register_,_byte_{;...}** - Not implemented
  - **[PSET (_x_,_y_)](BASIC-Bloxel-and-Pixel-Functions#PSET)** - Draw bloxel or pixel.
