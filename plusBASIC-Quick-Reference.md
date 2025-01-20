@@ -252,7 +252,7 @@
  - **[PLAY SAMPLE «!_ext_addr_»|«@_page_,_address_»](BASIC-PLAY-SAMPLE-Statement#PLAY-SAMPLE)** - Play digital sample from previously loaded file.
  - **[PLAY TRACK \{_filespec_}](BASIC-TRACK-Statements#PLAY-TRACK)** - Play specified or previously loaded tracker file.
  - **[POINT(_x_,_y_)](BASIC-Bloxel-and-Pixel-Functions#POINT)** - Return status of bloxel or pixel.
- - **[POKE «!_ext_addr_»|«{@_page_,}_address_»,_byte_|_string_{;..}.](BASIC-POKE-and-DOKE-Statement#POKE)** - Write bytes and/or strings to memory.
+ - **[POKE «!_ext_addr_»|«{@_page_,}_address_»,_byte_|_string_{;..}.](BASIC-POKE-and-DOKE-Statements#POKE)** - Write bytes and/or strings to memory.
  - **[POKE COLOR _address_,_byte_|_string_{;...}](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements#POKE-COLOR)** - Write bytes and/or strings to color RAM.
  - **[POKE SCREEN _address_,_byte_|_string_{;...}](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements#POKE-SCREEN)** - Write bytes and/or strings to screen RAM.
  - **POS(_expression__)** - Return current cursor column.
