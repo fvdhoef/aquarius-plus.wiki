@@ -58,6 +58,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[DEF RGBLIST](BASIC-DEF-RGBLIST-Statement)** - Create a string list of RGB values.
  - **[DEF SPRITE](BASIC-DEF-SPRITE-Statement)** - Create a sprite definition.
  - **[DEF TILELIST](BASIC-DEF-TILELIST-Statement)** - Create a string list of palatte indexes.
+ - :orange_circle: **[DEF USR and DEF USRINT](BASIC-System-Statements-and-Functions)** - Set USR() and user interrupt routine addresses.
  - **[DIM](BASIC-DIM-Statement)** - Create and allocates one or more arrays.
  - **[DIR](BASIC-DIR-Statement)** - Display disk directory.
  - **[DOKE](BASIC-POKE-and-DOKE-Statements#doke)** - Write integer to memory.
