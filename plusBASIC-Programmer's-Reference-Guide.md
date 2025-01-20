@@ -146,7 +146,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[RESTORE](BASIC-RESTORE-Statement)** - Reset READ/DATA pointer to beginning of program or specified line.
  - **RESUME** - Clear error condition and continues program execution at specified line
  - **RESUME PT3** - Resume playing paused PT3 track.
- - **[RGB$()](BASIC-RGB-Function)** - Return string representing a single palette entry.
+ - **[RGB()](BASIC-RGB-Functions#RGB) and [RGB$()](BASIC-RGB-Functions#RGB-1)** - Return integer or string representing a single palette entry.
  - **[RIGHT$()](BASIC-String-Functions#RIGHT)** - Return or replace substring.
  - **[RND()](BASIC-Math-Functions#RND)** - Return new or previous psuedo-random number or seeds the random number generator.
  - **[RUN](BASIC-RUN-Command)** - Execute current basic program or load and execute program, cartridge image, or FPGA core.
