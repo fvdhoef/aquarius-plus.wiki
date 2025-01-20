@@ -169,6 +169,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[SET SPRITE](BASIC-SETSPRITE-Statement)** - Set sprite properties.
  - **[SET TILE](BASIC-SET-TILE-Statement)** - Write tile definition video RAM.
  - **[SET TILEMAP and SET TILEMAP OFFSET](BASIC-SET-TILEMAP-Statement)** - Set tilemap cell attributes or scroll tilemap.
+ - :orange_circle: **[SET USRINT](BASIC-System-Statements-and-Functions#SET-USRINT)** -Enable or disable and user interrupt routine addresses.
  - **[SGN()](BASIC-Math-Functions#sgn)** - Return signum of expression.
  - **[SIN()](BASIC-Math-Functions#sin)** - Return sine of argument.
  - :warning: **SOUND ()** - Generate a tone through the television speaker.
