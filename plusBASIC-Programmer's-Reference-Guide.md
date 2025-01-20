@@ -179,7 +179,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :warning: **STASH SCREEN, RESTORE SCREEN, and SWAP SCREEN** - Copy current text screen to or from or swap with respective screen buffer.
  - **[STOP](BASIC-Flow-Control-Statements#stop)** - Interrupt program execution.
  - :warning: **STOP TRACK** - Stop currently playing track.
- - **[STR$()](BASIC-STR$-Function)** - Convert floating point number to ASCII string.
+ - **[STR$()](BASIC-Conversion-Functions#STR)** - Convert floating point number to ASCII string.
  - **[STRING$()](BASIC-STRING-Function)** - Create string of repeated character.
  - :warning: **STRPTR()** - Return address of text for string variable.
  - :warning: **SWAP VARS** - Swap contents of two variables.
