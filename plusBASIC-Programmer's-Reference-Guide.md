@@ -50,7 +50,6 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[DATA](BASIC-Data-Statement)** - Define data for `READ` statement.
  - **[DATE$](BASIC-DATE-and-TIME-Functions)** - Return the current date or date.
  - **[DATETIME$](BASIC-DATE-and-TIME-Functions)** - Return the current date and time.
- - **[DEEK](BASIC-PEEK-and-DEEK-Functions#deek)** - Read integer from memory.
  - **[DEF ATTRLIST](BASIC-DEF-ATTRLIST-Statement)** - Create a string list of sprite and/or tile attributes.
  - :warning: **DEF FN** - Define user-defined function.
  - :warning: **DEF INTLIST** - Create a string list of integers.
@@ -124,12 +123,8 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[PAD$()](BASIC-PAD-Function)** - Return padded string.
  - **[PAUSE](BASIC-PAUSE-Statement)** - Halt program execution until key is pressed.
  - :warning: **PAUSE PT3** - Pause currently playing PT3 track.
- - **[PEEK()](BASIC-PEEK-and-DEEK-Functions#peek)** - Read byte from memory.
- - **[PEEK$()](BASIC-PEEK-and-DEEK-Functions#peek-1)** - Read string from memory.
- - :warning: **PEEKCOLOR()** - Read byte from color RAM. 
- - :warning: **PEEKCOLOR$()** - Read string from color RAM.
- - :warning: **PEEKSCREEN()** - Read byte from screen RAM.
- - :warning: **PEEKSCREEN$()** - Read string from screen RAM.
+ - **[PEEK()](BASIC-PEEK-and-DEEK-Functions#peek), [PEEK$()](BASIC-PEEK-and-DEEK-Functions#peek-1), and [DEEK()](BASIC-PEEK-and-DEEK-Functions#deek)** - Read byte, string, or word from memory.
+ - :orange_circle: **[PEEKSCREEN()](BASIC-PEEK-and-DEEK-Functions#peekscceen), [PEEKSCREEN$()](BASIC-PEEK-and-DEEK-Functions#peekscreen-1), [PEEKCOLOR()](BASIC-PEEK-and-DEEK-Functions#peekcolor), and [PEEKCOLOR$()](BASIC-PEEK-and-DEEK-Functions#peekcolor-1)** - Read byte or string from screen or color RAM.
  - **[PLAY PT3](BASIC-PLAY-PT3-Statement)** - Play PT3 sound.
  - **[PLAY SAMPLE](BASIC-PLAY-SAMPLE-Statement)** - Play digitized sound.
  - **[POKE](BASIC-POKE-and-DOKE-Statements#poke)** - Write byte or string to memory.
