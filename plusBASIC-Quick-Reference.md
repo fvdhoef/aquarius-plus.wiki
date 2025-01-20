@@ -84,8 +84,8 @@
  - **CLEAR CURSOR** - Temporarily remove cursor from screen.
  - **CLOAD {{?}_filename_}|\*_array_** - Load or verify program or load array data from cassette.
  - **CLOSE** - _Not implemented._
- - **CLS {_fgcolor_,_bgcolor_}** - Clear the text screen.
- - **CLS COLOR** - Fill Color RAM with current or specified foreground and background colors.
+ - **[CLS {_fgcolor_,_bgcolor_}](BASIC-Screen-Statements-and-Functions#CLS)** - Clear the text screen.
+ - **[CLS COLOR](BASIC-Screen-Statements-and-Functions#CLS-COLOR)** - Fill Color RAM with current or specified foreground and background colors.
  - **[COLOR _fgcolor_{,_bgcolor_}](BASIC-COLOR-Statement-and-Function#COLOR)** - Set or get bitmap default color(s).
  - **[COMPARE (*_array_,*_array_)](BASIC-COMPARE-Function#COMPARE)** - Compare the binary contents of two numeric arrays.
  - **[COMPARE ({«!_ext_addr_»|«{@_page_,}_address_»,«!_ext_addr_»|«{@_page_,}_address_»,_length_)](BASIC-COMPARE-Function#COMPARE)** - Compare two blocks of memory.
