@@ -157,8 +157,8 @@
  - **GETCHRDEF$(_ascii_code_)** - Return character definition.
  - **GETCHRSET** - Return character set currently in use.
  - **GETCOLOR** - Return screen printing colors.
- - **GETKEY** - Wait for key and return ASCII code.
- - **GETKEY$**  - Wait for key and return as string.
+ - **[GETKEY](BASIC-KEY-Functions#GETKEY)** - Wait for key and return ASCII code.
+ - **[GETKEY$](BASIC-KEY-Functions#GETKEY-1)**  - Wait for key and return as string.
  - **[GETPALETTE$(_palette_)](BASIC-GETPALETTE$-Function#GETPALETTE)** - Return palette contents.
  - **[GETSPEED](BASIC-System-Statements-and-Functions#GETSPEED)** - Return current turbo setting.
  - **[GETSPRITE$(_spritedef_)](BASIC-GETSPRITE$-Function#GETSPRITE)** - Return attributes of each spritle in the spritedef.
@@ -168,8 +168,8 @@
  - **[HEX$(_number_)](BASIC-HEX-Function#HEX)** - Convert byte or integer into hexadecimal string.
  - **[HEX$(_string_)](BASIC-HEX-Function#HEX)** - Convert ASCII string into hexadecimal string.
  - **[IF _expression_ GOTO _linefref_|THEN _lineno_|_statement_](BASIC-Flow-Control-Statements#IF)** - Branch to line or execute statements if expression evaluates to true.
- - **[IN(_port_)](BASIC-IN-Function#IN)** - Read byte from Z80 I/O port.
- - **[IN$(_port_,_length_)](BASIC-IN-Function#IN-1)** - Read multiple bytes from Z80 I/O port.
+ - **[IN(_port_)](BASIC-System-Statements-and-Functions#IN)** - Read byte from Z80 I/O port.
+ - **[IN$(_port_,_length_)](BASIC-System-Statements-and-Functions#IN-1)** - Read multiple bytes from Z80 I/O port.
  - **INDEX(\*_array_,_string_)** - Search for string in element of array
  - **INMEM({@_page_,}_address_,_string_)** - Search for string in memory.
  - **[INT(_expression_)](BASIC-Math-Functions#INT)** - Return expression rounded down to nearest integer.
