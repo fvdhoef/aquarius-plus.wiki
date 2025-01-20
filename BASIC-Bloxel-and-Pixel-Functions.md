@@ -1,5 +1,3 @@
-# PSET, PRESET, and POINT
-
 # PSET
 
 **TYPE:** [_plusBASIC_ graphics statement](BASIC-Statement-and-Function-Types)
@@ -63,3 +61,15 @@
   - In 4bpp bitmap mode, returns the color of the pixel (`0` if it is reset).
 
 ---
+
+# POSX
+
+**TYPE:** [_plusBASIC_ graphics function](BASIC-Statement-and-Function-Types)
+
+**FORMAT:** POSX
+
+# POSY
+
+**TYPE:** [_plusBASIC_ graphics function](BASIC-Statement-and-Function-Types)
+
+**FORMAT:** POSY
