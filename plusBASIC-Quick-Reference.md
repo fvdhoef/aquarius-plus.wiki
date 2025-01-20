@@ -1,5 +1,5 @@
 # plusBASIC Quick Reference Guide
-<!-- Do not edit this page. Contents are copied from generated file quickref_wiki.md -->
+<!-- Do not edit this page. Contents are copied from file quickref_wiki.md which is generated from README.md-->
 
 <!-- ToDo:
   Move ASC, ASC$, CHR$, HEX$, add BYTE$, DEC, WORD, WORD$ to page BASIC-Conversion-Functions
@@ -53,11 +53,11 @@
    - **_string_ + _string_** - Concatenates second string to the end of first string.
    - **_string_ %% (_expression_{,...})** - Perform string substitution.
 
-## Special characters
+## Special Characters
  - **\__label_** - Line label. Valid at the beginining of a line, or as the operand of a GOTO or GOSUB.
  - **'comment** - Shortcut for REM. Valid at the beginning of a line, or after a statement terminating colon.
 
-## Statement and functions
+## Statements and Functions
  - **[ABS(_float_)](BASIC-Math-Functions#ABS)** - Return absolute value of expression.
  - **[APPEND _filespec_,^_strvar_](BASIC-SAVE-Statement#APPEND)** - Append string to file.
  - **ARGS  _arg_{,...} {RETURN _var_{,...}}** - Specify subroutine arguments and return variables.
@@ -144,6 +144,8 @@
  - **[FILL SCREEN {CHR} {(_x_,y_)-(_x_,_y_)} _character_](BASIC-FILL-SCREEN-Statement#FILL-SCREEN)** - Fill screen with character and/or colors.
  - **[FILL SCREEN COLOR {(_x_,y_)-(_x_,_y_)} _fgcolor_,_bgcolor_](BASIC-FILL-SCREEN-Statement#FILL-SCREEN-COLOR)** - Fill screen with character and/or colors.
  - **[FILL TILEMAP {(_x_,y_)-(_x_,_y_)} TILE _tileno_ { ATTR _attrs_} { PALETTE _palette_}](BASIC-FILLTILEMAP-Statement#FILL-TILEMAP)** - Fill tilemap with specified tile, attributes and palette.
+ - **[FLOAT(_string_{,_offset_})](BASIC-Conversion-Functions#FLOAT)** - Convert four consecutive bytes in string to float.
+ - **[FLOAT$(_long_)](BASIC-Conversion-Functions#FLOAT-1)** - Convert float to four byte binary string.
  - **[FOR _var_=_expression_ TO _expression_ {STEP _expression_]](BASIC-Flow-Control-Commands#FOR)** - Initiate a _FOR_ loop.
  - **FRE(_float_|_string_)** - Return amount of unused variable and array or string space (after forcing garage collection).
  - **GET ARGS _var_{,...}** - Read arguments from argument list after `GOSUB`.
@@ -151,10 +153,10 @@
  - **[GET SCREEN CHRS (_x_,y_)-(_x_,_y_) \*_array_|^_strvar_](BASIC-GETSCREEN-Statement#GET-SCREEN-CHRS)** - Copy text screen clip to array or string variable.
  - **[GET SCREEN COLORS (_x_,y_)-(_x_,_y_) \*_array_|^_strvar_](BASIC-GETSCREEN-Statement#GET-SCREEN-COLORS)** - Copy text screen clip to array or string variable.
  - **[GET TILEMAP (_x_,y_)-(_x_,_y_) \*_array_|^_strvar_](BASIC-GETTILE$-Function#GET-TILEMAP)** - Copy tilemap clip to array or string variable.
- - **GETCHRDEF$(_ascii_code_)** - Return characte definition.
+ - **GETCHRDEF$(_ascii_code_)** - Return character definition.
  - **GETCHRSET** - Return character set currently in use.
  - **GETCOLOR** - Return screen printing colors.
- - **GETKEY** - Wait for key an return ASCII code.
+ - **GETKEY** - Wait for key and return ASCII code.
  - **GETKEY$**  - Wait for key and return as string.
  - **[GETPALETTE$(_palette_)](BASIC-GETPALETTE$-Function#GETPALETTE)** - Return palette contents.
  - **[GETSPEED](BASIC-System-Statements-and-Functions#GETSPEED)** - Return current turbo setting.
@@ -212,9 +214,15 @@
  - **[LOAD TRACK _filespec_](BASIC-TRACK-Statements#LOAD-TRACK)** - Load tracker file track into tracker player buffer.
  - **[LOCATE _x_,_y_](BASIC-LOCATE-Statement#LOCATE)** - Move text cursor to specified position.
  - **[LOG(_float_)](BASIC-Math-Functions#LOG)** - Return natural logarithm of argument.
+ - **[LONG(_string_{,_offset_})](BASIC-Conversion-Functions#LONG)** - Convert four consecutive bytes in string to unsigned long.
+ - **[LONG$(_long_)](BASIC-Conversion-Functions#LONG-1)** - Convert long to unsigned four byte binary string.
  - **[LOOP TRACK {_filespec_}](BASIC-TRACK-Statements#LOOP-TRACK)** - Play specified or previously loaded tracker file repeatedly.
  - **LPOS(_expression__)** - Return current column position of printer.
  - **[LPRINT TAB(_integer_)|SPC(_integer_)|_expression_|;|,{...}](BASIC-PRINT-Statements#LPRINT-TAB)** - Output data to printer.
+ - **LWR(_expression_)** - Lowercases numeric ASCII code or ASCII code of first character of string
+ - **LWR$(_expression_)** - Lowercases argument string or argument ASCII code converted to string.
+ - **LWRKEY** - Wait for key and return lowercased ASCII code.
+ - **LWRKEY$**  - Wait for key and return as lowercased string.
  - **MENU** - _Not implemented._
  - **[MID$(_string_,_start_{,_len_})](BASIC-String-Functions#MID)** - Return first up to _len_ or all remaining characters starting at character _start_ of string.
  - **[MID$(_strvar_,_start__{,_len_})=_string_](BASIC-String-Functions#MID)** - Replace text in string variable.
@@ -357,6 +365,10 @@
  - **[TRIMR$(_string_{,_string_})](BASIC-String-Functions#TRIMR)** - Remove characters from right end of string.
  - **TRON** - Enable line tracing.
  - **TROFF** - Disable line tracing.
+ - **UPR(_expression_)** - Uppercases numeric ASCII code or ASCII code of first character of string
+ - **UPR$(_expression_)** - Uppercases argument string or argument ASCII code converted to string.
+ - **UPRKEY** - Wait for key and return uppercased ASCII code.
+ - **UPRKEY$**  - Wait for key and return as uppercased string.
  - **USE CHRSET _0_|_1_|_filespec_** - Copy specified character set to character RAM.
  - **USE SCREEN {@_page_,}_text_mode_,_gfx_mode_** - _Not implemented._
  - **[USR(_float_)](BASIC-USR-Function#USR)** - Call user-defined machine language routine passing argument and returning result.
