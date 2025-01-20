@@ -60,7 +60,6 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :orange_circle: **[DEF USR and DEF USRINT](BASIC-System-Statements-and-Functions)** - Set USR() and user interrupt routine addresses.
  - **[DIM](BASIC-DIM-Statement)** - Create and allocates one or more arrays.
  - **[DIR](BASIC-DIR-Statement)** - Display disk directory.
- - **[DOKE](BASIC-POKE-and-DOKE-Statements#doke)** - Write integer to memory.
  - **[END](BASIC-Flow-Control-Statements#end)** - Terminate program execution.
  - :warning: **ERASE** - Remove array from memory.
  - :warning: **EVAL()** - Evaluate expression in string.
@@ -127,7 +126,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :orange_circle: **[PEEKSCREEN()](BASIC-PEEK-and-DEEK-Functions#peekscceen), [PEEKSCREEN$()](BASIC-PEEK-and-DEEK-Functions#peekscreen-1), [PEEKCOLOR()](BASIC-PEEK-and-DEEK-Functions#peekcolor), and [PEEKCOLOR$()](BASIC-PEEK-and-DEEK-Functions#peekcolor-1)** - Read byte or string from screen or color RAM.
  - **[PLAY PT3](BASIC-PLAY-PT3-Statement)** - Play PT3 sound.
  - **[PLAY SAMPLE](BASIC-PLAY-SAMPLE-Statement)** - Play digitized sound.
- - **[POKE](BASIC-POKE-and-DOKE-Statements#poke)** - Write byte or string to memory.
+ - **[POKE](BASIC-POKE-and-DOKE-Statements#poke) and [DOKE](BASIC-POKE-and-DOKE-Statements#doke)** - Write byte, integer, or string to memory.
  - **[POKE COLOR](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements#poke-color)** - Write byte or string to color RAM.
  - **[POKE SCREEN](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements#poke-screen)** - Write byte or string to screen RAM.
  - **[POS()](BASIC-POS-Function)** - Return current cursor column.
