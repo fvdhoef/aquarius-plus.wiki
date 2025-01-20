@@ -106,9 +106,16 @@ plusBASIC _v0.22w_ enhancements
 
 Coming soon.
 
-# SET FASTSET
+# SET FAST
 
 Coming soon.
+
+# SET SPEED
+
+Coming soon.
+
+***
+
 
 # WAIT
 
