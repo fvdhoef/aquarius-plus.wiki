@@ -30,7 +30,6 @@ See Also :
 **[PEEK$()](BASIC-PEEK-and-DEEK-Functions#peek-1)**
 :warning: peekcolor, peekcolor$, peekscreen, peekscreen$, poke, doke
 
-
 ---
 
 # PEEK$
@@ -83,7 +82,27 @@ Action: Same as above, but reads a two-byte (16-bits) binary value from a given 
  - An _Overflow_ error occurs on an attempt to read from the last address of pages 20, 21, and 63.
  - An _Illegal_ Quantity error occurs if any argument is out of its respective range.
 
-See Also : 
-**[PEEK()](BASIC-PEEK-and-DEEK-Functions#peek)**, 
-**[PEEK$()](BASIC-PEEK-and-DEEK-Functions#peek-1)**
-:warning: peekcolor, peekcolor$, peekscreen, peekscreen$, poke, doke
+--- 
+
+# PEEKCOLOR
+
+**TYPE:** [_plusBASIC_ System Function](BASIC-Statement-and-Function-Types)
+
+**FORMAT:** PEEKCOLOR ( _offset_ )
+
+--- 
+
+# PEEKSCREEN
+
+**TYPE:** [_plusBASIC_ System Function](BASIC-Statement-and-Function-Types)
+
+**FORMAT:** PEEKSCREEN ( _offset_ )
+
+--- 
+
+# PEEKSCREEN$
+
+**TYPE:** [_plusBASIC_ System Function](BASIC-Statement-and-Function-Types)
+
+**FORMAT:** PEEKSCREEN$ ( _offset_ , _length )
+
