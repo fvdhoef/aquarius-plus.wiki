@@ -97,8 +97,9 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[LEFT$()](BASIC-String-Functions#LEFT)** - Return or replace substring.
  - **[LEN()](BASIC-LEN-Function)** - Return length of string.
  - **[LET](BASIC-LET-Statement)** - Define and assigns value to variable.
- - **[LIST](BASIC-LIST-Command#list)** - Print program lines to screen.
- - **[LLIST](BASIC-LIST-Command#llist)** - Print program lines to printer.
+ - **[LIST](BASIC-LIST-Stetements-and-Functions#LIST)** - Print program lines to screen.
+ - **[LIST$()](BASIC-LIST-Stetements-and-Functions#LIST-1)** - Detokenize program line.
+ - **[LLIST](BASIC-LIST-Stetements-and-Functions#LLIST)** - Print program lines to printer.
  - **[LOAD](BASIC-LOAD-Statement)** - Load BASIC program, binary file, or array data into memory.
  - **[LOAD BITMAP](BASIC-LOAD-Statement#load-bitmap)** - Loads bitmap file into Video RAM.
  - :warning: **LOAD CHRSET** - Load character RAM from file.
