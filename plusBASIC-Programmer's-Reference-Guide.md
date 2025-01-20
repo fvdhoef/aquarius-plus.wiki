@@ -125,7 +125,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :warning: **PAUSE TRACK** - Pause currently playing track.
  - **[PEEK()](BASIC-PEEK-and-DEEK-Functions#peek), [PEEK$()](BASIC-PEEK-and-DEEK-Functions#peek-1), and [DEEK()](BASIC-PEEK-and-DEEK-Functions#deek)** - Read byte, string, or word from memory.
  - :orange_circle: **[PEEKSCREEN()](BASIC-PEEK-and-DEEK-Functions#peekscceen), [PEEKSCREEN$()](BASIC-PEEK-and-DEEK-Functions#peekscreen-1), [PEEKCOLOR()](BASIC-PEEK-and-DEEK-Functions#peekcolor), and [PEEKCOLOR$()](BASIC-PEEK-and-DEEK-Functions#peekcolor-1)** - Read byte or string from screen or color RAM.
- - **[PLAY TRACK](BASIC-PLAY-PT3-Statement)** - Play music track.
+ - **[PLAY TRACK](BASIC-TRACK-Statements#PLAY-TRACK)** - Play music track.
  - **[PLAY SAMPLE](BASIC-PLAY-SAMPLE-Statement)** - Play digitized sound.
  - **[POKE](BASIC-POKE-and-DOKE-Statements#poke) and [DOKE](BASIC-POKE-and-DOKE-Statements#doke)** - Write byte, integer, or string to memory.
  - **[POKE COLOR](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements#poke-color)** - Write byte or string to color RAM.
