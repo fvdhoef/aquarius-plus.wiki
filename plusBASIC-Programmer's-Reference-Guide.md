@@ -77,7 +77,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[GET SCREEN](BASIC-GET-SCREEN-Statement)** - Copy text screen to array of string variable.
  - **[GET TILEMAP](BASIC-GET-TILEMAP-Statement)** - Copy tilemap clip to array or string variable.
  - **[GETARGS](BASIC-ARGS-Statements-and-Functions#getargs)** - Parses arguments passed into subroutine.
- - :warning: **GETKEY and GETKEY$** - Wait for key and return as ASCII code or string.
+ - **[GETKEY and GETKEY$](BASIC-KEY-Functions#GETKEY) ** - Wait for key and return as ASCII code or string.
  - **[GETPALETTE$](BASIC-GETPALETTE$-Function)** - Return palette content.
  - **[GETSPRITE$](BASIC-GETSPRITE$-Function)** - Return sprite attributes. 
  - **[GETTILE$](BASIC-GETTILE$-Function)** - Return tile data.
@@ -93,7 +93,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :warning: **JOIN** - Join strings into a string array.
  - **[JOY()](BASIC-JOY-Function)** - Read one or both game controllers.
  - :warning: **[JOY$()](BASIC-JOY-Function)** - Read X-box controller.
- - **[KEY()](BASIC-KEY-Function)** - Check if key is currently pressed.
+ - **[KEY()](BASIC-KEY-Functions#KEY)** - Check if key is currently pressed.
  - **[LEFT$()](BASIC-LEFT$-Function)** - Return or replace substring.
  - **[LEN()](BASIC-LEN-Function)** - Return length of string.
  - **[LET](BASIC-LET-Statement)** - Define and assigns value to variable.
