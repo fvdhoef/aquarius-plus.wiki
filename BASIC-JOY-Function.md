@@ -46,3 +46,13 @@
 20 GOTO 10 
 ```
 > Continuously reads and prints the input value from only the left control pad.
+
+***
+
+# JOY$
+
+**TYPE:** [_USB BASIC_ system statement](BASIC-Statement-and-Function-Types)
+
+***
+
+**FORMAT:** JOY$ ( _controller_ )
