@@ -77,7 +77,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[GET SCREEN](BASIC-GET-SCREEN-Statement)** - Copy text screen to array of string variable.
  - **[GET TILEMAP](BASIC-GET-TILEMAP-Statement)** - Copy tilemap clip to array or string variable.
  - **[GETARGS](BASIC-ARGS-Statements-and-Functions#getargs)** - Parses arguments passed into subroutine.
- - **[GETKEY and GETKEY$](BASIC-KEY-Functions#GETKEY) ** - Wait for key and return as ASCII code or string.
+ - **[GETKEY and GETKEY$](BASIC-KEY-Functions#GETKEY)** - Wait for key and return as ASCII code or string.
  - **[GETPALETTE$](BASIC-GETPALETTE$-Function)** - Return palette content.
  - **[GETSPRITE$](BASIC-GETSPRITE$-Function)** - Return sprite attributes. 
  - **[GETTILE$](BASIC-GETTILE$-Function)** - Return tile data.
