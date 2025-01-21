@@ -185,7 +185,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :warning: **SWAP VARS** - Swap contents of two variables.
  - **[TAB()](BASIC-TAB-Function)** - Moves cursor to a relative position on screen.
  - **[TAN()](BASIC-Math-Functions#tan)** - Return tangent of argument in radians.
- - :orange_circle: **[TILEMAP, TILEMAPX and TILEMAPY](BASIC-TILEMAP-Functions)** - Return tilemap cell properties or X-offset and Y-offset of tilemap.
+ - :orange_circle: **[TILEMAP(), TILEMAPX TILEMAPY, TILEOFFSET, and TILEOFFSET](BASIC-TILEMAP-Functions)** - Return tilemap cell properties, X-offset or Y-offset of tilemap, or first available tile.
  - **[TIME$](BASIC-DATE-and-TIME-Functions)** - Return the current time.
  - **[TIMER](BASIC-TIMER-Function)** - Set and start jiffy timer or return timer count.
  - :warning: **TRIM$(), TRIML$(), and TRIMR$()** - Remove characters from left, right, or both ends of string.
