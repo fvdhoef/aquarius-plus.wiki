@@ -29,8 +29,8 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[ARGS](BASIC-ARGS-Statements-and-Functions#args)** - Get the number of arguments to RUN or GOSUB.
  - **[ARGS](BASIC-ARGS-Statements-and-Functions#args-1)** - Pass arguments to RUN or GOSUB.
  - **[ARGS$()](BASIC-ARGS-Statements-and-Functions#args-2)** - Get argument string at index.
- - **[ASC()](BASIC‐ASC‐Function)** - Convert string to ASCII code.
- - **[ASC$()](BASIC‐ASC$‐Function)** - Convert hex_string to an ASCII string.
+ - **[ASC()](BASIC-Conversion-Functions#ASC)** - Convert string to ASCII code.
+ - **[ASC$()](BASIC-Conversion-Functions#ASC-1)** - Convert hex_string to an ASCII string.
  - **[ATN()](BASIC-Math-Functions#atn)** - Return arctangent of argument.
  - :warning: **BIT** - Return status of bit in integer.
  - **[CALL](BASIC-CALL-Statement)** - Execute machine language routine at address, optionally passing arguments into the associated registers.
