@@ -69,8 +69,8 @@
  - **[ATN(_float_)](BASIC-Math-Functions#ATN)** - Return arctangent of argument.
  - **ATTR(_fgcolor_,_bgcolor_)** - Build color attribute byte.
  - **ATTR$(_fgcolor_,_bgcolor_,_count_)** - Build color attributes string.
+ - **BIN$()** - _Not implemented_
  - **BIT(_integer_,_bit#_)** - Return status of bit in integer.
- - **BIT$()** - _Not implemented_
  - **[BYTE(_string_{,_pos_})](BASIC-Conversion-Functions#BYTE)** - Return signed byte value of specified character in _string_.
  - **[CALL _address_ {ARGS _hl_,_de_,_bc_,_a_}](BASIC-CALL-Statement#CALL)** - Executes machine language routine at address, optionally passing arguments into the associated registers.
  - **CALL MODULE** - _Proposed enhancement._
@@ -353,7 +353,7 @@
  - **[TILEOFFSET](BASIC-TILEMAP-Functions#TILEOFFSET)** - Return first free tile index for current graphics mode.
  - **[TILEOFFSET(_gfx_mode_)](BASIC-TILEMAP-Functions#TILEOFFSET)** - Return first free tile index for specified graphics mode.
  - **[TIME$](BASIC-DATE-and-TIME-Functions#TIME)** - Return the current time.
- - **TIMER** - Return timer count.
+ - **[TIMER](BASIC-TIMER-Functions#TIMER)** - Return timer count.
  - **[TIMER = _long_](BASIC-TIMER-Functions#TIMER)** - Set and start jiffy timer.
  - **[TRACKFAST](BASIC-TRACK-Statements#TRACKFAST)** - Return -1 if tracker playback is set to fast, else 0.
  - **[TRACKLOOP](BASIC-TRACK-Statements#TRACKLOOP)** - Return -1 if tracker playback is set to loop, else 0.
@@ -375,9 +375,9 @@
  - **[USR(_float_)](BASIC-USR-Function#USR)** - Call user-defined machine language routine passing argument and returning result.
  - **[VAL(_string_)](BASIC-Conversion-Functions#VAL)** - Convert ASCII string to floating point number.
  - **VARPTR(_var{$}_|\*_array{$}_)** - Return address of variable, array element, or array
- - **VER(_expression_)** - Return System or plusBASIC version as integer.
- - **VER$(_expression_)** - Return System or plusBASIC version as printable string.
- - **WAIT _port_,_xor_mask_{,_and_mask_}** - Pause until specifie bit pattern received from IO port.
+ - **[VER(_expression_)](BASIC-System-Statements-and-Functions#VER)** - Return System or plusBASIC version as integer.
+ - **[VER$(_expression_)](BASIC-System-Statements-and-Functions#VER-1)** - Return System or plusBASIC version as printable string.
+ - **[WAIT _port_,_xor_mask_{,_and_mask_}](BASIC-System-Statements-and-Functions#WAIT)** - Pause until specifie bit pattern received from IO port.
  - **[WORD(_string_{,_offset_})](BASIC-Conversion-Functions#WORD)** - Convert two consecutive bytes in string to unsigned integer.
  - **[WORD$(_integer_)](BASIC-Conversion-Functions#WORD-1)** - Convert integer to unsigned two byte binary string.
  - **WRITE KEYS _string_** - Write string to auto-type buffer.
