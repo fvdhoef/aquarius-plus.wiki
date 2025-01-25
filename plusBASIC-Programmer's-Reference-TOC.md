@@ -1,17 +1,11 @@
 # plusBASIC Programmer's Reference Guide - Table of Contents
 
 ## Math Functions
- - **[ABS()](BASIC-Math-Functions#abs)** - Return absolute value of expression.
- - **[ATN()](BASIC-Math-Functions#ATN)** - Return arctangent of argument.
- - **[COS()](BASIC-Math-Functions#cos)** - Return cosine of argument.
- - **[EXP()](BASIC-Math-Functions#exp)** - Return argument to the power of mathematical constant _e_.
+ - **[ABS()](BASIC-Math-Functions#abs) and [SGN()](BASIC-Math-Functions#sgn)** - Return absolute value  and signum of argument.
  - **[INT()](BASIC-Math-Functions#INT)** - Return expression rounded down to nearest integer.
- - **[LOG()](BASIC-Math-Functions#log)** - Return natural logarithm of argument.
  - **[RND()](BASIC-Math-Functions#RND)** - Return new or previous psuedo-random number or seeds the random number generator.
- - **[SGN()](BASIC-Math-Functions#sgn)** - Return signum of expression.
- - **[SIN()](BASIC-Math-Functions#sin)** - Return sine of argument.
- - **[SQR()](BASIC-Math-Functions#sqr)** - Return square root of argument.
- - **[TAN()](BASIC-Math-Functions#tan)** - Return tangent of argument in radians.
+ - **[SIN()](BASIC-Math-Functions#sin), [COS()](BASIC-Math-Functions#cos), [TAN()](BASIC-Math-Functions#tan), [ATN()](BASIC-Math-Functions#ATN)** - Return sine, cosine, tangent, and arctangent of argument.
+ - **[SQR()](BASIC-Math-Functions#sqr), [LOG()](BASIC-Math-Functions#log), and [EXP()](BASIC-Math-Functions#exp)** - Return square root of argument, natural logarithm of argument, and argument to the power of _e_.
 
 ## String Statements and Functions
  - **[LEFT$()](BASIC-String-Functions#LEFT) and [RIGHT$()](BASIC-String-Functions#RIGHT)** - Return left and right sections of a string.
