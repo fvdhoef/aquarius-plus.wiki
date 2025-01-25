@@ -5,7 +5,7 @@
  - **[INT()](BASIC-Math-Functions#INT)** - Return expression rounded down to nearest integer.
  - **[RND()](BASIC-Math-Functions#RND)** - Return new or previous psuedo-random number or seeds the random number generator.
  - **[SIN()](BASIC-Math-Functions#sin), [COS()](BASIC-Math-Functions#cos), [TAN()](BASIC-Math-Functions#tan), [ATN()](BASIC-Math-Functions#ATN)** - Return sine, cosine, tangent, and arctangent of argument.
- - **[SQR()](BASIC-Math-Functions#sqr), [LOG()](BASIC-Math-Functions#log), and [EXP()](BASIC-Math-Functions#exp)** - Return square root of argument, natural logarithm of argument, and argument to the power of _e_.
+ - **[SQR()](BASIC-Math-Functions#sqr), [LOG()](BASIC-Math-Functions#log), and [EXP()](BASIC-Math-Functions#exp)** - Return square root, natural logarithm, and argument to the power of _e_.
 
 ## String Statements and Functions
  - **[LEFT$()](BASIC-String-Functions#LEFT) and [RIGHT$()](BASIC-String-Functions#RIGHT)** - Return left and right sections of a string.
