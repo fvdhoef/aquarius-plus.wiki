@@ -1,7 +1,7 @@
-# MOUSEX, MOUSEY, and MOUSEB
+# MOUSEX
 
 **TYPE:** _plusBASIC_ system functions
-***
+---
 **FORMAT:** MOUSEX
 
 **Action:** Returns the current horizontal position of the mouse.
@@ -13,6 +13,10 @@
 > Sets variable X to the current horizontal position of the mouse.
 
 ***
+# MOUSEY
+
+**TYPE:** _plusBASIC_ system function
+---
 **FORMAT:** MOUSEY
 
 **Action:** Returns the current vertical position of the mouse.
@@ -24,6 +28,10 @@
 > Sets variable Y to the current vertical position of the mouse.
 
 ***
+# MOUSEB
+
+**TYPE:** _plusBASIC_ system function
+---
 **FORMAT:** MOUSEB
 
 **Action:** Returns the current state of the mouse buttons.
@@ -44,4 +52,13 @@
 ` MOUSEB AND 4 `
 > Returns 4 if the middle button is pressed, 0 if it is not.
 
+***
+# MOUSEW
 
+**TYPE:** _plusBASIC_ system function
+---
+**FORMAT:** MOUSEW
+
+**Action:** Returns the amount the mouse wheel has been moved.
+  - The value returned is the amount of movement since the last time MOUSEW was referenced.
+  - The returned value will be between -128 and 127.
