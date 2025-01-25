@@ -115,7 +115,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :warning: **LPOS** - Return current column position of printer.
  - **[MID$()](BASIC-String-Functions#MID)** - Return or replace substring.
  - :warning: **MKDIR** - Create directory.
- - **[MOUSEB, MOUSEW, MOUSEX, and MOUSEY](BASIC-MOUSE-Functions)** - Return mouse button status, wheel delta, and position.
+ - **[MOUSEX](BASIC-MOUSE-Functions#MOUSEX), [MOUSEY](BASIC-MOUSE-Functions#MOUSEY), [MOUSEB](BASIC-MOUSE-Functions#MOUSEB), and [MOUSEW](BASIC-MOUSE-Functions#MOUSEW)** - Return mouse x-position, y-position, button status, and wheel delta.
  - **[NEW](BASIC-NEW-Command)** - Delete program and clears all variables.
  - **[NEXT](BASIC-Flow-Control-Statements#next)** - Iterate the next increment for the matching FOR statement.
  - **[NOT](BASIC-NOT-Operator)** - Bitwise NOT _or_ logical NOT operator.
