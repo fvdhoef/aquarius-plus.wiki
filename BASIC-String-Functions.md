@@ -64,4 +64,51 @@ RUN
 Computer
 ```
 
+***
+# TRIM$
+
+**TYPE:** [_BASIC_ String Function](BASIC-Statement-and-Function-Types)
+
+**FORMAT:** TRIM$ ( _string_ )
+
+**Action:** Trims white space characters from both ends of string.
+ - _string_ is the string to be trimmed.
+ - Whitespace characters are characters with an ASCII value less than or equal to 32 (Space).
+
+<details><summary>***Examples:***</summary>
+
+` TRIM$("   123   ") `
+> Returns string `123`.
+
+` TRIM$("      ") `
+> Returns string with length 0.
+
+</details>
+
+**FORMAT:** TRIM$(_string_,_chars_)
+
+**Action:** As above, but trims the specified characters from each end of the string.
+ - _chars_ is a string containing a list of characters to be trimmed.
+
+<details><summary>***Examples:***</summary>
+
+` TRIM$("@@@123@@@","@") `
+> Returns string `123`.
+
+` TRIM$("@@@@@@","@") `
+> Returns string with length 0.
+
+TRIM$("#*#abc#*#","*#")
+> Returns string `abc`.
+
+</details>
+
+***
+# TRIML$
+
+**TYPE:** [_BASIC_ String Function](BASIC-Statement-and-Function-Types)
+
+**FORMAT:** TRIML$ ( _string_ )
+
+**Action:**  As above but trims whitespace characters from the left end of the string.
 
