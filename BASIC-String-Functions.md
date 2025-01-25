@@ -8,8 +8,7 @@
 Returns a string comprised of the leftmost _integer_ characters of the _string_. The integer argument value must be in the range 0 to 255. If the integer is greater than the length of the string, the entire string will be returned. If an _integer_ value of zero is used,
 then a null string (of zero length) is returned.
 
-
-_EXAMPLES of LEFT$ Function:_
+<details><summary>Examples:</summary>
 
 ```
   10 A$ = "AQUARIUS COMPUTERS"
@@ -18,6 +17,8 @@ _EXAMPLES of LEFT$ Function:_
 
   AQUARIUS
 ```
+
+</details>
 
 *** 
 
@@ -75,7 +76,7 @@ Computer
  - _string_ is the string to be trimmed.
  - Whitespace characters are characters with an ASCII value less than or equal to 32 (Space).
 
-<details><summary>***Examples:***</summary>
+<details><summary>Examples:</summary>
 
 ` TRIM$("   123   ") `
 > Returns string `123`.
@@ -89,8 +90,6 @@ Computer
 
 **Action:** As above, but trims the specified characters from each end of the string.
  - _chars_ is a string containing a list of characters to be trimmed.
-
-<details><summary>***Examples:***</summary>
 
 ` TRIM$("@@@123@@@","@") `
 > Returns string `123`.
@@ -111,4 +110,31 @@ TRIM$("#*#abc#*#","*#")
 **FORMAT:** TRIML$ ( _string_ )
 
 **Action:**  As above but trims whitespace characters from the left end of the string.
+
+TRIML$("   123   ")
+> Returns string `123   `.
+
+TRIML$("      ")
+> Returns string with length 0.
+
+</details>
+
+**FORMAT:** TRIML$(_string_,_chars_)
+
+**Action:** As above, but trims the specified characters from the left end of the string.
+
+<details><summary>Examples:</summary>
+
+` TRIML$("@@@123@@@","@") `
+> Returns string `123@@@`.
+
+` TRIML$("@@@@@@","@") `
+> Returns string with length 0.
+
+TRIML$("#*#abc#*#","*#")
+> Returns string `abc#*#`.
+
+
+</details>
+
 
