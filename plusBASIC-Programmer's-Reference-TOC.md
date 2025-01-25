@@ -14,6 +14,12 @@
  - **[TRIM$()](BASIC-String-Functions#TRIM), [TRIML$()](BASIC-String-Functions#TRIML), and [TRIML$()](BASIC-String-Functions#TRIML)** - Remove characters from one or both ends of a string.
  - **FILEDIR$(), FILEEXT$(), TRIMDIR$() and TRIMEXT$()** - Extract and remove path or extension from filespec.
 
+## Conversion Functions
+ - **[ASC()](BASIC-Conversion-Functions#ASC) and [CHR$()](BASIC-Conversion-Functions#ASC)** - Convert string to and from numeric ASCII code.
+ - **[BYTE()](BASIC-Conversion-Functions#BYTE)** - Convert character in string to signed byte.
+ - **[HEX$()](BASIC-Conversion-Functions#HEX), [ASC$()](BASIC-Conversion-Functions#ASC-1) and [DEC()](BASIC-Conversion-Functions#ASC-1)** - Convert byte, integer or ASCII string to and from hexadecimal string,
+ - **[STR$()](BASIC-Conversion-Functions#STR) and [VAL()](BASIC-Conversion-Functions#VAL)** - Convert number to and from ASCII string.
+
 ## Sprite and Tilemap Statements and Functions
  - **[DEF ATTRLIST](BASIC-DEF-ATTRLIST-Statement)** - Create a string list of sprite and/or tile attributes.
  - **[DEF PALETTELIST](BASIC-DEF-PALETTELIST-Statement)** - Create a string list of palette numbers.
