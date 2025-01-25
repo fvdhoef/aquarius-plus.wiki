@@ -1,6 +1,6 @@
 # MOUSEX
 
-**TYPE:** _plusBASIC_ system functions
+**TYPE:** _plusBASIC_ system function
 ---
 **FORMAT:** MOUSEX
 
