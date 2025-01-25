@@ -1,6 +1,6 @@
 # ASC
 
-**TYPE:** [_BASIC_ Numeric Function](BASIC-Statement-and-Function-Types)
+**TYPE:** [_BASIC_ Conversion Function](BASIC-Statement-and-Function-Types)
 
 ***
 
@@ -69,7 +69,7 @@ PRINT ASC$("30313233")
 
 # BYTE
 
-**TYPE:** [_plusBASIC_ Numeric Function](BASIC-Statement-and-Function-Types)
+**TYPE:** [_plusBASIC_ Conversion Function](BASIC-Statement-and-Function-Types)
 
 ***
 
@@ -137,7 +137,7 @@ _number_ may be in the range -255 to 255.
 
 # DEC
 
-**TYPE:** [_USB BASIC_ Numeric Function](BASIC-Statement-and-Function-Types)
+**TYPE:** [_USB BASIC_ Conversion Function](BASIC-Statement-and-Function-Types)
 
 ***
 
@@ -204,11 +204,32 @@ _plusBASIC enhancement_
 ` 10 PRINT HEX$(STR$(10)) `
 > Prints ` 203132 `
 
-# LWR
+***
 
-**TYPE:** [_BASIC_ Numeric Function](BASIC-Statement-and-Function-Types)
+# INT
+
+**TYPE:** [_BASIC_ Conversion Function](BASIC-Statement-and-Function-Types)
+
+---
+
+**FORMAT:** INT ( _string_ )
+
+**Action:** Returns a number from -32768 to 32767 corresponding to the binary value of the first two bytes of a string expression.
+  - _string_ is the string to be evaluated.
+  - Illegal quantity results if the length of _string_ is less than 2.
 
 ***
+
+**FORMAT:** INT ( _string_ , _pos_ )
+
+**Action:** Returns a number from -32768 to 32767 corresponding to the binary value of the first two bytes starting at character _pos_ of a string.
+  - _string_ is the string to be evaluated.
+  - Illegal quantity results if the length of _string_ is less than or equal to _pos_.
+
+***
+
+# LWR
+**TYPE:** [_BASIC_ Conversion Function](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** LWR (_number_)
 
@@ -280,7 +301,7 @@ _EXAMPLES of STR$ Function:_
 
 # VAL
 
-**TYPE:** [BASIC Numeric Function](BASIC-Statement-and-Function-Types)
+**TYPE:** [BASIC Conversion Function](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** VAL(_string_)
 
@@ -300,7 +321,11 @@ _EXAMPLE of VAL Function:_
 
 # WORD
 
-**TYPE:** [_BASIC_ Numeric Function](BASIC-Statement-and-Function-Types)
+**TYPE:** [_BASIC_ ***
+
+# WORD
+
+**TYPE:** [_BASIC_ Conversion Function](BASIC-Statement-and-Function-Types)
 
 ---
 
@@ -318,6 +343,26 @@ _EXAMPLE of VAL Function:_
   - _string_ is the string to be evaluated.
   - Illegal quantity results if the length of _string_ is less than or equal to _pos_.
 
+
+ Function](BASIC-Statement-and-Function-Types)
+
+---
+
+**FORMAT:** WORD ( _string_ )
+
+**Action:** Returns a number from 0 to 65535 corresponding to the binary value of the first two bytes of a string expression.
+  - _string_ is the string to be evaluated.
+  - Illegal quantity results if the length of _string_ is less than 2.
+
+***
+
+**FORMAT:** WORD ( _string_ , _pos_ )
+
+**Action:** Returns a number from 0 to 65535 corresponding to the binary value of the first two bytes starting at character _pos_ of a string.
+  - _string_ is the string to be evaluated.
+  - Illegal quantity results if the length of _string_ is less than or equal to _pos_.
+
+***
 
 # WORD$
 
