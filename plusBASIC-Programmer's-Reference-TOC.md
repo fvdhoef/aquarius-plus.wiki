@@ -16,12 +16,11 @@
 ## Sprite and Tilemap Statements and Functions
  - **[DEF ATTRLIST](BASIC-DEF-ATTRLIST-Statement)** - Create a string list of sprite and/or tile attributes.
  - **[DEF PALETTELIST](BASIC-DEF-PALETTELIST-Statement)** - Create a string list of palette numbers.
- - **[DEF TILELIST](BASIC-DEF-TILELIST-Statement)** - Create a string list of palatte indexes.
- - **[DEF SPRITE](BASIC-DEF-SPRITE-Statement)** - Create a sprite definition.
- - **[SET SPRITE](BASIC-SETSPRITE-Statement) and [GETSPRITE$](BASIC-GETSPRITE$-Function)** - Set and return sprite properties.
- - **[SET TILE](BASIC-SET-TILE-Statement)** - Write tile definition video RAM.
- - **[GETTILE$](BASIC-GETTILE$-Function)** - Return tile data.
+ - **[DEF TILELIST](BASIC-DEF-TILELIST-Statement)** - Create a string list of palette indexes.
+ - **[DEF SPRITE](BASIC-DEF-SPRITE-Statement), [SET SPRITE](BASIC-SETSPRITE-Statement) and [GETSPRITE$](BASIC-GETSPRITE$-Function)** - Create a sprite definition and set and return sprite properties.
+ - **[SET TILE](BASIC-SET-TILE-Statement) and [GETTILE$](BASIC-GETTILE$-Function)** - Write and read tile definition to and from Video RAM.
  - **[FILL TILEMAP](BASIC-FILL-TILEMAP-Statement)** - Fill tilemap with specified tile, attributes and palette.
  - **[GET TILEMAP](BASIC-GET-TILEMAP-Statement) [PUT TILEMAP](BASIC-PUT-TILEMAP-Statement)** - Copy clip from array or string variable from and to tilemap.
- - **[SET TILEMAP and SET TILEMAP OFFSET](BASIC-SET-TILEMAP-Statement)** - Set tilemap cell attributes or scroll tilemap.
- - :orange_circle: **[TILEMAP(), TILEMAPX TILEMAPY, TILEOFFSET, and TILEOFFSET](BASIC-TILEMAP-Functions)** - Return tilemap cell properties, X-offset or Y-offset of tilemap, or first available tile.
+ - **[SET TILEMAP](BASIC-SET-TILEMAP-Statement) and TILEMAP()** - Set and return tilemap cell contents.
+ - **[SET TILEMAP OFFSET](BASIC-SET-TILEMAP-Statement), TILEMAPX, and TILEMAPY** - Set and return tilemap scroll position.
+ - **TILEOFFSET and TILEOFFSET()** - Return first available tile index.
