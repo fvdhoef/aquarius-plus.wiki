@@ -241,7 +241,7 @@
  - **[OUT _port_,_byte_|_string_{,...}{;...}](BASIC-OUT-Statement#OUT)** - Write to a Z80 port.
  - **[PAD$(_string_|_number_,_length_{,_char_})](BASIC-PAD-Function#PAD)** - Pad string on left or right with optional fill character.
  - **[PAUSE](BASIC-PAUSE-Statement#PAUSE)** - Halt program execution until key is pressed.
- - **[PAUSE _jiffies_](BASIC-PAUSE-Statement#PAUSE)** - _Not implemented._
+ - **[PAUSE _jiffies_](BASIC-PAUSE-Statement#PAUSE)** - Pauses program execution for the specified amount of time.
  - **[PAUSE TRACK](BASIC-TRACK-Statements#PAUSE-TRACK)** - Pause currently playing track.
  - **[PEEK(«!_ext_addr_»|«{@_page_,}_address_»)](BASIC-PEEK-and-DEEK-Functions#PEEK)** - Read byte from memory.
  - **[PEEK$(«!_ext_addr_»|«{@_page_,}_address_»,_length_)](BASIC-PEEK-and-DEEK-Functions#PEEK-1)** - Read string from memory.
@@ -304,7 +304,7 @@
  - **SCROLL BITMAP** - Not implemented.
  - **SCROLL SCREEN** - Not implemented.
  - **SET BIT** - _Not implemented_
- - **SET BREAK ON|OFF** - _Not functioning_ Enable or disable control-c checking.
+ - **[SET BREAK ON|OFF](BASIC-System-Statements-and-Functions#SET-BREAK)** - Enable or disable control-c checking.
  - **[SET CHRDEF _ascii_code_,_string_](BASIC-CHRSET-and-CHRDEF-Statements#SET-CHRDEF)** - Redefine character.
  - **[SET COLOR _fgcolor_,_bgcolor_](BASIC-SET-COLOR-Statement#SET-COLOR)** - Enable color printing mode.
  - **[SET COLOR OFF](BASIC-SET-COLOR-Statement#SET-COLOR-OFF)** - Disable color printing mode.
