@@ -12,6 +12,7 @@
  - **[MID$()](BASIC-String-Functions#MID)** - Return or replace section of string
  - **[STRING$()](BASIC-STRING-Function)** - Create string of repeated character.
  - **[TRIM$()](BASIC-String-Functions#TRIM), [TRIML$()](BASIC-String-Functions#TRIML), and [TRIML$()](BASIC-String-Functions#TRIML)** - Remove characters from one or both ends of a string.
+ - **FILEDIR$(), FILEEXT$(), TRIMDIR$() and TRIMEXT$()** - Extract and remove path or extension from filespec.
 
 ## Sprite and Tilemap Statements and Functions
  - **[DEF ATTRLIST](BASIC-DEF-ATTRLIST-Statement)** - Create a string list of sprite and/or tile attributes.
