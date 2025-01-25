@@ -18,7 +18,10 @@
  - **[ASC()](BASIC-Conversion-Functions#ASC) and [CHR$()](BASIC-Conversion-Functions#ASC)** - Convert string to and from numeric ASCII code.
  - **[BYTE()](BASIC-Conversion-Functions#BYTE)** - Convert character in string to signed byte.
  - **[HEX$()](BASIC-Conversion-Functions#HEX), [ASC$()](BASIC-Conversion-Functions#ASC-1) and [DEC()](BASIC-Conversion-Functions#ASC-1)** - Convert byte, integer or ASCII string to and from hexadecimal string,
+ - **[LWR()](BASIC-Conversion-Functions#LWR), [LWR$()](BASIC-Conversion-Functions#LWR-1), [UPR()](BASIC-Conversion-Functions#LWR), and [UPR$()](BASIC-Conversion-Functions#UPR-1)** - Convert string or ASCII code to lowercase or uppercase.
  - **[STR$()](BASIC-Conversion-Functions#STR) and [VAL()](BASIC-Conversion-Functions#VAL)** - Convert number to and from ASCII string.
+ - **[WORD()](BASIC-Conversion-Functions#WORD), [WORD$()](BASIC-Conversion-Functions#WORD-1), and [INT()](BASIC-Conversion-Functions#INT)** - Convert unsigned or unsigned integer to and from two character decimal string.
+
 
 ## Sprite and Tilemap Statements and Functions
  - **[DEF ATTRLIST](BASIC-DEF-ATTRLIST-Statement)** - Create a string list of sprite and/or tile attributes.
