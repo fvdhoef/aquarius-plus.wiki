@@ -23,7 +23,7 @@
  - **[WORD()](BASIC-Conversion-Functions#WORD), [WORD$()](BASIC-Conversion-Functions#WORD-1), and [INT()](BASIC-Conversion-Functions#INT)** - Convert unsigned or unsigned integer to and from two character decimal string.
 
 ## Filesystem Statements and Functions
- - **[DIR](BASIC-Filesystem-Statements)** - Display disk directory.
+ - **[DIR](BASIC-Filesystem-Statements-and-Functions)** - Display disk directory.
 
 
 ## Sprite and Tilemap Statements and Functions
