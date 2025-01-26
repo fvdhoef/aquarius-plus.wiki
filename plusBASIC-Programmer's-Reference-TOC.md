@@ -24,7 +24,7 @@
 
 ## Variable, Array, and Memory Statements and Functions
  - **[CLEAR](BASIC-Variable-and-Array-Statements-and-Functions#CLEAR)** - Clear BASIC workspace or array data.
- - **[COPY](BASIC-COPY-Statement)** - Copy bytes from one block of memory to another.
+ - **[COPY](BASIC-Variable-and-Array-Statements-and-Functions#COPY)** - Copy bytes from one block of memory to another.
  - **[LEN()](BASIC-Variable-and-Array-Statements-and-Functions#LEN)** - Return length of string or array.
 
 ## Text Screen Statements and Functions
