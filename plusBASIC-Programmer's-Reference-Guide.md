@@ -50,7 +50,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[COLOR](BASIC-COLOR-Statement-and-Function)** - Set or return default bitmap colors.
  - **[COMPARE()](BASIC-COMPARE-Function)** - Compare numeric arrays or blocks of memory.
  - **[CONT](BASIC-Flow-Control-Statements#cont)** - Resume program execution after STOP, Ctrl-C/Escape, or error.
- - **[COPY](BASIC-COPY-Statement)** - Copy text screen to serial printer or memory, or bytes from one block of memory to another.
+ - :green_circle: **[COPY](BASIC-COPY-Statement)** - Copy text screen to serial printer or memory, or bytes from one block of memory to another.
  - **[COS()](BASIC-Math-Functions#cos)** - Return cosine of argument.
  - **[DATA](BASIC-Data-Statement)** - Define data for `READ` statement.
  - **[DATE$](BASIC-DATE-and-TIME-Functions)** - Return the current date or date.
