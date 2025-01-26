@@ -1,6 +1,6 @@
 # LEFT$
 
-**TYPE:** [_BASIC_ String Function](BASIC-Statement-and-Function-Types)
+**TYPE:** _BASIC_ [String Function](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** LEFT$(_string_,_integer_)
 
@@ -24,7 +24,7 @@ then a null string (of zero length) is returned.
 
 # MID$
 
-**TYPE:** [_BASIC_ String Function](BASIC-Statement-and-Function-Types)
+**TYPE:** _BASIC_ [String Function](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** MID$(_string_,_numeric-1_[,_numeric-2_])
 
@@ -48,7 +48,7 @@ GOOD EVENING
 
 # RIGHT$
 
-**TYPE:** [_BASIC_ String Function](BASIC-Statement-and-Function-Types)
+**TYPE:** _BASIC_ [String Function](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** RIGHT$(_string_,_numeric_)
 
@@ -68,7 +68,7 @@ Computer
 ***
 # TRIM$
 
-**TYPE:** [_BASIC_ String Function](BASIC-Statement-and-Function-Types)
+**TYPE:** plusBASIC _v0.21x_ [String Function](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** TRIM$ ( _string_ )
 
@@ -91,6 +91,8 @@ Computer
 **Action:** As above, but trims the specified characters from each end of the string.
  - _chars_ is a string containing a list of characters to be trimmed.
 
+<details><summary>Examples:</summary>
+
 ` TRIM$("@@@123@@@","@") `
 > Returns string `123`.
 
@@ -105,11 +107,13 @@ TRIM$("#*#abc#*#","*#")
 ***
 # TRIML$
 
-**TYPE:** [_BASIC_ String Function](BASIC-Statement-and-Function-Types)
+**TYPE:** plusBASIC _v0.21x_ [String Function](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** TRIML$ ( _string_ )
 
 **Action:**  As above but trims whitespace characters from the left end of the string.
+
+<details><summary>Examples:</summary>
 
 TRIML$("   123   ")
 > Returns string `123   `.
@@ -131,10 +135,43 @@ TRIML$("      ")
 ` TRIML$("@@@@@@","@") `
 > Returns string with length 0.
 
-TRIML$("#*#abc#*#","*#")
+` TRIML$("#*#abc#*#","*#") `
 > Returns string `abc#*#`.
-
 
 </details>
 
+***
+# TRIMR$
 
+**TYPE:** plusBASIC _v0.21x_ [String Function](BASIC-Statement-and-Function-Types)
+
+**FORMAT:** TRIMR$ ( _string_ )
+
+**Action:**  As above but trims whitespace characters from the left end of the string.
+
+<details><summary>Examples:</summary>
+
+TRIMR$("   123   ")
+> Returns string `   123`.
+
+TRIMR$("      ")
+> Returns string with length 0.
+
+</details>
+
+**FORMAT:** TRIMR$(_string_,_chars_)
+
+**Action:** As above, but trims the specified characters from the left end of the string.
+
+<details><summary>Examples:</summary>
+
+` TRIMR$("@@@123@@@","@") `
+> Returns string `@@@123`.
+
+` TRIMR$("@@@@@@","@") `
+> Returns string with length 0.
+
+` TRIMR$("#*#abc#*#","*#") `
+> Returns string `#*#abc`.
+
+</details>
