@@ -22,6 +22,9 @@
  - **[STR$()](BASIC-Conversion-Functions#STR) and [VAL()](BASIC-Conversion-Functions#VAL)** - Convert number to and from ASCII string.
  - **[WORD()](BASIC-Conversion-Functions#WORD), [WORD$()](BASIC-Conversion-Functions#WORD-1), and [INT()](BASIC-Conversion-Functions#INT)** - Convert unsigned or unsigned integer to and from two character decimal string.
 
+## Filesystem Statements and Functions
+ - **[DIR](BASIC-Filesystem-Statements)** - Display disk directory.
+
 
 ## Sprite and Tilemap Statements and Functions
  - **[DEF ATTRLIST](BASIC-DEF-ATTRLIST-Statement)** - Create a string list of sprite and/or tile attributes.
