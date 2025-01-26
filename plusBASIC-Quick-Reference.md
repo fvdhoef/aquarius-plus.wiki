@@ -84,20 +84,20 @@
  - **CLEAR CURSOR** - Temporarily remove cursor from screen.
  - **CLOAD {{?}_filename_}|\*_array_** - Load or verify program or load array data from cassette.
  - **CLOSE** - _Not implemented._
- - **[CLS {_fgcolor_,_bgcolor_}](BASIC-Screen-Statements-and-Functions#CLS)** - Clear the text screen.
- - **[CLS COLOR](BASIC-Screen-Statements-and-Functions#CLS-COLOR)** - Fill Color RAM with current or specified foreground and background colors.
+ - **[CLS {_fgcolor_,_bgcolor_}](BASIC-Text-Screen-Statements-and-Functions#CLS)** - Clear the text screen.
+ - **[CLS COLOR](BASIC-Text-Screen-Statements-and-Functions#CLS-COLOR)** - Fill Color RAM with current or specified foreground and background colors.
  - **[COLOR _fgcolor_{,_bgcolor_}](BASIC-COLOR-Statement-and-Function#COLOR)** - Set or get bitmap default color(s).
- - **[COMPARE (*_array_,*_array_)](BASIC-COMPARE-Function#COMPARE)** - Compare the binary contents of two numeric arrays.
- - **[COMPARE ({«!_ext_addr_»|«{@_page_,}_address_»,«!_ext_addr_»|«{@_page_,}_address_»,_length_)](BASIC-COMPARE-Function#COMPARE)** - Compare two blocks of memory.
- - **[COMPARE (_filespec_,_filespec_)](BASIC-COMPARE-Function#COMPARE)** - _Not implemented._
+ - **[COMPARE (*_array_,*_array_)](BASIC-Variable-and-Memory-Statements-and-Functions#COMPARE)** - Compare the binary contents of two numeric arrays.
+ - **[COMPARE ({«!_ext_addr_»|«{@_page_,}_address_»,«!_ext_addr_»|«{@_page_,}_address_»,_length_)](BASIC-Variable-and-Memory-Statements-and-Functions#COMPARE)** - Compare two blocks of memory.
+ - **COMPARE (_filespec_,_filespec_)** - _Not implemented._
  - **[CONT](BASIC-Flow-Control-Statements#CONT)** - Resume program execution after STOP, Ctrl-C/Escape, or error.
- - **[COPY](BASIC-COPY-Statement#COPY)** - Copy text screen to serial printer.
- - **[COPY \*_array_ TO \*array](BASIC-COPY-Statement#COPY)** - Copy contents of one numeric array to another.
- - **[COPY \*_array_ TO «!_ext_addr_»|«{@_page_,}_address_» {FAST}](BASIC-COPY-Statement#COPY)** - Copy numeric array contents to memory.
- - **[COPY «!_ext_addr_»|«{@_page_,}_address_»,_length_ TO «!_ext_addr_»|«{@_page_,}_address_» {FAST}](BASIC-COPY-Statement#COPY)** - Copy bytes from one section of memory to another.
+ - **[COPY](BASIC-Text-Screen-Statements-and-Functions#COPY)** - Copy text screen to serial printer.
+ - **[COPY \*_array_ TO \*array](BASIC-Variable-and-Memory-Statements-and-Functions#COPY)** - Copy contents of one numeric array to another.
+ - **[COPY \*_array_ TO «!_ext_addr_»|«{@_page_,}_address_» {FAST}](BASIC-Variable-and-Memory-Statements-and-Functions#COPY)** - Copy numeric array contents to memory.
+ - **[COPY «!_ext_addr_»|«{@_page_,}_address_»,_length_ TO «!_ext_addr_»|«{@_page_,}_address_» {FAST}](BASIC-Variable-and-Memory-Statements-and-Functions#COPY)** - Copy bytes from one section of memory to another.
  - **COPY «!_ext_addr_»|«{@_page_,}_address_»{,_length(=_} TO \*_array_** - Copy memory to array contents.
  - **COPY «!_ext_addr_»|«@_page_,_address_» TO SCREEN {CHR|ATTR}** - Copy paged memory to screen.
- - **[COPY FILE _filespec_ TO _filespec_](BASIC-COPY-Statement#COPY-FILE)** - Copy file.
+ - **[COPY FILE _filespec_ TO _filespec_](BASIC-Variable-and-Memory-Statements-and-Functions#COPY-FILE)** - Copy file.
  - **COPY SCREEN {CHR|ATTR} TO «!_ext_addr_»|«@_page_,_address_» {FAST}** - Copy screen to paged memory.
  - [z] **[COS(_float_)](BASIC-Math-Functions)** - Return cosine of argument.
  - **CSAVE _filename_|\*_array_** - Save program or array data to cassette.
@@ -185,6 +185,7 @@
  - **[KEY({_keycode_|_string_})](BASIC-KEY-Functions#KEY)** - Check if key is currently pressed.
  - **[LEFT$(_string_,_len_)](BASIC-String-Functions#LEFT)** - Return the first up to _len_ characters of string.
  - **LEN(_string_)** - Return length of string.
+ - **LEN(\*_array_)** - Return total length of array data.
  - **\{LET} _var_=_expression_** - Define and assigns value to variable.
  - **LINE {(_x1_,_y1_)}-(_x2_,_y2_){,{_color_}{,B{F}}}}** - _Not implemented._
  - **LINEH _x_,_y1_,_y2_** - _Not implemented._
@@ -300,7 +301,7 @@
  - **SAVE SCREEN CHR _filespec_** - _Not implemented_
  - **SAVE TILEMAP _filespec_** - _Save tile map to file.
  - **SAVE TILESET _tileno_,_tilecount_,_filespec_** - Save tile definitions to disk.
- - **[SCREEN {_text_mode_},{_gfx_mode_},{_sprites_},{_priority_},{_remap_}](BASIC-Screen-Statements-and-Functions#SCREEN)** - Set screen mode.
+ - **[SCREEN {_text_mode_},{_gfx_mode_},{_sprites_},{_priority_},{_remap_}](BASIC-Text-Screen-Statements-and-Functions#SCREEN)** - Set screen mode.
  - **SCROLL BITMAP** - Not implemented.
  - **SCROLL SCREEN** - Not implemented.
  - **SET BIT** - _Not implemented_
