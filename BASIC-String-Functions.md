@@ -205,3 +205,73 @@ TRIMR$("#*#abc#*#","*#")
 > Returns string `#*#abc`.
 
 </details>
+
+***
+# FILEDIR$
+
+**TYPE:** plusBASIC _v0.21i_ [String Function](BASIC-Statement-and-Function-Types)
+
+**FORMAT:** FILEDIR$ ( _filespec_ )
+
+**Action:** Returns the directory portion of a file specification.
+ - _filespec_ is a string containing the file specification.
+ - Returns an empty string if the filespec does not contain directory name(s),
+
+<details><summary>Examples:</summary>
+
+```
+FILEDIR$("file.ext")
+```
+> Returns string with length 0.
+
+```
+FILEDIR$("/no_ext")
+```
+> Returns `/`
+
+```
+FILEDIR$("/a/b/file.tmp")
+```
+> Returns `/a/b/`
+
+```
+FILEDIR$("a/")
+```
+> Returns `a/`
+
+</details> 
+
+***
+# FILEEXT$
+
+**TYPE:** plusBASIC _v0.21i_ [String Function](BASIC-Statement-and-Function-Types)
+
+**FORMAT:** FILEDIR$ ( _filespec_ )
+
+**Action:** Returns the extension portion of a filename.
+ - _filespec_ is a string containing the filename.
+ - Returns an empty string if the filename does not contain and extension.
+
+<details><summary>Examples:</summary>
+
+```
+FILEEXT$("file.ext")
+```
+> Returns string with length 0.
+
+```
+FILEEXT$("no_ext")
+```
+> Returns string with length 0.
+
+```
+FILEEXT$("/a/b/file.tmp")
+```
+> Returns `.tmp`
+
+```
+FILEEXT$("a/")
+```
+> Returns string with length 0.
+
+</details> 
