@@ -42,7 +42,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :green_circle: **[CD](BASIC-CD-Statement#cd)** - Change directory, or display current directory.
  - :green_circle: **[CD$](BASIC-CD-Statement#cd-1)** - Return a string containing the current directory.
  - :green_circle: **[CHR$()](BASIC-CHR$-Function)** - Convert ASCII value to string.
- - **[CLEAR](BASIC-CLEAR-Statement)** - Clear BASIC workspace or array data.
+ - :green_circle: **[CLEAR](BASIC-CLEAR-Statement)** - Clear BASIC workspace or array data.
  - :warning: **CLEAR BITMAP** - Clear bloxel or bitmap screens.
  - :warning: **CLEAR CURSOR** - Temporarily remove cursor from screen.
  - **[CLOAD](BASIC-CLOAD-Statement) and CSAVE** - Load, verify or save program or load array data from or to cassette.
