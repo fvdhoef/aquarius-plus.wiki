@@ -30,7 +30,7 @@
  - **[DEF SPRITE](BASIC-DEF-SPRITE-Statement), [SET SPRITE](BASIC-SETSPRITE-Statement) and [GETSPRITE$](BASIC-GETSPRITE$-Function)** - Create a sprite definition and set and return sprite properties.
  - **[SET TILE](BASIC-SET-TILE-Statement) and [GETTILE$](BASIC-GETTILE$-Function)** - Write and read tile definition to and from Video RAM.
  - **[FILL TILEMAP](BASIC-FILL-TILEMAP-Statement)** - Fill tilemap with specified tile, attributes and palette.
- - **[GET TILEMAP](BASIC-GET-TILEMAP-Statement) [PUT TILEMAP](BASIC-PUT-TILEMAP-Statement)** - Copy clip from array or string variable from and to tilemap.
+ - **[GET TILEMAP](BASIC-GET-TILEMAP-Statement) and [PUT TILEMAP](BASIC-PUT-TILEMAP-Statement)** - Copy clip from array or string variable from and to tilemap.
  - **[SET TILEMAP](BASIC-SET-TILEMAP-Statement) and TILEMAP()** - Set and return tilemap cell contents.
  - **[SET TILEMAP OFFSET](BASIC-SET-TILEMAP-Statement), TILEMAPX, and TILEMAPY** - Set and return tilemap scroll position.
  - **TILEOFFSET and TILEOFFSET()** - Return first available tile index.
