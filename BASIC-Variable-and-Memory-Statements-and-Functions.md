@@ -30,7 +30,6 @@ _plusBASIC v0.22v enhancement_
 
 **TYPE:** [plusBASIC system statement](BASIC-Statement-and-Function-Types)
 
-
 **FORMAT:** CLEAR _array_list_
 
 **Action:** Clears the data in the specified array(s)
@@ -38,6 +37,43 @@ _plusBASIC v0.22v enhancement_
   - All the bytes in the array data are set to 0, setting all elements of a numeric array to 0, and all elements of a string array to "".
   - A garbge collection is done when a string array is specfied.
 
+***
+# COPY
+
+**TYPE:** [_plusBASIC_ Memory Statement](BASIC-Statement-and-Function-Types)
+
+**FORMAT:** COPY _source_ , _length_ TO _destination_
+
+**Action:** Copies bytes from one part of main memory to another.
+ - _source_ is the address to start copying from, in any of the following formats:
+   - **_address_** to copy from main memory.
+   - **@ _page_ , _offset_** to copy from paged memory.
+   - **! _ext_addr_** to copy from extended memory.
+ - *length* is the number of bytes to copy.
+ - *destination* is the address to copy to, in any of the following formats:
+   - **_address_** to copy to main memory.
+   - **@ _page_ , _offset_** to copy to paged memory.
+   - **! _ext_addr_** to copy to extended memory.
+ - Different formats may be used for _source_ and _destination_.
+ - If the blocks of memory overlap, COPY will handle it correctly.
+
+**Advanced:** Main memory to main memory copy uses the LDIR or LDDR machine language instruction, making it faster than copies to and from paged memory.
+
+<details><summary>Examples:</summary>
+
+` COPY $3000,1000 TO $8000 `
+> Copies screen RAM to main memory addresses 32768 through 33667.
+
+` COPY 36,$F800,2048 TO $3000 `
+
+` COPY @20,$2000,1000 TO @37,$2000 `
+
+> Copies the 1bpp bitmap color RAM to the video RAM buffer.
+
+</details>
+
+
+</details>
 
 # LEN
 
