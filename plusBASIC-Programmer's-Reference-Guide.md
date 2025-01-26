@@ -46,7 +46,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[CLOAD](BASIC-CLOAD-Statement) and CSAVE** - Load, verify or save program or load array data from or to cassette.
  - :orange_circle: **[CLS](BASIC-Screen-Statements-and-Functions)** - Clear the text screen.
  - **[COLOR](BASIC-COLOR-Statement-and-Function)** - Set or return default bitmap colors.
- - **[COMPARE()](BASIC-COMPARE-Function)** - Compare numeric arrays or blocks of memory.
+ - :green_circle: **[COMPARE()](BASIC-COMPARE-Function)** - Compare numeric arrays or blocks of memory.
  - **[CONT](BASIC-Flow-Control-Statements#cont)** - Resume program execution after STOP, Ctrl-C/Escape, or error.
  - :green_circle: **[COPY](BASIC-COPY-Statement)** - Copy text screen to serial printer or memory, or bytes from one block of memory to another.
  - **[COS()](BASIC-Math-Functions#cos)** - Return cosine of argument.
