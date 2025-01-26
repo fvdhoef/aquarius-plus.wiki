@@ -23,9 +23,9 @@
  - **[WORD()](BASIC-Conversion-Functions#WORD), [WORD$()](BASIC-Conversion-Functions#WORD-1), and [INT()](BASIC-Conversion-Functions#INT)** - Convert unsigned or unsigned integer to and from two character decimal string.
 
 ## Variable, Array, and Memory Statements and Functions
- - **[CLEAR](BASIC-Variable-and-Array-Statements-and-Functions#CLEAR)** - Clear BASIC workspace or array data.
- - **[COPY](BASIC-Variable-and-Array-Statements-and-Functions#COPY)** - Copy bytes from one block of memory to another.
- - **[LEN()](BASIC-Variable-and-Array-Statements-and-Functions#LEN)** - Return length of string or array.
+ - **[CLEAR](BASIC-Variable-and-Memory-Statements-and-Functions#CLEAR)** - Clear BASIC workspace or array data.
+ - **[COPY](BASIC-Variable-and-Memory-Statements-and-Functions#COPY)** - Copy bytes from one block of memory to another.
+ - **[LEN()](BASIC-Variable-and-Memory-Statements-and-Functions#LEN)** - Return length of string or array.
 
 ## Text Screen Statements and Functions
  - **[COPY](BASIC-Text-Screen-Statements-and-Function#COPY)** - Copy text screen to serial printer or to and from paged memory.
