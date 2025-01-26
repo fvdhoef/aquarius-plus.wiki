@@ -22,24 +22,26 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
 
 :orange_circle: marks functions and statements that have had stubs created, but requires documentation.
 
+:green_circle: entry migrated to [Table of Contents](https://github.com/fvdhoef/aquarius-plus/wiki/plusBASIC-Programmer's-Reference-TOC)
+
 :x: denotes functions and statements that have not yet been implemented.  
 ***PLEASE NOTE THESE HAVE BEEN MOVED TO THE END OF THE LIST***
 
- - **[ABS()](BASIC-Math-Functions#abs)** - Return absolute value of expression.
+ - :green_circle: **[ABS()](BASIC-Math-Functions#abs)** - Return absolute value of expression.
  - **[AND](BASIC-AND-Operator)** - Bitwise AND _or_ logical AND operator.
  - **[APPEND](BASIC-SAVE-and-APPEND-Statements)** - Append memory or string to a file.
  - **[ARGS](BASIC-ARGS-Statements-and-Functions#args)** - Get the number of arguments to RUN or GOSUB.
  - **[ARGS](BASIC-ARGS-Statements-and-Functions#args-1)** - Pass arguments to RUN or GOSUB.
  - **[ARGS$()](BASIC-ARGS-Statements-and-Functions#args-2)** - Get argument string at index.
- - **[ASC()](BASIC-Conversion-Functions#ASC)** - Convert string to ASCII code.
- - **[ASC$()](BASIC-Conversion-Functions#ASC-1)** - Convert hex_string to an ASCII string.
- - **[ATN()](BASIC-Math-Functions#ATN)** - Return arctangent of argument.
+ - :green_circle: **[ASC()](BASIC-Conversion-Functions#ASC)** - Convert string to ASCII code.
+ - :green_circle: **[ASC$()](BASIC-Conversion-Functions#ASC-1)** - Convert hex_string to an ASCII string.
+ - :green_circle: **[ATN()](BASIC-Math-Functions#ATN)** - Return arctangent of argument.
  - :warning: **BIT** - Return status of bit in integer.
  - **[BYTE()](BASIC-Conversion-Functions#BYTE)** - Convert character in string to signed byte.
  - **[CALL](BASIC-CALL-Statement)** - Execute machine language routine at address, optionally passing arguments into the associated registers.
- - **[CD](BASIC-CD-Statement#cd)** - Change directory, or display current directory.
- - **[CD$](BASIC-CD-Statement#cd-1)** - Return a string containing the current directory.
- - **[CHR$()](BASIC-CHR$-Function)** - Convert ASCII value to string.
+ - :green_circle: **[CD](BASIC-CD-Statement#cd)** - Change directory, or display current directory.
+ - :green_circle: **[CD$](BASIC-CD-Statement#cd-1)** - Return a string containing the current directory.
+ - :green_circle: **[CHR$()](BASIC-CHR$-Function)** - Convert ASCII value to string.
  - **[CLEAR](BASIC-CLEAR-Statement)** - Clear BASIC workspace or array data.
  - :warning: **CLEAR BITMAP** - Clear bloxel or bitmap screens.
  - :warning: **CLEAR CURSOR** - Temporarily remove cursor from screen.
@@ -62,11 +64,11 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[DEF TILELIST](BASIC-DEF-TILELIST-Statement)** - Create a string list of palatte indexes.
  - :orange_circle: **[DEF USR and DEF USRINT](BASIC-System-Statements-and-Functions)** - Set USR() and user interrupt routine addresses.
  - **[DIM](BASIC-DIM-Statement)** - Create and allocates one or more arrays.
- - **[DIR](BASIC-DIR-Statement)** - Display disk directory.
+ - :green_circle: **[DIR](BASIC-DIR-Statement)** - Display disk directory.
  - **[END](BASIC-Flow-Control-Statements#end)** - Terminate program execution.
  - :warning: **ERASE** - Remove array from memory.
  - :warning: **EVAL()** - Evaluate expression in string.
- - **[EXP()](BASIC-Math-Functions#exp)** - Return argument to the power of mathematical constant _e_.
+ - :green_circle: **[EXP()](BASIC-Math-Functions#exp)** - Return argument to the power of mathematical constant _e_.
  - :warning: **FILEDIR$() and FILEEXT$()** - Extract path or extension from filespec.
  - :warning: **FILL BYTE** - Fill block of memory with byte.
  - :warning: **FILL WORD** - Fill block of memory with two-byte integer.
@@ -91,12 +93,12 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :warning: **INDEX(), INMEM(), and INSTR()** - Search for string in array, memory, or string.
  - :warning: **INKEY and INKEY$** - Return most recently pressed key as integer or string.
  - **[INPUT](BASIC-INPUT-Statement)** - Prompt for keyboard input and assigns entries to variables.
- - **[INT()](BASIC-Math-Functions#INT)** - Return expression rounded down to nearest integer.
+ - :green_circle: **[INT()](BASIC-Math-Functions#INT)** - Return expression rounded down to nearest integer.
  - :warning: **JOIN** - Join strings into a string array.
  - **[JOY()](BASIC-JOY-Function)** - Read one or both game controllers.
  - :orange_circle: **[JOY$()](BASIC-JOY-Function)** - Read X-box controller.
  - **[KEY()](BASIC-KEY-Functions#KEY)** - Check if key is currently pressed.
- - **[LEFT$()](BASIC-String-Functions#LEFT)** - Return or replace substring.
+ - :green_circle: **[LEFT$()](BASIC-String-Functions#LEFT)** - Return or replace substring.
  - **[LEN()](BASIC-LEN-Function)** - Return length of string.
  - **[LET](BASIC-LET-Statement)** - Define and assigns value to variable.
  - **[LIST](BASIC-LIST-Statements-and-Functions#LIST)** - Print program lines to screen.
@@ -112,10 +114,10 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :warning: **LOAD SCREEN** - Load text screen, character matrix, or color matrix from file.
  - :warning: **LOAD TILEMAP** - Loads timemap file into RAM.
  - **[LOCATE](BASIC-LOCATE-Statement)** - Move text cursor to specified position.
- - **[LOG()](BASIC-Math-Functions#log)** - Return natural logarithm of argument.
+ - :green_circle: **[LOG()](BASIC-Math-Functions#log)** - Return natural logarithm of argument.
  - :warning: **LOOP TRACK** - Play specified or previously loaded track repeatedly.
  - :warning: **LPOS** - Return current column position of printer.
- - **[MID$()](BASIC-String-Functions#MID)** - Return or replace substring.
+ - :green_circle: **[MID$()](BASIC-String-Functions#MID)** - Return or replace substring.
  - :warning: **MKDIR** - Create directory.
  - **[MOUSEX](BASIC-MOUSE-Functions#MOUSEX), [MOUSEY](BASIC-MOUSE-Functions#MOUSEY), [MOUSEB](BASIC-MOUSE-Functions#MOUSEB), and [MOUSEW](BASIC-MOUSE-Functions#MOUSEW)** - Return mouse x-position, y-position, button status, and wheel delta.
  - **[NEW](BASIC-NEW-Command)** - Delete program and clears all variables.
@@ -152,7 +154,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **RESUME TRACK** - Resume playing paused track.
  - **[RGB()](BASIC-RGB-Functions#RGB) and [RGB$()](BASIC-RGB-Functions#RGB-1)** - Return integer or string representing a single palette entry.
  - **[RIGHT$()](BASIC-String-Functions#RIGHT)** - Return or replace substring.
- - **[RND()](BASIC-Math-Functions#RND)** - Return new or previous psuedo-random number or seeds the random number generator.
+ - :green_circle: **[RND()](BASIC-Math-Functions#RND)** - Return new or previous psuedo-random number or seeds the random number generator.
  - **[RUN](BASIC-RUN-Command)** - Execute current basic program or load and execute program, cartridge image, or FPGA core.
  - **[SAVE](BASIC-SAVE-and-APPEND-Statements)** - Write BASIC program, memory, or array data to file.
  - :warning: **SAVE BITMAP** - Save bitmap screen data from Video RAM to file.
@@ -173,21 +175,21 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[SET TILE](BASIC-SET-TILE-Statement)** - Write tile definition video RAM.
  - **[SET TILEMAP and SET TILEMAP OFFSET](BASIC-SET-TILEMAP-Statement)** - Set tilemap cell attributes or scroll tilemap.
  - :orange_circle: **[SET USRINT](BASIC-System-Statements-and-Functions#SET-USRINT)** -Enable or disable and user interrupt routine addresses.
- - **[SGN()](BASIC-Math-Functions#sgn)** - Return signum of expression.
- - **[SIN()](BASIC-Math-Functions#sin)** - Return sine of argument.
+ - :green_circle: **[SGN()](BASIC-Math-Functions#sgn)** - Return signum of expression.
+ - :green_circle: **[SIN()](BASIC-Math-Functions#sin)** - Return sine of argument.
  - :warning: **SOUND ()** - Generate a tone through the television speaker.
  - **[SPC()](BASIC-SPC-Function)** - Output a number of space characters.
  - :warning: **SPLIT** - Split delimited string into string array elements..
- - **[SQR()](BASIC-Math-Functions#sqr)** - Return square root of argument.
+ - :green_circle: **[SQR()](BASIC-Math-Functions#sqr)** - Return square root of argument.
  - :warning: **STASH SCREEN, RESTORE SCREEN, and SWAP SCREEN** - Copy current text screen to or from or swap with respective screen buffer.
  - **[STOP](BASIC-Flow-Control-Statements#stop)** - Interrupt program execution.
  - :warning: **STOP TRACK** - Stop currently playing track.
- - **[STR$()](BASIC-Conversion-Functions#STR)** - Convert floating point number to ASCII string.
- - **[STRING$()](BASIC-STRING-Function)** - Create string of repeated character.
+ - :green_circle: **[STR$()](BASIC-Conversion-Functions#STR)** - Convert floating point number to ASCII string.
+ - :green_circle: **[STRING$()](BASIC-STRING-Function)** - Create string of repeated character.
  - :warning: **STRPTR()** - Return address of text for string variable.
  - :warning: **SWAP VARS** - Swap contents of two variables.
  - **[TAB()](BASIC-TAB-Function)** - Moves cursor to a relative position on screen.
- - **[TAN()](BASIC-Math-Functions#tan)** - Return tangent of argument in radians.
+ - :green_circle: **[TAN()](BASIC-Math-Functions#tan)** - Return tangent of argument in radians.
  - :orange_circle: **[TILEMAP(), TILEMAPX TILEMAPY, TILEOFFSET, and TILEOFFSET](BASIC-TILEMAP-Functions)** - Return tilemap cell properties, X-offset or Y-offset of tilemap, or first available tile.
  - **[TIME$](BASIC-DATE-and-TIME-Functions)** - Return the current time.
  - **[TIMER](BASIC-TIMER-Function)** - Set and start jiffy timer or return timer count.
@@ -196,7 +198,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :warning: **TRON and TROFF** - Enable or disable line number tracing.
  - **[USE CHRSET, GETCHRSET, LOAD CHRSET, and SAVE CHRSET](BASIC-CHRSET-and-CHRDEF-Statements)** - Load character, acivate and query current character set.
  - **[USR()](BASIC-USR-Function)** - Call user-defined machine language routine passing argument and returning result.
- - **[VAL()](BASIC-Conversion-Functions#VAL)** - Convert ASCII string to floating point number.
+ - :green_circle: **[VAL()](BASIC-Conversion-Functions#VAL)** - Convert ASCII string to floating point number.
  - :warning: **VARPTR()** - Return address of variable, array element, or array
  - :warning: **VER() and VER$()** - Return System or plusBASIC version as integer or printable string.
 
