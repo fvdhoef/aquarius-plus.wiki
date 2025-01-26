@@ -27,6 +27,9 @@
  - **[COPY](BASIC-COPY-Statement)** - Copy bytes from one block of memory to another.
  - **[LEN()](BASIC-Variable-and-Array-Statements-and-Functions#LEN)** - Return length of string or array.
 
+## Text Screen Statements and Functions
+ - **[COPY](BASIC-Text-Screen-Statements-and-Function#COPY)** - Copy text screen to serial printer or to and from paged memory.
+
 ## Filesystem Statements and Functions
  - **[DIR](BASIC-Filesystem-Statements-and-Functions)** - Display disk directory.
 
