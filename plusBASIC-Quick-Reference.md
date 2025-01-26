@@ -74,8 +74,8 @@
  - **[BYTE(_string_{,_pos_})](BASIC-Conversion-Functions#BYTE)** - Return signed byte value of specified character in _string_.
  - **[CALL _address_ {ARGS _hl_,_de_,_bc_,_a_}](BASIC-CALL-Statement#CALL)** - Executes machine language routine at address, optionally passing arguments into the associated registers.
  - **CALL MODULE** - _Proposed enhancement._
- - **CD {_dirname_}** - Display current path or change directory.
- - **CD$** - Return current path.
+ - **[CD {_dirname_}](BASIC-Filesystem-Statements-and-Functions#CD)** - Display current path or change directory.
+ - **[CD$](BASIC-Filesystem-Statements-and-Functions#CD-1)** - Return current path.
  - **[CHR$(_byte_)](BASIC-Conversion-Functions#CHR)** - Convert ASCII value to string.
  - **CIRCLE (_x_,_y_),_radius_{,{_color_}{,{_start_},{_end_}{,_aspect_}}}** - _Not implemented._
  - **[CLEAR {_integer_{,_address_}}](BASIC-CLEAR-Statement#CLEAR)** - Clear all variables, optionally allocating string text space and top of BASIC RAM.
@@ -99,7 +99,7 @@
  - **COPY «!_ext_addr_»|«@_page_,_address_» TO SCREEN {CHR|ATTR}** - Copy paged memory to screen.
  - **[COPY FILE _filespec_ TO _filespec_](BASIC-COPY-Statement#COPY-FILE)** - Copy file.
  - **COPY SCREEN {CHR|ATTR} TO «!_ext_addr_»|«@_page_,_address_» {FAST}** - Copy screen to paged memory.
- - **[COS(_float_)](BASIC-Math-Functions#COS)** - Return cosine of argument.
+ - [z] **[COS(_float_)](BASIC-Math-Functions)** - Return cosine of argument.
  - **CSAVE _filename_|\*_array_** - Save program or array data to cassette.
  - **[DATA _literal_{,...}](BASIC-DATA-Statement#DATA)** - Define data for `READ` statement.
  - **[DATE$](BASIC-DATE-and-TIME-Functions#DATE)** - Return the current date.
@@ -117,12 +117,12 @@
  - **[DEF TILELIST _strvar_=_tileno_,...](BASIC-DEF-TILELIST-Statement#DEF-TILELIST)** - Create a string list of tile indexes.
  - **[DEF USR=_address_](BASIC-System-Statements-and-Functions#DEF-USR)** - Set USR() machine language routine address.
  - **[DEF USRINT=_address_](BASIC-System-Statements-and-Functions#DEF-USRINT)** - Set user interupt machine language routine address.
- - **DEL _filespec_** - Delete file or directory.
+ - **[DEL _filespec_](BASIC-Filesystem-Statements-and-Functions#DEL)** - Delete file or directory.
  - **[DIM _array_(_dim_{,...}),...](BASIC-DIM-Statement#DIM)** - Create and allocate one or more arrays.
  - **[DIM _array_(_dim_{,...})=expr,...](BASIC-DIM-Statement#DIM)** - Create and populate array.
  - **[DIM(\*_array_)](BASIC-DIM-Statement#DIM)** - Return number of dimensions in array.
  - **[DIM(\*_array_,_dim_)](BASIC-DIM-Statement#DIM)** - Return size of array dimension.
- - **DIR {_dirspec_}** - Display disk directory.
+ - **[DIR {_dirspec_}](BASIC-Filesystem-Statements-and-Functions#DIR)** - Display disk directory.
  - **[DOKE {«!_ext_addr_»|«@_page_,_address_»,_integer_{;...}](BASIC-POKE-and-DOKE-Statements#DOKE)** - Write one or more integers to memory.
  - **DRAW _command_string_** - _Not implemented._
  - **DRAW TEXT (_col_,_row)_),_string_** - _Not implemented._
@@ -132,12 +132,12 @@
  - **ERASE _\*array_{,_\*array_...}** - Delete arrays.
  - **EVAL(_string_)** - Evaluate expression in string.
  - **EXP(_float_)** - Return argument to the power of mathematical constant _e_.
- - **FILEDATETIME$(_filespec_)** - Return file timestamp.
- - **FILEATTR(_filespec_)** - Return file attribute byte.
- - **FILEDIR$(_filespec_)** - Extract path from filespec. 
- - **FILEEXT$(_filespec_)** - Extract extension from filespec.
- - **FILELEN(_filespec_)** - Return file length.
- - **FILESTATUS$(_filespec_)** - Return file information as binary string.
+ - **[FILEDATETIME$(_filespec_)](BASIC-Filesystem-Statements-and-Functions#FILEDATETIME)** - Return file timestamp.
+ - **[FILEATTR(_filespec_)](BASIC-Filesystem-Statements-and-Functions#FILEATTR)** - Return file attribute byte.
+ - **[FILEDIR$(_filespec_)](BASIC-Filesystem-Statements-and-Functions#FILEDIR)** - Extract path from filespec. 
+ - **[FILEEXT$(_filespec_)](BASIC-Filesystem-Statements-and-Functions#FILEEXT)** - Extract extension from filespec.
+ - **[FILELEN(_filespec_)](BASIC-Filesystem-Statements-and-Functions#FILELEN)** - Return file length.
+ - **[FILESTATUS$(_filespec_)](BASIC-Filesystem-Statements-and-Functions#FILESTATUS)** - Return file information as binary string.
  - **FILL BYTES {@_page_},_address_,_oount_,_byte_** - Fill block of memory with byte.
  - **FILL WORDS {@_page_},_address_,_oount_,_integer_** - Fill block of memory with integer.
  - **FILL BITMAP {BYTES _byte_} {COLOR _fgcolor_, _bgcolor_}** - Fill bitmap and/or colormap with byte and/or color(s).
@@ -227,7 +227,7 @@
  - **MENU** - _Not implemented._
  - **[MID$(_string_,_start_{,_len_})](BASIC-String-Functions#MID)** - Return first up to _len_ or all remaining characters starting at character _start_ of string.
  - **MID$(_strvar_,_start__{,_len_})=_string_** - Replace text in string variable.
- - **MKDIR _dirname_** - Create directory.
+ - **[MKDIR _dirname_](BASIC-Filesystem-Statements-and-Functions#MKDIR)** - Create directory.
  - **[MOUSEB](BASIC-MOUSE-Functions#MOUSEB)** - Return mouse button state.
  - **[MOUSEW](BASIC-MOUSE-Functions#MOUSEW)** - Return mouse wheel delta.
  - **[MOUSEX](BASIC-MOUSE-Functions#MOUSEX)** - Return mouse x-position.
@@ -360,8 +360,8 @@
  - **[TRACKSPEED](BASIC-TRACK-Statements#TRACKSPEED)** - Return tracker playback speed in Hertz.
  - **[TRACKSTATUS](BASIC-TRACK-Statements#TRACKSTATUS)** - Return -1 if track is playing, else 0.
  - **[TRIM$(_string_{,_string_})](BASIC-String-Functions#TRIM)** - Remove characters from both ends of string.
- - **TRIMDIR$(_filespec_)** - Remove path from filespec.
- - **TRIMEXT$(_filespec_)** - Remove extension from filespec.
+ - **[TRIMDIR$(_filespec_)](BASIC-Filesystem-Statements-and-Functions#TRIMDIR)** - Remove path from filespec.
+ - **[TRIMEXT$(_filespec_)](BASIC-Filesystem-Statements-and-Functions#TRIMEXT)** - Remove extension from filespec.
  - **[TRIML$(_string_{,_string_})](BASIC-String-Functions#TRIML)** - Remove characters from left end of string.
  - **[TRIMR$(_string_{,_string_})](BASIC-String-Functions#TRIMR)** - Remove characters from right end of string.
  - **TRON** - Enable line tracing.
