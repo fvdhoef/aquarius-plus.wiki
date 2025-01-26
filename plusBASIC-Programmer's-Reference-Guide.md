@@ -16,8 +16,6 @@
 
 Note:  This is a work in progress.  Please mind the dust while we flesh out these reference materials.
 
-**See also: [plusBASIC Programmer's Reference Guide - Table of Contents](https://github.com/fvdhoef/aquarius-plus/wiki/plusBASIC-Programmer's-Reference-TOC)**
-
 :warning: denotes functions and statements that require detailed documentation created.
 
 :orange_circle: marks functions and statements that have had stubs created, but requires documentation.
