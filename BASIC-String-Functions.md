@@ -4,8 +4,7 @@
 
 **FORMAT:** LEFT$(_string_,_integer_)
 
-**Action:** 
-Returns a string comprised of the leftmost _integer_ characters of the _string_. The integer argument value must be in the range 0 to 255. If the integer is greater than the length of the string, the entire string will be returned. If an _integer_ value of zero is used,
+**Action:** Returns a string comprised of the leftmost _integer_ characters of the _string_. The integer argument value must be in the range 0 to 255. If the integer is greater than the length of the string, the entire string will be returned. If an _integer_ value of zero is used,
 then a null string (of zero length) is returned.
 
 <details><summary>Examples:</summary>
@@ -78,10 +77,15 @@ Computer
 
 <details><summary>Examples:</summary>
 
-` TRIM$("   123   ") `
-> Returns string `123`.
+```
+TRIM$("   123   ")
+```
+> Returns string `123`
 
-` TRIM$("      ") `
+
+```
+TRIM$("      ")
+```
 > Returns string with length 0.
 
 </details>
@@ -93,13 +97,19 @@ Computer
 
 <details><summary>Examples:</summary>
 
-` TRIM$("@@@123@@@","@") `
+```
+TRIM$("@@@123@@@","@") 
+```
 > Returns string `123`.
 
-` TRIM$("@@@@@@","@") `
+```
+TRIM$("@@@@@@","@") 
+```
 > Returns string with length 0.
 
+```
 TRIM$("#*#abc#*#","*#")
+```
 > Returns string `abc`.
 
 </details>
@@ -115,10 +125,14 @@ TRIM$("#*#abc#*#","*#")
 
 <details><summary>Examples:</summary>
 
-TRIML$("   123   ")
+```
+PRINT TRIML$("   123   ");"x" `
+```
 > Returns string `123   `.
 
+```
 TRIML$("      ")
+```
 > Returns string with length 0.
 
 </details>
@@ -129,13 +143,19 @@ TRIML$("      ")
 
 <details><summary>Examples:</summary>
 
-` TRIML$("@@@123@@@","@") `
+```
+TRIML$("@@@123@@@","@") 
+```
 > Returns string `123@@@`.
 
-` TRIML$("@@@@@@","@") `
+```
+TRIML$("@@@@@@","@")
+```
 > Returns string with length 0.
 
-` TRIML$("#*#abc#*#","*#") `
+```
+TRIML$("#*#abc#*#","*#")
+```
 > Returns string `abc#*#`.
 
 </details>
@@ -151,10 +171,14 @@ TRIML$("      ")
 
 <details><summary>Examples:</summary>
 
+```
 TRIMR$("   123   ")
+```
 > Returns string `   123`.
 
+```
 TRIMR$("      ")
+```
 > Returns string with length 0.
 
 </details>
@@ -163,15 +187,21 @@ TRIMR$("      ")
 
 **Action:** As above, but trims the specified characters from the left end of the string.
 
-<details><summary>Examples:</summary>
+<details><summary></summary>
 
-` TRIMR$("@@@123@@@","@") `
+```
+ TRIMR$("@@@123@@@","@")
+```
 > Returns string `@@@123`.
 
-` TRIMR$("@@@@@@","@") `
+```
+TRIMR$("@@@@@@","@")
+```
 > Returns string with length 0.
 
-` TRIMR$("#*#abc#*#","*#") `
+`''
+TRIMR$("#*#abc#*#","*#")
+'''
 > Returns string `#*#abc`.
 
 </details>
