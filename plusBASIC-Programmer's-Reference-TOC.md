@@ -22,6 +22,9 @@
  - **[STR$()](BASIC-Conversion-Functions#STR) and [VAL()](BASIC-Conversion-Functions#VAL)** - Convert number to and from ASCII string.
  - **[WORD()](BASIC-Conversion-Functions#WORD), [WORD$()](BASIC-Conversion-Functions#WORD-1), and [INT()](BASIC-Conversion-Functions#INT)** - Convert unsigned or unsigned integer to and from two character decimal string.
 
+## Variable and Memory Statements and Functions
+ - **[LEN()](BASIC-Variable-and-Array-Statements-and-Functions#LEN)** - Return length of string or array.
+
 ## Filesystem Statements and Functions
  - **[DIR](BASIC-Filesystem-Statements-and-Functions)** - Display disk directory.
 
