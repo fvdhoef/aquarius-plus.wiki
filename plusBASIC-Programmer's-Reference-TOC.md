@@ -24,6 +24,7 @@
 
 ## Variable, Array, and Memory Statements and Functions
  - **[CLEAR](BASIC-Variable-and-Memory-Statements-and-Functions#CLEAR)** - Clear BASIC workspace or array data.
+ - **[COMPARE](BASIC-Variable-and-Memory-Statements-and-Functions#COMPARE)** - Compare numeric arrays or sections of memory.
  - **[COPY](BASIC-Variable-and-Memory-Statements-and-Functions#COPY)** - Copy bytes from one block of memory to another.
  - **[LEN()](BASIC-Variable-and-Memory-Statements-and-Functions#LEN)** - Return length of string or array.
 
