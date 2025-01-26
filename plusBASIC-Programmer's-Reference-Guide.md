@@ -99,7 +99,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :orange_circle: **[JOY$()](BASIC-JOY-Function)** - Read X-box controller.
  - **[KEY()](BASIC-KEY-Functions#KEY)** - Check if key is currently pressed.
  - :green_circle: **[LEFT$()](BASIC-String-Functions#LEFT)** - Return or replace substring.
- - **[LEN()](BASIC-LEN-Function)** - Return length of string.
+ - :green_circle: **[LEN()](BASIC-LEN-Function)** - Return length of string.
  - **[LET](BASIC-LET-Statement)** - Define and assigns value to variable.
  - **[LIST](BASIC-LIST-Statements-and-Functions#LIST)** - Print program lines to screen.
  - :orange_circle: **[LIST$()](BASIC-LIST-Statements-and-Functions#LIST-1)** - Detokenize program line.
