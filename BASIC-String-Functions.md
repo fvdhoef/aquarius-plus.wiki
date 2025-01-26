@@ -187,7 +187,7 @@ TRIMR$("      ")
 
 **Action:** As above, but trims the specified characters from the left end of the string.
 
-<details><summary></summary>
+<details><summary>Examples:</summary>
 
 ```
  TRIMR$("@@@123@@@","@")
