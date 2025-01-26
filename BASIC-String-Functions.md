@@ -227,17 +227,17 @@ FILEDIR$("file.ext")
 ```
 FILEDIR$("/no_ext")
 ```
-> Returns `/`
+> Returns string `/`
 
 ```
 FILEDIR$("/a/b/file.tmp")
 ```
-> Returns `/a/b/`
+> Returns string `/a/b/`
 
 ```
 FILEDIR$("a/")
 ```
-> Returns `a/`
+> Returns string `a/`
 
 </details> 
 
@@ -257,7 +257,7 @@ FILEDIR$("a/")
 ```
 FILEEXT$("file.ext")
 ```
-> Returns string with length 0.
+> Returns string `ext`
 
 ```
 FILEEXT$("no_ext")
@@ -267,10 +267,80 @@ FILEEXT$("no_ext")
 ```
 FILEEXT$("/a/b/file.tmp")
 ```
-> Returns `.tmp`
+> Returns string `tmp`
 
 ```
 FILEEXT$("a/")
+```
+> Returns string with length 0.
+
+</details> 
+
+***
+# TRIMDIR$
+
+**TYPE:** plusBASIC _v0.21i_ [String Function](BASIC-Statement-and-Function-Types)
+
+**FORMAT:** TRIMDIR$ ( _filespec_ )
+
+**Action:** Returns a file specification with the directory portion removed.
+ - _filespec_ is a string containing the file specification.
+ - Returns an empty string if _filespec_ contains only directory name(s).
+
+<details><summary>Examples:</summary>
+
+```
+TIMRDIR$("file.ext")
+```
+> Returns string `file.ext`
+
+```
+TRIMDIR$("/no_ext")
+```
+> Returns string `no_ext`
+
+```
+TRIMDIR$("/a/b/file.tmp")
+```
+> Returns string `file.tmp`
+
+```
+TRIMDIR$("a/")
+```
+> Returns string with length 0.
+
+</details> 
+
+***
+# TRIMEXT$
+
+**TYPE:** plusBASIC _v0.21i_ [String Function](BASIC-Statement-and-Function-Types)
+
+**FORMAT:** TRIMEXT$ ( _filespec_ )
+
+**Action:** Returns a filename with the extension removed.
+ - _filespec_ is a string containing the filename.
+ - Returns an empty string if _filespec_ contains only an extension.
+
+<details><summary>Examples:</summary>
+
+```
+TIMRDIR$("file.ext")
+```
+> Returns string `file`
+
+```
+TRIMDIR$("/no_ext")
+```
+> Returns string `/no_ext`
+
+```
+TRIMDIR$("/a/b/file.tmp")
+```
+> Returns string `/a/b/file`
+
+```
+TRIMDIR$(".txt")
 ```
 > Returns string with length 0.
 
