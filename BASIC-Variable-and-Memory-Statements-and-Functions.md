@@ -72,6 +72,24 @@ _plusBASIC v0.22v enhancement_
 
 </details>
 
+***
+**FORMAT:** COPY @ *src_page* TO @ *dest_page*
+
+**Action:** Copies an entire page of memory to another page of memory.
+ - *src_page* is the page to copy from and must be in the range 0 through 63.
+ - *source* is the starting address in the page to copy from and must be in the range 0 to 16383.
+ - An _Illegal Quantity_ error occurs if any argument is out of its respective range.
+
+**Advanced:** Whole page copy uses the LDIR machine language instruction, making it faster than paged memory address to address copies.
+
+<details><summary>Examples:</summary>
+` COPY @20 TO @37 `
+
+> Copies Video RAM to RAM page 37.
+
+` COPY @37 TO @20 `
+
+> Copies RAM page 37 to Video RAM.
 
 </details>
 
