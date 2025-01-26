@@ -8,7 +8,7 @@ BASIC Filesystem Statements and Functions
 
 **Action:** Displays a listing of the current directory.
 
-:warning: [File note found error](plusBASIC-Error-Messages) will result if the SD Card is not present. :warning:
+:warning: [File not found error](plusBASIC-Error-Messages) will result if the SD Card is not present. :warning:
 
 ***
 **FORMAT:** DIR _path-spec_
