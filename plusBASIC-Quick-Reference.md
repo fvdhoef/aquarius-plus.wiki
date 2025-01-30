@@ -70,7 +70,8 @@
  - **ATTR(_fgcolor_,_bgcolor_)** - Build color attribute byte.
  - **ATTR$(_fgcolor_,_bgcolor_,_count_)** - Build color attributes string.
  - **BIN$()** - _Not implemented_
- - **BIT(_integer_,_bit#_)** - Return status of bit in integer.
+ - **BIT(_long_,_bit#_)** - Return status of bit in 23 bit number.
+ - **BIT(_string_,_bit#_)** - Return status of bit in binary string.
  - **[BYTE(_string_{,_pos_})](BASIC-Conversion-Functions#BYTE)** - Return signed byte value of specified character in _string_.
  - **[CALL _address_ {ARGS _hl_,_de_,_bc_,_a_}](BASIC-CALL-Statement#CALL)** - Executes machine language routine at address, optionally passing arguments into the associated registers.
  - **CALL MODULE** - _Proposed enhancement._
@@ -84,14 +85,14 @@
  - **CLEAR CURSOR** - Temporarily remove cursor from screen.
  - **CLOAD {{?}_filename_}|\*_array_** - Load or verify program or load array data from cassette.
  - **CLOSE** - _Not implemented._
- - **[CLS {_fgcolor_,_bgcolor_}](BASIC-Text-Screen-Statements-and-Functions#CLS)** - Clear the text screen.
- - **[CLS COLOR](BASIC-Text-Screen-Statements-and-Functions#CLS-COLOR)** - Fill Color RAM with current or specified foreground and background colors.
+ - **[CLS {_fgcolor_,_bgcolor_}](BASIC-Screen-Statements-and-Functions#CLS)** - Clear the text screen.
+ - **[CLS COLOR](BASIC-Screen-Statements-and-Functions#CLS-COLOR)** - Fill Color RAM with current or specified foreground and background colors.
  - **[COLOR _fgcolor_{,_bgcolor_}](BASIC-COLOR-Statement-and-Function#COLOR)** - Set or get bitmap default color(s).
  - **[COMPARE (*_array_,*_array_)](BASIC-Variable-and-Memory-Statements-and-Functions#COMPARE)** - Compare the binary contents of two numeric arrays.
  - **[COMPARE ({«!_ext_addr_»|«{@_page_,}_address_»,«!_ext_addr_»|«{@_page_,}_address_»,_length_)](BASIC-Variable-and-Memory-Statements-and-Functions#COMPARE)** - Compare two blocks of memory.
  - **COMPARE (_filespec_,_filespec_)** - _Not implemented._
  - **[CONT](BASIC-Flow-Control-Statements#CONT)** - Resume program execution after STOP, Ctrl-C/Escape, or error.
- - **[COPY](BASIC-Text-Screen-Statements-and-Functions#COPY)** - Copy text screen to serial printer.
+ - **[COPY](BASIC-Screen-Statements-and-Functions#COPY)** - Copy text screen to serial printer.
  - **[COPY \*_array_ TO \*array](BASIC-Variable-and-Memory-Statements-and-Functions#COPY)** - Copy contents of one numeric array to another.
  - **[COPY \*_array_ TO «!_ext_addr_»|«{@_page_,}_address_» {FAST}](BASIC-Variable-and-Memory-Statements-and-Functions#COPY)** - Copy numeric array contents to memory.
  - **[COPY «!_ext_addr_»|«{@_page_,}_address_»,_length_ TO «!_ext_addr_»|«{@_page_,}_address_» {FAST}](BASIC-Variable-and-Memory-Statements-and-Functions#COPY)** - Copy bytes from one section of memory to another.
@@ -198,8 +199,9 @@
  - **[LOAD _filespec_,\*_array_](BASIC-LOAD-Statement#LOAD)** - Load binary file data into numeric or string array.
  - **[LOAD _filespec_,\*_array_,ASC](BASIC-LOAD-Statement#LOAD)** - Load multi-line ASCII file into string array.
  - **[LOAD _filespec_,^_string_](BASIC-LOAD-Statement#LOAD)** - Load up to 255 characters of file into string variable.
- - **LOAD BITMAP _filespec_** - Load bitmap screen file into Video RAM.
+ - **LOAD BITMAP _filespec_** - Load bitmap file into Video RAM.
  - **LOAD CHRSET _filespec_** - Load character set into alternate character buffer.
+ - **LOAD COLORMAP _filespec_** - Load 1bpp color map file into Video RAM.
  - **LOAD DIR \{_filespec_,}\*_array_** - Load disk directory filenames into string array.
  - **LOAD DIR \{_filespec_,}}\*_array_,ASC** - Load formatted disk directory into string array.
  - **LOAD DIR \{_filespec_,}\*_array_**,BIN - Load binary disk directory into string array.
@@ -240,7 +242,7 @@
  - **[ON ERROR GOTO _lineref_](BASIC-ON-Statement#ON-ERROR-GOTO)** - Enable or disable error trapping.
  - **OPEN** - _Not implemented._
  - **[OUT _port_,_byte_|_string_{,...}{;...}](BASIC-OUT-Statement#OUT)** - Write to a Z80 port.
- - **[PAD$(_string_|_number_,_length_{,_char_})](BASIC-PAD-Function#PAD)** - Pad string on left or right with optional fill character.
+ - **[PAD$(_string_,_length_{,_char_})](BASIC-PAD-Function#PAD)** - Pad string on left or right with optional fill character.
  - **[PAUSE](BASIC-PAUSE-Statement#PAUSE)** - Halt program execution until key is pressed.
  - **[PAUSE _jiffies_](BASIC-PAUSE-Statement#PAUSE)** - Pauses program execution for the specified amount of time.
  - **[PAUSE TRACK](BASIC-TRACK-Statements#PAUSE-TRACK)** - Pause currently playing track.
@@ -301,7 +303,7 @@
  - **SAVE SCREEN CHR _filespec_** - _Not implemented_
  - **SAVE TILEMAP _filespec_** - _Save tile map to file.
  - **SAVE TILESET _tileno_,_tilecount_,_filespec_** - Save tile definitions to disk.
- - **[SCREEN {_text_mode_},{_gfx_mode_},{_sprites_},{_priority_},{_remap_}](BASIC-Text-Screen-Statements-and-Functions#SCREEN)** - Set screen mode.
+ - **[SCREEN {_text_mode_},{_gfx_mode_},{_sprites_},{_priority_},{_remap_}](BASIC-Screen-Statements-and-Functions#SCREEN)** - Set screen mode.
  - **SCROLL BITMAP** - Not implemented.
  - **SCROLL SCREEN** - Not implemented.
  - **SET BIT** - _Not implemented_
