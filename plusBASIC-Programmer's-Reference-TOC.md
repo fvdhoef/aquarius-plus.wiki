@@ -30,6 +30,7 @@
 
 ## Text Screen Statements and Functions
  - **[COPY](BASIC-Text-Screen-Statements-and-Functions#COPY)** - Copy text screen to serial printer or to and from paged memory.
+ - **[SET BORDER](BASIC-Border-Statements-and-Functions#set-color) and [RESET BORDER](BASIC-Border-Statements-and-Functions#reset-border)** - Set or get default screen printing colors.
  - **[SET COLOR](BASIC-Screen-Statements-and-Functions#set-color) and [GETCOLOR](BASIC-Screen-Statements-and-Functions#getcolor)** - Set or get default screen printing colors.
 
 ## Filesystem Statements and Functions
