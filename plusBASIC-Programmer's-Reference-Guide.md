@@ -150,7 +150,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[RESTORE](BASIC-RESTORE-Statement)** - Reset READ/DATA pointer to beginning of program or specified line.
  - **RESUME** - Clear error condition and continues program execution at specified line
  - **RESUME TRACK** - Resume playing paused track.
- - **[RGB()](BASIC-RGB-Functions#RGB) and [RGB$()](BASIC-RGB-Functions#RGB-1)** - Return integer or string representing a single palette entry.
+ - :green_circle: **[RGB()](BASIC-RGB-Functions#RGB) and [RGB$()](BASIC-RGB-Functions#RGB-1)** - Return integer or string representing a single palette entry.
  - **[RIGHT$()](BASIC-String-Functions#RIGHT)** - Return or replace substring.
  - :green_circle: **[RND()](BASIC-Math-Functions#RND)** - Return new or previous psuedo-random number or seeds the random number generator.
  - **[RUN](BASIC-RUN-Command)** - Execute current basic program or load and execute program, cartridge image, or FPGA core.
@@ -165,7 +165,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :green_circle: **[SET COLOR](BASIC-SET-COLOR-Statement)** - Enable or disable color printing mode
  - **[SET FNKEY](BASIC-SET-FNKEY-Statement)** - Set auto-typed text when function key is pressed.
  - **SET KEY** - Set alternate keyboard port mode.
- - **[SET PALETTE](BASIC-SET-PALETTE-Statement)** - Set palette entries.
+ - :green_circle: **[SET PALETTE](BASIC-SET-PALETTE-Statement)** - Set palette entries.
  - :warning: **SET TRACK** - Set track player options.
  - **[SET SAVE](BASIC-SET-SAVE-Statement)** - Enable or disable forced saving of BASIC programs in ASCII format.
  - :orange_circle: **[SET SPEED](BASIC-System-Statements-and-Functions#SET-SPEED) and [SET FAST](BASIC-System-Statements-and-Functions#SET-FAST)** - Enable or disables turbo mode.
