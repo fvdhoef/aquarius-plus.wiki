@@ -33,7 +33,7 @@
 
 ## Palette Statements and Functions
  - **[DEF RGBLIST](BASIC-PALETTE-Statements-and-Functions#def-rgblist)** - Define a binary string list of RGB values.
- - **[SET PALETTE](BASIC-PALETTE-Statements-and-Functions#set-palette) and RESET PALETTE** - Set  or reset palette RGB values.
+ - **[SET PALETTE](BASIC-PALETTE-Statements-and-Functions#set-palette) and [RESET PALETTE](BASIC-PALETTE-Statements-and-Functions#reset-palette)** - Set  or reset palette RGB values.
  - **[RGB()](BASIC-PALETTE-Statements-and-Functions#rgb) and [RGB$()](BASIC-PALETTE-Statements-and-Functions#rgb-1)** - Define a single RGB value.
 
 ## Text Screen Statements and Functions
