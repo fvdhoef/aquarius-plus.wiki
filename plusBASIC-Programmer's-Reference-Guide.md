@@ -57,7 +57,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :warning: **DEF FN** - Define user-defined function.
  - :warning: **DEF INTLIST** - Create a string list of integers.
  - **[DEF PALETTELIST](BASIC-DEF-PALETTELIST-Statement)** - Create a string list of palette numbers.
- - **[DEF RGBLIST](BASIC-DEF-RGBLIST-Statement)** - Create a string list of RGB values.
+ - :green_circle: **[DEF RGBLIST](BASIC-DEF-RGBLIST-Statement)** - Create a string list of RGB values.
  - **[DEF SPRITE](BASIC-DEF-SPRITE-Statement)** - Create a sprite definition.
  - **[DEF TILELIST](BASIC-DEF-TILELIST-Statement)** - Create a string list of palatte indexes.
  - :orange_circle: **[DEF USR and DEF USRINT](BASIC-System-Statements-and-Functions)** - Set USR() and user interrupt routine addresses.
