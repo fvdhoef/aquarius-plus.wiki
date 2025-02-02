@@ -28,6 +28,9 @@
  - **[COPY](BASIC-Variable-and-Memory-Statements-and-Functions#COPY)** - Copy bytes from one block of memory to another.
  - **[LEN()](BASIC-Variable-and-Memory-Statements-and-Functions#LEN)** - Return length of string or array.
 
+## Palette Statements and Functions
+ - **[SET PALETTE](BASIC-PALETTE-Statements-and-Functions#set-palette) and RESET PALETTE** - Set  or reset palette RGB values.
+
 ## Text Screen Statements and Functions
  - **[COPY](BASIC-Text-Screen-Statements-and-Functions#COPY)** - Copy text screen to serial printer or to and from paged memory.
  - **[SET BORDER](BASIC-Border-Statements-and-Functions#set-color) and [RESET BORDER](BASIC-Border-Statements-and-Functions#reset-border)** - Set or reset border character and colors.
