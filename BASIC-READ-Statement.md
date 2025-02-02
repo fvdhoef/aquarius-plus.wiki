@@ -35,6 +35,27 @@ Fills array items (line 1) in order of constants shown (line 5) :
 5 DATA DENVER,COLORADO, 80211
 ```
 
+**FORMAT:** READ * _array
+
+**Action:** Fills an array from the contents of `DATA` statements.
+
+<details><summary>Examples:</summary>
+
+```
+100 DIM N$(9)
+120 READ *N$
+130 DATA zero,one,two,three
+140 DATA four,five,six
+150 DATA seven,eight,nine
+160 FOR I=0 TO 9
+170 PRINT I;" ";N$(I)
+180 NEXT I
+```
+
+</details>
+
+
+
 _Under the Hood:_
 
 The BASIC interpreter uses common code to execute READ and INPUT.  During an INPUT, memory location 14541 contains 0, and the input buffer is scanned. During a READ, memory location 14541 contains 239, and the DATA lines in the BASIC program are scanned. In between READs, the address of the next byte to scan is stores in locations 14556 and 14557.
