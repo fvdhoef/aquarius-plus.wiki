@@ -4,7 +4,7 @@
 
 **FORMAT:** SET BORDER  { CHR _character_ } { COLOR _fgcolor_ , _bgcolor_ }
 
-**Action:** Sets the text screen border character and/or color.
+**Action:** Sets the text screen border character and/or colors.
   - _character_ specifies the character to fill the border with.
     - This can be a numeric ASCII code or a string of which the first character will be used.
       - _Illegal quantity error_ results if the string has a length of zero.
@@ -33,3 +33,14 @@ Sets the border colors to white on black.
 Sets the border character to the at sign and colors to black on white.
 
 </details>
+
+***
+# CLEAR BORDER
+
+**TYPE:** [_plusBASIC v0.16d_ screen statement](BASIC-Statement-and-Function-Types)
+
+**FORMAT:** CLEAR BORDER
+
+**Action:** Resets the text screen border character and colors.
+  - The border character is set to space.
+  - The border colors are set to the current default colors.
