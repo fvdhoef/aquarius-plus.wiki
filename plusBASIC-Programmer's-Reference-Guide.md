@@ -27,7 +27,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
 
  - :green_circle: **[ABS()](BASIC-Math-Functions#abs)** - Return absolute value of expression.
  - **[AND](BASIC-AND-Operator)** - Bitwise AND _or_ logical AND operator.
- - **[APPEND](BASIC-SAVE-and-APPEND-Statements)** - Append memory or string to a file.
+ - :green_circle: **[APPEND](BASIC-SAVE-and-APPEND-Statements)** - Append memory or string to a file.
  - **[ARGS](BASIC-ARGS-Statements-and-Functions#args)** - Get the number of arguments to RUN or GOSUB.
  - **[ARGS](BASIC-ARGS-Statements-and-Functions#args-1)** - Pass arguments to RUN or GOSUB.
  - **[ARGS$()](BASIC-ARGS-Statements-and-Functions#args-2)** - Get argument string at index.
@@ -154,7 +154,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[RIGHT$()](BASIC-String-Functions#RIGHT)** - Return or replace substring.
  - :green_circle: **[RND()](BASIC-Math-Functions#RND)** - Return new or previous psuedo-random number or seeds the random number generator.
  - **[RUN](BASIC-RUN-Command)** - Execute current basic program or load and execute program, cartridge image, or FPGA core.
- - **[SAVE](BASIC-SAVE-and-APPEND-Statements)** - Write BASIC program, memory, or array data to file.
+ - :green_circle: **[SAVE](BASIC-SAVE-and-APPEND-Statements)** - Write BASIC program, memory, or array data to file.
  - :warning: **SAVE BITMAP** - Save bitmap screen data from Video RAM to file.
  - :warning: **SAVE FNKEYS _filespec_** - Save function key definitions to file.
  - **[SAVE PALETTE](BASIC-SAVE-PALETTE-Statement)** - Save palette contents to file.
