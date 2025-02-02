@@ -28,8 +28,13 @@
  - **[COPY](BASIC-Variable-and-Memory-Statements-and-Functions#COPY)** - Copy bytes from one block of memory to another.
  - **[LEN()](BASIC-Variable-and-Memory-Statements-and-Functions#LEN)** - Return length of string or array.
 
+## Filesystem Statements and Functions
+ - **[DIR](BASIC-Filesystem-Statements-and-Functions)** - Display disk directory.
+
 ## Palette Statements and Functions
+ - **[DEF RGBLIST](BASIC-PALETTE-Statements-and-Functions#def-rgblist)** - Define a binary string list of RGB values.
  - **[SET PALETTE](BASIC-PALETTE-Statements-and-Functions#set-palette) and RESET PALETTE** - Set  or reset palette RGB values.
+ - **[RGB()](BASIC-PALETTE-Statements-and-Functions#def-rgb) and [RGB()](BASIC-PALETTE-Statements-and-Functions#def-rgb-1)** - Define a single RGB value.
 
 ## Text Screen Statements and Functions
  - **[COPY](BASIC-Text-Screen-Statements-and-Functions#COPY)** - Copy text screen to serial printer or to and from paged memory.
@@ -38,10 +43,6 @@
 [GETBORDERCOLOR](BASIC-Border-Statements-and-Functions#getbordercolor), and [GETBORDERCOLOR$](BASIC-Border-Statements-and-Functions#getbordercolor-1)** - 
 Get current border character or colors.
  - **[SET COLOR](BASIC-Screen-Statements-and-Functions#set-color) and [GETCOLOR](BASIC-Screen-Statements-and-Functions#getcolor)** - Set or get default screen printing colors.
-
-## Filesystem Statements and Functions
- - **[DIR](BASIC-Filesystem-Statements-and-Functions)** - Display disk directory.
-
 
 ## Sprite and Tilemap Statements and Functions
  - **[DEF ATTRLIST](BASIC-DEF-ATTRLIST-Statement)** - Create a string list of sprite and/or tile attributes.
