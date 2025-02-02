@@ -35,7 +35,7 @@ Sets the border character to the at sign and colors to black on white.
 </details>
 
 ***
-# CLEAR BORDER
+# RESET BORDER
 
 **TYPE:** [_plusBASIC v0.16d_ screen statement](BASIC-Statement-and-Function-Types)
 
