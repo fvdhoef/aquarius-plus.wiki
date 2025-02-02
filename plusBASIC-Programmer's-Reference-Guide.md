@@ -67,7 +67,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :warning: **ERASE** - Remove array from memory.
  - :warning: **EVAL()** - Evaluate expression in string.
  - :green_circle: **[EXP()](BASIC-Math-Functions#exp)** - Return argument to the power of mathematical constant _e_.
- - :warning: **FILEDIR$() and FILEEXT$()** - Extract path or extension from filespec.
+ - :green_circle: **FILEDIR$() and FILEEXT$()** - Extract path or extension from filespec.
  - :warning: **FILL BYTE** - Fill block of memory with byte.
  - :warning: **FILL WORD** - Fill block of memory with two-byte integer.
  - :warning: **FILL COLORMAP** - Fill color map with specified bytes.
@@ -191,8 +191,8 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - :orange_circle: **[TILEMAP(), TILEMAPX TILEMAPY, TILEOFFSET, and TILEOFFSET](BASIC-TILEMAP-Functions)** - Return tilemap cell properties, X-offset or Y-offset of tilemap, or first available tile.
  - **[TIME$](BASIC-DATE-and-TIME-Functions)** - Return the current time.
  - **[TIMER](BASIC-TIMER-Function)** - Set and start jiffy timer or return timer count.
- - :warning: **TRIM$(), TRIML$(), and TRIMR$()** - Remove characters from left, right, or both ends of string.
- - :warning: **TRIMDIR$() and TRIMEXT$()** - Remove path or extension from filespec.
+ - :green_circle: **TRIM$(), TRIML$(), and TRIMR$()** - Remove characters from left, right, or both ends of string.
+ - :green_circle: **TRIMDIR$() and TRIMEXT$()** - Remove path or extension from filespec.
  - :warning: **TRON and TROFF** - Enable or disable line number tracing.
  - **[USE CHRSET, GETCHRSET, LOAD CHRSET, and SAVE CHRSET](BASIC-CHRSET-and-CHRDEF-Statements)** - Load character, acivate and query current character set.
  - **[USR()](BASIC-USR-Function)** - Call user-defined machine language routine passing argument and returning result.
