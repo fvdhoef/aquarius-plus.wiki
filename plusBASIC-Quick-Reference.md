@@ -157,10 +157,10 @@
  - **[GET SCREEN COLORS (_x_,y_)-(_x_,_y_) \*_array_|^_strvar_](BASIC-GETSCREEN-Statement#GET-SCREEN-COLORS)** - Copy text screen clip to array or string variable.
  - **[GET TILEMAP (_x_,y_)-(_x_,_y_) \*_array_|^_strvar_](BASIC-GETTILE$-Function#GET-TILEMAP)** - Copy tilemap clip to array or string variable.
  - **GETCHRDEF$(_ascii_code_)** - Return character definition.
- - **GETBORDERCHR** - Return screen border character.
- - **GETBORDERCHR$** - Return screen border character as string.
- - **GETBORDERCOLOR** - Return screen border colors.
- - **GETBORDERCOLOR$** - Return screen border colors as string.
+ - **[GETBORDERCHR](BASIC-Border-Statements-and-Functions#GETBORDERCHR)** - Return screen border character.
+ - **[GETBORDERCHR$](BASIC-Border-Statements-and-Functions#GETBORDERCHR-1)** - Return screen border character as string.
+ - **[GETBORDERCOLOR](BASIC-Border-Statements-and-Functions#GETBORDERCOLOR)** - Return screen border colors.
+ - **[GETBORDERCOLOR$](BASIC-Border-Statements-and-Functions#GETBORDERCOLOR-1)** - Return screen border colors as string.
  - **GETCHRSET** - Return character set currently in use.
  - **GETCOLOR** - Return screen printing colors.
  - **GETCURSOR** - Return cursor display mode.
@@ -284,8 +284,8 @@
  - **[RESUME TRACK](BASIC-TRACK-Statements#RESUME-TRACK)** - Resume playing paused track.
  - **RESET \*_array_** - Set all array elements to 0 or empty string and collect garbage if string array.
  - **RESET BIT** - _Not implemented_
- - **RESET BORDER** - Set border character and colors to default values.
- - **RESET PALETTE _palette_** - Reset palette to default RGB values.
+ - **[RESET BORDER](BASIC-Border-Statements-and-Functions#RESET-BORDER)** - Set border character and colors to default values.
+ - **[RESET PALETTE _palette_](BASIC-Palette-Statements-and-Functions#RESET-PALETTE)** - Reset palette to default RGB values.
  - **RESET SCREEN** - Reset current text screen to default settings.
  - **[RESTORE {_lineref_}](BASIC-RESTORE-Statement#RESTORE)** - Reset READ/DATA pointer to beginning of program or specified line.
  - **RESTORE BITMAP|TILEMAP** - _Not implemented._
@@ -324,7 +324,7 @@
  - **SET FILE ERROR ON|OFF** - Enable or disable file operations generating BASIC errors.
  - **SET FNKEY _key_ TO _string_** - Set auto-typed text when function key is pressed.
  - **SET KEY _mode_** - Set alternate keyboard port mode.
- - **[SET PALETTE _palette {INDEX _index_} TO _rgblist_](BASIC-Palette-Statements-and-Functions#SET-PALETTE)** - Set palette entries.
+ - **[SET PALETTE _palette_ {INDEX _index_} TO _rgblist_](BASIC-Palette-Statements-and-Functions#SET-PALETTE)** - Set palette entries.
  - **[SET TRACK FAST {ON|OFF}](BASIC-TRACK-Statements#SET-TRACK-FAST)** - Set tracker playback to 50Hz or 60Hz mode.
  - **[SET TRACK LOOP {ON|OFF}](BASIC-TRACK-Statements#SET-TRACK-LOOP)** - Set loop status of active or paused track.
  - **[SET TRACK SPEED _hertz_](BASIC-TRACK-Statements#SET-TRACK-SPEED)** - Set tracker playback rate.
