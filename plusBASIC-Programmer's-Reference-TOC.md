@@ -31,6 +31,9 @@
 ## Filesystem Statements and Functions
  - **[DIR](BASIC-Filesystem-Statements-and-Functions)** - Display disk directory.
 
+## Files I/O Statements and Functions
+ - **[SAVE and APPEND](BASIC-SAVE-and-APPEND-Statements)** - Save program or data or append data to file.
+
 ## Palette Statements and Functions
  - **[DEF RGBLIST](BASIC-PALETTE-Statements-and-Functions#def-rgblist)** - Define a binary string list of RGB values.
  - **[SET PALETTE](BASIC-PALETTE-Statements-and-Functions#set-palette) and [RESET PALETTE](BASIC-PALETTE-Statements-and-Functions#reset-palette)** - Set  or reset palette RGB values.
