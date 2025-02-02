@@ -38,7 +38,7 @@
         - '1' maps the screen character and color to the last bytes of screen and color RAM, respectively.
 - In direct mode, the text screen is enabled and the graphics screen disabled.
 
-***Examples:***
+<details><summary>Examples:</summary>
 
 ` SCREEN 0,2,0 `
 > Displays the only the 1bpp bitmap screen.
@@ -54,3 +54,5 @@
 
 ` SCREEN 3 `
 > Selects the 80=column screen.
+
+</details>
