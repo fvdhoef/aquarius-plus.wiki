@@ -86,6 +86,7 @@ SET PALETTE 1 INDEX 8 TO P$
 
 **FORMAT:** RESET PALETTE *palette*
 
+**Action:** Sets the specified palette to the [default palette](#the-default-palette)
  - *palette* is the palette to modify (0 through 3).
    - `Illegal quantity` results if *palette* is not between 0 and 3.
 
@@ -133,13 +134,13 @@ SET PALETTE 1 INDEX 8 TO P$
 ***
 ## The Default Palette
 
-| Index | RGB | Color   | Index | RGB | Color        | 
-| :---: | :=: | :------ | :---: | :=: | :----------- | 
-|    0  | 111 | Black   |   8   | CCC | Grey         |
-|    1  | F11 | Red     |   9   | 3BB | Dark Cyan    |
-|    2  | 1F1 | Green   |  10   | C2C | Dark Magenta |  
-|    3  | FF1 | Yellow  |  11   | 419 | Dark Blue    |
-|    4  | 22E | Blue    |  12   | FF7 | Light Yellow |
-|    5  | F1F | Magenta |  13   | 2D4 | Dark green   |
-|    6  | 3CC | Cyan    |  14   | B22 | Dark red     |
-|    7  | FFF | White   |  15   | 333 | Dark grey    |
+| Index |  RGB  | Color   |  Index |  RGB  | Color        | 
+| :---: | :---: | :------ | :----: | :---: | :----------- | 
+| **0** | _111_ | Black   |  **8** | _CCC_ | Grey         |
+| **1** | _F11_ | Red     |  **9** | _3BB_ | Dark Cyan    |
+| **2** | _1F1_ | Green   | **10** | _C2C_ | Dark Magenta |  
+| **3** | _FF1_ | Yellow  | **11** | _419_ | Dark Blue    |
+| **4** | _22E_ | Blue    | **12** | _FF7_ | Light Yellow |
+| **5** | _F1F_ | Magenta | **13** | _2D4_ | Dark green   |
+| **6** | _3CC_ | Cyan    | **14** | _B22_ | Dark red     |
+| **7** | _FFF_ | White   | **15** | _333_ | Dark grey    |
