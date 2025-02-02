@@ -112,7 +112,7 @@
  - **DEF FN _var_(_var_) = _expression_** - Define user-defined function.
  - **[DEF INTLIST _strvar_=_integer_,...](BASIC-DEF-INTLIST-Statement#DEF-INTLIST)** - Create a string list of integers.
  - **[DEF PALETTELIST _strvar_=_palette_,...](BASIC-DEF-PALETTELIST-Statement#DEF-PALETTELIST)** - Create a string list of palette numbers.
- - **[DEF RGBLIST _strvar_=_r_,_g_,_b_|_rgbstr_;...](BASIC-DEF-RGBLIST-Statement#DEF-RGBLIST)** - Create a string list of RGB values.
+ - **[DEF RGBLIST _strvar_=_r_,_g_,_b_|_rgbstr_;...](BASIC-Palette-Statements-and-Functions#DEF-RGBLIST)** - Create a string list of RGB values.
  - **[DEF SPRITE _strvar_= _spritle_, _x-offset_, y-offset;...](BASIC-DEF-SPRITE-Statement#DEF-SPRITE)** - Create a sprite definition.
  - **[DEF SPRITE _strvar_= [_spritle_,...],...](BASIC-DEF-SPRITE-Statement#DEF-SPRITE)** - Create a sprite definition.
  - **[DEF TILELIST _strvar_=_tileno_,...](BASIC-DEF-TILELIST-Statement#DEF-TILELIST)** - Create a string list of tile indexes.
@@ -127,6 +127,7 @@
  - **[DOKE {«!_ext_addr_»|«@_page_,_address_»,_integer_{;...}](BASIC-POKE-and-DOKE-Statements#DOKE)** - Write one or more integers to memory.
  - **DRAW _command_string_** - _Not implemented._
  - **DRAW TEXT (_col_,_row)_),_string_** - _Not implemented._
+ - **DUMP VARS "_filespec_"** - Dump system and BASIC variables to YAML file.
  - **EDIT {_lineref_}** - _Not implemented._
  - **[END](BASIC-Flow-Control-Statements#END)** - Terminate program execution.
  - **ENDKEY** - Return key used to exit enhanced INPUT.
@@ -156,8 +157,13 @@
  - **[GET SCREEN COLORS (_x_,y_)-(_x_,_y_) \*_array_|^_strvar_](BASIC-GETSCREEN-Statement#GET-SCREEN-COLORS)** - Copy text screen clip to array or string variable.
  - **[GET TILEMAP (_x_,y_)-(_x_,_y_) \*_array_|^_strvar_](BASIC-GETTILE$-Function#GET-TILEMAP)** - Copy tilemap clip to array or string variable.
  - **GETCHRDEF$(_ascii_code_)** - Return character definition.
+ - **GETBORDERCHR** - Return screen border character.
+ - **GETBORDERCHR$** - Return screen border character as string.
+ - **GETBORDERCOLOR** - Return screen border colors.
+ - **GETBORDERCOLOR$** - Return screen border colors as string.
  - **GETCHRSET** - Return character set currently in use.
  - **GETCOLOR** - Return screen printing colors.
+ - **GETCURSOR** - Return cursor display mode.
  - **[GETKEY](BASIC-KEY-Functions#GETKEY)** - Wait for key and return ASCII code.
  - **[GETKEY$](BASIC-KEY-Functions#GETKEY-1)**  - Wait for key and return as string.
  - **[GETPALETTE$(_palette_)](BASIC-GETPALETTE$-Function#GETPALETTE)** - Return palette contents.
@@ -262,7 +268,7 @@
  - **[POSX](BASIC-Bloxel-and-Pixel-Functions#POSX)** - Return 1bpp bitmap last x-position.
  - **[POSY](BASIC-Bloxel-and-Pixel-Functions#POSY)** - Return 1bpp bitmap last y-position.
  - **[PRESET (_x_,_y_)](BASIC-Bloxel-and-Pixel-Functions#PRESET)** - Erase bloxel or pixel.
- - **[PRINT TAB(_integer_)|SPC(_integer_)|_expression_|;|,{...}](BASIC-PRINT-Statements#PRINT)** - Display data on screen.
+ - **[PRINT {@(_x_,_y_)} TAB(_integer_)|SPC(_integer_)|_expression_|;|,{...}](BASIC-PRINT-Statements#PRINT)** - Display data on screen.
  - **PSG _register_,_byte_{,...}** - Write bytes to PSG register
  - **PSG _register_,_byte_{;...}** - Not implemented
  - **[PSET (_x_,_y_)](BASIC-Bloxel-and-Pixel-Functions#PSET)** - Draw bloxel or pixel.
@@ -278,14 +284,15 @@
  - **[RESUME TRACK](BASIC-TRACK-Statements#RESUME-TRACK)** - Resume playing paused track.
  - **RESET \*_array_** - Set all array elements to 0 or empty string and collect garbage if string array.
  - **RESET BIT** - _Not implemented_
+ - **RESET BORDER** - Set border character and colors to default values.
  - **RESET PALETTE _palette_** - Reset palette to default RGB values.
  - **RESET SCREEN** - Reset current text screen to default settings.
  - **[RESTORE {_lineref_}](BASIC-RESTORE-Statement#RESTORE)** - Reset READ/DATA pointer to beginning of program or specified line.
  - **RESTORE BITMAP|TILEMAP** - _Not implemented._
  - **RESTORE SCREEN** - Copy respective screen buffer to current text screen.
  - **[RETURN {_expression_{,...}}](BASIC-Flow-Control-Statements#RETURN)** - Resume program execution after GOSUB, optionally returning results.
- - **[RGB(_r_,_g_,_b_|_rgbstr_)](BASIC-RGB-Functions#RGB)** - Return integer representing a single palette entry.
- - **[RGB$(_r_,_g_,_b_|_rgbstr_)](BASIC-RGB-Functions#RGB-1)** - Return string representing a single palette entry.
+ - **[RGB(_r_,_g_,_b_|_rgbstr_)](BASIC-Palette-Statements-and-Functions#RGB)** - Return integer representing a single palette entry.
+ - **[RGB$(_r_,_g_,_b_|_rgbstr_)](BASIC-Palette-Statements-and-Functions#RGB-1)** - Return string representing a single palette entry.
  - **[RIGHT$(_string_,_len_)](BASIC-String-Functions#RIGHT)** - Return the last up to _byte_ characters of string.
  - **[RND(_integer_)](BASIC-Math-Functions#RND)** - Return new or previous psuedo-random number or seeds the random number generator.
  - **RUN {_lineref_}** - Start program execution at first or specified line.
@@ -301,22 +308,23 @@
  - **SAVE SCREEN _filespec_** - Save text screen to file.
  - **SAVE SCREEN ATTR _filespec_** - _Not implemented_
  - **SAVE SCREEN CHR _filespec_** - _Not implemented_
- - **SAVE TILEMAP _filespec_** - _Save tile map to file.
+ - **SAVE TILEMAP _filespec_** - Save tile map to file.
  - **SAVE TILESET _tileno_,_tilecount_,_filespec_** - Save tile definitions to disk.
  - **[SCREEN {_text_mode_},{_gfx_mode_},{_sprites_},{_priority_},{_remap_}](BASIC-Screen-Statements-and-Functions#SCREEN)** - Set screen mode.
  - **SCROLL BITMAP** - Not implemented.
  - **SCROLL SCREEN** - Not implemented.
  - **SET BIT** - _Not implemented_
+ - **[SET BORDER {CHR _char_} {COLOR _fgcolor_,_bgcolor_}](BASIC-Border-Statements-and-Functions#SET-BORDER)** - Enable color printing mode.
  - **[SET BREAK ON|OFF](BASIC-System-Statements-and-Functions#SET-BREAK)** - Enable or disable control-c checking.
  - **[SET CHRDEF _ascii_code_,_string_](BASIC-CHRSET-and-CHRDEF-Statements#SET-CHRDEF)** - Redefine character.
- - **[SET COLOR _fgcolor_,_bgcolor_](BASIC-SET-COLOR-Statement#SET-COLOR)** - Enable color printing mode.
- - **[SET COLOR OFF](BASIC-SET-COLOR-Statement#SET-COLOR-OFF)** - Disable color printing mode.
- - **SET CURSOR ON|OFF** - _Not implemented_.
+ - **[SET COLOR _fgcolor_,_bgcolor_](BASIC-Screen-Statements-and-Functions#SET-COLOR)** - Enable color printing mode.
+ - **[SET COLOR OFF](BASIC-Screen-Statements-and-Functions#SET-COLOR-OFF)** - Disable color printing mode.
+ - **SET CURSOR ON|OFF** - Enable or disable cursor display.
  - **[SET FAST ON|OFF](BASIC-SET-FAST-Statement#SET-FAST)** - Enable or disable turbo mode.
  - **SET FILE ERROR ON|OFF** - Enable or disable file operations generating BASIC errors.
  - **SET FNKEY _key_ TO _string_** - Set auto-typed text when function key is pressed.
  - **SET KEY _mode_** - Set alternate keyboard port mode.
- - **[SET PALETTE _palette {INDEX _index_} TO _rgblist_](BASIC-SET-PALETTE-Statement#SET-PALETTE)** - Set palette entries.
+ - **[SET PALETTE _palette {INDEX _index_} TO _rgblist_](BASIC-Palette-Statements-and-Functions#SET-PALETTE)** - Set palette entries.
  - **[SET TRACK FAST {ON|OFF}](BASIC-TRACK-Statements#SET-TRACK-FAST)** - Set tracker playback to 50Hz or 60Hz mode.
  - **[SET TRACK LOOP {ON|OFF}](BASIC-TRACK-Statements#SET-TRACK-LOOP)** - Set loop status of active or paused track.
  - **[SET TRACK SPEED _hertz_](BASIC-TRACK-Statements#SET-TRACK-SPEED)** - Set tracker playback rate.
