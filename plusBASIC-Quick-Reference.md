@@ -1,11 +1,6 @@
 # plusBASIC Quick Reference Guide
 <!-- Do not edit this page. Contents are copied from file quickref_wiki.md which is generated from README.md-->
 
-<!-- ToDo:
-  Move ASC, ASC$, CHR$, HEX$, add BYTE$, DEC, WORD, WORD$ to page BASIC-Conversion-Functions
-  Move IN, IN$, OUT, add DEF USR, GETSPEED, PAUSE, SET FASTSET, WAIT to BASIC-System-Statements-and-Functions
--->
-
 ## Literals
   - _Numeric literals_ evaluate to floating point or integer numbers.
     - **{_+_|_-_}{_digit_...|{_digit_}{_._}{_digit_...}}{_E_{_+_|_-_}_digit_...}** - A floating point decimal number.
@@ -100,7 +95,7 @@
  - **COPY «!_ext_addr_»|«@_page_,_address_» TO SCREEN {CHR|ATTR}** - Copy paged memory to screen.
  - **[COPY FILE _filespec_ TO _filespec_](BASIC-Variable-and-Memory-Statements-and-Functions#COPY-FILE)** - Copy file.
  - **COPY SCREEN {CHR|ATTR} TO «!_ext_addr_»|«@_page_,_address_» {FAST}** - Copy screen to paged memory.
- - [z] **[COS(_float_)](BASIC-Math-Functions)** - Return cosine of argument.
+ - **[COS(_float_)](BASIC-Math-Functions#COS)** - Return cosine of argument.
  - **CSAVE _filename_|\*_array_** - Save program or array data to cassette.
  - **[DATA _literal_{,...}](BASIC-DATA-Statement#DATA)** - Define data for `READ` statement.
  - **[DATE$](BASIC-DATE-and-TIME-Functions#DATE)** - Return the current date.
