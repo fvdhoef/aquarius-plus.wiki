@@ -34,7 +34,7 @@
 ## Palette Statements and Functions
  - **[DEF RGBLIST](BASIC-PALETTE-Statements-and-Functions#def-rgblist)** - Define a binary string list of RGB values.
  - **[SET PALETTE](BASIC-PALETTE-Statements-and-Functions#set-palette) and RESET PALETTE** - Set  or reset palette RGB values.
- - **[RGB()](BASIC-PALETTE-Statements-and-Functions#def-rgb) and [RGB()](BASIC-PALETTE-Statements-and-Functions#def-rgb-1)** - Define a single RGB value.
+ - **[RGB()](BASIC-PALETTE-Statements-and-Functions#rgb) and [RGB$()](BASIC-PALETTE-Statements-and-Functions#rgb-1)** - Define a single RGB value.
 
 ## Text Screen Statements and Functions
  - **[COPY](BASIC-Text-Screen-Statements-and-Functions#COPY)** - Copy text screen to serial printer or to and from paged memory.
