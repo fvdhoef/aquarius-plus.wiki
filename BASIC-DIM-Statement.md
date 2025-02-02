@@ -4,11 +4,16 @@
 
 ---
 
-**FORMAT:** _variable_( _subscripts_ ) [ _variable_ ( _subscripts_ ) ... ]
+**FORMAT:** DIM _deflist_
 
-**Action:** 
-
-This statement defines an array or matrix of variables. This
+**Action:** Defines simple variables and/or arrays.
+  - _deflist_ is a series of or more variable and/or array definition, separated by commmas.
+    - A variable definition consists of the name of the variable.
+    - An array definitions are in the format `_arrayname_ ( _dimlist_ )`.
+      - _arrayname_ is the name of the array and follows the same rules as variable names.
+        - A variables and arrays with the same name are allowed.
+  
+ This
 allows you to use the variable name with a subscript. The subscript
 points to the element being used. The lowest element number in an array
 is zero, and the highest is the number given in the DIM statement, which
