@@ -2,8 +2,6 @@
 
 **TYPE:** [_plusBASIC_ graphics statement](BASIC-Statement-and-Function-Types)
 
-***
-
 **FORMAT:** DEF RGBLIST _var$_ = _rgb_values_
 
 **Action:** Creates an RGB color list.
@@ -80,11 +78,20 @@ SET PALETTE 1 INDEX 8 TO P$
 
 </details>
 
+
+***
+# RESET PALETTE
+
+**TYPE:** [_plusBASIC_ graphics statement](BASIC-Statement-and-Function-Types)
+
+**FORMAT:** RESET PALETTE *palette*
+
+ - *palette* is the palette to modify (0 through 3).
+   - `Illegal quantity` results if *palette* is not between 0 and 3.
+
 # RGB
 
 **TYPE:** [_plusBASIC_ graphics function](BASIC-Statement-and-Function-Types)
-
-***
 
 **FORMAT:** RGB( _red_ , _green_ , _blue_ )
 
@@ -102,11 +109,10 @@ SET PALETTE 1 INDEX 8 TO P$
 
 </details>
 
+***
 # RGB$
 
 **TYPE:** [_plusBASIC_ graphics function](BASIC-Statement-and-Function-Types)
-
-***
 
 **FORMAT:** RGB$( _red_ , _green_ , _blue_ )
 
