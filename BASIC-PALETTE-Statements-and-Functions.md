@@ -12,7 +12,7 @@
    - `Illegal quantity` results if *palette* is not between 0 and 3.
  - *rgb_list* is a string of RGB values created with the `DEF RGBLIST` statement.
 
-***Examples:***
+<details><summary>Example:</summary>
 
 ```
 DEF RGBLIST W$ = 15,15,15
@@ -38,13 +38,15 @@ SET PALETTE 0 TO G$
 ```
 > Sets the text screen colors to shades of gray.
 
-***
+</details>
 
+***
 **FORMAT:** SET PALETTE *palette* INDEX *index* TO *rgb_values*
 
 **Action:** As above, but entries are set starting at the specified index.
 
-***Examples:***
+<details><summary>Example:</summary>
+
 ```
 SET PALETTE 0 INDEX 6 TO RGB$(15,15,15)
 ```
@@ -56,3 +58,48 @@ SET PALETTE 1 INDEX 8 TO P$
 ```
 > Sets the last eight bitmap colors to black, blue, green, cyan, red, magenta, yellow, and white.
 
+</details>
+
+# RGB
+
+**TYPE:** [_plusBASIC_ graphics function](BASIC-Statement-and-Function-Types)
+
+***
+
+**FORMAT:** RGB( _red_ , _green_ , _blue_ )
+
+**Action:** Returns an integer representing a single RGB palette entry.
+   - _red_, _green_, and _blue_ are integer expressions specifying the intensity of each primary color.
+   - Illegal quantity results if any argument is not in the range 0 through 15.
+
+<details><summary>Example:</summary>
+
+` RGB(0,0,0) `
+> Returns 0 (black)
+
+` RGB$(15,15,15) `
+> Returns 4095 (white)
+
+</details>
+
+# RGB$
+
+**TYPE:** [_plusBASIC_ graphics function](BASIC-Statement-and-Function-Types)
+
+***
+
+**FORMAT:** RGB$( _red_ , _green_ , _blue_ )
+
+**Action:** Returns a two-byte binary string containing a single RGB palette entry.
+   - _red_, _green_, and _blue_ are integer expressions specifying the intensity of each primary color.
+   - Illegal quantity results if any argument is not in the range 0 through 15.
+
+<details><summary>Example:</summary>
+
+` RGB$(0,0,0) `
+> Returns an RGB$ string representing the color black.
+
+` RGB$(15,15,15) `
+> Returns an RGB$ string representing the color white.
+
+</details>
