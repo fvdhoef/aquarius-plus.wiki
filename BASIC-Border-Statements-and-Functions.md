@@ -39,11 +39,11 @@ Sets the border character to the at sign and colors to black on white.
 
 **TYPE:** [_plusBASIC v0.16d_ screen statement](BASIC-Statement-and-Function-Types)
 
-**FORMAT:** CLEAR BORDER
+**FORMAT:** RESET BORDER
 
 **Action:** Resets the text screen border character and colors.
   - The border character is set to space.
   - The border colors are set to the current default colors.
     - See **[SET COLOR](BASIC-Screen-Statements-and-Functions#set-color)** for details.
-  - **CLS** and **PRINT CHR$(11)** also clear the border.
-
+  - If the border offset has not been remapped, **CLS** will also reset the border.
+  - **PRINT CHR$(11)** always resets the border.
