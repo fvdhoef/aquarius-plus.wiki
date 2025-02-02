@@ -129,3 +129,17 @@ SET PALETTE 1 INDEX 8 TO P$
 > Returns an RGB$ string representing the color white.
 
 </details>
+
+***
+## The Default Palette
+
+| Index | RGB | Color   | Index | RGB | Color        | 
+| :---: | :=: | :------ | :---: | :=: | :----------- | 
+|    0  | 111 | Black   |   8   | CCC | Grey         |
+|    1  | F11 | Red     |   9   | 3BB | Dark Cyan    |
+|    2  | 1F1 | Green   |  10   | C2C | Dark Magenta |  
+|    3  | FF1 | Yellow  |  11   | 419 | Dark Blue    |
+|    4  | 22E | Blue    |  12   | FF7 | Light Yellow |
+|    5  | F1F | Magenta |  13   | 2D4 | Dark green   |
+|    6  | 3CC | Cyan    |  14   | B22 | Dark red     |
+|    7  | FFF | White   |  15   | 333 | Dark grey    |
