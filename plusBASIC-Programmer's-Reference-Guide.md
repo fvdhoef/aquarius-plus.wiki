@@ -78,7 +78,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[GET SCREEN](BASIC-GET-SCREEN-Statement)** - Copy text screen to array of string variable.
  - **[GET TILEMAP](BASIC-GET-TILEMAP-Statement)** - Copy tilemap clip to array or string variable.
  - **[GETARGS](BASIC-ARGS-Statements-and-Functions#getargs)** - Parses arguments passed into subroutine.
- - **[GETKEY and GETKEY$](BASIC-KEY-Functions#GETKEY)** - Wait for key and return as ASCII code or string.
+ - :green_circle: **[GETKEY and GETKEY$](BASIC-KEY-Functions#GETKEY)** - Wait for key and return as ASCII code or string.
  - **[GETPALETTE$](BASIC-GETPALETTE$-Function)** - Return palette content.
  - :orange_circle: **[GETSPEED](BASIC-System-Statements-and-Functions#GETSPEED)** - Return turbo mode status.
  - **[GETSPRITE$](BASIC-GETSPRITE$-Function)** - Return sprite attributes. 
@@ -89,7 +89,7 @@ Note:  This is a work in progress.  Please mind the dust while we flesh out thes
  - **[IF ... THEN](BASIC-Flow-Control-Statements#if--then-)** - Branch to line or execute statements if expression evaluates to true.
  - **[IN()](BASIC-IN-Function)** and **[OUT](BASIC-OUT-Statement)** - Read or write one or more bytes from or to one or more Z80 ports.
  - :warning: **INDEX(), INMEM(), and INSTR()** - Search for string in array, memory, or string.
- - :warning: **INKEY and INKEY$** - Return most recently pressed key as integer or string.
+ - :green_circle:  **INKEY and INKEY$** - Return most recently pressed key as integer or string.
  - **[INPUT](BASIC-INPUT-Statement)** - Prompt for keyboard input and assigns entries to variables.
  - :green_circle: **[INT()](BASIC-Math-Functions#INT)** - Return expression rounded down to nearest integer.
  - :warning: **JOIN** - Join strings into a string array.
