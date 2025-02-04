@@ -27,10 +27,14 @@
   - In ASCII mode, returns the ASCII value of the key pressed.
   - In scan-code mode, return the key-down 
 
+_**Note:** At the beginning of each statement, BASIC reads the keyboard to check for a Ctrl-C, discarding any waiting keypress, which
+can cause keystrokes to "disappear." This behavior can be disabled using the statement `SET BREAK OFF`, although this will also disable
+Ctrl-C from breaking out of a running progam._
+
 ***
 # INKEY$
 
-**TYPE:** _plusBASIC_ system function
+**TYPE:** _BASIC_ system function
 
 **FORMAT:** INKEY$
 
