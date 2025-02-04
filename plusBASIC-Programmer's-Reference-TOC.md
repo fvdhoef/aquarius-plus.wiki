@@ -28,10 +28,14 @@
  - **[COPY](BASIC-Variable-and-Memory-Statements-and-Functions#COPY)** - Copy bytes from one block of memory to another.
  - **[LEN()](BASIC-Variable-and-Memory-Statements-and-Functions#LEN)** - Return length of string or array.
 
+## Keyboard Statements and Functions
+ - **[GETKEY](BASIC-KEY-Functions#GETKEY) and [GETKEY$](BASIC-KEY-Functions#GETKEY-1)** - Wait for a keypress.
+ - **[INKEY](BASIC-KEY-Functions#INKEY) and [INKEY$](BASIC-KEY-Functions#INTKEY-1)** - Return last keypress.
+
 ## Filesystem Statements and Functions
  - **[DIR](BASIC-Filesystem-Statements-and-Functions)** - Display disk directory.
 
-## Files I/O Statements and Functions
+## File I/O Statements and Functions
  - **[SAVE and APPEND](BASIC-SAVE-and-APPEND-Statements)** - Save program or data or append data to file.
 
 ## Palette Statements and Functions
