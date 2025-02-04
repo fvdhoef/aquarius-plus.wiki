@@ -8,6 +8,8 @@
   - In ASCII mode, returns the ASCII value of the key pressed.
   - In scan-code mode, return the key-down 
 
+**Note:** The **GETKEY** function causes your **plusBASIC** program to wait until a key has been pressed. If you need to check for a key press as part of a program loop that performs other tasks while waiting for a key press, use [**INKEY**](#inkey), below.
+
 ***
 # GETKEY$
 
@@ -17,6 +19,7 @@
 
 **Action:** As above, but returns a string containing the ASCII character or scan code.
 
+**Note:** The **GETKEY$** function causes your **plusBASIC** program to wait until a key has been pressed. If you need to check for a key press as part of a program loop that performs other tasks while waiting for a key press, use [**INKEY$**](#inkey-1), below.
 
 # INKEY
 **TYPE:** _plusBASIC_ system function
@@ -27,9 +30,7 @@
   - In ASCII mode, returns the ASCII value of the key pressed.
   - In scan-code mode, return the key-down 
 
-_**Note:** At the beginning of each statement, BASIC reads the keyboard to check for a Ctrl-C, discarding any waiting keypress, which
-can cause keystrokes to "disappear." This behavior can be disabled using the statement `SET BREAK OFF`, although this will also disable
-Ctrl-C from breaking out of a running progam._
+_**Note:** At the beginning of each **plusBASIC** statement, the system reads the keyboard to check for a **Ctrl-C**, which can discard a keypress that has been queued. The result is that your **plusBASIC** program may appear to ignore keystrokes. This behavior can be disabled using the statement `SET BREAK OFF`, although this will also disable **Ctrl-C** from breaking out of a running program._
 
 ***
 # INKEY$
