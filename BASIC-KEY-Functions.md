@@ -2,8 +2,6 @@
 
 **TYPE:** _plusBASIC_ system function
 
-***
-
 **FORMAT:** GETKEY
 
 **Action:** Waits for a key press, then returns the value of that key.
@@ -11,14 +9,30 @@
   - In scan-code mode, return the key-down 
 
 ***
-
 # GETKEY$
 
 **TYPE:** _plusBASIC_ system function
 
-***
-
 **FORMAT:** GETKEY$
+
+**Action:** As above, but returns a string containing the ASCII character or scan code.
+
+
+# INKEY
+**TYPE:** _plusBASIC_ system function
+
+**FORMAT:** INKEY
+
+**Action:** Returns the value of the last key pressed.
+  - In ASCII mode, returns the ASCII value of the key pressed.
+  - In scan-code mode, return the key-down 
+
+***
+# INKEY$
+
+**TYPE:** _plusBASIC_ system function
+
+**FORMAT:** INKEY$
 
 **Action:** As above, but returns a string containing the ASCII character or scan code.
 
