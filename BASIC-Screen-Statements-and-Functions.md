@@ -34,8 +34,8 @@
       - *sprites* - enables sprite display if `1`, and disables it if `0`.
       - *text_priority* - displays the text screen in front of the graphics screen if `1`, and behind it if `0`.
       - *remap_border* - sets the address that set the border character and colors.
-        - '0' maps the screen character and color to the first bytes of screen and color RAM, respectively.
-        - '1' maps the screen character and color to the last bytes of screen and color RAM, respectively.
+        - `0` maps the border control character and color to the offset `0` in screen and color RAM, respectively.
+        - `1` maps the control character and color to the offset `1023` in 40 column mode or `2047` in 80 column mode.
 - In direct mode, the text screen is enabled and the graphics screen disabled.
 
 <details><summary>Examples:</summary>
