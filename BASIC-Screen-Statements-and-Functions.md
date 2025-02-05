@@ -3,18 +3,14 @@
 **TYPE:** [_extended BASIC screen statement](BASIC-Statement-and-Function-Types)
 
 ***
-
 # CLS COLOR
 
 **TYPE:** [_plusBASIC screen statement](BASIC-Statement-and-Function-Types)
 
 ***
-
 # SCREEN
 
 **TYPE:** [_plusBASIC v0.16d_ screen statement](BASIC-Statement-and-Function-Types)
-
-***
 
 **FORMAT:** SCREEN  *[text_screen]* , *[graphic_mode]* , *[sprites]* , *[text_priority]*, *[remap_border]* 
 
@@ -62,8 +58,6 @@
 
 **TYPE:** [_plusBASIC_ screen statement](BASIC-Statement-and-Function-Types)
 
-***
-
 **FORMAT:** SET COLOR _fgcolor_ , _bgcolor_ ...
 
 **Action:** Enables color text printing mode and sets the text colors.
@@ -73,9 +67,18 @@
   - `CLS` with no operands will clear the screen using the selected colors.
 
 ***
-
 **FORMAT:** SET COLOR OFF
 
 **Action:** Disables color text printing, restoring the default BASIC behavior.
   - Using `PRINT CHR$(11)` to clear the screen will also disable color printing.
 
+***
+# GETCOLOR
+
+**TYPE:** [_plusBASIC_ screen statement](BASIC-Statement-and-Function-Types)
+
+**FORMAT:** GETCOLOR
+
+**Action:** Returns the current text printing color.
+  - Returns `-1` if color printing is disabled.
+  - Returns the combined colors.
