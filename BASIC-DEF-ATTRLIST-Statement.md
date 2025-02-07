@@ -14,7 +14,13 @@
       - 8 - Double Height (sprite only)
       - 4 - Vertical Flip
       - 2 = Horizontal Flip
-***Example:***
 
-` DEF ATTRLIST A$ = 64, 64, 65 `
-> Creates an attribute list setting priority, priority, and priority + horizontal flip.
+<details><summary>Example:</summary>
+
+` DEF ATTRLIST A$ = 64, 68, 66 `
+> Creates an attribute list of 
+ - priority
+ - priority + vertical flip
+ - priority + horizontal flip
+
+</details>
