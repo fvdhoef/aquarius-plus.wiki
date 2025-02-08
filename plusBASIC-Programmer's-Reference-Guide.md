@@ -71,7 +71,7 @@ Get current border character or colors.
  - **[DEF ATTRLIST](BASIC-DEF-ATTRLIST-Statement)** - Create a string list of sprite and/or tile attributes.
  - **[DEF PALETTELIST](BASIC-DEF-PALETTELIST-Statement)** - Create a string list of palette numbers.
  - **[DEF TILELIST](BASIC-DEF-TILELIST-Statement)** - Create a string list of palette indexes.
- - **[DEF SPRITE](BASIC-DEF-SPRITE-Statement), [SET SPRITE](BASIC-SETSPRITE-Statement) and [GETSPRITE$](BASIC-GETSPRITE$-Function)** - Create a sprite definition and set and return sprite properties.
+ - **[DEF SPRITE](BASIC-SPRITE-Statements-and-Functions#def-sprite), [SET SPRITE](BASIC-SETSPRITE-Statement) and [GETSPRITE$](BASIC-GETSPRITE$-Function)** - Create a sprite definition and set and return sprite properties.
  - **[SET TILE](BASIC-SET-TILE-Statement) and [GETTILE$](BASIC-GETTILE$-Function)** - Write and read tile definition to and from Video RAM.
  - **[FILL TILEMAP](BASIC-FILL-TILEMAP-Statement)** - Fill tilemap with specified tile, attributes and palette.
  - **[GET TILEMAP](BASIC-GET-TILEMAP-Statement) and [PUT TILEMAP](BASIC-PUT-TILEMAP-Statement)** - Copy clip from array or string variable from and to tilemap.
