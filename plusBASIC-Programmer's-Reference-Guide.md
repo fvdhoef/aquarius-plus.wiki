@@ -12,6 +12,69 @@
  - **[Logical Operators](BASIC-Expressions-and-Operators#logical-operators)** - 'NOT' 'OR' 'AND' 'XOR'
  - **[String Operators](BASIC-Expressions-and-Operators#string-operations)** - '+' '%'  
 
-## plusBASIC Statements and Functions ##
+## plusBASIC Statements and Functions
 
--**Note:**  This is a work in progress.  Please mind the dust while we flesh out these reference materials. [Old Table of Contents](plusBASIC-Programmer's-Reference-Old-TOC)_
+_**Note:**  This is a work in progress.  Please mind the dust while we flesh out these reference materials. [Old Table of Contents](plusBASIC-Programmer's-Reference-Old-TOC)_
+
+### Math Functions
+ - **[ABS()](BASIC-Math-Functions#abs) and [SGN()](BASIC-Math-Functions#sgn)** - Return absolute value  and signum of argument.
+ - **[INT()](BASIC-Math-Functions#INT)** - Return expression rounded down to nearest integer.
+ - **[RND()](BASIC-Math-Functions#RND)** - Return new or previous psuedo-random number or seeds the random number generator.
+ - **[SIN()](BASIC-Math-Functions#sin), [COS()](BASIC-Math-Functions#cos), [TAN()](BASIC-Math-Functions#tan), [ATN()](BASIC-Math-Functions#ATN)** - Return sine, cosine, tangent, and arctangent of argument.
+ - **[SQR()](BASIC-Math-Functions#sqr), [LOG()](BASIC-Math-Functions#log), and [EXP()](BASIC-Math-Functions#exp)** - Return square root, natural logarithm, and argument to the power of _e_.
+
+### String Statements and Functions
+ - **[LEFT$()](BASIC-String-Functions#LEFT) and [RIGHT$()](BASIC-String-Functions#RIGHT)** - Return left and right sections of a string.
+ - **[MID$()](BASIC-String-Functions#MID)** - Return or replace section of string
+ - **[STRING$()](BASIC-STRING-Function)** - Create string of repeated character.
+ - **[TRIM$()](BASIC-String-Functions#TRIM), [TRIML$()](BASIC-String-Functions#TRIML), and [TRIML$()](BASIC-String-Functions#TRIML)** - Remove characters from one or both ends of a string.
+ - **[FILEDIR$()](BASIC-String-Functions#FILEDIR), [FILEEXT$()](BASIC-String-Functions#FILEEXT), [TRIMDIR$()](BASIC-String-Functions#TRIMDIR) and [TRIMEXT$()](BASIC-String-Functions#TRIMEXT)** - Extract and remove path or extension from filespec.
+
+### Conversion Functions
+ - **[ASC()](BASIC-Conversion-Functions#ASC) and [CHR$()](BASIC-Conversion-Functions#ASC)** - Convert string to and from numeric ASCII code.
+ - **[BYTE()](BASIC-Conversion-Functions#BYTE)** - Convert character in string to signed byte.
+ - **[HEX$()](BASIC-Conversion-Functions#HEX), [ASC$()](BASIC-Conversion-Functions#ASC-1) and [DEC()](BASIC-Conversion-Functions#ASC-1)** - Convert byte, integer or ASCII string to and from hexadecimal string,
+ - **[LWR()](BASIC-Conversion-Functions#LWR), [LWR$()](BASIC-Conversion-Functions#LWR-1), [UPR()](BASIC-Conversion-Functions#LWR), and [UPR$()](BASIC-Conversion-Functions#UPR-1)** - Convert string or ASCII code to lowercase or uppercase.
+ - **[STR$()](BASIC-Conversion-Functions#STR) and [VAL()](BASIC-Conversion-Functions#VAL)** - Convert number to and from ASCII string.
+ - **[WORD()](BASIC-Conversion-Functions#WORD), [WORD$()](BASIC-Conversion-Functions#WORD-1), and [INT()](BASIC-Conversion-Functions#INT)** - Convert unsigned or unsigned integer to and from two character decimal string.
+
+### Variable, Array, and Memory Statements and Functions
+ - **[CLEAR](BASIC-Variable-and-Memory-Statements-and-Functions#CLEAR)** - Clear BASIC workspace or array data.
+ - **[COMPARE](BASIC-Variable-and-Memory-Statements-and-Functions#COMPARE)** - Compare numeric arrays or sections of memory.
+ - **[COPY](BASIC-Variable-and-Memory-Statements-and-Functions#COPY)** - Copy bytes from one block of memory to another.
+ - **[LEN()](BASIC-Variable-and-Memory-Statements-and-Functions#LEN)** - Return length of string or array.
+
+### Keyboard Statements and Functions
+ - **[GETKEY](BASIC-KEY-Functions#GETKEY) and [GETKEY$](BASIC-KEY-Functions#GETKEY-1)** - Wait for a keypress.
+ - **[INKEY](BASIC-KEY-Functions#INKEY) and [INKEY$](BASIC-KEY-Functions#INTKEY-1)** - Return last keypress.
+
+### Filesystem Statements and Functions
+ - **[DIR](BASIC-Filesystem-Statements-and-Functions)** - Display disk directory.
+
+### File I/O Statements and Functions
+ - **[SAVE and APPEND](BASIC-SAVE-and-APPEND-Statements)** - Save program or data or append data to file.
+
+### Palette Statements and Functions
+ - **[DEF RGBLIST](BASIC-PALETTE-Statements-and-Functions#def-rgblist)** - Define a binary string list of RGB values.
+ - **[SET PALETTE](BASIC-PALETTE-Statements-and-Functions#set-palette) and [RESET PALETTE](BASIC-PALETTE-Statements-and-Functions#reset-palette)** - Set  or reset palette RGB values.
+ - **[RGB()](BASIC-PALETTE-Statements-and-Functions#rgb) and [RGB$()](BASIC-PALETTE-Statements-and-Functions#rgb-1)** - Define a single RGB value.
+
+### Text Screen Statements and Functions
+ - **[COPY](BASIC-Text-Screen-Statements-and-Functions#COPY)** - Copy text screen to serial printer or to and from paged memory.
+ - **[SET BORDER](BASIC-Border-Statements-and-Functions#set-color) and [RESET BORDER](BASIC-Border-Statements-and-Functions#reset-border)** - Set or reset border character and colors.
+ - **[GETBORDERCHR](BASIC-Border-Statements-and-Functions#getborderchr), [GETBORDERCHR$](BASIC-Border-Statements-and-Functions#getborderchr-1), 
+[GETBORDERCOLOR](BASIC-Border-Statements-and-Functions#getbordercolor), and [GETBORDERCOLOR$](BASIC-Border-Statements-and-Functions#getbordercolor-1)** - 
+Get current border character or colors.
+ - **[SET COLOR](BASIC-Screen-Statements-and-Functions#set-color) and [GETCOLOR](BASIC-Screen-Statements-and-Functions#getcolor)** - Set or get default screen printing colors.
+
+### Sprite and Tilemap Statements and Functions
+ - **[DEF ATTRLIST](BASIC-DEF-ATTRLIST-Statement)** - Create a string list of sprite and/or tile attributes.
+ - **[DEF PALETTELIST](BASIC-DEF-PALETTELIST-Statement)** - Create a string list of palette numbers.
+ - **[DEF TILELIST](BASIC-DEF-TILELIST-Statement)** - Create a string list of palette indexes.
+ - **[DEF SPRITE](BASIC-DEF-SPRITE-Statement), [SET SPRITE](BASIC-SETSPRITE-Statement) and [GETSPRITE$](BASIC-GETSPRITE$-Function)** - Create a sprite definition and set and return sprite properties.
+ - **[SET TILE](BASIC-SET-TILE-Statement) and [GETTILE$](BASIC-GETTILE$-Function)** - Write and read tile definition to and from Video RAM.
+ - **[FILL TILEMAP](BASIC-FILL-TILEMAP-Statement)** - Fill tilemap with specified tile, attributes and palette.
+ - **[GET TILEMAP](BASIC-GET-TILEMAP-Statement) and [PUT TILEMAP](BASIC-PUT-TILEMAP-Statement)** - Copy clip from array or string variable from and to tilemap.
+ - **[SET TILEMAP](BASIC-SET-TILEMAP-Statement) and TILEMAP()** - Set and return tilemap cell contents.
+ - **[SET TILEMAP OFFSET](BASIC-SET-TILEMAP-Statement), TILEMAPX, and TILEMAPY** - Set and return tilemap scroll position.
+ - **TILEOFFSET and TILEOFFSET()** - Return first available tile index.
