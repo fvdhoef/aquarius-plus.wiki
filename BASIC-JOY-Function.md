@@ -49,6 +49,8 @@
 
 **TYPE:** [_USB BASIC_ system statement](BASIC-Statement-and-Function-Types)
 
-***
-
 **FORMAT:** JOY$ ( _controller_ )
+
+**Action:** Reads a paired Xbox Bluetooth controller.
+  - _controller_ is an integer value specifying the controller ID.
+    - At this time the Aquarius<sup>+</sup> only supports one controller is supported (ID `0`).
