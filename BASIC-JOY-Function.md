@@ -10,7 +10,7 @@
     - `1` will read left control pad only
     - `2` will read right control pad only
 
-<details><summary>Return Values:</summary>
+<details><summary>Return Values</summary>
 
 ```
  +-----------------------+
@@ -33,7 +33,7 @@
 
 </details>
 
-<details><summary>Examples:</summary>
+<details><summary>Examples</summary>
 
 ` PRINT JOY(0) `
 > Prints input value of either/both control pads (not effective in immediate mode).
@@ -60,7 +60,7 @@
   - Returns an 8 character binary string containing the controller state (see table below).
     - Returns a string with length 0 if no controller is found.
 
-<details><summary>Result String:</summary>
+<details><summary>Result String</summary>
 
 |  Byte   |    Type    | Control       |
 | :-----: | :--------: | :-------------|
@@ -72,3 +72,27 @@
 |  **6**  | _Unsigned_ | Right trigger |
 | **7-8** | _BitFlags_ | Buttons       |
 
+|  Bit  | Button              |   Bit  | Button                |
+| :---: | :------------------ | :----: | :-------------------- |
+| **0** | A                   |  **8** | Right stick button    |
+| **1** | B                   |  **9** | Left shoulder button  |
+| **2** | X                   | **10** | Right shoulder button |
+| **3** | Y                   | **11** | D-pad up              |
+| **4** | View                | **12** | D-pad down            |
+| **5** | Guide (Xbox button) | **13** | D-pad left            |
+| **6** | Menu                | **14** | D-pad right           |
+| **7** | Left stick button   | **15** | Share<sup>*</sup>     |
+
+\* Xbox Series S/X controller only
+
+</details>
+
+<details><summary>Example</summary>
+
+```
+800 REM Read Xbox Controller
+
+890 RETURN
+```
+
+</details>
