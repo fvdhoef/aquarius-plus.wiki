@@ -2,9 +2,7 @@
 
 **TYPE:** [_plusBASIC_ graphics statement](BASIC-Statement-and-Function-Types)
 
-***
-
-**FORMAT:** SETSPRITE _spritedef_ _commandlist_ [ ; _commandlist_ ...]
+**FORMAT:** SET SPRITE _spritedef_ _commandlist_ [ ; _commandlist_ ...]
 
 **Action:** Sets the properties of a sprite.
   - _spritedef_ is a string containing the sprite definition.
@@ -22,7 +20,7 @@
     - **POS** _x_ , _y_
       - Moves the sprite to screen pixel coordinate _x_ , _y_.
 
-***Examples:***
+<details><summary>Examples</summary>
 
 ` SET SPRITE S$ TILE T$ ATTR$ A$ POS X,Y ON `
 > Sets tile and attributes for the individual spritles, positions the sprite at coordinates _X_,_Y_ and enables the sprite.
@@ -30,9 +28,10 @@
 ` SET SPRITE S1$ POS X1,Y1; S2$ X2,Y2; S3$ X3,Y3 `
 > Moves sprites _S1$_, _S2$_, and _S3$_ to coordinates (_X1_,_Y1_), (_X2_,_Y2_), and (_X3_,_Y3_), respectively.
 
-***
+</details>
 
-**FORMAT:** SETSPRITE * _command_ 
+***
+**FORMAT:** SET SPRITE * _command_ 
 
 **Action:** Sets properties of all spritles.
   - _command_ can be either of the following.
@@ -41,11 +40,12 @@
     - **OFF**
       - Disables all spritles, making them no longer visible.
 
-***Examples:***
+<details><summary>Examples</summary>
 
-` SET * OFF `
+` SET SPRITE * OFF `
 > Disables all spritles.
 
-` SET * CLEAR `
+` SET SPRITE * CLEAR `
 > Clears all spritles.
 
+</details>
