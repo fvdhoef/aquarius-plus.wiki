@@ -65,3 +65,22 @@ _placeholder_
 **Action:** Returns a string containing the properties of all the spritles in a sprite.
   - _spritdef_ is a string containing a sprite definition created with the DEF SPRITE statement.
   - Returns a binary string containing 5 bytes for each spritle in the sprite.
+
+<details><summary>Result String</summary>
+
+| Offset  | Description |
+| :-----: | :---------- |
+| **0-1** | X-position  |
+|	 **2**  | Y-position  |
+|	**3-4** | Attrs+Tile  |
+
+|  Bits   | Description    |
+| :-----: | :------------- |
+| **0-8** | Tile Index     |
+|	 **9**  | Flip Horzontal |
+|	**10**  | Flip Vertical  |
+|	**11**  | Double Height  |
+|	**14**  | Priority       |
+|	**15**  | Enable         |
+
+</details>
