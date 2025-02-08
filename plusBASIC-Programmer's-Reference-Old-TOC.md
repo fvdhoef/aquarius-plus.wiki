@@ -42,7 +42,7 @@ Old table of contents
  - :warning: **DEF INTLIST** - Create a string list of integers.
  - **[DEF PALETTELIST](BASIC-DEF-PALETTELIST-Statement)** - Create a string list of palette numbers.
  - :green_circle: **[DEF RGBLIST](BASIC-DEF-RGBLIST-Statement)** - Create a string list of RGB values.
- - **[DEF SPRITE](BASIC-DEF-SPRITE-Statement)** - Create a sprite definition.
+ - :green_circle: **[DEF SPRITE](BASIC-DEF-SPRITE-Statement)** - Create a sprite definition.
  - **[DEF TILELIST](BASIC-DEF-TILELIST-Statement)** - Create a string list of palatte indexes.
  - :orange_circle: **[DEF USR and DEF USRINT](BASIC-System-Statements-and-Functions)** - Set USR() and user interrupt routine addresses.
  - **[DIM](BASIC-DIM-Statement)** - Create and allocates one or more arrays.
@@ -65,7 +65,7 @@ Old table of contents
  - :green_circle: **[GETKEY and GETKEY$](BASIC-KEY-Functions#GETKEY)** - Wait for key and return as ASCII code or string.
  - **[GETPALETTE$](BASIC-GETPALETTE$-Function)** - Return palette content.
  - :orange_circle: **[GETSPEED](BASIC-System-Statements-and-Functions#GETSPEED)** - Return turbo mode status.
- - **[GETSPRITE$](BASIC-GETSPRITE$-Function)** - Return sprite attributes. 
+ - :green_circle: **[GETSPRITE$](BASIC-GETSPRITE$-Function)** - Return sprite attributes. 
  - **[GETTILE$](BASIC-GETTILE$-Function)** - Return tile data.
  - **[GOSUB](BASIC-Flow-Control-Statements#gosub) and [RETURN](BASIC-Flow-Control-Statements#return)** - Execute subroutine.
  - **[GOTO](BASIC-Flow-Control-Statements#goto)** - Branch to line or label.
@@ -153,7 +153,7 @@ Old table of contents
  - :warning: **SET TRACK** - Set track player options.
  - **[SET SAVE](BASIC-SET-SAVE-Statement)** - Enable or disable forced saving of BASIC programs in ASCII format.
  - :orange_circle: **[SET SPEED](BASIC-System-Statements-and-Functions#SET-SPEED) and [SET FAST](BASIC-System-Statements-and-Functions#SET-FAST)** - Enable or disables turbo mode.
- - **[SET SPRITE](BASIC-SETSPRITE-Statement)** - Set sprite properties.
+ - :green_circle: **[SET SPRITE](BASIC-SETSPRITE-Statement)** - Set sprite properties.
  - **[SET TILE](BASIC-SET-TILE-Statement)** - Write tile definition video RAM.
  - **[SET TILEMAP and SET TILEMAP OFFSET](BASIC-SET-TILEMAP-Statement)** - Set tilemap cell attributes or scroll tilemap.
  - :orange_circle: **[SET USRINT](BASIC-System-Statements-and-Functions#SET-USRINT)** -Enable or disable and user interrupt routine addresses.
