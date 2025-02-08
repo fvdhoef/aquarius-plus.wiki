@@ -84,3 +84,23 @@ _placeholder_
 |	**15**  | Enable         |
 
 </details>
+
+<details><summary>Example</summary>
+
+ - _**Warning:** This code has not been tested._
+```
+700 REM 'Print Sprite Properties
+710 GS$=GETSPRITE$(S$)
+720 FOR I=1 TO LEN(GS$) STEP 5
+730 PRINT " X: ";WORD(GS$,I);
+735 PRINT " Y: ";ASC(GS$,I+2);
+740 GA=WORD(GS$,I+3)
+750 PRINT "Tile:";GA AND 511;
+760 PRINT "FlipH:";ABS(BIT(GA,9));
+765 PRINT "FlipV:";ABS(BIT(GA,10));
+770 PRINT "DHeight:";ABS(BIT(GA,11));
+780 PRINT "Priority:";ABS(BIT(GA,14));
+785 PRINT "Enabled:";ABS(BIT(GA,15));
+```
+
+</details>
