@@ -91,8 +91,30 @@
 
 ```
 800 REM Read Xbox Controller
-
+810 JX$=JOY$(0)
+820 LX=BYTE(JX$,1): 'Left Stick X
+825 LY=BYTE(JX$,2): 'Left Stick Y
+830 RX=BYTE(JX$,3): 'Right Stick X
+835 RY=BYTE(JX$,4): 'Right Stick Y
+840 LT=ASC(JX$,5):  'Right Stick X
+845 RT=ASC(JX$,6):  'Right Stick Y
+850 JB=WORD(JX$,7): 'Buttons
+860 BA=BIT(JB,0):   'A button
+861 BB=BIT(JB,1):   'B button
+862 BX=BIT(JB,2):   'X button
+863 BY=BIT(JB,3):   'Y button
+864 BV=BIT(JB,4):   'View
+865 BG=BIT(JB,5):   'Guide (Xbox)
+866 BM=BIT(JB,6):   'Menu
+867 LS=BIT(JB,7):   'Left Stick
+870 LR=BIT(JB,8):   'Right stick
+871 SL=BIT(JB,9):   'Left shoulder
+872 SR=BIT(JB,10):  'Right shoulder button
+873 DU=BIT(JB,11):  'D-pad up             
+874 DD=BIT(JB,12):  'D-pad down           
+875 DL=BIT(JB,13):  'D-pad left           
+876 DR=BIT(JB,14):  'D-pad right          
+877 BS=BIT(JB,15):  'Share<sup>*</sup>    
 890 RETURN
 ```
-
 </details>
