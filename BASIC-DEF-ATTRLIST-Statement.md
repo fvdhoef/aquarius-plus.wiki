@@ -24,10 +24,20 @@
 
 <details><summary>Example:</summary>
 
-` DEF ATTRLIST A$ = 64, 68, 66 `
+```
+DEF ATTRLIST A$ = 64, 68, 66 `
+```
 > Creates an attribute list of 
  - priority
- - priority + vertical flip
- - priority + horizontal flip
+ - priority and vertical flip
+ - priority and horizontal flip
+
+```
+DEF ATTRLIST A$ = "PH", "PV", "PD",
+```
+> Creates an attribute list of 
+ - priority and horizontal flip
+ - priority and vertical flip
+ - priority and double height
 
 </details>
