@@ -77,8 +77,8 @@ Old table of contents
  - **[INPUT](BASIC-INPUT-Statement)** - Prompt for keyboard input and assigns entries to variables.
  - :green_circle: **[INT()](BASIC-Math-Functions#INT)** - Return expression rounded down to nearest integer.
  - :warning: **JOIN** - Join strings into a string array.
- - **[JOY()](BASIC-JOY-Function)** - Read one or both game controllers.
- - :orange_circle: **[JOY$()](BASIC-JOY-Function)** - Read X-box controller.
+ - :green_circle: **[JOY()](BASIC-JOY-Function)** - Read one or both game controllers.
+ - :green_circle:  **[JOY$()](BASIC-JOY-Function)** - Read X-box controller.
  - **[KEY()](BASIC-KEY-Functions#KEY)** - Check if key is currently pressed.
  - :green_circle: **[LEFT$()](BASIC-String-Functions#LEFT)** - Return or replace substring.
  - :green_circle: **[LEN()](BASIC-LEN-Function)** - Return length of string.
