@@ -54,9 +54,29 @@ DEF ATTRLIST A$ = "PH", "PV", "PD",
  - palette_list is a comma-separated list of palette numbers.
    - _Illegal quantity error_ results if the palette number is not in the range `0` through `3`.
 
-<details><summary>Examples</summary>
+<details><summary>Example</summary>
 
  DEF PALETTELIST C$ = 2,2,3 `
 > Creates a color palette list consisting of palette numbers 2, 2, and 3. 
+
+</details>
+
+***
+# DEF TILELIST
+
+**TYPE:** [_plusBASIC_ graphics statement](BASIC-Statement-and-Function-Types)
+
+**FORMAT:** DEF TILELIST _var$_ = _tile_list_
+
+**Action:** Creates a color index list.
+ - _var$_ is a string variable or string array element.
+ - tile_list is a comma-separated list of tile indexes in the range 0 through 511.
+
+<details><summary>Example</summary>
+
+```
+DEF TILELIST A$ = 13, 13, 14
+```
+> Creates a tile list consisting of tile indexes 13, 13, and 14.
 
 </details>
