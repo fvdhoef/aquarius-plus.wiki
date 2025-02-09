@@ -102,15 +102,15 @@
  - **[DATETIME$](BASIC-DATE-and-TIME-Functions#DATETIME)** - Return the current date and time.
  - **DEC(_hexstring_)** - Convert hexadecimal string to integer.
  - **[DEEK(«!_ext_addr_»|«@_page_,_address_»)](BASIC-PEEK-and-DEEK-Functions#DEEK)** - Read integer from memory.
- - **[DEF ATTRLIST _strvar_=_attr_,...](BASIC-DEF-ATTRLIST-Statement#DEF-ATTRLIST)** - Create a string list of sprite and/or tile attributes.
- - **DEF BYTELIST _strvar_=_byte_,...** - Create a string list of bytes.
+ - **[DEF ATTRLIST _strvar_=_attr_,...](BASIC-Stringlist-Statements#DEF-ATTRLIST)** - Create a string list of sprite and/or tile attributes.
+ - **[DEF BYTELIST _strvar_=_byte_,...](BASIC-Stringlist-Statements#DEF-BYTELIST)** - Create a string list of bytes.
  - **DEF FN _var_(_var_) = _expression_** - Define user-defined function.
- - **[DEF INTLIST _strvar_=_integer_,...](BASIC-DEF-INTLIST-Statement#DEF-INTLIST)** - Create a string list of integers.
- - **[DEF PALETTELIST _strvar_=_palette_,...](BASIC-DEF-PALETTELIST-Statement#DEF-PALETTELIST)** - Create a string list of palette numbers.
- - **[DEF RGBLIST _strvar_=_r_,_g_,_b_|_rgbstr_;...](BASIC-Palette-Statements-and-Functions#DEF-RGBLIST)** - Create a string list of RGB values.
+ - **[DEF INTLIST _strvar_=_integer_,...](BASIC-Stringlist-Statements#DEF-INTLIST)** - Create a string list of integers.
+ - **[DEF PALETTELIST _strvar_=_palette_,...](BASIC-Stringlist-Statements#DEF-PALETTELIST)** - Create a string list of palette numbers.
+ - **[DEF RGBLIST _strvar_=_r_,_g_,_b_|_rgbstr_;...](BASIC-Stringlist-Statements#DEF-RGBLIST)** - Create a string list of RGB values.
  - **[DEF SPRITE _strvar_= _spritle_, _x-offset_, y-offset;...](BASIC-DEF-SPRITE-Statement#DEF-SPRITE)** - Create a sprite definition.
  - **[DEF SPRITE _strvar_= [_spritle_,...],...](BASIC-DEF-SPRITE-Statement#DEF-SPRITE)** - Create a sprite definition.
- - **[DEF TILELIST _strvar_=_tileno_,...](BASIC-DEF-TILELIST-Statement#DEF-TILELIST)** - Create a string list of tile indexes.
+ - **[DEF TILELIST _strvar_=_tileno_,...](BASIC-Stringlist-Statements#DEF-TILELIST)** - Create a string list of tile indexes.
  - **[DEF USR=_address_](BASIC-System-Statements-and-Functions#DEF-USR)** - Set USR() machine language routine address.
  - **[DEF USRINT=_address_](BASIC-System-Statements-and-Functions#DEF-USRINT)** - Set user interupt machine language routine address.
  - **[DEL _filespec_](BASIC-Filesystem-Statements-and-Functions#DEL)** - Delete file or directory.
