@@ -29,6 +29,7 @@ _**Note:**  This is a work in progress.  Please mind the dust while we flesh out
  - **[STRING$()](BASIC-STRING-Function)** - Create string of repeated character.
  - **[TRIM$()](BASIC-String-Functions#TRIM), [TRIML$()](BASIC-String-Functions#TRIML), and [TRIML$()](BASIC-String-Functions#TRIML)** - Remove characters from one or both ends of a string.
  - **[FILEDIR$()](BASIC-String-Functions#FILEDIR), [FILEEXT$()](BASIC-String-Functions#FILEEXT), [TRIMDIR$()](BASIC-String-Functions#TRIMDIR) and [TRIMEXT$()](BASIC-String-Functions#TRIMEXT)** - Extract and remove path or extension from filespec.
+ - **[DEF BYTELIST](BASIC-Stringlist-Statements#def-bytelist) and [DEF INTLIST](BASIC-Stringlist-Statements#def-intlist)** - Create a string list of 8-bit or 16-bit values.
 
 ### Conversion Functions
  - **[ASC()](BASIC-Conversion-Functions#ASC) and [CHR$()](BASIC-Conversion-Functions#ASC)** - Convert string to and from numeric ASCII code.
@@ -68,7 +69,7 @@ Get current border character or colors.
  - **[SET COLOR](BASIC-Screen-Statements-and-Functions#set-color) and [GETCOLOR](BASIC-Screen-Statements-and-Functions#getcolor)** - Set or get default screen printing colors.
 
 ### Sprite and Tilemap Statements and Functions
- - **[DEF ATTRLIST](BASIC-DEF-Stringlist-Statements#def-attrlist), [DEF PALETTELIST](BASIC-DEF-Stringlist-Statements#def-palletelist) and [DEF TILELIST](BASIC-DEF-Stringlist-Statements#def-tilelist)** - Create a string list of spritle/tile attributes, palette numbers, or tile indexes.
+ - **[DEF ATTRLIST](BASIC-Stringlist-Statements#def-attrlist), [DEF PALETTELIST](BASIC-Stringlist-Statements#def-palletelist) and [DEF TILELIST](BASIC-Stringlist-Statements#def-tilelist)** - Create a string list of spritle/tile attributes, palette numbers, or tile indexes.
  - **[DEF SPRITE](BASIC-SPRITE-Statements-and-Functions#def-sprite), [SET SPRITE](BASIC-SPRITE-Statements-and-Functions#set-sprite) and [GETSPRITE$](BASIC-SPRITE-Statements-and-Functions#setsprite)** - Create a sprite definition and set and return sprite properties.
  - **[SET TILE](BASIC-SET-TILE-Statement) and [GETTILE$](BASIC-GETTILE$-Function)** - Write and read tile definition to and from Video RAM.
  - **[FILL TILEMAP](BASIC-FILL-TILEMAP-Statement)** - Fill tilemap with specified tile, attributes and palette.
