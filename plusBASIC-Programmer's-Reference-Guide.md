@@ -68,7 +68,7 @@ Get current border character or colors.
  - **[SET COLOR](BASIC-Screen-Statements-and-Functions#set-color) and [GETCOLOR](BASIC-Screen-Statements-and-Functions#getcolor)** - Set or get default screen printing colors.
 
 ### Sprite and Tilemap Statements and Functions
- - **[DEF ATTRLIST](BASIC-Sprite-and-Tile-DEF-Statements#def-attrlist), [DEF PALETTELIST](BASIC-Sprite-and-Tile-DEF-Statements#def-palletelist) and [DEF TILELIST](BASIC-Sprite-and-Tile-DEF-Statements#def-tilelist)** - Create a string list of spritle/tile attributes, palette numbers, or tile indexes.
+ - **[DEF ATTRLIST](BASIC-DEF-Stringlist-Statements#def-attrlist), [DEF PALETTELIST](BASIC-DEF-Stringlist-Statements#def-palletelist) and [DEF TILELIST](BASIC-DEF-Stringlist-Statements#def-tilelist)** - Create a string list of spritle/tile attributes, palette numbers, or tile indexes.
  - **[DEF SPRITE](BASIC-SPRITE-Statements-and-Functions#def-sprite), [SET SPRITE](BASIC-SPRITE-Statements-and-Functions#set-sprite) and [GETSPRITE$](BASIC-SPRITE-Statements-and-Functions#setsprite)** - Create a sprite definition and set and return sprite properties.
  - **[SET TILE](BASIC-SET-TILE-Statement) and [GETTILE$](BASIC-GETTILE$-Function)** - Write and read tile definition to and from Video RAM.
  - **[FILL TILEMAP](BASIC-FILL-TILEMAP-Statement)** - Fill tilemap with specified tile, attributes and palette.
