@@ -1,6 +1,17 @@
 # DEF SPRITE
 
-_placeholder_
+**TYPE:** [_plusBASIC_ graphics statement](BASIC-Statement-and-Function-Types)
+
+**FORMAT:** DEF SPRITE _stringvar_ , _def_list_
+
+Action: Creates a _sprite definition_ data structure.
+ - This data structure specifies the spritles that comprise the sprite, and their relative positions.
+ - _stringvar_ is the string variable that will contain the _sprite definition_.
+ - _def_list_ is a series of _spritle specifiers_ separated by semicolons.
+ - Each _spritle specifier_ consists of three byte values:
+   - The spritle number (`0` through `63`).
+   - The spritle X-offset.
+   - The spritle Y-offset.
 
 ***
 # SET SPRITE
