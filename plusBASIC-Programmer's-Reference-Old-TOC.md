@@ -39,7 +39,7 @@ Old table of contents
  - **[DATETIME$](BASIC-DATE-and-TIME-Functions)** - Return the current date and time.
  - :green_circle: **[DEF ATTRLIST](BASIC-DEF-ATTRLIST-Statement)** - Create a string list of sprite and/or tile attributes.
  - :warning: **DEF FN** - Define user-defined function.
- - :warning: **DEF INTLIST** - Create a string list of integers.
+ - :green_circle: **DEF INTLIST** - Create a string list of integers.
  - :green_circle: **[DEF PALETTELIST](BASIC-DEF-PALETTELIST-Statement)** - Create a string list of palette numbers.
  - :green_circle: **[DEF RGBLIST](BASIC-DEF-RGBLIST-Statement)** - Create a string list of RGB values.
  - :green_circle: **[DEF SPRITE](BASIC-DEF-SPRITE-Statement)** - Create a sprite definition.
