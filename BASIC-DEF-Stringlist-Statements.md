@@ -1,8 +1,6 @@
 # DEF ATTRLIST
 
-**TYPE:** [_plusBASIC_ graphics statement](BASIC-Statement-and-Function-Types)
-
-***
+**TYPE:** [_plusBASIC_ string statement](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** DEF ATTRLIST _var$_ = _attribute_list_
 
@@ -20,7 +18,7 @@
        - `V` - Vertical Flip
        - `D` - Double Height (sprite only)
        - `P` - Priority 
-     - _Illegal quantity error_ occurs if a numeric _attribute_ is greater than 256 or string _attribute_ contains any character other than the ones listed.
+     -   - _[Illegal Quantity error](plusBASIC-Error-Messages)_ results if a numeric _attribute_ is greater than 256 or string _attribute_ contains any character other than the ones listed.
 
 <details><summary>Examples</summary>
 
@@ -43,6 +41,18 @@ DEF ATTRLIST A$ = "PH", "PV", "PD",
 </details>
 
 ***
+# DEF INTLIST
+
+**TYPE:** [_plusBASIC_ string statement](BASIC-Statement-and-Function-Types)
+
+**FORMAT:** DEF INTLIST _var$_ = _integer_list_
+
+**Action:** Creates a string list of 16-bit numbers.
+  - Each number will be stored as two characters, making the resulting string with a length twice that of the list.
+  - _[Illegal Quantity error](plusBASIC-Error-Messages)_ results if number is not in the range -65535 through 65535.
+  - Numbers less than 0 are treated as twos-complement, resulting in binary value of 65536 + number.
+
+***
 # DEF PALETTELIST
 
 **TYPE:** [_plusBASIC_ graphics statement](BASIC-Statement-and-Function-Types)
@@ -52,7 +62,7 @@ DEF ATTRLIST A$ = "PH", "PV", "PD",
 **Action:** Creates a color palette list.
  - _var$_ is a simple string variable which will contain the list.
  - palette_list is a comma-separated list of palette numbers.
-   - _Illegal quantity error_ results if the palette number is not in the range `0` through `3`.
+     - _[Illegal Quantity error](plusBASIC-Error-Messages)_ results if the palette number is not in the range `0` through `3`.
 
 <details><summary>Example</summary>
 
@@ -64,7 +74,7 @@ DEF ATTRLIST A$ = "PH", "PV", "PD",
 ***
 # DEF TILELIST
 
-**TYPE:** [_plusBASIC_ graphics statement](BASIC-Statement-and-Function-Types)
+**TYPE:** [_plusBASIC_ string statement](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** DEF TILELIST _var$_ = _tile_list_
 
