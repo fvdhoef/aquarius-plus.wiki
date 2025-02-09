@@ -37,13 +37,13 @@ Old table of contents
  - **[DATA](BASIC-Data-Statement)** - Define data for `READ` statement.
  - **[DATE$](BASIC-DATE-and-TIME-Functions)** - Return the current date or date.
  - **[DATETIME$](BASIC-DATE-and-TIME-Functions)** - Return the current date and time.
- - **[DEF ATTRLIST](BASIC-DEF-ATTRLIST-Statement)** - Create a string list of sprite and/or tile attributes.
+ - :green_circle: **[DEF ATTRLIST](BASIC-DEF-ATTRLIST-Statement)** - Create a string list of sprite and/or tile attributes.
  - :warning: **DEF FN** - Define user-defined function.
  - :warning: **DEF INTLIST** - Create a string list of integers.
- - **[DEF PALETTELIST](BASIC-DEF-PALETTELIST-Statement)** - Create a string list of palette numbers.
+ - :green_circle: **[DEF PALETTELIST](BASIC-DEF-PALETTELIST-Statement)** - Create a string list of palette numbers.
  - :green_circle: **[DEF RGBLIST](BASIC-DEF-RGBLIST-Statement)** - Create a string list of RGB values.
  - :green_circle: **[DEF SPRITE](BASIC-DEF-SPRITE-Statement)** - Create a sprite definition.
- - **[DEF TILELIST](BASIC-DEF-TILELIST-Statement)** - Create a string list of palatte indexes.
+ - BASIC-DEF-PALETTELIST-Statement**[DEF TILELIST](BASIC-DEF-TILELIST-Statement)** - Create a string list of palatte indexes.
  - :orange_circle: **[DEF USR and DEF USRINT](BASIC-System-Statements-and-Functions)** - Set USR() and user interrupt routine addresses.
  - **[DIM](BASIC-DIM-Statement)** - Create and allocates one or more arrays.
  - :green_circle: **[DIR](BASIC-DIR-Statement)** - Display disk directory.
