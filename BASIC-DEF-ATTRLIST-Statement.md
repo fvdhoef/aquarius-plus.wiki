@@ -9,7 +9,7 @@
 **Action:** Creates a string list of tile attributes.
  - _var$_ is a simple string variable.
  - attribute_list is a comma-separated list of tile or spritle _attributes_.
-   - Each _attribute_ can be a numeric or (_as of v0.23v_) string expression.
+   - Each _attribute_ can be a numeric or (_as of **v0.23v**_) string expression.
      - The value of a numeric _attribute_ value can be calculated by adding the following values for each desired property:
        - `2` = Horizontal Flip
        - `4` - Vertical Flip
