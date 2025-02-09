@@ -8,12 +8,19 @@
 
 **Action:** Creates a string list of tile attributes.
  - _var$_ is a simple string variable.
- - attribute_list is a comma-separated list of tile or sprite attribute values.
-   - Each attribute values is calculated by adding the following numbers for each attribute to be set:
-      - 64 - Priority (Sprite only)
-      - 8 - Double Height (sprite only)
-      - 4 - Vertical Flip
-      - 2 = Horizontal Flip
+ - attribute_list is a comma-separated list of tile or spritle _attributes_.
+   - Each _attribute_ can be a numeric or (_as of v0.23v_) string expression.
+     - The value of a numeric _attribute_ value can be calculated by adding the following values for each desired property:
+       - `2` = Horizontal Flip
+       - `4` - Vertical Flip
+       - `8` - Double Height (sprite only)
+       - `64` - Priority 
+     - A string _attribute_ may contain one or more of the following letters, either upper or lowercase:
+       - `H` - Horizontal Flip
+       - `V` - Vertical Flip
+       - `D` - Double Height (sprite only)
+       - `P` - Priority 
+     - _Illegal quantity error_ occurs if a numeric _attribute_ is greater than 256 or string _attribute_ contains any character other than the ones listed.
 
 <details><summary>Example:</summary>
 
