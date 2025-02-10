@@ -108,8 +108,8 @@
  - **[DEF INTLIST _strvar_=_integer_,...](BASIC-Stringlist-Statements#DEF-INTLIST)** - Create a string list of integers.
  - **[DEF PALETTELIST _strvar_=_palette_,...](BASIC-Stringlist-Statements#DEF-PALETTELIST)** - Create a string list of palette numbers.
  - **[DEF RGBLIST _strvar_=_r_,_g_,_b_|_rgbstr_;...](BASIC-Stringlist-Statements#DEF-RGBLIST)** - Create a string list of RGB values.
- - **[DEF SPRITE _strvar_= _spritle_, _x-offset_, y-offset;...](BASIC-DEF-SPRITE-Statement#DEF-SPRITE)** - Create a sprite definition.
- - **[DEF SPRITE _strvar_= [_spritle_,...],...](BASIC-DEF-SPRITE-Statement#DEF-SPRITE)** - Create a sprite definition.
+ - **[DEF SPRITE _strvar_= _spritle_, _x-offset_, y-offset;...](BASIC-SPRITE-Statements-and-Functions#DEF-SPRITE)** - Create a sprite definition.
+ - **[DEF SPRITE _strvar_= [_spritle_,...],...](BASIC-SPRITE-Statements-and-Functions#DEF-SPRITE)** - Create a sprite definition.
  - **[DEF TILELIST _strvar_=_tileno_,...](BASIC-Stringlist-Statements#DEF-TILELIST)** - Create a string list of tile indexes.
  - **[DEF USR=_address_](BASIC-System-Statements-and-Functions#DEF-USR)** - Set USR() machine language routine address.
  - **[DEF USRINT=_address_](BASIC-System-Statements-and-Functions#DEF-USRINT)** - Set user interupt machine language routine address.
@@ -163,7 +163,7 @@
  - **[GETKEY$](BASIC-KEY-Functions#GETKEY-1)**  - Wait for key and return as string.
  - **[GETPALETTE$(_palette_)](BASIC-GETPALETTE$-Function#GETPALETTE)** - Return palette contents.
  - **[GETSPEED](BASIC-System-Statements-and-Functions#GETSPEED)** - Return current turbo setting.
- - **[GETSPRITE$(_spritedef_)](BASIC-GETSPRITE$-Function#GETSPRITE)** - Return attributes of each spritle in the spritedef.
+ - **[GETSPRITE$(_spritedef_)](BASIC-SPRITE-Statements-and-Functions#GETSPRITE)** - Return attributes of each spritle in the spritedef.
  - **[GETTILE$(_tileno_)](BASIC-GETTILE$-Function#GETTILE)** - Return tile pixels.
  - **[GOSUB _lineref_{:ARGS _expression_{,...} {RETURN _var_{,...}}](BASIC-Flow-Control-Statements#GOSUB)** - Branch to subroutine with optional call and return arguments.
  - **[GOTO _lineref_](BASIC-Flow-Control-Statements#GOTO)** - Branch to line specified by line number or label.
@@ -320,20 +320,20 @@
  - **SET FNKEY _key_ TO _string_** - Set auto-typed text when function key is pressed.
  - **SET KEY _mode_** - Set alternate keyboard port mode.
  - **[SET PALETTE _palette_ {INDEX _index_} TO _rgblist_](BASIC-Palette-Statements-and-Functions#SET-PALETTE)** - Set palette entries.
- - **[SET TRACK FAST {ON|OFF}](BASIC-TRACK-Statements#SET-TRACK-FAST)** - Set tracker playback to 50Hz or 60Hz mode.
- - **[SET TRACK LOOP {ON|OFF}](BASIC-TRACK-Statements#SET-TRACK-LOOP)** - Set loop status of active or paused track.
- - **[SET TRACK SPEED _hertz_](BASIC-TRACK-Statements#SET-TRACK-SPEED)** - Set tracker playback rate.
  - **[SET SAVE ASC ON|OFF](BASIC-SET-SAVE-Statement#SET-SAVE-ASC)** - Enable or disable forced saving of BASIC programs in ASCII format.
  - **[SET SPEED _speed_](BASIC-System-Statements-and-Functions#SET-SPEED)** - Set turbo mode.
- - **[SET SPRITE _spritedef_ {ON|OFF} {POS _x_,_y_} {TILE _tilelist_} {PALETTE _palettelist_} {ATTR _attrlist_}](BASIC-SETSPRITE-Statement#SET-SPRITE)** - Set sprite properties.
- - **[SET SPRITE _spritedef_ TILECLIP \*_array_|^_strvar_](BASIC-SETSPRITE-Statement#SET-SPRITE)** - Set sprite to tile indexes and properties in tilemap clip.
- - **[SET SPRITE _spritedef_ TO _proplist_](BASIC-SETSPRITE-Statement#SET-SPRITE)** - Set sprite properties from combined properties list.
- - **[SET SPRITE \* OFF|CLEAR](BASIC-SETSPRITE-Statement#SET-SPRITE)** - Disable or clears all sprites.
+ - **[SET SPRITE _spritedef_ {ON|OFF} {POS _x_,_y_} {TILE _tilelist_} {PALETTE _palettelist_} {ATTR _attrlist_}](BASIC-SPRITE-Statements-and-Functions#SET-SPRITE)** - Set sprite properties.
+ - **SET SPRITE _spritedef_ TILECLIP \*_array_|^_strvar_** - Set sprite to tile indexes and properties in tilemap clip.
+ - **SET SPRITE _spritedef_ TO _proplist_** - Set sprite properties from combined properties list.
+ - **SET SPRITE \* OFF|CLEAR** - Disable or clears all sprites.
  - **[SET TILE _tileno_ TO _tiledata_](BASIC-SET-TILE-Statement#SET-TILE)** - Write tile definition Video RAM.
  - **SET TILE _tileno_ TO CHR _ascii_code_, _fg_color_, _bg_color_** - Convert character definition to tile data and write to Video RAM.
  - **[SET TILEMAP (_x_,_y_) TO TILE _tileno_ {ATTR _attrs_} {PALETTE _palette_}](BASIC-SET-TILEMAP-Statement#SET-TILEMAP)** - Set tilemap cell to tile index, attributes, and palette.
  - **[SET TILEMAP (_x_,_y_) TO _integer_](BASIC-SET-TILEMAP-Statement#SET-TILEMAP)** - Set tilemap cell to integer represeting combined tile index, attributes, and palette.
  - **[SET TILEMAP OFFSET _x_,_y_](BASIC-SET-TILEMAP-Statement#SET-TILEMAP-OFFSET)** - Scroll tilemap to specified position.
+ - **[SET TRACK FAST {ON|OFF}](BASIC-TRACK-Statements#SET-TRACK-FAST)** - Set tracker playback to 50Hz or 60Hz mode.
+ - **[SET TRACK LOOP {ON|OFF}](BASIC-TRACK-Statements#SET-TRACK-LOOP)** - Set loop status of active or paused track.
+ - **[SET TRACK SPEED _hertz_](BASIC-TRACK-Statements#SET-TRACK-SPEED)** - Set tracker playback rate.
  - **[SET USRINT ON|OFF](BASIC-System-Statements-and-Functions#SET-USRINT)** - Enable disable user interrupt.
  - **[SGN(_expression_)](BASIC-Math-Functions#SGN)** - Return signum of expression.
  - **[SIN(_float_)](BASIC-Math-Functions#SIN)** - Return sine of argument.
