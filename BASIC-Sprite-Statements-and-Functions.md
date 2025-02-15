@@ -2,17 +2,37 @@
 
 **TYPE:** [_plusBASIC_ graphics statement](BASIC-Statement-and-Function-Types)
 
-**FORMAT:** DEF SPRITE _stringvar_ , _def_list_
+**FORMAT:** DEF SPRITE _spritedef_ , _def_list_
 
 Action: Creates a _sprite definition_ data structure.
  - This data structure specifies the spritles that comprise the sprite, and their relative positions.
- - _stringvar_ is the string variable that will contain the _sprite definition_.
+ - _spritedef_ is the string variable that will contain the _sprite definition_.
  - _def_list_ is a series of _spritle specifiers_ separated by semicolons.
  - Each _spritle specifier_ consists of three byte values:
    - The spritle number (`0` through `63`).
    - The spritle X-offset.
    - The spritle Y-offset.
+<!--
+***
+**FORMAT:** DEF SPRITE _spritedef_ , ^ _stringvar_
 
+Action: As above, but creates the _sprite definition_ from a string list.
+  - _stringvar_ is a binary string containing a series of _spritle specifiers_ 
+  - Each _spritle specifier_ consist of 3 bytes: spritle number, X-offset and Y-offset.
+
+<details><summary>Examples</summary>
+
+100 D1$=$"010000":'Spritle 1, X-offset 0, Y-Offset 0
+102 D2$=$"020800"
+104 D3$=$"030008"
+106 D4$=$"040808"
+108 D$=D1$+D2$+D
+120 DEF SPRITE S$ = ^D$
+130 PRINT HEX$(S$)
+140 PRINT "      ";HEX$(D$)
+
+</details>
+-->
 ***
 # SET SPRITE
 
