@@ -12,8 +12,10 @@ Action: Creates a _sprite definition_ data structure.
    - The spritle number (`0` through `63`).
    - The spritle X-offset.
    - The spritle Y-offset.
-<!--
+
 ***
+_plusBASIC v0.24b_
+
 **FORMAT:** DEF SPRITE _spritedef_ , ^ _stringvar_
 
 Action: As above, but creates the _sprite definition_ from a string list.
@@ -22,17 +24,16 @@ Action: As above, but creates the _sprite definition_ from a string list.
 
 <details><summary>Examples</summary>
 
+```
 100 D1$=$"010000":'Spritle 1, X-offset 0, Y-Offset 0
-102 D2$=$"020800"
-104 D3$=$"030008"
-106 D4$=$"040808"
-108 D$=D1$+D2$+D
+102 D2$=$"020800":'Spritle 2, X-offset 8, Y-Offset 0
+104 D3$=$"030008":'Spritle 3, X-offset 0, Y-Offset 8
+108 D$=D1$+D2$+D3$
 120 DEF SPRITE S$ = ^D$
-130 PRINT HEX$(S$)
-140 PRINT "      ";HEX$(D$)
+```
 
 </details>
--->
+
 ***
 # SET SPRITE
 
