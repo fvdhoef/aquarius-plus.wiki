@@ -59,7 +59,7 @@ Action: As above, but creates the _sprite definition_ from a string list.
 
 <details><summary>Examples</summary>
 
-` SET SPRITE S$ TILE T$ ATTR$ A$ POS X,Y ON `
+` SET SPRITE S$ TILE T$ ATTR A$ POS X,Y ON `
 > Sets tile and attributes for the individual spritles, positions the sprite at coordinates _X_,_Y_ and enables the sprite.
 
 ` SET SPRITE S1$ POS X1,Y1; S2$ X2,Y2; S3$ X3,Y3 `
