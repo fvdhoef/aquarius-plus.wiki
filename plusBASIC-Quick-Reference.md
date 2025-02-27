@@ -100,6 +100,7 @@
  - **[DATA _literal_{,...}](BASIC-DATA-Statement#DATA)** - Define data for `READ` statement.
  - **[DATE$](BASIC-DATE-and-TIME-Functions#DATE)** - Return the current date.
  - **[DATETIME$](BASIC-DATE-and-TIME-Functions#DATETIME)** - Return the current date and time.
+ - **DEC _numvar_** - Decrement numeric variable.
  - **DEC(_hexstring_)** - Convert hexadecimal string to integer.
  - **[DEEK(«!_ext_addr_»|«@_page_,_address_»)](BASIC-PEEK-and-DEEK-Functions#DEEK)** - Read integer from memory.
  - **[DEF ATTRLIST _strvar_=_attr_,...](BASIC-Stringlist-Statements#DEF-ATTRLIST)** - Create a string list of sprite and/or tile attributes.
@@ -108,8 +109,9 @@
  - **[DEF INTLIST _strvar_=_integer_,...](BASIC-Stringlist-Statements#DEF-INTLIST)** - Create a string list of integers.
  - **[DEF PALETTELIST _strvar_=_palette_,...](BASIC-Stringlist-Statements#DEF-PALETTELIST)** - Create a string list of palette numbers.
  - **[DEF RGBLIST _strvar_=_r_,_g_,_b_|_rgbstr_;...](BASIC-Stringlist-Statements#DEF-RGBLIST)** - Create a string list of RGB values.
- - **[DEF SPRITE _strvar_= _spritle_, _x-offset_, y-offset;...](BASIC-SPRITE-Statements-and-Functions#DEF-SPRITE)** - Create a sprite definition.
- - **[DEF SPRITE _strvar_= [_spritle_,...],...](BASIC-SPRITE-Statements-and-Functions#DEF-SPRITE)** - Create a sprite definition.
+ - **[DEF SPRITE _strvar_= _spritle_, _x-offset_, _y-offset_ ;...](BASIC-SPRITE-Statements-and-Functions#DEF-SPRITE)** - Create a sprite definition.
+ - **[DEF SPRITE _strvar_= ( _cols_, _rows_ ) , _spritle_](BASIC-SPRITE-Statements-and-Functions#DEF-SPRITE)** - Create a sprite definition.
+ - **[DEF SPRITE _strvar_=^_strvar_](BASIC-SPRITE-Statements-and-Functions#DEF-SPRITE)** - Create a sprite definition.
  - **[DEF TILELIST _strvar_=_tileno_,...](BASIC-Stringlist-Statements#DEF-TILELIST)** - Create a string list of tile indexes.
  - **[DEF USR=_address_](BASIC-System-Statements-and-Functions#DEF-USR)** - Set USR() machine language routine address.
  - **[DEF USRINT=_address_](BASIC-System-Statements-and-Functions#DEF-USRINT)** - Set user interupt machine language routine address.
@@ -139,7 +141,7 @@
  - **FILL WORDS {@_page_},_address_,_oount_,_integer_** - Fill block of memory with integer.
  - **FILL BITMAP {BYTES _byte_} {COLOR _fgcolor_, _bgcolor_}** - Fill bitmap and/or colormap with byte and/or color(s).
  - **FILL COLORMAP (_x_,y_)-(_x_,_y_) COLOR _fgcolor_, _bgcolor_** - Fill rectangular section of 1bpp colormap.
- - **[FILL SCREEN {CHR} {(_x_,y_)-(_x_,_y_)} _character_](BASIC-FILL-SCREEN-Statement#FILL-SCREEN)** - Fill screen with character and/or colors.
+ - **[FILL SCREEN {CHR} {(_x_,y_)-(_x_,_y_)} _char_](BASIC-FILL-SCREEN-Statement#FILL-SCREEN)** - Fill screen with character and/or colors.
  - **[FILL SCREEN COLOR {(_x_,y_)-(_x_,_y_)} _fgcolor_,_bgcolor_](BASIC-FILL-SCREEN-Statement#FILL-SCREEN-COLOR)** - Fill screen with character and/or colors.
  - **[FILL TILEMAP {(_x_,y_)-(_x_,_y_)} TILE _tileno_ { ATTR _attrs_} { PALETTE _palette_}](BASIC-FILL-TILEMAP-Statement#FILL-TILEMAP)** - Fill tilemap with specified tile, attributes and palette.
  - **[FLOAT(_string_{,_offset_})](BASIC-Conversion-Functions#FLOAT)** - Convert four consecutive bytes in string to float.
@@ -151,7 +153,7 @@
  - **[GET SCREEN CHRS (_x_,y_)-(_x_,_y_) \*_array_|^_strvar_](BASIC-GETSCREEN-Statement#GET-SCREEN-CHRS)** - Copy text screen clip to array or string variable.
  - **[GET SCREEN COLORS (_x_,y_)-(_x_,_y_) \*_array_|^_strvar_](BASIC-GETSCREEN-Statement#GET-SCREEN-COLORS)** - Copy text screen clip to array or string variable.
  - **[GET TILEMAP (_x_,y_)-(_x_,_y_) \*_array_|^_strvar_](BASIC-GETTILE$-Function#GET-TILEMAP)** - Copy tilemap clip to array or string variable.
- - **GETCHRDEF$(_ascii_code_)** - Return character definition.
+ - **GETCHRDEF$(_char_)** - Return character definition.
  - **[GETBORDERCHR](BASIC-Border-Statements-and-Functions#GETBORDERCHR)** - Return screen border character.
  - **[GETBORDERCHR$](BASIC-Border-Statements-and-Functions#GETBORDERCHR-1)** - Return screen border character as string.
  - **[GETBORDERCOLOR](BASIC-Border-Statements-and-Functions#GETBORDERCOLOR)** - Return screen border colors.
@@ -172,6 +174,7 @@
  - **[IF _expression_ GOTO _linefref_|THEN _lineno_|_statement_](BASIC-Flow-Control-Statements#IF)** - Branch to line or execute statements if expression evaluates to true.
  - **[IN(_port_)](BASIC-System-Statements-and-Functions#IN)** - Read byte from Z80 I/O port.
  - **[IN$(_port_,_length_)](BASIC-System-Statements-and-Functions#IN-1)** - Read multiple bytes from Z80 I/O port.
+ - **INC _numvar_** - Increment numeric variable.
  - **INDEX(\*_array_,_string_)** - Search for string in element of array
  - **INMEM({@_page_,}_address_,_string_)** - Search for string in memory.
  - **[INT(_expression_)](BASIC-Math-Functions#INT)** - Return expression rounded down to nearest integer.
@@ -224,8 +227,8 @@
  - **[LOOP TRACK {_filespec_}](BASIC-TRACK-Statements#LOOP-TRACK)** - Play specified or previously loaded tracker file repeatedly.
  - **LPOS(_expression__)** - Return current column position of printer.
  - **[LPRINT TAB(_integer_)|SPC(_integer_)|_expression_|;|,{...}](BASIC-PRINT-Statements#LPRINT)** - Output data to printer.
- - **LWR(_expression_)** - Lowercases numeric ASCII code or ASCII code of first character of string
- - **LWR$(_expression_)** - Lowercases argument string or argument ASCII code converted to string.
+ - **LWR(_char_)** - Lowercases numeric ASCII code or ASCII code of first character of string
+ - **LWR$(_string_|_byte_)** - Lowercases argument string or argument ASCII code converted to string.
  - **LWRKEY** - Wait for key and return lowercased ASCII code.
  - **LWRKEY$**  - Wait for key and return as lowercased string.
  - **MENU** - _Not implemented._
@@ -282,6 +285,7 @@
  - **[RESET BORDER](BASIC-Border-Statements-and-Functions#RESET-BORDER)** - Set border character and colors to default values.
  - **[RESET PALETTE _palette_](BASIC-Palette-Statements-and-Functions#RESET-PALETTE)** - Reset palette to default RGB values.
  - **RESET SCREEN** - Reset current text screen to default settings.
+ - **[RESET SPRITE _spritedef_|#_spritle_|\*](BASIC-SPRITE-Statements-and-Functions#RESET-SPRITE)** - Reset all spritle properties.
  - **[RESTORE {_lineref_}](BASIC-RESTORE-Statement#RESTORE)** - Reset READ/DATA pointer to beginning of program or specified line.
  - **RESTORE BITMAP|TILEMAP** - _Not implemented._
  - **RESTORE SCREEN** - Copy respective screen buffer to current text screen.
@@ -311,7 +315,7 @@
  - **SET BIT** - _Not implemented_
  - **[SET BORDER {CHR _char_} {COLOR _fgcolor_,_bgcolor_}](BASIC-Border-Statements-and-Functions#SET-BORDER)** - Enable color printing mode.
  - **[SET BREAK ON|OFF](BASIC-System-Statements-and-Functions#SET-BREAK)** - Enable or disable control-c checking.
- - **[SET CHRDEF _ascii_code_,_string_](BASIC-CHRSET-and-CHRDEF-Statements#SET-CHRDEF)** - Redefine character.
+ - **[SET CHRDEF _char_,_string_](BASIC-CHRSET-and-CHRDEF-Statements#SET-CHRDEF)** - Redefine character.
  - **[SET COLOR _fgcolor_,_bgcolor_](BASIC-Screen-Statements-and-Functions#SET-COLOR)** - Enable color printing mode.
  - **[SET COLOR OFF](BASIC-Screen-Statements-and-Functions#SET-COLOR-OFF)** - Disable color printing mode.
  - **SET CURSOR ON|OFF** - Enable or disable cursor display.
@@ -327,7 +331,8 @@
  - **[SET SPRITE _spritedef_ TO _proplist_](BASIC-SPRITE-Statements-and-Functions#SET-SPRITE)** - Set sprite properties from combined properties list.
  - **[SET SPRITE \* OFF|CLEAR](BASIC-SPRITE-Statements-and-Functions#SET-SPRITE)** - Disable or clears all sprites.
  - **[SET TILE _tileno_ TO _tiledata_](BASIC-SET-TILE-Statement#SET-TILE)** - Write tile definition Video RAM.
- - **SET TILE _tileno_ TO CHR _ascii_code_, _fg_color_, _bg_color_** - Convert character definition to tile data and write to Video RAM.
+ - **SET TILE_ _tileno_ TO CHR _char_, _fg_color_, _bg_color_** - Convert character definition to tile data and write to Video RAM.
+ - **SET TILE \*array$** - Set multiple tiles from tile array.
  - **[SET TILEMAP (_x_,_y_) TO TILE _tileno_ {ATTR _attrs_} {PALETTE _palette_}](BASIC-SET-TILEMAP-Statement#SET-TILEMAP)** - Set tilemap cell to tile index, attributes, and palette.
  - **[SET TILEMAP (_x_,_y_) TO _integer_](BASIC-SET-TILEMAP-Statement#SET-TILEMAP)** - Set tilemap cell to integer represeting combined tile index, attributes, and palette.
  - **[SET TILEMAP OFFSET _x_,_y_](BASIC-SET-TILEMAP-Statement#SET-TILEMAP-OFFSET)** - Scroll tilemap to specified position.
@@ -372,8 +377,8 @@
  - **[TRIMR$(_string_{,_string_})](BASIC-String-Functions#TRIMR)** - Remove characters from right end of string.
  - **TRON** - Enable line tracing.
  - **TROFF** - Disable line tracing.
- - **UPR(_expression_)** - Uppercases numeric ASCII code or ASCII code of first character of string
- - **UPR$(_expression_)** - Uppercases argument string or argument ASCII code converted to string.
+ - **UPR(_char_)** - Uppercases numeric ASCII code or ASCII code of first character of string
+ - **UPR$(_string_|_byte_)** - Uppercases argument string or argument ASCII code converted to string.
  - **UPRKEY** - Wait for key and return uppercased ASCII code.
  - **UPRKEY$**  - Wait for key and return as uppercased string.
  - **USE CHRSET _0_|_1_|_filespec_** - Copy specified character set to character RAM.
