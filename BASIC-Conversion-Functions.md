@@ -10,7 +10,7 @@
   - _string_ is the string to be evaluated.
   - Illegal quantity results if the length of _string_ is zero.
 
-***Examples:***
+<details><summary>Examples</summary>
 
 ` PRINT ASC("Z") `
 > Prints `90` (the ASCII value of "Z")
@@ -21,7 +21,8 @@
 ` J = ASC(J$) `
 > Sets J to the ASCII value of the first character of J$
 
-***
+</details>
+
 _plusBASIC v0.23h enhancement_
 
 **FORMAT:** ASC ( _string_ , _pos_ )
@@ -31,10 +32,12 @@ _plusBASIC v0.23h enhancement_
   - _pos_ is the position of the character.
   - Illegal quantity results if _pos_ is less than one or greater than the length of _string_.
 
-***Example:***
+<details><summary>Examples</summary>
 
 ` PRINT ASC("ABCDE",3) `
 > Prints `67` (the ASCII value of "C")
+
+</details>
 
 # ASC$
 
@@ -49,7 +52,7 @@ _plusBASIC v0.23h enhancement_
     - Returns a string of length 0 if the length of _hexstring_ is 0.
     - [Illegal Quantity](plusBASIC-Error-Messages) results if _hexstring_ contains an odd number of characters or any character is not a hexadecimal digit.
 
-***Examples:***
+<details><summary>Examples</summary>
 
 ``` 
 10 READ H$ 
@@ -65,7 +68,9 @@ PRINT ASC$("30313233")
 
 > Prints `0123` -- the ascii characters for hex values 30, 31, 32, and 33.
 
----
+</details>
+
+***
 
 # BYTE
 
@@ -175,7 +180,7 @@ PRINT DEC("fffff")
 **Action:** Returns string containing *number* in two-byte hexadecimal format.
   - _number_ is an expression that reduces to in integer in the range -32768 to 32767.
 
-***Examples:***
+<details><summary>Examples</summary>
 
 ` PRINT HEX$(1) `
 > Prints "01"
@@ -183,12 +188,14 @@ PRINT DEC("fffff")
 ` 10 PRINT HEX$(PEEK(12288)) `
 > Prints the HEX value of the border char (usually "20", SPACE character)
 
-***
+</details>
+
 _plusBASIC enhancement_
 
-**TYPE:** [_plusBASIC_ string function](BASIC-Statement-and-Function-Types)
-
  - _address_ can be in the range -65535 and 65535 ($0000 to $FFFF).
+
+***
+**TYPE:** [_plusBASIC_ string function](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** HEX$ ( _string_ )
 
