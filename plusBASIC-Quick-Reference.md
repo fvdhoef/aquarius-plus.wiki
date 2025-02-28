@@ -169,8 +169,8 @@
  - **[GETTILE$(_tileno_)](BASIC-GETTILE$-Function#GETTILE)** - Return tile pixels.
  - **[GOSUB _lineref_{:ARGS _expression_{,...} {RETURN _var_{,...}}](BASIC-Flow-Control-Statements#GOSUB)** - Branch to subroutine with optional call and return arguments.
  - **[GOTO _lineref_](BASIC-Flow-Control-Statements#GOTO)** - Branch to line specified by line number or label.
- - **[HEX$(_number_)](BASIC-HEX-Function#HEX)** - Convert byte or integer into hexadecimal string.
- - **[HEX$(_string_)](BASIC-HEX-Function#HEX)** - Convert ASCII string into hexadecimal string.
+ - **[HEX$(_number_)](BASIC-Conversion-Functions#HEX)** - Convert byte or integer into hexadecimal string.
+ - **[HEX$(_string_)](BASIC-Conversion-Functions#HEX)** - Convert ASCII string into hexadecimal string.
  - **[IF _expression_ GOTO _linefref_|THEN _lineno_|_statement_](BASIC-Flow-Control-Statements#IF)** - Branch to line or execute statements if expression evaluates to true.
  - **[IN(_port_)](BASIC-System-Statements-and-Functions#IN)** - Read byte from Z80 I/O port.
  - **[IN$(_port_,_length_)](BASIC-System-Statements-and-Functions#IN-1)** - Read multiple bytes from Z80 I/O port.
