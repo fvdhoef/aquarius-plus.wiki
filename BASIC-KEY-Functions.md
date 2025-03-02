@@ -30,19 +30,7 @@
   - In ASCII mode, returns the ASCII value of the key pressed.
   - In scan-code mode, return the key-down 
 
-_**Note:** At the beginning of each **plusBASIC** statement, the system reads the keyboard to check for a **Ctrl-C**, which can discard a keypress that has been queued. The result is that your **plusBASIC** program may appear to ignore keystrokes. This behavior can be disabled using the statement `SET BREAK OFF`, although this will also disable **Ctrl-C** from breaking out of a running program._
-
-***
-# INKEY$
-
-**TYPE:** _BASIC_ system function
-
-**FORMAT:** INKEY$
-
-**Action:** As above, but returns a string containing the ASCII character or scan code.
-
-
-## Aquarius ASCII Codes
+<details><summary>Aquarius ASCII Codes</summary>
 
 | Dec | Hex | Chr |   | Dec | Hex | Chr |   | Dec | Hex | Chr |   | Dec | Hex |  Chr   |
 | :-: | :-: | :-: | - | :-: | :-: | :-: | - | :-: | :-: | :-: | - | :-: | :-: | :----: |
@@ -79,7 +67,17 @@ _**Note:** At the beginning of each **plusBASIC** statement, the system reads th
 |  62 | 3E  |  >  |   |  94 | 5E  |  ^  |   | 126 | 7E  |  ~  |   | 158 | 9E  | CrsrLf |
 |  63 | 3F  |  ?  |   |  95 | 5F  | \_  |   | 127 | 7F  | Del |   | 159 | 9F  | CrsrDn |  
 
+</details>
 
+***
+# INKEY$
+
+**TYPE:** _BASIC_ system function
+
+**FORMAT:** INKEY$
+
+**Action:** As above, but returns a string containing the ASCII character or scan code.
+  - Returns an empty string if no key was pressed.
 
 ***
 # KEY
@@ -93,6 +91,29 @@ _**Note:** At the beginning of each **plusBASIC** statement, the system reads th
 **Action:** Returns a logical value (0 = FALSE, !0 = TRUE) when the key indicated by _keycode_ is pressed. **Note that _keycode_ is not the CHR code!**
   - _keycode_ is the key matrix index code of the key to check
   - Illegal Quantity error results if _keycode_ is not between 0-63.
+
+<details><summary>Aquarius Key Codes</summary>
+
+| Code |  Key   |   | Code |  Key   |   | Code |  Key  |   | Code |  Key  |
+| :--: | :---:  | - | :--: | :---:  | - | :--: | :---: | - | :--: | :---: |
+|   0  |   =    |   |  16  |   9    |   |  32  |   6   |   |  48  |   3   |
+|   1  |  BKSP  |   |  17  |   O    |   |  33  |   Y   |   |  49  |   E   |
+|   2  |   :    |   |  18  |   K    |   |  34  |   G   |   |  50  |   S   |
+|   3  | Return |   |  19  |   M    |   |  35  |   V   |   |  51  |   Z   |
+|   4  |  ;     |   |  20  |   N    |   |  36  |   C   |   |  52  | Space |
+|   5  |  .     |   |  21  |   J    |   |  37  |   F   |   |  53  |   A   |
+|   6  | Insert |   |  22  | CsrLf  |   |  38  |  PgUp |   |  54  |  Menu |
+|   7  | Delete |   |  23  | CsrDn  |   |  39  |  PgDn |   |  55  |  Tab  |
+|   8  |   -    |   |  24  |   8    |   |  40  |   5   |   |  56  |   2   |
+|   9  |   /    |   |  25  |   I    |   |  41  |   T   |   |  57  |   W   |
+|  10  |   0    |   |  26  |   7    |   |  42  |   4   |   |  58  |   1   |
+|  11  |   P    |   |  27  |   U    |   |  43  |   R   |   |  59  |   Q   |
+|  12  |   L    |   |  28  |   H    |   |  44  |   D   |   |  60  | Shift |
+|  13  |   ,    |   |  29  |   B    |   |  45  |   X   |   |  61  | Ctrl  |
+|  14  | CsrUp  |   |  30  |  Home  |   |  46  | Pause |   |  62  |  Alt  |
+|  15  | CrsRt  |   |  31  |  End   |   |  47  | PrtSc |   |  63  |  GUI  |
+
+</details>
 
 <details><summary>Examples</summary>
 
@@ -113,23 +134,3 @@ _**Note:** At the beginning of each **plusBASIC** statement, the system reads th
 
 </details>
 
-## Aquarius Key Codes
-
-| Code |  Key   |   | Code |  Key   |   | Code |  Key  |   | Code |  Key  |
-| :--: | :---:  | - | :--: | :---:  | - | :--: | :---: | - | :--: | :---: |
-|   0  |   =    |   |  16  |   9    |   |  32  |   6   |   |  48  |   3   |
-|   1  |  BKSP  |   |  17  |   O    |   |  33  |   Y   |   |  49  |   E   |
-|   2  |   :    |   |  18  |   K    |   |  34  |   G   |   |  50  |   S   |
-|   3  | Return |   |  19  |   M    |   |  35  |   V   |   |  51  |   Z   |
-|   4  |  ;     |   |  20  |   N    |   |  36  |   C   |   |  52  | Space |
-|   5  |  .     |   |  21  |   J    |   |  37  |   F   |   |  53  |   A   |
-|   6  | Insert |   |  22  | CsrLf  |   |  38  |  PgUp |   |  54  |  Menu |
-|   7  | Delete |   |  23  | CsrDn  |   |  39  |  PgDn |   |  55  |  Tab  |
-|   8  |   -    |   |  24  |   8    |   |  40  |   5   |   |  56  |   2   |
-|   9  |   /    |   |  25  |   I    |   |  41  |   T   |   |  57  |   W   |
-|  10  |   0    |   |  26  |   7    |   |  42  |   4   |   |  58  |   1   |
-|  11  |   P    |   |  27  |   U    |   |  43  |   R   |   |  59  |   Q   |
-|  12  |   L    |   |  28  |   H    |   |  44  |   D   |   |  60  | Shift |
-|  13  |   ,    |   |  29  |   B    |   |  45  |   X   |   |  61  | Ctrl  |
-|  14  | CsrUp  |   |  30  |  Home  |   |  46  | Pause |   |  62  |  Alt  |
-|  15  | CrsRt  |   |  31  |  End   |   |  47  | PrtSc |   |  63  |  GUI  |
