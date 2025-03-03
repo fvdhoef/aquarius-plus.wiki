@@ -26,9 +26,8 @@
 
 **FORMAT:** INKEY
 
-**Action:** Returns the value of the last key pressed.
-  - In ASCII mode, returns the ASCII value of the key pressed.
-  - In scan-code mode, return the key-down 
+**Action:** Returns the ASCII value of the last key pressed.
+  - Returns 0 if no key was pressed.
 
 <details><summary>Aquarius ASCII Codes</summary>
 
@@ -69,7 +68,7 @@
 
 </details>
 
-***
+***        
 # INKEY$
 
 **TYPE:** _BASIC_ system function
@@ -78,6 +77,42 @@
 
 **Action:** As above, but returns a string containing the ASCII character or scan code.
   - Returns an empty string if no key was pressed.
+
+***        
+# LWRKEY
+
+**TYPE:** _plusBASIC_ system function
+
+**FORMAT:** LWRKEY
+
+**Action:** As **INKEY**, but characters `A` through `Z` are converted to lowercase.
+
+***
+# LWRKEY$
+
+**TYPE:** _plusBASIC_ system function
+
+**FORMAT:** LWRKEY$
+
+**Action:** As **INKEY$**, but characters `A` through `Z` are converted to lowercase.
+
+***        
+# UPRKEY
+
+**TYPE:** _plusBASIC_ system function
+
+**FORMAT:** UPRKEY
+
+**Action:** As **INKEY**, but characters `a` through `z` are converted to uppercase.
+
+***
+# UPRKEY$
+
+**TYPE:** _plusBASIC_ system function
+
+**FORMAT:** UPRKEY$
+
+**Action:** As **INKEY$**, but characters `a` through `z` are converted to uppercase.
 
 ***
 # KEY
