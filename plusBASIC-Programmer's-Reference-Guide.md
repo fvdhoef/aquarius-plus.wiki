@@ -47,7 +47,7 @@ _**Note:**  This is a work in progress.  Please mind the dust while we flesh out
 
 ### Keyboard Statements and Functions
  - **[GETKEY](BASIC-KEY-Functions#GETKEY) and [GETKEY$](BASIC-KEY-Functions#GETKEY-1)** - Wait for a keypress.
- - **[INKEY](BASIC-KEY-Functions#INKEY) and [INKEY$](BASIC-KEY-Functions#INTKEY-1)** - Return last keypress.
+ - **[INKEY](BASIC-KEY-Functions#INKEY), [INKEY$](BASIC-KEY-Functions#INTKEY-1), [LWRKEY](BASIC-KEY-Functions#LWRKEY), [LWRKEY$](BASIC-KEY-Functions#LWRKEY-1), [UPRKEY](BASIC-KEY-Functions#UPRKEY), [UPRKEY$](BASIC-KEY-Functions#UPRKEY-1)** - Return last keypress.
 
 ### Filesystem Statements and Functions
  - **[DIR](BASIC-Filesystem-Statements-and-Functions)** - Display disk directory.
