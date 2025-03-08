@@ -1,6 +1,6 @@
 # JOY
 
-**TYPE:** [_USB BASIC_ system statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _USB BASIC_ [system statement](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** JOY ( _stick_ )
 
@@ -46,11 +46,50 @@
 
 </details>
 
-***
+# JOYB
 
+**TYPE:** _plusBASIC_ v0.25 [system statement](BASIC-Statement-and-Function-Types)
+
+**FORMAT:** JOYB ( _stick_ )
+
+Action: as _JOY()_, but returns the [button id](#joy-ids)
+
+
+JOYB(idx) - Read and return button
+; JOYD(idx) - Read and return direction
+; JOYK(joy) - Decode button
+; JOYP(joy) - Decode direction
+
+
+#Joy IDs
+<details><summary>Hand Controller Buttons and Directions</summary>
+
+```
+ +-----------------------+
+ |  [ 1 ]  [ 2 ]  [ 3 ]  |
+ |  [ 4 ]  [ 5 ]  [ 6 ]  |
+ |                       |
+ |       12 13  14       |
+ |    11     |     15    |
+ |       \   |   /       |
+ |  10    \  |  /   16   |
+ |         \ | /         |
+ |  9 -------*------- 1  |
+ |         / | \         |
+ |   8    /  |  \    2   |
+ |       /   |   \       |
+ |     7     |    3      |
+ |       6   5  4        |
+ +-----------------------+
+```
+
+</details>
+
+
+***
 # JOY$
 
-**TYPE:** [_USB BASIC_ system statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ [system statement](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** JOY$ ( _controller_ )
 
