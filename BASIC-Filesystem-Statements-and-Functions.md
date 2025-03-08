@@ -106,10 +106,16 @@ PRINT D$
  - _File not found error_ results if the specified directory does not exist.
 
 ***
-# Path-Spec
+# Path-String
 
 A _path-string_ is a string expression containing a path and/or filename.
-  - **details/examples here**
+  - **details here**
+
+<details><summary>Examples:</summary>
+
+**No examples yet**
+
+</details>
 
 ***
 # Path-Spec
