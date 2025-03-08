@@ -20,7 +20,7 @@ CD
 **FORMAT:** CD _path-spec_
 
 **Action:** Changes the current directory to the specified directory path.
-- _path-spec_ is the directory to change to.
+- _[path-spec](#path-spec)_ specifies the directory to change to.
 - Prints "Ok" upon successful current directory change.
 - [No disk error](plusBASIC-Error-Messages) results if SD card is not present.
 - [File not found error](plusBASIC-Error-Messages) if the specified directory does not exist
@@ -77,15 +77,16 @@ PRINT D$
 
 </details>
 
-# DIR
+# DEL
 
 **TYPE:** _USB BASIC_ [filesystem statement](BASIC-Statement-and-Function-Types)
 
-**FORMAT:** DEL [_path-spec_](#path-spec)
+**FORMAT:** DEL _path_spec_
 
 **Action:** Delete file or directory.
-
-
+  - _[path-spec](#path-spec)_ specifies the file or directory to delete.
+  - ??? error occurs if file or directory does not exist.
+  - ??? error occurs if a directory that is not empty is specified.
 
 # DIR
 
@@ -101,7 +102,7 @@ PRINT D$
 **FORMAT:** DIR _path-spec_
 
 **Action:** Displays a listing of the contents of the specified directory.
- - _path-spec_ specifies directory to list the contents of.
+ - _[path-spec](#path-spec)_ specifies directory to list the contents of.
  - _File not found error_ results if the specified directory does not exist.
 
 ***
@@ -110,10 +111,17 @@ PRINT D$
 A _path-string_ is a string expression containing a path and/or filename.
   - **details/examples here**
 
+***
 # Path-Spec
  A _path-spec_ specifies a path and/or file name.
   - A _path_spec_ normally consists of a string expression.
   - In immediate mode only, a _path_spec_ may be an unquoted literal string, subject to the following rules:
     - The string may not contain spaces or a colon.
-    - For the RUN command, the string may not begin with a digit or underscore.
+      - To specify file/path names that contain these characters, enclose the name in quotes.
+    - This option is only available for file-system commands that take a single file/path as an argument.
 
+<details><summary>Examples:</summary>
+
+**No examples yet**
+
+</details>
