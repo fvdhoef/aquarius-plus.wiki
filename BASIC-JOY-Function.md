@@ -46,22 +46,54 @@
 
 </details>
 
+***
 # JOYB
 
 **TYPE:** _plusBASIC_ v0.25 [system statement](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** JOYB ( _stick_ )
 
-Action: as _JOY()_, but returns the [button id](#joy-ids)
+Action: as _JOY()_, but returns the button [id](#joy-ids)
+  - Returns 0 if:
+    - No buttons are pressed.
+    - Multiple buttons are simultaneously pressed.
+    - Buttons other than 1 and 4 are pressed while the directional pad is also pressed.
 
+***
+# JOYK
 
-JOYB(idx) - Read and return button
-; JOYD(idx) - Read and return direction
-; JOYK(joy) - Decode button
-; JOYP(joy) - Decode direction
+**TYPE:** _plusBASIC_ v0.25 [system statement](BASIC-Statement-and-Function-Types)
 
+**FORMAT:** JOYK ( _joyval_ )
 
-#Joy IDs
+Action: as _JOYB()_, but decodes a raw _JOY()_ result.
+  - _joyval_ is the return value of a previous _JOY()_ function call.
+
+***
+# JOYD
+
+**TYPE:** _plusBASIC_ v0.25 [system statement](BASIC-Statement-and-Function-Types)
+
+**FORMAT:** JOYD ( _stick_ )
+
+Action: as _JOY()_, but returns the directional pad [value](#joy-ids)
+  - Returns 0 if:
+    - The directional pad is pressed.
+    - Any buttons other than 1 or 4 are pressed.
+
+***
+# JOYP
+
+**TYPE:** _plusBASIC_ v0.25 [system statement](BASIC-Statement-and-Function-Types)
+
+**FORMAT:** JOYP ( _joyval_ )
+
+Action: as _JOYD()_, but decodes a raw _JOY()_ result.
+  - _joyval_ is the return value of a previous _JOY()_ function call.
+
+***
+## Joy IDs
+
 <details><summary>Hand Controller Buttons and Directions</summary>
 
 ```
