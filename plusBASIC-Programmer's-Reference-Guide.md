@@ -50,7 +50,8 @@ _**Note:**  This is a work in progress.  Please mind the dust while we flesh out
  - **[INKEY](BASIC-KEY-Functions#INKEY), [INKEY$](BASIC-KEY-Functions#INTKEY-1), [LWRKEY](BASIC-KEY-Functions#LWRKEY), [LWRKEY$](BASIC-KEY-Functions#LWRKEY-1), [UPRKEY](BASIC-KEY-Functions#UPRKEY), [UPRKEY$](BASIC-KEY-Functions#UPRKEY-1)** - Return last keypress.
 
 ### Filesystem Statements and Functions
- - **[DIR](BASIC-Filesystem-Statements-and-Functions)** - Display disk directory.
+ - **[CD](BASIC-Filesystem-Statements-and-Functions#CD) and [CD$](BASIC-Filesystem-Statements-and-Functions#CD-1)** - Change, display, or return current file path.
+ - **[DIR](BASIC-Filesystem-Statements-and-Functions#DIR)** - Display disk directory.
 
 ### File I/O Statements and Functions
  - **[SAVE and APPEND](BASIC-SAVE-and-APPEND-Statements)** - Save program or data or append data to file.
