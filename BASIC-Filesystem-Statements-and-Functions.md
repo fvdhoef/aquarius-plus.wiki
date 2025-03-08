@@ -106,6 +106,17 @@ PRINT D$
  - _File not found error_ results if the specified directory does not exist.
 
 ***
+# MKDIR
+
+**TYPE:** [_USB BASIC_ filesystem statement](BASIC-Statement-and-Function-Types)
+
+**FORMAT:** NKDIR _path_spec_
+
+**Action:** Creates a directory.
+ - _[path-spec](#path-spec)_ specifies directory to create.
+ - **details here*
+
+***
 # Path-String
 
 A _path-string_ is a string expression containing a path and/or filename.
