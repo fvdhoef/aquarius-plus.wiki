@@ -171,3 +171,48 @@ _3_ - Compatible with both the hand controller and an Atari style joystick with 
 890 RETURN
 ```
 </details>
+
+<details><summary>Extended Bluetooth Controller Functions</summary>
+
+**TYPE:** _plusBASIC v0.24e_ [system functions](BASIC-Statement-and-Function-Types)
+
+**FORMAT:** JOYxx ( _argument_)
+
+Action: Returns the state of the corresponding control on the wireless controller.
+  - To read the current state of a control, use a numeric argument as per the `JOY$()` function.
+  - To return the state of a control from a previous `JOY$()` call, pass in the string result of that call.
+  - Any and all combinations of controls are reported as expected.
+
+| Function  | Description               | Notes |
+| :------: | -------------------------- | :---: |
+| `JOYBA()` | A button                  |  _1_  |
+| `JOYBB()` | B button                  |  _1_  |
+| `JOYBG()` | Guide button              |  _1_  |
+| `JOYBL()` | Left Shoulder button      |  _1_  |
+| `JOYBM()` | Menu button               |  _1_  |
+| `JOYBR()` | Right Shoulder button     |  _1_  |
+| `JOYBS()` | Share button              |  _1_  |
+| `JOYBT()` | Left Stick button         |  _1_  |
+| `JOYBU()` | Right Stick button        |  _1_  |
+| `JOYBV()` | View button               |  _1_  |
+| `JOYBX()` | X button                  |  _1_  |
+| `JOYBY()` | Y button                  |  _1_  |
+| `JOYDD()` | D-pad Down                |  _1_  |
+| `JOYDL()` | D-pad Left                |  _1_  |
+| `JOYDR()` | D-pad Right               |  _1_  |
+| `JOYDU()` | D-pad Up                  |  _1_  |
+| `JOYLT()` | Left Trigger              |  _3_  |
+| `JOYLX()` | Left Stick X              |  _2_  |
+| `JOYLY()` | Left Stick Y              |  _2_  |
+| `JOYRT()` | Right Trigger             |  _3_  |
+| `JOYRX()` | Right Stick X             |  _2_  |
+| `JOYRY()` | Right Stick Y             |  _2_  |
+
+_1_ - Returns `-1` if respective buttom or d-pad direction is pressed, or `0` if not.
+  - Diagonal presses on the d-pad result in the two corresponding directions returning `-1`.
+  
+_2_ - Returns an integer number in the range `-128` through `127`.
+
+_3_ - Returns an integer number in the range `0` through `255`.
+
+</details>
