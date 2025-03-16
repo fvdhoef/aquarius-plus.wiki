@@ -31,6 +31,8 @@
  +-----------------------+
 ```
 
+_**Note:** Simultaneous multiple presses generate a combination of their individual values._
+
 </details>
 
 <details><summary>Examples</summary>
@@ -46,77 +48,9 @@
 
 </details>
 
-***
-# JOYB
-
-**TYPE:** _plusBASIC_ v0.25 [system statement](BASIC-Statement-and-Function-Types)
-
-**FORMAT:** JOYB ( _stick_ )
-
-Action: as _JOY()_, but returns the button [id](#joy-ids)
-  - Returns 0 if:
-    - No buttons are pressed.
-    - Multiple buttons are simultaneously pressed.
-    - Buttons other than 1 and 4 are pressed while the directional pad is also pressed.
-
-***
-# JOYK
-
-**TYPE:** _plusBASIC_ v0.25 [system statement](BASIC-Statement-and-Function-Types)
-
-**FORMAT:** JOYK ( _joyval_ )
-
-Action: as _JOYB()_, but decodes a raw _JOY()_ result.
-  - _joyval_ is the return value of a previous _JOY()_ function call.
-
-***
-# JOYD
-
-**TYPE:** _plusBASIC_ v0.25 [system statement](BASIC-Statement-and-Function-Types)
-
-**FORMAT:** JOYD ( _stick_ )
-
-Action: as _JOY()_, but returns the directional pad [value](#joy-ids)
-  - Returns 0 if:
-    - The directional pad is pressed.
-    - Any buttons other than 1 or 4 are pressed.
-
-***
-# JOYP
-
-**TYPE:** _plusBASIC_ v0.25 [system statement](BASIC-Statement-and-Function-Types)
-
-**FORMAT:** JOYP ( _joyval_ )
-
-Action: as _JOYD()_, but decodes a raw _JOY()_ result.
-  - _joyval_ is the return value of a previous _JOY()_ function call.
-
-***
-## Joy IDs
-
-<details><summary>Hand Controller Buttons and Directions</summary>
-
-```
- +-----------------------+
- |  [ 1 ]  [ 2 ]  [ 3 ]  |
- |  [ 4 ]  [ 5 ]  [ 6 ]  |
- |                       |
- |       12 13  14       |
- |    11     |     15    |
- |       \   |   /       |
- |  10    \  |  /   16   |
- |         \ | /         |
- |  9 -------*------- 1  |
- |         / | \         |
- |   8    /  |  \    2   |
- |       /   |   \       |
- |     7     |    3      |
- |       6   5  4        |
- +-----------------------+
-```
+<details><summary>Extended Hand Controller Functions</summary>
 
 </details>
-
 
 ***
 # JOY$
