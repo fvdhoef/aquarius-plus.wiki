@@ -50,6 +50,52 @@ _**Note:** Simultaneous multiple presses generate a combination of their individ
 
 <details><summary>Extended Hand Controller Functions</summary>
 
+**TYPE:** _plusBASIC v0.24g_ [system functions](BASIC-Statement-and-Function-Types)
+
+**FORMAT:** JOYx ( _argument_ )
+
+Action: Returns a decoded hand controller result.
+  - To read and decode the current controller state use argument `0`, `1`, or `2` as per the `JOY()` function.
+  - To decode a previous `JOY()` pass in the negative of that result.
+
+| Function | Description        | Notes
+| :------: | ------------------ | ------
+| `JOYD()` | Down               | _1_ _2_ _3_
+| `JOYJ()` | Joystick direction | _1_ _3_ 
+| `JOYK()` | Button id          | _1_
+| `JOYL()` | Left               | _1_ _2_ _3_
+| `JOYP()` | Thumbpad direction | _1_ 
+| `JOYR()` | Right              | _1_ _2_ _3_
+| `JOYU()` | Up                 | _1_ _2_ _3_
+
+_1_ - Returns `0` if a direction and any buttons other than _1_ or _4_ are pressed at the same time.
+
+_2_ - Returns `-1` if respective direction is pressed or `0` if not.
+  - Diagonal presses result in the two corresponding directions returning `-1`.
+  
+_3_ - Compatible with both the hand controller and an Atari style joystick with the approriate interface.
+
+**Button IDs and Thumpad and Joystick directions**
+
+```
+ +-----------------------+
+ |  [ 1 ]  [ 2 ]  [ 3 ]  |
+ |  [ 4 ]  [ 5 ]  [ 6 ]  |        +---------------------+
+ |                       |        | [1]  6   7   8      |
+ |       12 13  14       |        |       \  |  /       |
+ |    11     |     15    |        |        \ | /        |
+ |       \   |   /       |        |    5-----O-----1    |
+ |  10    \  |  /   16   |        |        / | \        |
+ |         \ | /         |        |       /  |  \       |
+ |  9 -------*------- 1  |        |      4   |   2      |
+ |         / | \         |        |          3          |
+ |   8    /  |  \    2   |        +---------------------+
+ |       /   |   \       |
+ |     7     |    3      |
+ |       6   5  4        |
+ +-----------------------+
+```
+
 </details>
 
 ***
