@@ -48,6 +48,7 @@ _**Note:**  This is a work in progress.  Please mind the dust while we flesh out
 ### Keyboard Statements and Functions
  - **[GETKEY](BASIC-KEY-Functions#GETKEY) and [GETKEY$](BASIC-KEY-Functions#GETKEY-1)** - Wait for a keypress.
  - **[INKEY](BASIC-KEY-Functions#INKEY), [INKEY$](BASIC-KEY-Functions#INTKEY-1), [LWRKEY](BASIC-KEY-Functions#LWRKEY), [LWRKEY$](BASIC-KEY-Functions#LWRKEY-1), [UPRKEY](BASIC-KEY-Functions#UPRKEY), [UPRKEY$](BASIC-KEY-Functions#UPRKEY-1)** - Return last keypress.
+ - **[KEY](BASIC-KEY-Functions#KEY)** - Check for keypress(es).
 
 ### Filesystem Statements and Functions
  - **[CD](BASIC-Filesystem-Statements-and-Functions#CD) and [CD$](BASIC-Filesystem-Statements-and-Functions#CD-1)** - Change, display, or return current filesystem path.
