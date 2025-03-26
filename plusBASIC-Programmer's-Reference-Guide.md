@@ -84,3 +84,4 @@ Get current border character or colors.
 
 ### System Statements and Functions
   - **[JOY()](BASIC-JOY-Function#joy) and [JOY$()](BASIC-JOY-Function#joy-1)** - Return game pad or Xbox controller status.
+  - **[PAUSE](BASIC-PAUSE-Statement#PAUSE) and [PAUSE UNTIL](BASIC-PAUSE-Statement#PAUSE-UNTIL)** - Suspend program execution.
