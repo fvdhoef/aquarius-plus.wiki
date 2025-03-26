@@ -78,6 +78,7 @@
  - **[CLEAR \*_array_{,...}](BASIC-CLEAR-Statement#CLEAR)** - Clear numeric or string array data.
  - **CLEAR BITMAP {_fgcolor_,_bgcolor_}** - Clear bitmap layer.
  - **CLEAR CURSOR** - Temporarily remove cursor from screen.
+ - **CLEAR KEYS** - Clear keyboard and autotype buffers.
  - **CLOAD {{?}_filename_}|\*_array_** - Load or verify program or load array data from cassette.
  - **CLOSE** - _Not implemented._
  - **[CLS {_fgcolor_,_bgcolor_}](BASIC-Screen-Statements-and-Functions#CLS)** - Clear the text screen.
@@ -186,6 +187,10 @@
  - **INSTR({_offset_,}_haystack_,_needle)** - Search for string _needle_ in string _haystack_.
  - **JOIN \*_array$_ INTO _string_ DEL _delimiter_** - Join string array elements into delimited string.
  - **[JOY(_stick_)](BASIC-JOY-Function#JOY)** - Read one or both game controllers.
+ - **[JOYB(_stick_)](BASIC-JOY-Function#JOYB)** - Read game controller buttons.
+ - **[JOYD(_stick_)](BASIC-JOY-Function#JOYD)** - Read game controller d-pad.
+ - **[JOYK(_joyval_)](BASIC-JOY-Function#JOYK)** - Decode game controller buttons.
+ - **[JOYP(_joyval_)](BASIC-JOY-Function#JOYP)** - Decode game controller d-pad.
  - **[JOY$(_id_)](BASIC-JOY-Function#JOY-1)** - Read wireless game controller.
  - **[KEY({_keycode_|_string_})](BASIC-KEY-Functions#KEY)** - Check if key is currently pressed.
  - **[LEFT$(_string_,_len_)](BASIC-String-Functions#LEFT)** - Return the first up to _len_ characters of string.
@@ -229,8 +234,8 @@
  - **[LPRINT TAB(_integer_)|SPC(_integer_)|_expression_|;|,{...}](BASIC-PRINT-Statements#LPRINT)** - Output data to printer.
  - **LWR(_char_)** - Lowercases numeric ASCII code or ASCII code of first character of string
  - **LWR$(_string_|_byte_)** - Lowercases argument string or argument ASCII code converted to string.
- - **LWRKEY** - Wait for key and return lowercased ASCII code.
- - **LWRKEY$**  - Wait for key and return as lowercased string.
+ - **LWRKEY** - Return lowercased ASCII code of last key presed.
+ - **LWRKEY$** - Return lowercased string containing last key pressed.
  - **MENU** - _Not implemented._
  - **[MID$(_string_,_start_{,_len_})](BASIC-String-Functions#MID)** - Return first up to _len_ or all remaining characters starting at character _start_ of string.
  - **MID$(_strvar_,_start__{,_len_})=_string_** - Replace text in string variable.
@@ -244,11 +249,13 @@
  - **[ON _integer_ GOSUB _lineref_,...](BASIC-ON-Statement#ON--GOSUB)** - `GOSUB` one of several line numbers based on _expression_.
  - **[ON _integer_ GOTO _lineref_,...](BASIC-ON-Statement#ON--GOTO)** - `GOTO` one of several line numbers based on _expression_.
  - **[ON ERROR GOTO _lineref_](BASIC-ON-Statement#ON-ERROR-GOTO)** - Enable or disable error trapping.
+ - **[OFFSET(_column_,_row_)](BASIC-Screen-Statements-and-Functions#OFFSET)** - Return offset into Screen or Color RAM.
  - **OPEN** - _Not implemented._
  - **[OUT _port_,_byte_|_string_{,...}{;...}](BASIC-OUT-Statement#OUT)** - Write to a Z80 port.
  - **[PAD$(_string_,_length_{,_char_})](BASIC-PAD-Function#PAD)** - Pad string on left or right with optional fill character.
  - **[PAUSE](BASIC-PAUSE-Statement#PAUSE)** - Halt program execution until key is pressed.
  - **[PAUSE _jiffies_](BASIC-PAUSE-Statement#PAUSE)** - Pauses program execution for the specified amount of time.
+ - **[PAUSE UNTIL _expression_](BASIC-PAUSE-Statement#PAUSE-UNTIL)** - Pauses program execution until _expression_ evaluates to true.
  - **[PAUSE TRACK](BASIC-TRACK-Statements#PAUSE-TRACK)** - Pause currently playing track.
  - **[PEEK(«!_ext_addr_»|«{@_page_,}_address_»)](BASIC-PEEK-and-DEEK-Functions#PEEK)** - Read byte from memory.
  - **[PEEK$(«!_ext_addr_»|«{@_page_,}_address_»,_length_)](BASIC-PEEK-and-DEEK-Functions#PEEK-1)** - Read string from memory.
@@ -263,8 +270,8 @@
  - **[POKE COLOR _address_,_byte_|_string_{;...}](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements#POKE-COLOR)** - Write bytes and/or strings to color RAM.
  - **[POKE SCREEN _address_,_byte_|_string_{;...}](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements#POKE-SCREEN)** - Write bytes and/or strings to screen RAM.
  - **POS(_expression__)** - Return current cursor column.
- - **[POSX](BASIC-Bloxel-and-Pixel-Functions#POSX)** - Return 1bpp bitmap last x-position.
- - **[POSY](BASIC-Bloxel-and-Pixel-Functions#POSY)** - Return 1bpp bitmap last y-position.
+ - **[POSX](BASIC-Bloxel-and-Pixel-Functions#POSX)** - Return last pixel or bloxel x-position.
+ - **[POSY](BASIC-Bloxel-and-Pixel-Functions#POSY)** - Return 1bpp pixel or bloxel y-position.
  - **[PRESET (_x_,_y_)](BASIC-Bloxel-and-Pixel-Functions#PRESET)** - Erase bloxel or pixel.
  - **[PRINT {@(_x_,_y_)} TAB(_integer_)|SPC(_integer_)|_expression_|;|,{...}](BASIC-PRINT-Statements#PRINT)** - Display data on screen.
  - **PSG _register_,_byte_{,...}** - Write bytes to PSG register
@@ -379,8 +386,8 @@
  - **TROFF** - Disable line tracing.
  - **UPR(_char_)** - Uppercases numeric ASCII code or ASCII code of first character of string
  - **UPR$(_string_|_byte_)** - Uppercases argument string or argument ASCII code converted to string.
- - **UPRKEY** - Wait for key and return uppercased ASCII code.
- - **UPRKEY$**  - Wait for key and return as uppercased string.
+ - **UPRKEY** - Return uppercased ASCII code of last key presed.
+ - **UPRKEY$** - Return uppercased string containing last key pressed.
  - **USE CHRSET _0_|_1_|_filespec_** - Copy specified character set to character RAM.
  - **USE SCREEN {@_page_,}_text_mode_,_gfx_mode_** - _Not implemented._
  - **[USR(_float_)](BASIC-USR-Function#USR)** - Call user-defined machine language routine passing argument and returning result.
