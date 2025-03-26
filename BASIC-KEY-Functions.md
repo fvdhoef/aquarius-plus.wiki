@@ -123,9 +123,11 @@
 
 **FORMAT:** KEY ( _keycode_ )
 
-**Action:** Returns a logical value (0 = FALSE, !0 = TRUE) when the key indicated by _keycode_ is pressed. **Note that _keycode_ is not the CHR code!**
+**Action:** Returns a logical value (0 = FALSE, !0 = TRUE) when the key indicated by _keycode_ is pressed.
   - _keycode_ is the key matrix index code of the key to check
   - Illegal Quantity error results if _keycode_ is not between 0-63.
+
+_**Note:** _keycode_ is not the same as the ASCII code!**
 
 <details><summary>Aquarius Key Codes</summary>
 
@@ -169,3 +171,24 @@
 
 </details>
 
+**FORMAT:** KEY ( _keystring_ )
+
+**Action:** As above but checks for multiple keys.
+  - _keystring_ is a binary string of single byte keycodes to check for (see **Aquarius Key Codes** above).
+  - Illegal Quantity error results if any keycode is greater than 63.
+  - Returns the position in the string of the detected key (0 for none).
+  - If multiple keys are pressed, the first key in the list that is pressed is detected.
+
+<details><summary>Examples</summary>
+
+``` 
+100 REM Check for cursor keys
+110 DIM D$(4)="","Up","Down","Right","Left"
+120 K=KEY($"0E170F16")
+130 IF K THEN PRINT D$(K)
+140 GOTO 120
+```
+
+> When a cursor key is pressed, prints the key direction to the screen.
+
+</details>
