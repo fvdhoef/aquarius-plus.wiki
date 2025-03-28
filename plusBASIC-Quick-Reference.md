@@ -1,4 +1,4 @@
-# plusBASIC Quick Reference Guide
+Quick Reference Guide
 <!-- Do not edit this page. Contents are copied from file quickref_wiki.md which is generated from README.md-->
 
 ## Literals
@@ -80,7 +80,7 @@
  - **CLEAR CURSOR** - Temporarily remove cursor from screen.
  - **CLEAR KEYS** - Clear keyboard and autotype buffers.
  - **CLOAD {{?}_filename_}|\*_array_** - Load or verify program or load array data from cassette.
- - **CLOSE** - _Not implemented._
+ - **CLOSE #_channel_** - Close file.
  - **[CLS {_fgcolor_,_bgcolor_}](BASIC-Screen-Statements-and-Functions#CLS)** - Clear the text screen.
  - **[CLS COLOR](BASIC-Screen-Statements-and-Functions#CLS-COLOR)** - Fill Color RAM with current or specified foreground and background colors.
  - **[COLOR _fgcolor_{,_bgcolor_}](BASIC-COLOR-Statement-and-Function#COLOR)** - Set or get bitmap default color(s).
@@ -250,7 +250,7 @@
  - **[ON _integer_ GOTO _lineref_,...](BASIC-ON-Statement#ON--GOTO)** - `GOTO` one of several line numbers based on _expression_.
  - **[ON ERROR GOTO _lineref_](BASIC-ON-Statement#ON-ERROR-GOTO)** - Enable or disable error trapping.
  - **[OFFSET(_column_,_row_)](BASIC-Screen-Statements-and-Functions#OFFSET)** - Return offset into Screen or Color RAM.
- - **OPEN** - _Not implemented._
+ - **OPEN _var_ TO _filespec_ FOR INPUT|OUTPUT|APPEND** - Open file.
  - **[OUT _port_,_byte_|_string_{,...}{;...}](BASIC-OUT-Statement#OUT)** - Write to a Z80 port.
  - **[PAD$(_string_,_length_{,_char_})](BASIC-PAD-Function#PAD)** - Pad string on left or right with optional fill character.
  - **[PAUSE](BASIC-PAUSE-Statement#PAUSE)** - Halt program execution until key is pressed.
@@ -283,6 +283,7 @@
  - **[PUT TILEMAP (_x_,y_) \*_array_|^_strvar_](BASIC-PUT-TILEMAP-Statement#PUT-TILEMAP)** - Copy clip from array or string variable to tilemap.
  - **[READ _var_{,...}](BASIC-READ-Statement#READ)** - Read values from DATA statements into variables.
  - **[READ \*_array_{,...}](BASIC-READ-Statement#READ)** - Read values from DATA statements into an array.
+ - **READ #_channel_,^_strvar_,_length_)** - Read string from open file.
  - **[REM _text_](BASIC-REM-Statement#REM)** - Denotes comment.
  - **RENAME _filespec_ TO _filespec_** - Rename file or directory
  - **RESUME _lineref_** - Clear error condition and continues program execution at specified line
@@ -398,4 +399,5 @@
  - **[WAIT _port_,_xor_mask_{,_and_mask_}](BASIC-System-Statements-and-Functions#WAIT)** - Pause until specifie bit pattern received from IO port.
  - **[WORD(_string_{,_offset_})](BASIC-Conversion-Functions#WORD)** - Convert two consecutive bytes in string to unsigned integer.
  - **[WORD$(_integer_)](BASIC-Conversion-Functions#WORD-1)** - Convert integer to unsigned two byte binary string.
+ - **WRITE #_channel_,^_strvar_** - Write string to open file.
  - **WRITE KEYS _string_** - Write string to auto-type buffer.
