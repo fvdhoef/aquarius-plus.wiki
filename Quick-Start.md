@@ -76,6 +76,10 @@ Now that we know where all the ports are and what they do, it's time to plug eve
     - If you're planning on patching the **Aquarius<sup>+</sup>** audio into a VGA to HDMI converter (with audio injection), an 1/8" / 3mm STEREO cable will be needed.
 2. **VGA Monitor** - Since the VGA connector is also on the back and the VGA cable is typically the bulkiest, it's recommended that you connect it next.
     - Most modern multisync monitors will work fine with the **Aquarius<sup>+</sup>**, but it's recommended that widescreen monitors be set to 4:3 aspect ratio rather than 16:9/Wide. This displays the **Aquarius<sup>+</sup>** content in the way it was designed.
+    - The default video setting for timing is 704x480 resolution. On rare occasions, this is incompatible with some VGA monitors:
+      - If you get a black screen on startup, but you have a blue light on the front of the unit AND it makes a startup beep (speakers must be attached), with the USB keyboard attached (see below) you can type the key combination `GUI+F11` to switch to 640x480 resolution. GUI is commonly a Windows or Apple Icon key, near or between the CTRL, FN, or ALT keys. 640x480 resolution is supported by MOST VGA monitors.
+      - Alternately, you can type the keyboard combination `GUI+F10` to switch to 704x480 resolution.
+      - If neither of these resolutions work for you, you will need to find another VGA monitor or VGA to HDMI adapter (see next item).
     - If you prefer to use an HDMI monitor, there are many inexpensive options to convert VGA to HDMI, some of which even allow patching in the **Aquarius<sup>+</sup>** audio signal, but make sure that your monitor actually HAS speakers before driving yourself nuts trying to figure out why sound doesn't work.
 3. **Power** - To power the **Aquarius<sup>+</sup>**, a USB Micro B power source of at least 1.4 amps is needed.
     - Before plugging in this cord, make sure that the power switch is off (to the LEFT when facing the FRONT of the **Aquarius<sup>+</sup>**).
