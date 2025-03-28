@@ -1,9 +1,12 @@
 # Keyboard
 
 ## Connecting a Keyboard to the Aquarius<sup>+</sup>
-Your best option is to use a non-Bluetooth, USB dongle-based wireless keyboard + mouse combo (usually 2.4Ghz). The mouse IS supported by the OS, and there are several demos that use its functionality.
 
-Some wired USB keyboards work, as indicated by the list below, but **_keyboard with excessive power needs are problematic. USB hubs are not currently supported. As such, keyboards with a built-in USB HUB will not work (such as most wired Apple USB keyboards)_**.
+Below are options for connecting a keyboard to the Aquarius<sup>+</sup>:
+* Your best option is to use a non-Bluetooth, USB dongle-based wireless keyboard + mouse combo (usually 2.4Ghz). The mouse IS supported by the OS, and there are several demos that use its functionality.
+* As of OS V1.3, you can attach a wired USB hub or a keyboard with an integrated USB hub. Compatible USB keyboards are listed below.
+* A Bluetooth LE mouse can be connected, but currently, Bluetooth LE keyboards are not yet supported.
+* Prior to OS V1.3, the following list of wired and wireless USB keyboards are supported.
 
 ### Verified Compatible Keyboards ###
 | Connection           | Make & Model                                    | Verified by                |
@@ -34,9 +37,9 @@ Some wired USB keyboards work, as indicated by the list below, but **_keyboard w
 | `ScrollLock`     | When scroll lock (LED) is on, the cursor keys and F1-F6 will function as a hand controller connected to port 1. |
 | `NumLock`        | When num lock (LED) is on, the numbers of the keypad will type numbers on your Aquarius<sup>+</sup>. |
 | `PrintScreen`    | Take screenshot (text mode only). Saved as `screenshot01.scr`. Filename will increment every time the key is pressed, but will revert to 1 when the ESP32 is rebooted.|
-| `GUI+F10`        | Enable bordered (original Aquarius) mode [704 x 480]                                             |
-| `GUI+F11`        | Enable borderless mode... better for 80 column mode on panel displays [640 x 480]                |
-| `GUI+F12`        | Dump the contents of a cartridge connected to the cartridge port to a file called `dumpfile.rom` |
+| `GUI+F10`        | **DEPRECATED in OS V1.0** Enable bordered (original Aquarius) mode [704 x 480]                                             |
+| `GUI+F11`        | **DEPRECATED in OS V1.0** Enable borderless mode... better for 80 column mode on panel displays [640 x 480]                |
+| `GUI+F12`        | **DEPRECATED in OS V1.0** Dump the contents of a cartridge connected to the cartridge port to a file called `dumpfile.rom` |
 
 *The `GUI` key is the same as the Windows logo key on most PC keyboards or the Apple icon on Mac keyboards.*
 
