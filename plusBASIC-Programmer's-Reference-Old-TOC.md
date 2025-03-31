@@ -139,7 +139,7 @@ Old table of contents
  - :green_circle: **[RND()](BASIC-Math-Functions#RND)** - Return new or previous psuedo-random number or seeds the random number generator.
  - **[RUN](BASIC-RUN-Command)** - Execute current basic program or load and execute program, cartridge image, or FPGA core.
  - :green_circle: **[SAVE](BASIC-SAVE-and-APPEND-Statements)** - Write BASIC program, memory, or array data to file.
- - :warning: **SAVE BITMAP** - Save bitmap screen data from Video RAM to file.
+ - :green_circle: **SAVE BITMAP** - Save bitmap screen data from Video RAM to file.
  - :warning: **SAVE FNKEYS _filespec_** - Save function key definitions to file.
  - **[SAVE PALETTE](BASIC-SAVE-PALETTE-Statement)** - Save palette contents to file.
  - **[SAVE SCREEN](BASIC-SAVE-and-APPEND-Statements)** - Save text screen to file.
