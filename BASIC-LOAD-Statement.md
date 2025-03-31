@@ -131,14 +131,3 @@ DIM T$(20)
 LOAD "text.txt",*T$
 ```
 > Loads up to 20 line of ASCII file `text.txt` into array T$.
-
-
-
-## LOAD BITMAP
-**FORMAT:** LOAD BITMAP *filespec*
-
-**Action:** Loads bitmap file into Video RAM.
- - Error 49, `Bad file` results if the file is not a valid bitmap file.
- - Error 50, `File not found` results if the file does not exist.
-
-**See also:** [Bitmap Files](Resource-Graphics#bitmap-file-format).
