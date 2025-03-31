@@ -87,7 +87,7 @@ Old table of contents
  - :orange_circle: **[LIST$()](BASIC-LIST-Statements-and-Functions#LIST-1)** - Detokenize program line.
  - :orange_circle: **[LLIST](BASIC-LIST-Statements-and-Functions#LLIST)** - Print program lines to printer.
  - **[LOAD](BASIC-LOAD-Statement)** - Load BASIC program, binary file, or array data into memory.
- - **[LOAD BITMAP](BASIC-LOAD-Statement#load-bitmap)** - Loads bitmap file into Video RAM.
+ - :green_circle: **[LOAD BITMAP](BASIC-LOAD-Statement#load-bitmap)** - Loads bitmap file into Video RAM.
  - :warning: **LOAD CHRSET** - Load character RAM from file.
  - :warning: **LOAD DIR** - Load disk directory into string array.
  - **[LOAD FNKEYS](BASIC-LOAD-FNKEYS-Statement)** - Load function key definitions from file.
