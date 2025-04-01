@@ -187,10 +187,6 @@ Quick Reference Guide
  - **INSTR({_offset_,}_haystack_,_needle)** - Search for string _needle_ in string _haystack_.
  - **JOIN \*_array$_ INTO _string_ DEL _delimiter_** - Join string array elements into delimited string.
  - **[JOY(_stick_)](BASIC-JOY-Function#JOY)** - Read one or both game controllers.
- - **[JOYB(_stick_)](BASIC-JOY-Function#JOYB)** - Read game controller buttons.
- - **[JOYD(_stick_)](BASIC-JOY-Function#JOYD)** - Read game controller d-pad.
- - **[JOYK(_joyval_)](BASIC-JOY-Function#JOYK)** - Decode game controller buttons.
- - **[JOYP(_joyval_)](BASIC-JOY-Function#JOYP)** - Decode game controller d-pad.
  - **[JOY$(_id_)](BASIC-JOY-Function#JOY-1)** - Read wireless game controller.
  - **[KEY({_keycode_|_string_})](BASIC-KEY-Functions#KEY)** - Check if key is currently pressed.
  - **[LEFT$(_string_,_len_)](BASIC-String-Functions#LEFT)** - Return the first up to _len_ characters of string.
@@ -208,9 +204,9 @@ Quick Reference Guide
  - **[LOAD _filespec_,\*_array_](BASIC-LOAD-Statement#LOAD)** - Load binary file data into numeric or string array.
  - **[LOAD _filespec_,\*_array_,ASC](BASIC-LOAD-Statement#LOAD)** - Load multi-line ASCII file into string array.
  - **[LOAD _filespec_,^_string_](BASIC-LOAD-Statement#LOAD)** - Load up to 255 characters of file into string variable.
- - **LOAD BITMAP _filespec_** - Load bitmap file into Video RAM.
+ - **[LOAD BITMAP _filespec_](BASIC-BITMAP-File-Statements#LOAD-BITMAP)** - Load bitmap file into Video RAM.
  - **LOAD CHRSET _filespec_** - Load character set into alternate character buffer.
- - **LOAD COLORMAP _filespec_** - Load 1bpp color map file into Video RAM.
+ - **[LOAD COLORMAP _filespec_](BASIC-BITMAP-File-Statements#LOAD-COLORMAP)** - Load 1bpp color map file into Video RAM.
  - **LOAD DIR \{_filespec_,}\*_array_** - Load disk directory filenames into string array.
  - **LOAD DIR \{_filespec_,}}\*_array_,ASC** - Load formatted disk directory into string array.
  - **LOAD DIR \{_filespec_,}\*_array_**,BIN - Load binary disk directory into string array.
@@ -220,10 +216,10 @@ Quick Reference Guide
  - **LOAD SCREEN _filespec_** - Load text screen from file.
  - **LOAD SCREEN ATTR _filespec_** - Load text colors from file.
  - **LOAD SCREEN CHR _filespec_** - _Not implemented_
- - **LOAD TILEMAP _filespec_** - Load tile map into Video RAM.
- - **LOAD TILESET _filespec_** - Load tile definitions to Video RAM.
- - **LOAD TILESET INDEX _tileno_,_filespec_** - Load tile definitions relative to start of Video RAM.
- - **LOAD TILESET OFFSET _tileno_,_filespec_** - Load tile definitions relative to end of tilemap/bitmap.
+ - **[LOAD TILEMAP _filespec_](BASIC-Tile-File-Statements#LOAD-TILEMAP)** - Load tile map into Video RAM.
+ - **[LOAD TILESET _filespec_](BASIC-Tile-File-Statements#LOAD-TILESET)** - Load tile definitions to Video RAM.
+ - **[LOAD TILESET INDEX _tileno_,_filespec_](BASIC-Tile-File-Statements#LOAD-TILESET-INDEX)** - Load tile definitions relative to start of Video RAM.
+ - **[LOAD TILESET OFFSET _tileno_,_filespec_](BASIC-Tile-File-Statements#LOAD-TILESET-OFFSET)** - Load tile definitions relative to end of tilemap/bitmap.
  - **[LOAD TRACK _filespec_](BASIC-TRACK-Statements#LOAD-TRACK)** - Load tracker file track into tracker player buffer.
  - **[LOCATE _x_,_y_](BASIC-LOCATE-Statement#LOCATE)** - Move text cursor to specified position.
  - **[LOG(_float_)](BASIC-Math-Functions#LOG)** - Return natural logarithm of argument.
@@ -308,15 +304,16 @@ Quick Reference Guide
  - **[SAVE _filespec_,{@_page_,}_address_,_length_](BASIC-SAVE-and-APPEND-Statements#SAVE)** - Save memory to binary file.
  - **[SAVE _filespec_,\*_array_](BASIC-SAVE-and-APPEND-Statements#SAVE)** - Save numeric or string array data to file.
  - **[SAVE _filespec_,^_strvar_](BASIC-SAVE-and-APPEND-Statements#SAVE)** - Save string to file.
- - **SAVE BITMAP _filespec_** - Save bitmap screen data from Video RAM to file.
+ - **[SAVE BITMAP _filespec_](BASIC-BITMAP-File-Statements#SAVE-BITMAP)** - Save bitmap screen data from Video RAM to file.
  - **[SAVE CHRSET _filespec_](BASIC-CHRSET-and-CHRDEF-Statements#SAVE-CHRSET)** - Save curent character set to file.
+ - **[SAVE COLORMAP _filespec_](BASIC-BITMAP-File-Statements#SAVE-COLORMAP)** - Save 1bpp color map from Video RAM to file.
  - **SAVE FNKEYS _filespec_** - Save function key definitions to file.
  - **[SAVE PALETTE _p_,_filespec_{,ASC}](BASIC-SAVE-PALETTE-Statement#SAVE-PALETTE)** - Save palette contents to file.
  - **SAVE SCREEN _filespec_** - Save text screen to file.
  - **SAVE SCREEN ATTR _filespec_** - _Not implemented_
  - **SAVE SCREEN CHR _filespec_** - _Not implemented_
- - **SAVE TILEMAP _filespec_** - Save tile map to file.
- - **SAVE TILESET _tileno_,_tilecount_,_filespec_** - Save tile definitions to disk.
+ - **[SAVE TILEMAP _filespec_](BASIC-Tile-File-Statements#SAVE-TILEMAP)** - Save tile map to file.
+ - **[SAVE TILESET _tileno_,_tilecount_,_filespec_](BASIC-Tile-File-Statements#SAVE-TILESET)** - Save tile definitions to disk.
  - **[SCREEN {_text_mode_},{_gfx_mode_},{_sprites_},{_priority_},{_remap_}](BASIC-Screen-Statements-and-Functions#SCREEN)** - Set screen mode.
  - **SCROLL BITMAP** - Not implemented.
  - **SCROLL SCREEN** - Not implemented.
