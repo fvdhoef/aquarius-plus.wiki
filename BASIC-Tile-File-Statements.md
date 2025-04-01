@@ -31,3 +31,15 @@ _**Note:** Tile definitions can also be loaded from a string array file (See **S
     - _1bpp bitmap mode: 288
     - _4bpp bitmap mode: 500
 
+## SAVE TILEMAP
+**FORMAT:** SAVE TILEMAP *filespec*
+
+**Action:** Saves tilemap from Video RAM to file.
+  - The entire tilemap is saved into a _standard format_ tilemap file.
+
+## SAVE TILESET
+**FORMAT:** SAVE TILESET *filespec* , _index_ , _count_
+
+**Action:** Saves contiguous set of tile definitions from Video RAM to file.
+  - _index_ is the tile index to start saving from.
+  - _count_ is the number of tile definitions to save.
