@@ -27,7 +27,7 @@ Now that your **Overlay settings** menu is up, perform the following steps to up
 3. The system will ask you either to specify a version or press `ENTER` to update to the newest version. Press `ENTER` to update to the newest version.
 4. Your **Aquarius<sup>+</sup>** should begin the download and installation process. When it's done, it will ask you to press `ENTER` again to reboot the system. Press `ENTER` to reboot the system.
 
-** Did your system restart as expected, or did something else happen? **
+**Did your system restart as expected, or did something else happen?**
 * [Yes!](#Done)
 * [No, the system reported an error contacting GitHub or downloading the update](#Overlay-No-WiFi)
 * [No. Something else went wrong.](#OS-Version)
@@ -37,14 +37,21 @@ Click on your answer above.
 ***
 
 ## Overlay No WiFi
-Follow these steps to connect your **Aquarius<sup>+</sup>** to a WiFi network:
-1. Make sure your **Aquarius<sup>+</sup>** turned on and ready to receive commands.
-2. You should be on the "Copyright (c) 1982 by Microsoft Inc. S3" screen.
-3. Press the key combination `CTRL+TAB`.
+Let's check to see if your **Aquarius<sup>+</sup>** is connected to a WiFi network. This is required to update from GitHub. Please perform the following steps:
+1. Use the `CRSR-DOWN` and `CRSR-UP` (cursor) keys to move the highlighted selection to `ESP settings     >`, then press the `ENTER` key.
+2. On the `< ESP settings` page, use the `CRSR-DOWN` and `CRSR-UP` keys to move the highlighted selection to `WiFi     >` then press the `ENTER` key.
+3. On the `< WiFi` page, ensure that the top item shows `WiFi      on`. If it is `off` press `ENTER`, otherwise go to the next step.
+4. Use the `CRSR-DOWN` and `CRSR-UP` keys to move the highlighted selection to your network name in the `Other networks` section then press the `ENTER` key.
+5. If your network requires a password, type it in and then press `ENTER`. Your network should show as the `Connected network`. If it does not connect, repeat this step to ensure you've entered the password correctly.
+6. On the `< WiFi page`, press the `ESC` key to go back to the `< ESP settings` page.
+7. Use the `CRSR-DOWN` and `CRSR-UP` keys to move the highlighted selection to the `Time Zone: xxx/xxx    >` section then press the `ENTER` key.
+8. From the list, use the `CRSR-DOWN` and `CRSR-UP` keys to move to your continent, then press the `ENTER` key.
+9. From the list, use the `CRSR-DOWN` and `CRSR-UP` keys to move to your specific time zone, then press the `ENTER` key.
+6. On the `< WiFi` page, press the `ESC` key two or three times until the **Overlay settings** screen goes away.
 
-**Did a blue screen with white letters appear on your Aquarius<sup>+</sup> screen?**
-* [Yes.](#WiFi-Overlay)
-* [No.]
+**Were you able to connect to your WiFi network, set your Time Zone, and get back to the `Copyright` screen?**
+* [Yes.](#Overlay-WiFi)
+* [No.](#Overlay-No-WiFi) (you will be re-trying this section)
 
 Click on your answer above.
 
