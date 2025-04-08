@@ -1,7 +1,7 @@
 Below is a list of the common resource filetypes used on the Aquarius+ :
 
 * **AQX**, Aquarius<sup>+</sup> executable file; includes a short BASIC program that can be used either as `LOAD "filename.aqx`" and `RUN`, or `RUN "filename.aqx"`.
-* **AQEX**, Aquarius<sup>+</sup> executable machine language program; does NOT include BASIC program, and can only be used as `RUN "filename.aqex"`. Using `LOAD "filename.aqex"` will result in an error.
+* **AQEX**, Aquarius<sup>+</sup> executable file. Can only be RUN and may only contain machine language program (at this time).
 * **BAQ**, Aquarius<sup>+</sup> plusBASIC file - This is the LOAD, RUN, and SAVE format for a plusBASIC program file. It is structurally identical to the legacy BAS and CAQ file formats, but it contains plusBASIC keyword tokens that will likely NOT run on legacy Aquarius systems or emulators. _Replaces **CAQ**_.
 * **BAS**, plain text plusBASIC file - These files can be LOADed and RUN the same as a program in BAQ/CAQ format.
 * **BMP1**, Aquarius<sup>+</sup> 2-bit Bitmap file - This 8k file stores a 320 x 200 pixel black and white bitmap file. When used in conjunction with the 1k of COLRAM, the black pixels take on the foreground color (ink), and the white pixels take on the background color (paper) within that 8x8 block of pixels. _Replaces **BIT**_.
