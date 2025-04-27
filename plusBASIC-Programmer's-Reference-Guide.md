@@ -66,7 +66,7 @@ _**Note:**  This is a work in progress.  Please mind the dust while we flesh out
 
 ### Text Screen Statements and Functions
  - **[COPY](BASIC-Text-Screen-Statements-and-Functions#COPY)** - Copy text screen to serial printer or to and from paged memory.
- - **[LOCATE](BASIC-Text-Cursor-Statements-and-Functions#LOCATE), [CURSOROFFSET](BASIC-Text-Cursor-Statements-and-Functions), [CURSORX](BASIC-Text-Cursor-Statements-and-Functions), and [CURSORY](BASIC-Text-Cursor-Statements-and-Functions)** - Set or return cursor location.
+ - **[LOCATE](BASIC-Text-Cursor-Statements-and-Functions#LOCATE), [CURSOROFFSET](BASIC-Text-Cursor-Statements-and-Functions#CURSOROFFSET), [CURSORX](BASIC-Text-Cursor-Statements-and-Functions#CURSORX), and [CURSORY](BASIC-Text-Cursor-Statements-and-Functions#CURSORY)** - Set or return cursor location.
  - **[SET BORDER](BASIC-Border-Statements-and-Functions#set-color) and [RESET BORDER](BASIC-Border-Statements-and-Functions#reset-border)** - Set or reset border character and colors.
  - **[GETBORDERCHR](BASIC-Border-Statements-and-Functions#getborderchr), [GETBORDERCHR$](BASIC-Border-Statements-and-Functions#getborderchr-1), 
 [GETBORDERCOLOR](BASIC-Border-Statements-and-Functions#getbordercolor), and [GETBORDERCOLOR$](BASIC-Border-Statements-and-Functions#getbordercolor-1)** - 
