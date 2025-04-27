@@ -1,3 +1,34 @@
+# LOCATE
+
+**TYPE:** [_Extended BASIC_ screen statement](BASIC-Statement-and-Function-Types)
+
+***
+**FORMAT:** LOCATE _column_ , _row_
+
+**Action:** Moves the cursor to the specified spot on the screen.
+  - *column* specifies the horizontal position of the new cursor location.
+    - `Illegal quantity error` results if _column_ is less than `1` or greater than `39` (40-column screen) or `79` (80-coumn screen).
+  - *row* specifies the relative vertical position of the new cursor location.
+    - Relative rows start at the second physical line of the text screen (the first line is reserved).
+    - `Illegal quantity error` results if _row_ is less than `0` or greater than `23`.
+
+<details><summary>Examples</summary>
+
+```
+ LOCATE 1,1:print"Hello" `
+```
+
+> Prints `Hello` at top left of screen.
+
+```
+CLS:LOCATE 19,11:PRINT"&"
+```
+
+> Clears the screen and prints `&` in the middle of the screen.
+
+</details>
+
+
 # CURSOROFFSET
 
 **TYPE:** _plusBASIC v0.26_ screen function](BASIC-Statement-and-Function-Types)
