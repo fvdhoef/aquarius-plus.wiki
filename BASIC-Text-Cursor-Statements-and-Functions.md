@@ -36,6 +36,11 @@ CLS:LOCATE 19,11:PRINT"&"
 
 **Action:** Returns the offset in Screen RAM corresponding to the position of the cursor in the active text screen.
   - Returns a number in the range 41 through 999 for a 40-column screen, and 41 through 1999 for the 80-column screen.
+  - This is the same number used in a corresponding `POKE SCREEN` and `POKE COLOR` statement or `PEEK SCREEN` and `PEEK COLOR` function.
+
+<details><summary>Advanced</summary>
+`CURSOROFFSET` returns the value in the system variable `CURRAM` minus the starting address of Screen RAM.
+</details>
 
 <details><summary>Examples</summary>
 
@@ -82,6 +87,31 @@ LOCATE 9,11:PRINT CURSORX
 LOCATE 5,13:PRINT CURSORY
 ```
 > Prints `14` at relative line 13 and column 5 of the text screen.
+
+</details>
+
+***
+# POS
+
+**TYPE:** [_BASIC_ function](BASIC-Statement-and-Function-Types)
+
+**FORMAT:** POS(_arg_)
+
+**Action:** Returns the horizontal position of the cursor in the current line.
+  - _arg_ is  dummy value.
+
+_**Note:** _arg_ should always be 0. Other values are reserved for updated features._
+
+<details><summary>Advanced</summary>
+`POS` returns the value in the system variable `TTYPOS`
+</details>
+
+<details><summary>Examples</summary>
+
+```
+PRINT "abc";POS(0)
+```
+> Prints `abc 3` at the beginning of a line.
 
 </details>
 
