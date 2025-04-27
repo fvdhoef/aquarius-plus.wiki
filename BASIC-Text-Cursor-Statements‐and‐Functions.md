@@ -38,3 +38,24 @@ LOCATE 9,11:PRINT CURSORX
 </details>
 
 ***
+# CURSORX
+
+**TYPE:** _plusBASIC v0.26_ screen function](BASIC-Statement-and-Function-Types)
+
+***
+
+**FORMAT:** CURSORY
+
+**Action:** Returns the absolute line number of the cursor in the active text screen.
+  - Returns a number in the range 0 through 24.
+  - The number returned is equal to the a corresponding `LOCATE` statement _row_ operand plus 1.
+
+<details><summary>Examples</summary>
+
+```
+LOCATE 5,13:PRINT CURSORY
+```
+> Prints `14` at relative line 13 and column 5 of the text screen.
+
+</details>
+
