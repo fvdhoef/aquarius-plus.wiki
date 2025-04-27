@@ -61,6 +61,10 @@ LOCATE 7,9:PRINT CURSOR OFFSET
 **Action:** Returns the column number of the cursor in the active text screen.
   - Returns a number in the range 1 through 39 for a 40-column screen, and 1 through 79 for the 80-column screen.
 
+<details><summary>Advanced</summary>
+The returned column number is calculated from value in the system variable `CURRAM`.
+</details>
+
 <details><summary>Examples</summary>
 
 ```
@@ -80,6 +84,10 @@ LOCATE 9,11:PRINT CURSORX
 **Action:** Returns the absolute line number of the cursor in the active text screen.
   - Returns a number in the range 0 through 24.
   - The number returned is equal to the a corresponding `LOCATE` statement _row_ operand plus 1.
+
+<details><summary>Advanced</summary>
+The returned column number is calculated from value in the system variable `CURRAM`.
+</details>
 
 <details><summary>Examples</summary>
 
