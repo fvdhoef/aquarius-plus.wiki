@@ -72,6 +72,7 @@ _**Note:**  This is a work in progress.  Please mind the dust while we flesh out
 [GETBORDERCOLOR](BASIC-Border-Statements-and-Functions#getbordercolor), and [GETBORDERCOLOR$](BASIC-Border-Statements-and-Functions#getbordercolor-1)** - 
 Get current border character or colors.
  - **[SET COLOR](BASIC-Screen-Statements-and-Functions#set-color) and [GETCOLOR](BASIC-Screen-Statements-and-Functions#getcolor)** - Set or get default screen printing colors.
+ - **[SET CURSOR](BASIC-Text-Cursor-Statements-and-Functions#SET-CURSOR), and [CLEAR CURSOR](BASIC-Text-Cursor-Statements-and-Functions#CLEAR-CURSOR)** - Enable or disable display of cursor on screen or temporarily hide the cursor.
 
 ### Bitmap Graphics Statements and Functions
  - **[LOAD BITMAP](BASIC-BITMAP-File-Statements#load-bitmap), [LOAD COLORMAP](BASIC-BITMAP-File-Statements#load-colormap), [SAVE BITMAP](BASIC-BITMAP-File-Statements#save-bitmap), and [SAVE COLORMAP](BASIC-BITMAP-File-Statements#save-colormap)** - Load or save bitmap data.
