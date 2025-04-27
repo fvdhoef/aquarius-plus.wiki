@@ -26,7 +26,7 @@ Old table of contents
  - :green_circle: **[CHR$()](BASIC-CHR$-Function)** - Convert ASCII value to string.
  - :green_circle: **[CLEAR](BASIC-CLEAR-Statement)** - Clear BASIC workspace or array data.
  - :warning: **CLEAR BITMAP** - Clear bloxel or bitmap screens.
- - :warning: **CLEAR CURSOR** - Temporarily remove cursor from screen.
+ - :green_circle: **CLEAR CURSOR** - Temporarily remove cursor from screen.
  - **[CLOAD](BASIC-CLOAD-Statement) and CSAVE** - Load, verify or save program or load array data from or to cassette.
  - :orange_circle: **[CLS](BASIC-Screen-Statements-and-Functions)** - Clear the text screen.
  - **[COLOR](BASIC-COLOR-Statement-and-Function)** - Set or return default bitmap colors.
@@ -95,7 +95,7 @@ Old table of contents
  - :warning: **LOAD TRACK** - Load tracker file into PT player buffer.
  - :warning: **LOAD SCREEN** - Load text screen, character matrix, or color matrix from file.
  - :warning: **LOAD TILEMAP** - Loads timemap file into RAM.
- - **[LOCATE](BASIC-LOCATE-Statement)** - Move text cursor to specified position.
+ - :green_circle: **[LOCATE](BASIC-LOCATE-Statement)** - Move text cursor to specified position.
  - :green_circle: **[LOG()](BASIC-Math-Functions#log)** - Return natural logarithm of argument.
  - :warning: **LOOP TRACK** - Play specified or previously loaded track repeatedly.
  - :warning: **LPOS** - Return current column position of printer.
@@ -117,7 +117,7 @@ Old table of contents
  - **[POKE](BASIC-POKE-and-DOKE-Statements#poke) and [DOKE](BASIC-POKE-and-DOKE-Statements#doke)** - Write byte, integer, or string to memory.
  - **[POKE COLOR](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements#poke-color)** - Write byte or string to color RAM.
  - **[POKE SCREEN](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements#poke-screen)** - Write byte or string to screen RAM.
- - **[POS()](BASIC-POS-Function)** - Return current cursor column.
+ - :green_circle: **[POS()](BASIC-POS-Function)** - Return current cursor column.
  - :orange_circle: **[POSX](BASIC-Bloxel-and-Pixel-Functions#POSX) and [POSY](BASIC-Bloxel-and-Pixel-Functions#POSY)** - Return last draw position. 
  - **[PSET](BASIC-Bloxel-and-Pixel-Functions#PSET), [PRESET](BASIC-Bloxel-and-Pixel-Functions#PRESET), and [POINT](BASIC-Bloxel-and-Pixel-Functions#POINT)** - Draw, erase, or return status of bloxel or pixel.
  - **[PRINT](BASIC-PRINT-Statements#PRINT) and [LPRINT](BASIC-PRINT-Statements#LPRINT)** - Print text to screen or printer.
