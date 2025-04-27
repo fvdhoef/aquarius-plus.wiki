@@ -35,8 +35,8 @@ Old table of contents
  - :green_circle: **[COPY](BASIC-COPY-Statement)** - Copy text screen to serial printer or memory, or bytes from one block of memory to another.
  - **[COS()](BASIC-Math-Functions#cos)** - Return cosine of argument.
  - **[DATA](BASIC-Data-Statement)** - Define data for `READ` statement.
- - **[DATE$](BASIC-DATE-and-TIME-Functions)** - Return the current date or date.
- - **[DATETIME$](BASIC-DATE-and-TIME-Functions)** - Return the current date and time.
+ - :green_circle: **[DATE$](BASIC-DATE-and-TIME-Functions)** - Return the current date or date.
+ - :green_circle: **[DATETIME$](BASIC-DATE-and-TIME-Functions)** - Return the current date and time.
  - :green_circle: **[DEF ATTRLIST](BASIC-DEF-ATTRLIST-Statement)** - Create a string list of sprite and/or tile attributes.
  - :warning: **DEF FN** - Define user-defined function.
  - :green_circle: **DEF INTLIST** - Create a string list of integers.
@@ -173,7 +173,7 @@ Old table of contents
  - **[TAB()](BASIC-TAB-Function)** - Moves cursor to a relative position on screen.
  - :green_circle: **[TAN()](BASIC-Math-Functions#tan)** - Return tangent of argument in radians.
  - :orange_circle: **[TILEMAP(), TILEMAPX TILEMAPY, TILEOFFSET, and TILEOFFSET](BASIC-TILEMAP-Functions)** - Return tilemap cell properties, X-offset or Y-offset of tilemap, or first available tile.
- - **[TIME$](BASIC-DATE-and-TIME-Functions)** - Return the current time.
+ - :green_circle: **[TIME$](BASIC-DATE-and-TIME-Functions)** - Return the current time.
  - **[TIMER](BASIC-TIMER-Function)** - Set and start jiffy timer or return timer count.
  - :green_circle: **TRIM$(), TRIML$(), and TRIMR$()** - Remove characters from left, right, or both ends of string.
  - :green_circle: **TRIMDIR$() and TRIMEXT$()** - Remove path or extension from filespec.
