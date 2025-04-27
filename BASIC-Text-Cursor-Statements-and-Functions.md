@@ -2,7 +2,6 @@
 
 **TYPE:** [_Extended BASIC_ screen statement](BASIC-Statement-and-Function-Types)
 
-***
 **FORMAT:** LOCATE _column_ , _row_
 
 **Action:** Moves the cursor to the specified spot on the screen.
@@ -50,9 +49,7 @@ LOCATE 7,9:PRINT CURSOR OFFSET
 ***
 # CURSORX
 
-**TYPE:** _plusBASIC v0.26_ screen function](BASIC-Statement-and-Function-Types)
-
-***
+**TYPE:** _plusBASIC screen function](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** CURSORX
 
@@ -69,11 +66,9 @@ LOCATE 9,11:PRINT CURSORX
 </details>
 
 ***
-# CURSORX
+# CURSORY
 
 **TYPE:** _plusBASIC v0.26_ screen function](BASIC-Statement-and-Function-Types)
-
-***
 
 **FORMAT:** CURSORY
 
@@ -87,6 +82,29 @@ LOCATE 9,11:PRINT CURSORX
 LOCATE 5,13:PRINT CURSORY
 ```
 > Prints `14` at relative line 13 and column 5 of the text screen.
+
+</details>
+
+***
+# CLEAR CURSOR
+
+**TYPE:** _plusBASIC_ screen function](BASIC-Statement-and-Function-Types)
+
+***
+
+**FORMAT:** CLEAR CURSOR
+
+**Action:** Temporarily removes the cursor from the current text screen.
+  - The cursor is replaced by the character underneath it in the text screen.
+  - The cursor is restored by a `PRINT` or `INPUT` statement or upon return to direct mode.
+  - `POKE SCREEN` and `POKE COLOR` do not restore the cursor.
+
+<details><summary>Examples</summary>
+
+```
+CLEAR CURSOR:POKE SCREEN 41,"Foo":PAUSE
+```
+> Hides the cursor and displays the text `Foo` at column 1 and absolute row 1.
 
 </details>
 
