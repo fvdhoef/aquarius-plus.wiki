@@ -30,7 +30,7 @@ CLS:LOCATE 19,11:PRINT"&"
 
 # CURSOROFFSET
 
-**TYPE:** _plusBASIC v0.26_ screen function](BASIC-Statement-and-Function-Types)
+**TYPE:** [_plusBASIC v0.26_ screen function](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** CURSOROFFSET
 
@@ -49,7 +49,7 @@ LOCATE 7,9:PRINT CURSOR OFFSET
 ***
 # CURSORX
 
-**TYPE:** _plusBASIC screen function](BASIC-Statement-and-Function-Types)
+**TYPE:** [_plusBASIC screen function](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** CURSORX
 
@@ -68,7 +68,7 @@ LOCATE 9,11:PRINT CURSORX
 ***
 # CURSORY
 
-**TYPE:** _plusBASIC v0.26_ screen function](BASIC-Statement-and-Function-Types)
+**TYPE:** [_plusBASIC v0.26_ screen function](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** CURSORY
 
@@ -88,15 +88,14 @@ LOCATE 5,13:PRINT CURSORY
 ***
 # CLEAR CURSOR
 
-**TYPE:** _plusBASIC_ screen function](BASIC-Statement-and-Function-Types)
+**TYPE:** [_plusBASIC_ screen function](BASIC-Statement-and-Function-Types)
 
 ***
-
 **FORMAT:** CLEAR CURSOR
 
 **Action:** Temporarily removes the cursor from the current text screen.
   - The cursor is replaced by the character underneath it in the text screen.
-  - The cursor is restored by a `PRINT` or `INPUT` statement or upon return to direct mode.
+  - The cursor is restored when a `PRINT` or `INPUT` statement is executed or upon return to direct mode.
   - `POKE SCREEN` and `POKE COLOR` do not restore the cursor.
 
 <details><summary>Examples</summary>
@@ -108,3 +107,15 @@ CLEAR CURSOR:POKE SCREEN 41,"Foo":PAUSE
 
 </details>
 
+# SET CURSOR
+
+**TYPE:** [_plusBASIC_ screen function](BASIC-Statement-and-Function-Types)
+
+***
+**FORMAT:** SET CURSOR _state_
+
+**Action:** Enables or disables display of the cursor.
+  - _state_ is either `OFF` to disable or `ON` to enable the cursor display.
+    - `Syntax error` results if _state_ is not one of the above values.
+  - The cursor is reenabled when an `INPUT` statement is executed or upon return to direct mode.
+  - `PRINT`, `POKE SCREEN`, and `POKE COLOR` do not restore the cursor.
