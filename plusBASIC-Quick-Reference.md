@@ -68,7 +68,7 @@ Quick Reference Guide
  - **BIT(_long_,_bit#_)** - Return status of bit in 23 bit number.
  - **BIT(_string_,_bit#_)** - Return status of bit in binary string.
  - **[BYTE(_string_{,_pos_})](BASIC-Conversion-Functions#BYTE)** - Return signed byte value of specified character in _string_.
- - **[CALL _address_ {ARGS _hl_,_de_,_bc_,_a_}](BASIC-CALL-Statement#CALL)** - Executes machine language routine at address, optionally passing arguments into the associated registers.
+ - **[CALL {@_page_,}_address_ {ARGS _hl_,_de_,_bc_}](BASIC-CALL-Statement#CALL)** - Executes machine language routine at address, optionally passing arguments into the associated registers.
  - **CALL MODULE** - _Proposed enhancement._
  - **[CD {_dirname_}](BASIC-Filesystem-Statements-and-Functions#CD)** - Display current path or change directory.
  - **[CD$](BASIC-Filesystem-Statements-and-Functions#CD-1)** - Return current path.
@@ -77,7 +77,7 @@ Quick Reference Guide
  - **[CLEAR {_integer_{,_address_}}](BASIC-CLEAR-Statement#CLEAR)** - Clear all variables, optionally allocating string text space and top of BASIC RAM.
  - **[CLEAR \*_array_{,...}](BASIC-CLEAR-Statement#CLEAR)** - Clear numeric or string array data.
  - **CLEAR BITMAP {_fgcolor_,_bgcolor_}** - Clear bitmap layer.
- - **CLEAR CURSOR** - Temporarily remove cursor from screen.
+ - **[CLEAR CURSOR](BASIC-Text-Cursor-Statements-and-Functions#CLEAR-CURSOR)** - Temporarily remove cursor from screen.
  - **CLEAR KEYS** - Clear keyboard and autotype buffers.
  - **CLOAD {{?}_filename_}|\*_array_** - Load or verify program or load array data from cassette.
  - **CLOSE #_channel_** - Close file.
@@ -98,6 +98,9 @@ Quick Reference Guide
  - **COPY SCREEN {CHR|ATTR} TO «!_ext_addr_»|«@_page_,_address_» {FAST}** - Copy screen to paged memory.
  - **[COS(_float_)](BASIC-Math-Functions#COS)** - Return cosine of argument.
  - **CSAVE _filename_|\*_array_** - Save program or array data to cassette.
+ - **[CURSOROFFSET](BASIC-Text-Cursor-Statements-and-Functions#CURSOROFFSET)** - Return text screen relative address at cursor location.
+ - **[CURSORX](BASIC-Text-Cursor-Statements-and-Functions#CURSORX)** - Return text screen cursor column.
+ - **[CURSORY](BASIC-Text-Cursor-Statements-and-Functions#CURSORY)** - Return text screen cursor line.
  - **[DATA _literal_{,...}](BASIC-DATA-Statement#DATA)** - Define data for `READ` statement.
  - **[DATE$](BASIC-DATE-and-TIME-Functions#DATE)** - Return the current date.
  - **[DATETIME$](BASIC-DATE-and-TIME-Functions#DATETIME)** - Return the current date and time.
@@ -221,7 +224,7 @@ Quick Reference Guide
  - **[LOAD TILESET INDEX _tileno_,_filespec_](BASIC-Tile-File-Statements#LOAD-TILESET-INDEX)** - Load tile definitions relative to start of Video RAM.
  - **[LOAD TILESET OFFSET _tileno_,_filespec_](BASIC-Tile-File-Statements#LOAD-TILESET-OFFSET)** - Load tile definitions relative to end of tilemap/bitmap.
  - **[LOAD TRACK _filespec_](BASIC-TRACK-Statements#LOAD-TRACK)** - Load tracker file track into tracker player buffer.
- - **[LOCATE _x_,_y_](BASIC-LOCATE-Statement#LOCATE)** - Move text cursor to specified position.
+ - **[LOCATE _x_,_y_](BASIC-Text-Cursor-Statements-and-Functions#LOCATE)** - Move text cursor to specified position.
  - **[LOG(_float_)](BASIC-Math-Functions#LOG)** - Return natural logarithm of argument.
  - **[LONG(_string_{,_offset_})](BASIC-Conversion-Functions#LONG)** - Convert four consecutive bytes in string to unsigned long.
  - **[LONG$(_long_)](BASIC-Conversion-Functions#LONG-1)** - Convert long to unsigned four byte binary string.
@@ -299,7 +302,7 @@ Quick Reference Guide
  - **[RIGHT$(_string_,_len_)](BASIC-String-Functions#RIGHT)** - Return the last up to _byte_ characters of string.
  - **[RND(_integer_)](BASIC-Math-Functions#RND)** - Return new or previous psuedo-random number or seeds the random number generator.
  - **RUN {_lineref_}** - Start program execution at first or specified line.
- - **RUN _filespec_** - Load and runs specified program, cartridge image, or FPGA core.
+ - **RUN _filespec_** - Load a.0nd runs specified program, cartridge image, or FPGA core.
  - **[SAVE _filespec_{,ASC|CAQ|BIN}](BASIC-SAVE-and-APPEND-Statements#SAVE)** - Save BASIC program to CAQ or ASCII or raw tokenized file.
  - **[SAVE _filespec_,{@_page_,}_address_,_length_](BASIC-SAVE-and-APPEND-Statements#SAVE)** - Save memory to binary file.
  - **[SAVE _filespec_,\*_array_](BASIC-SAVE-and-APPEND-Statements#SAVE)** - Save numeric or string array data to file.
@@ -323,7 +326,7 @@ Quick Reference Guide
  - **[SET CHRDEF _char_,_string_](BASIC-CHRSET-and-CHRDEF-Statements#SET-CHRDEF)** - Redefine character.
  - **[SET COLOR _fgcolor_,_bgcolor_](BASIC-Screen-Statements-and-Functions#SET-COLOR)** - Enable color printing mode.
  - **[SET COLOR OFF](BASIC-Screen-Statements-and-Functions#SET-COLOR-OFF)** - Disable color printing mode.
- - **SET CURSOR ON|OFF** - Enable or disable cursor display.
+ - **[SET CURSOR ON|OFF](BASIC-Text-Cursor-Statements-and-Functions#SET-CURSOR)** - Enable or disable cursor display.
  - **[SET FAST ON|OFF](BASIC-SET-FAST-Statement#SET-FAST)** - Enable or disable turbo mode.
  - **SET FILE ERROR ON|OFF** - Enable or disable file operations generating BASIC errors.
  - **SET FNKEY _key_ TO _string_** - Set auto-typed text when function key is pressed.
