@@ -93,3 +93,4 @@ Get current border character or colors.
   - **[DATE$](BASIC-DATE-and-TIME-Functions#DATE), [TIME$](BASIC-DATE-and-TIME-Functions#TIME), and [DATETIME$](BASIC-DATE-and-TIME-Functions#DATETIME)** - Return current date and or time
   - **[JOY()](BASIC-JOY-Function#joy) and [JOY$()](BASIC-JOY-Function#joy-1)** - Return game pad or Xbox controller status.
   - **[PAUSE](BASIC-PAUSE-Statement#PAUSE) and [PAUSE UNTIL](BASIC-PAUSE-Statement#PAUSE-UNTIL)** - Suspend program execution.
+  - **[TIMER](BASIC-DATE-and-TIME-Functions#TIMER)** - Set, reset or query jiffy countdown timer.
