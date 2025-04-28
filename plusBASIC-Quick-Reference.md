@@ -268,7 +268,7 @@ Quick Reference Guide
  - **[POKE «!_ext_addr_»|«{@_page_,}_address_»,_byte_|_string_{;..}.](BASIC-POKE-and-DOKE-Statements#POKE)** - Write bytes and/or strings to memory.
  - **[POKE COLOR _address_,_byte_|_string_{;...}](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements#POKE-COLOR)** - Write bytes and/or strings to color RAM.
  - **[POKE SCREEN _address_,_byte_|_string_{;...}](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements#POKE-SCREEN)** - Write bytes and/or strings to screen RAM.
- - **POS(_expression__)** - Return current cursor column.
+ - **[POS(_expression__)](BASIC-Text-Cursor-Statements-and-Functions#POS)** - Return cursor position in current line.
  - **[POSX](BASIC-Bloxel-and-Pixel-Functions#POSX)** - Return last pixel or bloxel x-position.
  - **[POSY](BASIC-Bloxel-and-Pixel-Functions#POSY)** - Return 1bpp pixel or bloxel y-position.
  - **[PRESET (_x_,_y_)](BASIC-Bloxel-and-Pixel-Functions#PRESET)** - Erase bloxel or pixel.
@@ -372,8 +372,8 @@ Quick Reference Guide
  - **[TILEOFFSET](BASIC-TILEMAP-Functions#TILEOFFSET)** - Return first free tile index for current graphics mode.
  - **[TILEOFFSET(_gfx_mode_)](BASIC-TILEMAP-Functions#TILEOFFSET)** - Return first free tile index for specified graphics mode.
  - **[TIME$](BASIC-DATE-and-TIME-Functions#TIME)** - Return the current time.
- - **[TIMER](BASIC-TIMER-Functions#TIMER)** - Return timer count.
- - **[TIMER = _long_](BASIC-TIMER-Functions#TIMER)** - Set and start jiffy timer.
+ - **[TIMER](BASIC-DATE-and-TIME-Functions#TIMER)** - Return timer count..
+ - **[TIMER = _long_](BASIC-DATE-and-TIME-Functions#TIMER)** - Set and start jiffy timer..
  - **[TRACKFAST](BASIC-TRACK-Statements#TRACKFAST)** - Return -1 if tracker playback is set to fast, else 0.
  - **[TRACKLOOP](BASIC-TRACK-Statements#TRACKLOOP)** - Return -1 if tracker playback is set to loop, else 0.
  - **[TRACKSPEED](BASIC-TRACK-Statements#TRACKSPEED)** - Return tracker playback speed in Hertz.
