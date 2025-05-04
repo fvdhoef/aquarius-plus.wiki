@@ -17,7 +17,7 @@ The mode is configured via the **KEYMODE** command via the ESP32 interface. The 
 When bit 0 is disabled, no new keys will be added to the keyboard buffer. Any keys still in the keyboard buffer will remain and have to be manually cleared by clearing the FIFO by writing any value to the **KEYBUF** register or by reading the **KEYBUF** register repeatedly until 0 is returned.
 When the auto-repeat bit is set, the pressed key is repeated after an initial delay (250ms) at 30 characters per second.
 
-## Scancode mode
+## Scancode mode (not yet implemented!)
 
 A value of 0 indicates that the key buffer is empty.
 

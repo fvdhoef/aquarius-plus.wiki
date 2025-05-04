@@ -35,6 +35,7 @@ Writing a 1 to _Transmit start-of-message_ will transmit a start-of-message to i
 |   $20 | OPENDIR83   | Open directory in 8.3 filename mode        | Directory                   |
 |   $21 | READLINE    | Read line from file                        | File                        |
 |   $22 | OPENDIREXT  | Open directory with extended options       | Directory                   |
+|   $23 | LSEEK       | Seek in file with offset and whence        | File                        |
 |   $40 | LOADFPGA    | Load FPGA bitstream                        | FPGA                        |
 
 ## Error codes
@@ -276,6 +277,24 @@ Buttons:
 | Offset | Value                          |
 | ------ | ------------------------------ |
 | 0      | 0 on success / error code (<0) |
+
+### LSEEK
+
+#### Request
+
+| Offset | Value                                       |
+| ------ | ------------------------------------------- |
+| 0      | $14                                         |
+| 1      | File descriptor                             |
+| 2-5    | Seek offset (signed 32-bit)                 |
+| 6      | Whence (0:SEEK_SET, 1:SEEK_CUR, 2:SEEK_END) |
+
+#### Response
+
+| Offset | Value                          |
+| ------ | ------------------------------ |
+| 0      | 0 on success / error code (<0) |
+| 1-4    | New offset                     |
 
 ### TELL
 
