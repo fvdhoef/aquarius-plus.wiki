@@ -123,11 +123,12 @@
 
 **FORMAT:** KEY ( _keycode_ )
 
-**Action:** Returns a logical value (0 = FALSE, !0 = TRUE) when the key indicated by _keycode_ is pressed.
-  - _keycode_ is the key matrix index code of the key to check
-  - Illegal Quantity error results if _keycode_ is not between 0-63.
+**Action:** Returns the state of the specified key.
+  - _keycode_ is the key matrix index code of the key to check or `-1` to check all keys.
+  - If the specified key is currently pressed, `-1` is returned, otherwise, `0` is returned.
+  - Illegal Quantity error results if _keycode_ is not in the range -1  to 63, inclusive.
 
-_**Note:** _keycode_ is not the same as the ASCII code!**
+**Note:** _keycode_ is not the same as the ASCII code!
 
 <details><summary>Aquarius Key Codes</summary>
 
