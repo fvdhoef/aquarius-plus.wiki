@@ -1,4 +1,4 @@
-# Quick Reference Guide
+Quick Reference Guide
 <!-- Do not edit this page. Contents are copied from file quickref_wiki.md which is generated from README.md-->
 
 ## Literals
@@ -80,7 +80,7 @@
  - **[CLEAR CURSOR](BASIC-Text-Cursor-Statements-and-Functions#CLEAR-CURSOR)** - Temporarily remove cursor from screen.
  - **CLEAR KEYS** - Clear keyboard and autotype buffers.
  - **CLOAD {{?}_filename_}|\*_array_** - Load or verify program or load array data from cassette.
- - **CLOSE #_channel_** - Close file.
+ - **[CLOSE #_channel_](BASIC-File-Statements-and-Functions#CLOSE-#)** - Close file.
  - **[CLS {_fgcolor_,_bgcolor_}](BASIC-Screen-Statements-and-Functions#CLS)** - Clear the text screen.
  - **[CLS COLOR {_fgcolor_,_bgcolor_}](BASIC-Screen-Statements-and-Functions#CLS-COLOR)** - Fill Color RAM with current or specified foreground and background colors.
  - **[COLOR _fgcolor_{,_bgcolor_}](BASIC-COLOR-Statement-and-Function#COLOR)** - Set or get bitmap default color(s).
@@ -140,7 +140,7 @@
  - **[FILEDIR$(_filespec_)](BASIC-Filesystem-Statements-and-Functions#FILEDIR)** - Extract path from filespec. 
  - **[FILEEXT$(_filespec_)](BASIC-Filesystem-Statements-and-Functions#FILEEXT)** - Extract extension from filespec.
  - **[FILELEN(_filespec_)](BASIC-Filesystem-Statements-and-Functions#FILELEN)** - Return file length.
- - **FILEPOS({#}_channel_)** - Return current position in open file.
+ - **[FILEPOS({#}_channel_)](BASIC-File-Statements-and-Functions#FILEPOS)** - Return current position in open file.
  - **[FILESTATUS$(_filespec_)](BASIC-Filesystem-Statements-and-Functions#FILESTATUS)** - Return file information as binary string.
  - **FILL BYTES {@_page_},_address_,_oount_,_byte_** - Fill block of memory with byte.
  - **FILL WORDS {@_page_},_address_,_oount_,_integer_** - Fill block of memory with integer.
@@ -250,7 +250,7 @@
  - **[ON _integer_ GOTO _lineref_,...](BASIC-ON-Statement#ON--GOTO)** - `GOTO` one of several line numbers based on _expression_.
  - **[ON ERROR GOTO _lineref_](BASIC-ON-Statement#ON-ERROR-GOTO)** - Enable or disable error trapping.
  - **[OFFSET(_column_,_row_)](BASIC-Screen-Statements-and-Functions#OFFSET)** - Return offset into Screen or Color RAM.
- - **OPEN _filespec_ FOR INPUT|OUTPUT|APPEND|RANDOM as _numvar_** - Open file.
+ - **[OPEN _filespec_ FOR INPUT|OUTPUT|APPEND|RANDOM as _numvar_](BASIC-File-Statements-and-Functions#OPEN)** - Open file.
  - **[OUT _port_,_byte_|_string_{,...}{;...}](BASIC-OUT-Statement#OUT)** - Write to a Z80 port.
  - **[PAD$(_string_,_length_{,_char_})](BASIC-PAD-Function#PAD)** - Pad string on left or right with optional fill character.
  - **[PAUSE](BASIC-PAUSE-Statement#PAUSE)** - Halt program execution until key is pressed.
@@ -283,7 +283,7 @@
  - **[PUT TILEMAP (_x_,y_) \*_array_|^_strvar_](BASIC-PUT-TILEMAP-Statement#PUT-TILEMAP)** - Copy clip from array or string variable to tilemap.
  - **[READ _var_{,...}](BASIC-READ-Statement#READ)** - Read values from DATA statements into variables.
  - **[READ \*_array_{,...}](BASIC-READ-Statement#READ)** - Read values from DATA statements into an array.
- - **READ #_channel_,^_strvar_,_length_)** - Read string from open file.
+ - **[READ #_channel_,^_strvar_,_length_)](BASIC-File-Statements-and-Functions#READ-#)** - Read string from open file.
  - **[REM _text_](BASIC-REM-Statement#REM)** - Denotes comment.
  - **RENAME _filespec_ TO _filespec_** - Rename file or directory
  - **RESUME _lineref_** - Clear error condition and continues program execution at specified line
@@ -329,7 +329,7 @@
  - **[SET COLOR OFF](BASIC-Screen-Statements-and-Functions#SET-COLOR-OFF)** - Disable color printing mode.
  - **[SET CURSOR ON|OFF](BASIC-Text-Cursor-Statements-and-Functions#SET-CURSOR)** - Enable or disable cursor display.
  - **[SET FAST ON|OFF](BASIC-SET-FAST-Statement#SET-FAST)** - Enable or disable turbo mode.
- - **SET FILE _channel_ POS TO _long_** - Set current position in opened file.
+ - **[SET FILE _channel_ POS TO _long_](BASIC-File-Statements-and-Functions#SET-FILE)** - Set current position in opened file.
  - **SET FILE ERROR ON|OFF** - Enable or disable file operations generating BASIC errors.
  - **SET FNKEY _key_ TO _string_** - Set auto-typed text when function key is pressed.
  - **SET KEY _mode_** - Set alternate keyboard port mode.
@@ -401,5 +401,5 @@
  - **[WAIT _port_,_xor_mask_{,_and_mask_}](BASIC-System-Statements-and-Functions#WAIT)** - Pause until specifie bit pattern received from IO port.
  - **[WORD(_string_{,_offset_})](BASIC-Conversion-Functions#WORD)** - Convert two consecutive bytes in string to unsigned integer.
  - **[WORD$(_integer_)](BASIC-Conversion-Functions#WORD-1)** - Convert integer to unsigned two byte binary string.
- - **WRITE #_channel_,^_strvar_** - Write string to open file.
+ - **[WRITE #_channel_,^_strvar_](BASIC-File-Statements-and-Functions#WRITE-#)** - Write string to open file.
  - **WRITE KEYS _string_** - Write string to auto-type buffer.
