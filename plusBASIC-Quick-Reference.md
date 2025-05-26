@@ -1,4 +1,4 @@
-Quick Reference Guide
+# Quick Reference Guide
 <!-- Do not edit this page. Contents are copied from file quickref_wiki.md which is generated from README.md-->
 
 ## Literals
@@ -82,7 +82,7 @@ Quick Reference Guide
  - **CLOAD {{?}_filename_}|\*_array_** - Load or verify program or load array data from cassette.
  - **CLOSE #_channel_** - Close file.
  - **[CLS {_fgcolor_,_bgcolor_}](BASIC-Screen-Statements-and-Functions#CLS)** - Clear the text screen.
- - **[CLS COLOR](BASIC-Screen-Statements-and-Functions#CLS-COLOR)** - Fill Color RAM with current or specified foreground and background colors.
+ - **[CLS COLOR {_fgcolor_,_bgcolor_}](BASIC-Screen-Statements-and-Functions#CLS-COLOR)** - Fill Color RAM with current or specified foreground and background colors.
  - **[COLOR _fgcolor_{,_bgcolor_}](BASIC-COLOR-Statement-and-Function#COLOR)** - Set or get bitmap default color(s).
  - **[COMPARE (*_array_,*_array_)](BASIC-Variable-and-Memory-Statements-and-Functions#COMPARE)** - Compare the binary contents of two numeric arrays.
  - **[COMPARE ({«!_ext_addr_»|«{@_page_,}_address_»,«!_ext_addr_»|«{@_page_,}_address_»,_length_)](BASIC-Variable-and-Memory-Statements-and-Functions#COMPARE)** - Compare two blocks of memory.
@@ -105,7 +105,7 @@ Quick Reference Guide
  - **[DATE$](BASIC-DATE-and-TIME-Functions#DATE)** - Return the current date.
  - **[DATETIME$](BASIC-DATE-and-TIME-Functions#DATETIME)** - Return the current date and time.
  - **DEC _numvar_** - Decrement numeric variable.
- - **DEC(_hexstring_)** - Convert hexadecimal string to integer.
+ - **[DEC(_hexstring_)](BASIC-Conversion-Functions#DEC)** - Convert hexadecimal string to long.
  - **[DEEK(«!_ext_addr_»|«@_page_,_address_»)](BASIC-PEEK-and-DEEK-Functions#DEEK)** - Read integer from memory.
  - **[DEF ATTRLIST _strvar_=_attr_,...](BASIC-Stringlist-Statements#DEF-ATTRLIST)** - Create a string list of sprite and/or tile attributes.
  - **[DEF BYTELIST _strvar_=_byte_,...](BASIC-Stringlist-Statements#DEF-BYTELIST)** - Create a string list of bytes.
@@ -140,6 +140,7 @@ Quick Reference Guide
  - **[FILEDIR$(_filespec_)](BASIC-Filesystem-Statements-and-Functions#FILEDIR)** - Extract path from filespec. 
  - **[FILEEXT$(_filespec_)](BASIC-Filesystem-Statements-and-Functions#FILEEXT)** - Extract extension from filespec.
  - **[FILELEN(_filespec_)](BASIC-Filesystem-Statements-and-Functions#FILELEN)** - Return file length.
+ - **FILEPOS({#}_channel_)** - Return current position in open file.
  - **[FILESTATUS$(_filespec_)](BASIC-Filesystem-Statements-and-Functions#FILESTATUS)** - Return file information as binary string.
  - **FILL BYTES {@_page_},_address_,_oount_,_byte_** - Fill block of memory with byte.
  - **FILL WORDS {@_page_},_address_,_oount_,_integer_** - Fill block of memory with integer.
@@ -249,7 +250,7 @@ Quick Reference Guide
  - **[ON _integer_ GOTO _lineref_,...](BASIC-ON-Statement#ON--GOTO)** - `GOTO` one of several line numbers based on _expression_.
  - **[ON ERROR GOTO _lineref_](BASIC-ON-Statement#ON-ERROR-GOTO)** - Enable or disable error trapping.
  - **[OFFSET(_column_,_row_)](BASIC-Screen-Statements-and-Functions#OFFSET)** - Return offset into Screen or Color RAM.
- - **OPEN _var_ TO _filespec_ FOR INPUT|OUTPUT|APPEND** - Open file.
+ - **OPEN _filespec_ FOR INPUT|OUTPUT|APPEND|RANDOM as _numvar_** - Open file.
  - **[OUT _port_,_byte_|_string_{,...}{;...}](BASIC-OUT-Statement#OUT)** - Write to a Z80 port.
  - **[PAD$(_string_,_length_{,_char_})](BASIC-PAD-Function#PAD)** - Pad string on left or right with optional fill character.
  - **[PAUSE](BASIC-PAUSE-Statement#PAUSE)** - Halt program execution until key is pressed.
@@ -328,6 +329,7 @@ Quick Reference Guide
  - **[SET COLOR OFF](BASIC-Screen-Statements-and-Functions#SET-COLOR-OFF)** - Disable color printing mode.
  - **[SET CURSOR ON|OFF](BASIC-Text-Cursor-Statements-and-Functions#SET-CURSOR)** - Enable or disable cursor display.
  - **[SET FAST ON|OFF](BASIC-SET-FAST-Statement#SET-FAST)** - Enable or disable turbo mode.
+ - **SET FILE _channel_ POS TO _long_** - Set current position in opened file.
  - **SET FILE ERROR ON|OFF** - Enable or disable file operations generating BASIC errors.
  - **SET FNKEY _key_ TO _string_** - Set auto-typed text when function key is pressed.
  - **SET KEY _mode_** - Set alternate keyboard port mode.
