@@ -16,6 +16,7 @@ Writing a 1 to _Transmit start-of-message_ will transmit a start-of-message to i
 |   $08 | KEYMODE     | Set keyboard buffer mode                   | Keyboard                    |
 |   $0C | GETMOUSE    | Get mouse state                            | Mouse                       |
 |   $0E | GETGAMECTRL | Get game controller state                  | Game Controller             |
+|   $0F | GETMIDIDATA | Get MIDI controller data                   | MIDI Controller             |
 |   $10 | OPEN        | Open / create file                         | File                        |
 |   $11 | CLOSE       | Close open file                            | File                        |
 |   $12 | READ        | Read from file                             | File                        |
@@ -165,6 +166,23 @@ Buttons:
 | 13  | D-pad left                                                                     |
 | 14  | D-pad right                                                                    |
 | 15  | Share (only present on Xbox Series S/X controller, not on Xbox One controller) |
+
+### GETMIDIDATA
+
+#### Request
+
+| Offset | Value                             |
+| ------ | --------------------------------- |
+| 0      | $0F                               |
+| 1-2    | Length to read (at most) (16-bit) |
+
+#### Response
+
+| Offset | Value                                                                                                                                   |
+| ------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| 0      | 0 on success                                                                                                                            |
+| 1-2    | Length returned (multiple of 4)                                                                                                         |
+| 3-n    | MIDI event packets data according to [USB Device Class Definition for MIDI Devices](https://www.usb.org/sites/default/files/midi10.pdf) |
 
 ### OPEN
 
