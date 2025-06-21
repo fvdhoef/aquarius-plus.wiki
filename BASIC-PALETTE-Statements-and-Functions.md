@@ -43,6 +43,17 @@ LOAD PALETTE 0,"grayscale.pal"
 **Action:** Loads palette definition from SD card and writes it to palette.
  - As above, but reads an ASCII text files containing six-digit RGB hex values.
 
+<details><summary>Advanced:</summary>
+
+ * The file must contain multiple lines of ASCII text. 
+ * Any lines matching one of the following formats is parsed as an RGB value
+   * Lines starting with `#` (as of v0.23c) or `$` (as of v0.27b).
+     * `Bad file error` occurs if such line is less than 7 characters long or characters 2 through 7 are not hexadecimal digits.
+     * Any characters after the six-digit hexadecimal value are ignored.
+   * Lines exactly 6 characters long. (as of v0.27b).
+     * `Bad file error` occurs if the line contains any characters that are not hexadecimal digits.
+
+</details>
 
 
 
