@@ -61,6 +61,7 @@ _**Note:**  This is a work in progress.  Please mind the dust while we flesh out
 
 ### Palette Statements and Functions
  - **[DEF RGBLIST](BASIC-PALETTE-Statements-and-Functions#def-rgblist)** - Define a binary string list of RGB values.
+ - **[LOAD PALETTE](BASIC-PALETTE-Statements-and-Functions#load-palette) and SAVE PALETTE** - Load or save palette from or to file. 
  - **[SET PALETTE](BASIC-PALETTE-Statements-and-Functions#set-palette) and [RESET PALETTE](BASIC-PALETTE-Statements-and-Functions#reset-palette)** - Set  or reset palette RGB values.
  - **[RGB()](BASIC-PALETTE-Statements-and-Functions#rgb) and [RGB$()](BASIC-PALETTE-Statements-and-Functions#rgb-1)** - Define a single RGB value.
 
