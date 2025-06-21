@@ -20,12 +20,10 @@
 
 **TYPE:** [_plusBASIC_ disk statement](BASIC-Statement-and-Function-Types)
 
-***
-
 **FORMAT:** LOAD PALETTE *palette* , *filespec*
 
 **Action:** Loads palette definition from SD card and writes it to palette.
- - *palette* is the palette to modify (see [SET PALETTE](BASIC-SET-PALETTE-Statement)).
+ - *palette* is the palette number to be loaded (see [SET PALETTE](BASIC-SET-PALETTE-Statement)).
  - *filespec* is a string expression containing an optional path and the full file name.
  - `File not found error` results if the specified file does not exist.
  - `Overflow error` results if the file is longer than 32 bytes.
@@ -37,7 +35,16 @@ LOAD PALETTE 0,"grayscale.pal"
 ```
 > Reads file `grayscale.pal` and writes contents to palette 0.
 
-</summary
+</details>
+
+***
+**FORMAT:** LOAD PALETTE *palette* , *filespec* , ASC
+
+**Action:** Loads palette definition from SD card and writes it to palette.
+ - As above, but reads an ASCII text files containing six-digit RGB hex values.
+
+
+
 
 ***
 # SET PALETTE
