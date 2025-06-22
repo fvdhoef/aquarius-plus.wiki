@@ -49,8 +49,10 @@ LOAD PALETTE 0,"grayscale.pal"
    * Lines starting with `#` (as of v0.23c) or `$` (as of v0.27b).
      * `Bad file error` occurs if such line is less than 7 characters long or characters 2 through 7 are not hexadecimal digits.
      * Any characters after the six-digit hexadecimal value are ignored.
-   * Lines exactly 6 characters long. (as of v0.27b).
+   * Lines exactly 6 characters long (as of v0.27b).
      * `Bad file error` occurs if the line contains any characters that are not hexadecimal digits.
+   * Lines exactly 8 characters long beginning with hex digits `FF` (as of v0.27b).
+     * `Bad file error` occurs if the rest of characters that are not hexadecimal digits.
  * All other lines are ignored.
  * `Bad file error` occurs if the number of RGB values parsed is not exactly 32.
 
