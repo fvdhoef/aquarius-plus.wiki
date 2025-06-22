@@ -26,7 +26,7 @@
  - *palette* is the palette number to be loaded (see [SET PALETTE](BASIC-SET-PALETTE-Statement)).
  - *filespec* is a string expression containing an optional path and the full file name.
  - `File not found error` results if the specified file does not exist.
- - `Overflow error` results if the file is longer than 32 bytes.
+ - `Overflow error` results if the file length is not exactly 32 or 64 bytes.
 
 <details><summary>Example:</summary>
 
