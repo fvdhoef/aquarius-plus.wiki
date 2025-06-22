@@ -42,7 +42,7 @@ LOAD PALETTE 0,"grayscale.pal"
 
 **Action:** As above, but reads an ASCII text files containing six-digit RGB hex values.
 
-<details><summary>Advanced:</summary>
+<details><summary>File format:</summary>
 
  * The file must contain multiple lines of ASCII text. 
  * Any lines matching one of the following formats is parsed as an RGB value:
@@ -58,6 +58,12 @@ LOAD PALETTE 0,"grayscale.pal"
 
 </details>
 
+***
+**FORMAT:** LOAD PALETTE *palette* , *filespec* , HEX
+
+**Action:** As above, but reads a file containing a 64 character hex string.
+
+ * `Bad file error` occurs if the file is not exactly 64 bytes long or contains any non hex-digit characters.
 
 ***
 # SET PALETTE
