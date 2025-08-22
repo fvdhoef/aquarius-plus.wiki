@@ -216,7 +216,7 @@ Quick Reference Guide
  - **LOAD DIR \{_filespec_,}\*_array_**,BIN - Load binary disk directory into string array.
  - **[LOAD FNKEYS _filespec_](BASIC-LOAD-FNKEYS-Statement#LOAD-FNKEYS)** - Load function key definitions from file.
  - **LOAD MODULE** - _Proposed enhancement._
- - **[LOAD PALETTE _p_,_filespec_{,ASC}](BASIC-LOAD-PALETTE-Statement#LOAD-PALETTE)** - Load file data ino palette.
+ - **[LOAD PALETTE _p_,_filespec_](BASIC-Palette-Statements-and-Functions#LOAD-PALETTE)** - Load file data ino palette.
  - **LOAD SCREEN _filespec_** - Load text screen from file.
  - **LOAD SCREEN ATTR _filespec_** - Load text colors from file.
  - **LOAD SCREEN CHR _filespec_** - _Not implemented_
@@ -280,7 +280,7 @@ Quick Reference Guide
  - **[PUT SCREEN (_x_,y_) \*_array_|^_strvar_](BASIC-PUT-SCREEN-Statement#PUT-SCREEN)** - Copy clip from array or string variable to text screen.
  - **[PUT SCREEN CHR (_x_,y_) \*_array_|^_strvar_](BASIC-PUT-SCREEN-Statement#PUT-SCREEN-CHR)** - Copy clip from array or string variable to text screen.
  - **[PUT SCREEN ATTR (_x_,y_) \*_array_|^_strvar_](BASIC-PUT-SCREEN-Statement#PUT-SCREEN-ATTR)** - Copy clip from array or string variable to text screen.
- - **[PUT TILEMAP (_x_,y_) \*_array_|^_strvar_](BASIC-PUT-TILEMAP-Statement#PUT-TILEMAP)** - Copy clip from array or string variable to tilemap.
+ - **[PUT TILEMAP (_x_,y_),\*_array_|^_strvar_](BASIC-PUT-TILEMAP-Statement#PUT-TILEMAP)** - Copy clip from array or string variable to tilemap.
  - **[READ _var_{,...}](BASIC-READ-Statement#READ)** - Read values from DATA statements into variables.
  - **[READ \*_array_{,...}](BASIC-READ-Statement#READ)** - Read values from DATA statements into an array.
  - **[READ #_channel_,^_strvar_,_length_)](BASIC-File-Statements-and-Functions#READ-#)** - Read string from open file.
@@ -300,6 +300,7 @@ Quick Reference Guide
  - **[RETURN {_expression_{,...}}](BASIC-Flow-Control-Statements#RETURN)** - Resume program execution after GOSUB, optionally returning results.
  - **[RGB(_r_,_g_,_b_|_rgbstr_)](BASIC-Palette-Statements-and-Functions#RGB)** - Return integer representing a single palette entry.
  - **[RGB$(_r_,_g_,_b_|_rgbstr_)](BASIC-Palette-Statements-and-Functions#RGB-1)** - Return string representing a single palette entry.
+ - **[RGBDEC$(_string_{,_char_})](BASIC-Palette-Statements-and-Functions#RGBDEC)** - Convert binary RGB value to decimal red,green, and blue.
  - **[RIGHT$(_string_,_len_)](BASIC-String-Functions#RIGHT)** - Return the last up to _byte_ characters of string.
  - **[RND(_integer_)](BASIC-Math-Functions#RND)** - Return new or previous psuedo-random number or seeds the random number generator.
  - **RUN {_lineref_}** - Start program execution at first or specified line.
@@ -312,7 +313,7 @@ Quick Reference Guide
  - **[SAVE CHRSET _filespec_](BASIC-CHRSET-and-CHRDEF-Statements#SAVE-CHRSET)** - Save curent character set to file.
  - **[SAVE COLORMAP _filespec_](BASIC-BITMAP-File-Statements#SAVE-COLORMAP)** - Save 1bpp color map from Video RAM to file.
  - **SAVE FNKEYS _filespec_** - Save function key definitions to file.
- - **[SAVE PALETTE _p_,_filespec_{,ASC}](BASIC-SAVE-PALETTE-Statement#SAVE-PALETTE)** - Save palette contents to file.
+ - **[SAVE PALETTE _p_,_filespec_](BASIC-SAVE-PALETTE-Statement#SAVE-PALETTE)** - Save palette contents to file.
  - **SAVE SCREEN _filespec_** - Save text screen to file.
  - **SAVE SCREEN ATTR _filespec_** - _Not implemented_
  - **SAVE SCREEN CHR _filespec_** - _Not implemented_
