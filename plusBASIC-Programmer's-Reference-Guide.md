@@ -57,6 +57,7 @@ _**Note:**  This is a work in progress.  Please mind the dust while we flesh out
  - **[MKDIR](BASIC-Filesystem-Statements-and-Functions#MKDIR)** - Create new directory.
 
 ### File I/O Statements and Functions
+ - **[LOAD](BASIC-LOAD-Statement)** - Load program or data from file.
  - **[SAVE and APPEND](BASIC-SAVE-and-APPEND-Statements)** - Save program or data or append data to file.
 
 ### Palette Statements and Functions
