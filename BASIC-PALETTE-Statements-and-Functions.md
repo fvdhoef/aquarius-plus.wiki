@@ -24,10 +24,10 @@ _**ToDo:** Add RGB(string), RGB$(string), SAVE PALETTE_
 
 **FORMAT:** LOAD PALETTE *palette* , *filespec*
 
-**Action:** Loads palette definition from SD card and writes it to palette.
+**Action:** Loads palette definition from a file and writes it to the specified palette.
  - *palette* is the palette number to be loaded (see [SET PALETTE](BASIC-SET-PALETTE-Statement)).
  - *filespec* is a string expression containing an optional path and the full file name.
- - If the file is 32 bytes long, it is assumed to be a binary palette definition as returned by `GET_PALLETE$()`
+ - If the file is 32 bytes long, it is assumed to be a binary palette definition as returned by `GET_PALLETE$()`.
  - If the file is 64 bytes long. it is assumed to be hexadecimal representation of a binary palette definition.
  - `File not found error` results if the specified file does not exist.
  - `Overflow error` results if the file length is not exactly 32 or 64 bytes.
@@ -38,6 +38,27 @@ _**ToDo:** Add RGB(string), RGB$(string), SAVE PALETTE_
 LOAD PALETTE 0,"grayscale.pal" 
 ```
 > Reads file `grayscale.pal` and writes contents to palette 0.
+
+</details>
+
+***
+# SAVE PALETTE
+
+**TYPE:** [_plusBASIC_ disk statement](BASIC-Statement-and-Function-Types)
+
+**FORMAT:** SAVES PALETTE *palette* , *filespec*
+
+**Action:** Saves specified palette definition to a file.
+ - *palette* is the palette number to be loaded (see [SET PALETTE](BASIC-SET-PALETTE-Statement)).
+ - *filespec* is a string expression containing an optional path and the full file name.
+ - The resuling file is 32 bytes long and contain the binary palette definition as returned by `GET_PALLETE$()`.
+
+<details><summary>Example:</summary>
+
+``` 
+SAVE PALETTE 2,"rgb.pal" 
+```
+> Writes contents of palette 2 to file `rgb.pal`
 
 </details>
 
