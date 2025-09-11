@@ -15,20 +15,6 @@
 > Prints a copy of the current text screen.
 
 ***
-# RESET BORDER
-
-**TYPE:** [_plusBASIC v0.16d_ screen statement](BASIC-Statement-and-Function-Types)
-
-**FORMAT:** RESET BORDER
-
-**Action:** Resets the text screen border character and colors.
-  - The border character is set to space.
-  - The border colors are set to the current default colors.
-    - See **[SET COLOR](BASIC-Screen-Statements-and-Functions#set-color)** for details.
-  - If the border offset has not been remapped, **CLS** will also reset the border.
-  - **PRINT CHR$(11)** always resets the border.
-
-***
 # SET BORDER
 
 **TYPE:** [_plusBASIC v0.16d_ screen statement](BASIC-Statement-and-Function-Types)
@@ -64,3 +50,18 @@ Sets the border colors to white on black.
 Sets the border character to the at sign and colors to black on white.
 
 </details>
+
+***
+# RESET BORDER
+
+**TYPE:** [_plusBASIC v0.16d_ screen statement](BASIC-Statement-and-Function-Types)
+
+**FORMAT:** RESET BORDER
+
+**Action:** Resets the text screen border character and colors.
+  - The border character is set to space.
+  - The border colors are set to the current default colors.
+    - See **[SET COLOR](BASIC-Screen-Statements-and-Functions#set-color)** for details.
+  - If the border offset has not been remapped, **CLS** will also reset the border.
+  - **PRINT CHR$(11)** always resets the border.
+
