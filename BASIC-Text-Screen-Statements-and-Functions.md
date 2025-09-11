@@ -15,6 +15,23 @@
 > Prints a copy of the current text screen.
 
 ***
+# LOAD
+
+**TYPE:** [_plusBASIC_ disk statement](BASIC-Statement-and-Function-Types)
+
+***
+
+**FORMAT:** LOAD SCREEN *filespec*
+
+**Action:** Loads the contents of the specified file into Screen and Color RAM.
+ - *filespec* is a string expression containing an optional path and the full file name.
+ - The file format is determined by the file length.
+
+<details><summary>File format</summary>
+
+</details>
+
+***
 # SET BORDER
 
 **TYPE:** [_plusBASIC v0.16d_ screen statement](BASIC-Statement-and-Function-Types)
