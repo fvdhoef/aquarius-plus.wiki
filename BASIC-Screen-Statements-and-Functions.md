@@ -133,3 +133,23 @@ Sets the border character to the at sign and colors to black on white.
     - See **[SET COLOR](BASIC-Screen-Statements-and-Functions#set-color)** for details.
   - If the border offset has not been remapped, **CLS** will also reset the border.
   - **PRINT CHR$(11)** always resets the border.
+
+***
+# GETBORDER
+
+**TYPE:** _plusBASIC v0.23u_ screen statement
+
+***
+# GETBORDER$
+
+**TYPE:** _plusBASIC v0.23u_ screen statement
+
+***
+# GETBORDERCOLOR
+
+**TYPE:** _plusBASIC v0.23u_ screen statement
+
+# GETBORDERCOLOR$
+
+**TYPE:** _plusBASIC v0.23u_ screen statement
+
