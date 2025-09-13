@@ -34,10 +34,11 @@
 
 **TYPE:** [_plusBASIC_ disk statement](BASIC-Statement-and-Function-Types)
 
-**FORMAT:** LOAD SCREEN *filespec*
+**FORMAT:** LOAD SCREEN *filespec* { { , PALETTE } , BORDERMAP}
 
 **Action:** Loads the contents of the specified file into Screen and Color RAM.
  - *filespec* is a string expression containing an optional path and the full file name.
+ - The options `PALETTE` and `BORDERMAP` are used to write current palette and/or border character mapping flag to the file.
 
 <details><summary>File format</summary>
 
