@@ -42,9 +42,26 @@
  - The options `PALETTE` and `BORDERMAP` are used to write current palette and/or border mapping flag to the file.
  - In plusBASIC versions prior to v0.27g, `SAVE SCREEN` always writes the palette and border mapping flag.
 
-<details><summary>Save Options</summary>
+<details><summary>Save Option File Formats</summary>
 
+**LOAD SCREEN _filespec_**
+  - For 40-column screens, contains 1024 continuous bytes of Screen RAM followed by 1024 continuous bytes of Color RAM for a total of 2048 bytes.
+  - For 80-column screens, contains 2048 continuous bytes of Screen RAM followed by 2048 continuous bytes of Color RAM for a total of 4096 bytes.
 
+**LOAD SCREEN _filespec_ , PALETTE**
+   - For 40-column screens, contains the 2048 bytes of Screen and Color RAM followed by the 32 byte palette data for a total of 2080 bytes.
+   - For 80-column screens, contains the 4096 bytes of Screen and Color RAM followed by the 32 byte palette data for a total of 4128 bytes.
+   - The palette data is the same as returned by the function `GETPALETTE$(0)`.
+
+**LOAD SCREEN _filespec_ , BORDERMAP**
+   - For 40-column screens, contains the 2048 bytes of Screen and Color RAM followed by a 1 byte border remap flag for a total of 2049 bytes
+   - For 80-column screens, contains the 4096 bytes of Screen and Color RAM followed by a 1 byte border remap flag for a total of 4097 bytes.
+   - The border map flag is set using the fifth argument of the `SCREEN` statement and returned in bit 5 of the `SCREEN` function.
+   - If border is remapped, this byte will contain the value `255`, otherwise it will contain the value `0`.
+
+**LOAD SCREEN _filespec_ , PALETTE , BORDERMAP**
+   - For 40-column screens, contains the 2048 bytes of Screen and Color RAM followed by the 32 byte palette and 1 byte border remap flag for a total of 2081 bytes.
+   - For 80-column screens, contains the 4096 bytes of Screen and Color RAM followed by the 32 byte palette and 1 byte border remap flag for a total of 4129 bytes.
 
 </details>
 
