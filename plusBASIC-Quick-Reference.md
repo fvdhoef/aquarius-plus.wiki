@@ -159,12 +159,12 @@ Quick Reference Guide
  - **[GET SCREEN COLORS (_x_,y_)-(_x_,_y_) \*_array_|^_strvar_](BASIC-GETSCREEN-Statement#GET-SCREEN-COLORS)** - Copy text screen clip to array or string variable.
  - **[GET TILEMAP (_x_,y_)-(_x_,_y_) \*_array_|^_strvar_](BASIC-GETTILE$-Function#GET-TILEMAP)** - Copy tilemap clip to array or string variable.
  - **GETCHRDEF$(_char_)** - Return character definition.
- - **[GETBORDERCHR](BASIC-Border-Statements-and-Functions#GETBORDERCHR)** - Return screen border character.
- - **[GETBORDERCHR$](BASIC-Border-Statements-and-Functions#GETBORDERCHR-1)** - Return screen border character as string.
- - **[GETBORDERCOLOR](BASIC-Border-Statements-and-Functions#GETBORDERCOLOR)** - Return screen border colors.
- - **[GETBORDERCOLOR$](BASIC-Border-Statements-and-Functions#GETBORDERCOLOR-1)** - Return screen border colors as string.
+ - **[GETBORDERCHR](BASIC-Screen-Statements-and-Functions#GETBORDERCHR)** - Return screen border character.
+ - **[GETBORDERCHR$](BASIC-Screen-Statements-and-Functions#GETBORDERCHR-1)** - Return screen border character as string.
+ - **[GETBORDERCOLOR](BASIC-Screen-Statements-and-Functions#GETBORDERCOLOR)** - Return screen border colors.
+ - **[GETBORDERCOLOR$](BASIC-Screen-Statements-and-Functions#GETBORDERCOLOR-1)** - Return screen border colors as string.
  - **GETCHRSET** - Return character set currently in use.
- - **GETCOLOR** - Return screen printing colors.
+ - **[GETCOLOR](BASIC-Screen-Statements-and-Functions#GETCOLOR)** - Return screen printing colors.
  - **GETCURSOR** - Return cursor display mode.
  - **[GETKEY](BASIC-KEY-Functions#GETKEY)** - Wait for key and return ASCII code.
  - **[GETKEY$](BASIC-KEY-Functions#GETKEY-1)**  - Wait for key and return as string.
