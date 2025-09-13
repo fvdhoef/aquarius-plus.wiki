@@ -17,7 +17,7 @@
 ***
 # LOAD SCREEN
 
-**TYPE:** [_plusBASIC_ disk statement](BASIC-Statement-and-Function-Types)
+**TYPE:** [_plusBASIC v0.22o_ disk statement](BASIC-Statement-and-Function-Types)
 
 **FORMAT:** LOAD SCREEN *filespec*
 
