@@ -135,12 +135,12 @@ Sets the border character to the at sign and colors to black on white.
   - **PRINT CHR$(11)** always resets the border.
 
 ***
-# GETBORDER
+# GETBORDERCHR
 
 **TYPE:** _plusBASIC v0.23u_ screen statement
 
 ***
-# GETBORDER$
+# GETBORDERCHR$
 
 **TYPE:** _plusBASIC v0.23u_ screen statement
 
