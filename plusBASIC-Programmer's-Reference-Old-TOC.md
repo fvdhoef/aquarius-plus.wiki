@@ -29,7 +29,7 @@ Old table of contents
  - :green_circle: **CLEAR CURSOR** - Temporarily remove cursor from screen.
  - **[CLOAD](BASIC-CLOAD-Statement) and CSAVE** - Load, verify or save program or load array data from or to cassette.
  - :orange_circle: **[CLS](BASIC-Screen-Statements-and-Functions)** - Clear the text screen.
- - **[COLOR](BASIC-COLOR-Statement-and-Function)** - Set or return default bitmap colors.
+ - :green_circle: **[COLOR](BASIC-COLOR-Statement-and-Function)** - Set or return default bitmap colors.
  - :green_circle: **[COMPARE()](BASIC-COMPARE-Function)** - Compare numeric arrays or blocks of memory.
  - **[CONT](BASIC-Flow-Control-Statements#cont)** - Resume program execution after STOP, Ctrl-C/Escape, or error.
  - :green_circle: **[COPY](BASIC-COPY-Statement)** - Copy text screen to serial printer or memory, or bytes from one block of memory to another.
@@ -86,7 +86,7 @@ Old table of contents
  - **[LIST](BASIC-LIST-Statements-and-Functions#LIST)** - Print program lines to screen.
  - :orange_circle: **[LIST$()](BASIC-LIST-Statements-and-Functions#LIST-1)** - Detokenize program line.
  - :orange_circle: **[LLIST](BASIC-LIST-Statements-and-Functions#LLIST)** - Print program lines to printer.
- - **[LOAD](BASIC-LOAD-Statement)** - Load BASIC program, binary file, or array data into memory.
+ - :green_circle: **[LOAD](BASIC-LOAD-Statement)** - Load BASIC program, binary file, or array data into memory.
  - :green_circle: **[LOAD BITMAP](BASIC-LOAD-Statement#load-bitmap)** - Loads bitmap file into Video RAM.
  - :warning: **LOAD CHRSET** - Load character RAM from file.
  - :warning: **LOAD DIR** - Load disk directory into string array.
