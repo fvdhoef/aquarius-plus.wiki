@@ -23,11 +23,8 @@
 
 **Action:** Loads the contents of the specified file into Screen and Color RAM.
  - *filespec* is a string expression containing an optional path and the full file name.
- - The file format is determined by the file length.
-
-<details><summary>File format</summary>
-
-</details>
+ - _Bad file error_ results if the file does not match a valid screen file format.
+   - Valid screen file formats are described under `SAVE SCREEN`.
 
 ***
 # SAVE SCREEN
