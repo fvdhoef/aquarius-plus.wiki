@@ -1,4 +1,4 @@
-_**ToDo:** Add RGB(string), RGB$(string), SAVE PALETTE_
+_**ToDo:** Add RGB(string), RGB$(string), RGBDEC$(), RGBHEX$() and plusBASIC versions to type_
 
 # DEF RGBLIST
 
@@ -136,6 +136,29 @@ SET PALETTE 1 INDEX 8 TO P$
  - *palette* is the palette to modify (0 through 3).
    - `Illegal quantity` results if *palette* is not between 0 and 3.
 
+# GETPALETTE$
+
+**TYPE:** _plusBASIC_ graphics function
+
+**FORMAT:** GETPALETTE$ ( _palette_ )
+
+**Action:** Returns the RGB values in the specified palette.
+  - _palette_ is a pallete number in the range 0 through 3.
+  - Returns a 32 character binary string containing 16 RGB values.
+
+<details><summary>Example:</summary>
+
+```
+C$ = GETPALETTE$(P)
+H$ = HEX$(C$)
+J = 4*I
+PRINT MID$(H$,J+4,1);MID$(H$,J+1,2)
+```
+> Prints the hexadecimal RGB value of index I of color palette P.
+
+</details>
+
+***
 # RGB
 
 **TYPE:** [_plusBASIC_ graphics function](BASIC-Statement-and-Function-Types)
