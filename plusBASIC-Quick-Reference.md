@@ -88,7 +88,7 @@ Quick Reference Guide
  - **[COMPARE ({«!_ext_addr_»|«{@_page_,}_address_»,«!_ext_addr_»|«{@_page_,}_address_»,_length_)](BASIC-Variable-and-Memory-Statements-and-Functions#COMPARE)** - Compare two blocks of memory.
  - **COMPARE (_filespec_,_filespec_)** - _Not implemented._
  - **[CONT](BASIC-Flow-Control-Statements#CONT)** - Resume program execution after STOP, Ctrl-C/Escape, or error.
- - **[COPY](BASIC-Screen-Statements-and-Functions#COPY)** - Copy text screen to serial printer.
+ - **[COPY](BASIC-Screen-IO-Statements-and-Functions#COPY)** - Copy text screen to serial printer.
  - **[COPY \*_array_ TO \*array](BASIC-Variable-and-Memory-Statements-and-Functions#COPY)** - Copy contents of one numeric array to another.
  - **[COPY \*_array_ TO «!_ext_addr_»|«{@_page_,}_address_» {FAST}](BASIC-Variable-and-Memory-Statements-and-Functions#COPY)** - Copy numeric array contents to memory.
  - **[COPY «!_ext_addr_»|«{@_page_,}_address_»,_length_ TO «!_ext_addr_»|«{@_page_,}_address_» {FAST}](BASIC-Variable-and-Memory-Statements-and-Functions#COPY)** - Copy bytes from one section of memory to another.
@@ -218,7 +218,7 @@ Quick Reference Guide
  - **[LOAD FNKEYS _filespec_](BASIC-LOAD-FNKEYS-Statement#LOAD-FNKEYS)** - Load function key definitions from file.
  - **LOAD MODULE** - _Proposed enhancement._
  - **[LOAD PALETTE _p_,_filespec_](BASIC-Palette-Statements-and-Functions#LOAD-PALETTE)** - Load file data ino palette.
- - **[LOAD SCREEN _filespec_](BASIC-Screen-Statements-and-Functions#LOAD-SCREEN)** - Load text screen from file.
+ - **[LOAD SCREEN _filespec_](BASIC-Screen-IO-Statements-and-Functions#LOAD-SCREEN)** - Load text screen from file.
  - **LOAD SCREEN ATTR _filespec_** - Load text colors from file.
  - **LOAD SCREEN CHR _filespec_** - _Not implemented_
  - **[LOAD TILEMAP _filespec_](BASIC-Tile-File-Statements#LOAD-TILEMAP)** - Load tile map into Video RAM.
@@ -315,7 +315,7 @@ Quick Reference Guide
  - **[SAVE COLORMAP _filespec_](BASIC-BITMAP-File-Statements#SAVE-COLORMAP)** - Save 1bpp color map from Video RAM to file.
  - **SAVE FNKEYS _filespec_** - Save function key definitions to file.
  - **[SAVE PALETTE _p_,_filespec_](BASIC-Palette-Statements-and-Functions#SAVE-PALETTE)** - Save palette contents to file.
- - **[SAVE SCREEN _filespec_{{,PALETTE},BORDERMAP}](BASIC-Screen-Statements-and-Functions#SAVE-SCREEN)** - Save text screen to file.
+ - **[SAVE SCREEN _filespec_{{,PALETTE},BORDERMAP}](BASIC-Screen-IO-Statements-and-Functions#SAVE-SCREEN)** - Save text screen to file.
  - **SAVE SCREEN ATTR _filespec_** - _Not implemented_
  - **SAVE SCREEN CHR _filespec_** - _Not implemented_
  - **[SAVE TILEMAP _filespec_](BASIC-Tile-File-Statements#SAVE-TILEMAP)** - Save tile map to file.
