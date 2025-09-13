@@ -169,6 +169,7 @@ Quick Reference Guide
  - **[GETKEY](BASIC-KEY-Functions#GETKEY)** - Wait for key and return ASCII code.
  - **[GETKEY$](BASIC-KEY-Functions#GETKEY-1)**  - Wait for key and return as string.
  - **[GETPALETTE$(_palette_)](BASIC-GETPALETTE$-Function#GETPALETTE)** - Return palette contents.
+ - **GETSOUNDFAST** - Return `SOUNS FAST` status.
  - **[GETSPEED](BASIC-System-Statements-and-Functions#GETSPEED)** - Return current turbo setting.
  - **[GETSPRITE$(_spritedef_)](BASIC-SPRITE-Statements-and-Functions#GETSPRITE)** - Return attributes of each spritle in the spritedef.
  - **[GETTILE$(_tileno_)](BASIC-GETTILE$-Function#GETTILE)** - Return tile pixels.
@@ -217,7 +218,7 @@ Quick Reference Guide
  - **[LOAD FNKEYS _filespec_](BASIC-LOAD-FNKEYS-Statement#LOAD-FNKEYS)** - Load function key definitions from file.
  - **LOAD MODULE** - _Proposed enhancement._
  - **[LOAD PALETTE _p_,_filespec_](BASIC-Palette-Statements-and-Functions#LOAD-PALETTE)** - Load file data ino palette.
- - **LOAD SCREEN _filespec_** - Load text screen from file.
+ - **[LOAD SCREEN _filespec_](BASIC-Screen-Statements-and-Functions#LOAD-SCREEN)** - Load text screen from file.
  - **LOAD SCREEN ATTR _filespec_** - Load text colors from file.
  - **LOAD SCREEN CHR _filespec_** - _Not implemented_
  - **[LOAD TILEMAP _filespec_](BASIC-Tile-File-Statements#LOAD-TILEMAP)** - Load tile map into Video RAM.
@@ -290,7 +291,7 @@ Quick Reference Guide
  - **[RESUME TRACK](BASIC-TRACK-Statements#RESUME-TRACK)** - Resume playing paused track.
  - **RESET \*_array_** - Set all array elements to 0 or empty string and collect garbage if string array.
  - **RESET BIT** - _Not implemented_
- - **[RESET BORDER](BASIC-Border-Statements-and-Functions#RESET-BORDER)** - Set border character and colors to default values.
+ - **[RESET BORDER](BASIC-Screen-Statements-and-Functions#RESET-BORDER)** - Set border character and colors to default values.
  - **[RESET PALETTE _palette_](BASIC-Palette-Statements-and-Functions#RESET-PALETTE)** - Reset palette to default RGB values.
  - **RESET SCREEN** - Reset current text screen to default settings.
  - **[RESET SPRITE _spritedef_|#_spritle_|\*](BASIC-SPRITE-Statements-and-Functions#RESET-SPRITE)** - Reset all spritle properties.
@@ -313,17 +314,18 @@ Quick Reference Guide
  - **[SAVE CHRSET _filespec_](BASIC-CHRSET-and-CHRDEF-Statements#SAVE-CHRSET)** - Save curent character set to file.
  - **[SAVE COLORMAP _filespec_](BASIC-BITMAP-File-Statements#SAVE-COLORMAP)** - Save 1bpp color map from Video RAM to file.
  - **SAVE FNKEYS _filespec_** - Save function key definitions to file.
- - **[SAVE PALETTE _p_,_filespec_](BASIC-SAVE-PALETTE-Statement#SAVE-PALETTE)** - Save palette contents to file.
- - **SAVE SCREEN _filespec_** - Save text screen to file.
+ - **[SAVE PALETTE _p_,_filespec_](BASIC-Palette-Statements-and-Functions#SAVE-PALETTE)** - Save palette contents to file.
+ - **[SAVE SCREEN _filespec_{{,PALETTE},BORDERMAP}](BASIC-Screen-Statements-and-Functions#SAVE-SCREEN)** - Save text screen to file.
  - **SAVE SCREEN ATTR _filespec_** - _Not implemented_
  - **SAVE SCREEN CHR _filespec_** - _Not implemented_
  - **[SAVE TILEMAP _filespec_](BASIC-Tile-File-Statements#SAVE-TILEMAP)** - Save tile map to file.
  - **[SAVE TILESET _tileno_,_tilecount_,_filespec_](BASIC-Tile-File-Statements#SAVE-TILESET)** - Save tile definitions to disk.
  - **[SCREEN {_text_mode_},{_gfx_mode_},{_sprites_},{_priority_},{_remap_}](BASIC-Screen-Statements-and-Functions#SCREEN)** - Set screen mode.
+ - **[SCREEN](BASIC-Screen-Statements-and-Functions#SCREEN)** - Return screen settings.
  - **SCROLL BITMAP** - Not implemented.
  - **SCROLL SCREEN** - Not implemented.
  - **SET BIT** - _Not implemented_
- - **[SET BORDER {CHR _char_} {COLOR _fgcolor_,_bgcolor_}](BASIC-Border-Statements-and-Functions#SET-BORDER)** - Enable color printing mode.
+ - **[SET BORDER {CHR _char_} {COLOR _fgcolor_,_bgcolor_}](BASIC-Screen-Statements-and-Functions#SET-BORDER)** - Enable color printing mode.
  - **[SET BREAK ON|OFF](BASIC-System-Statements-and-Functions#SET-BREAK)** - Enable or disable control-c checking.
  - **[SET CHRDEF _char_,_string_](BASIC-CHRSET-and-CHRDEF-Statements#SET-CHRDEF)** - Redefine character.
  - **[SET COLOR _fgcolor_,_bgcolor_](BASIC-Screen-Statements-and-Functions#SET-COLOR)** - Enable color printing mode.
@@ -336,6 +338,7 @@ Quick Reference Guide
  - **SET KEY _mode_** - Set alternate keyboard port mode.
  - **[SET PALETTE _palette_ {INDEX _index_} TO _rgblist_](BASIC-Palette-Statements-and-Functions#SET-PALETTE)** - Set palette entries.
  - **[SET SAVE ASC ON|OFF](BASIC-SET-SAVE-Statement#SET-SAVE-ASC)** - Enable or disable forced saving of BASIC programs in ASCII format.
+ - **[SET SOUND FAST ON|OFF_](BASIC-System-Statements-and-Functions#SET-SOUND-FAST)** - Set whether SOUND is affected by turbo mode.
  - **[SET SPEED _speed_](BASIC-System-Statements-and-Functions#SET-SPEED)** - Set turbo mode.
  - **[SET SPRITE _spritedef_ {ON|OFF} {POS _x_,_y_} {TILE _tilelist_} {PALETTE _palettelist_} {ATTR _attrlist_}](BASIC-SPRITE-Statements-and-Functions#SET-SPRITE)** - Set sprite properties.
  - **[SET SPRITE _spritedef_ TILECLIP \*_array_|^_strvar_](BASIC-SPRITE-Statements-and-Functions#SET-SPRITE)** - Set sprite to tile indexes and properties in tilemap clip.
