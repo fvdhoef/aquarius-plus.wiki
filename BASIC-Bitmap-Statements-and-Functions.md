@@ -1,10 +1,6 @@
 # COLOR
 
-**_Coming Soon_**
-
 **TYPE:** [_plusBASIC_ graphics statement](BASIC-Statement-and-Function-Types)
-
-***
 
 **FORMAT:** COLOR _fgcolor_ , _bgcolor_
 
@@ -14,7 +10,6 @@
   - `Illegal quantity error` results if either _fgcolor_ or _bgcolor_ is not in the range 0 through 15.
 
 ***
-
 **FORMAT:** COLOR _color_
 
 **Action:** Set default bitmap screen color for drawing pixels in 4bpp bitmap modes.
