@@ -32,15 +32,22 @@
 ***
 # SAVE SCREEN
 
-**TYPE:** [_plusBASIC_ disk statement](BASIC-Statement-and-Function-Types)
+**TYPE:** [_plusBASIC v0.22o_ disk statement](BASIC-Statement-and-Function-Types)
 
-**FORMAT:** LOAD SCREEN *filespec* { { , PALETTE } , BORDERMAP}
+**FORMAT:** LOAD SCREEN *filespec*
 
 **Action:** Loads the contents of the specified file into Screen and Color RAM.
  - *filespec* is a string expression containing an optional path and the full file name.
- - The options `PALETTE` and `BORDERMAP` are used to write current palette and/or border character mapping flag to the file.
 
-<details><summary>File format</summary>
+**_plusBASIC v0.27g_ enhancement**
+
+**FORMAT:** LOAD SCREEN *filespec* { { , PALETTE } , BORDERMAP}
+ - The options `PALETTE` and `BORDERMAP` are used to write current palette and/or border mapping flag to the file.
+ - In plusBASIC versions prior to v0.27g, `SAVE SCREEN` always writes the palette and border mapping flag.
+
+<details><summary>Save Options</summary>
+
+
 
 </details>
 
