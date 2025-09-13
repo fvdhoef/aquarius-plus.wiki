@@ -168,7 +168,7 @@ Quick Reference Guide
  - **GETCURSOR** - Return cursor display mode.
  - **[GETKEY](BASIC-KEY-Functions#GETKEY)** - Wait for key and return ASCII code.
  - **[GETKEY$](BASIC-KEY-Functions#GETKEY-1)**  - Wait for key and return as string.
- - **[GETPALETTE$(_palette_)](BASIC-GETPALETTE$-Function#GETPALETTE)** - Return palette contents.
+ - **[GETPALETTE$(_palette_)](BASIC-Palette-Statements-and-Functions#GETPALETTE)** - Return palette contents.
  - **GETSOUNDFAST** - Return `SOUNS FAST` status.
  - **[GETSPEED](BASIC-System-Statements-and-Functions#GETSPEED)** - Return current turbo setting.
  - **[GETSPRITE$(_spritedef_)](BASIC-SPRITE-Statements-and-Functions#GETSPRITE)** - Return attributes of each spritle in the spritedef.
@@ -302,6 +302,7 @@ Quick Reference Guide
  - **[RGB(_r_,_g_,_b_|_rgbstr_)](BASIC-Palette-Statements-and-Functions#RG)** - Return integer representing a single palette entry.
  - **[RGB$(_r_,_g_,_b_|_rgbstr_)](BASIC-Palette-Statements-and-Functions#RGB)** - Return string representing a single palette entry.
  - **[RGBDEC$(_string_{,_char_})](BASIC-Palette-Statements-and-Functions#RGBDEC)** - Convert binary RGB value to decimal red,green, and blue.
+ - **[RGBHEX$(_string_{,_char_})](BASIC-Palette-Statements-and-Functions#RGBHEX)** - Convert binary RGB value to decimal red,green, and blue.
  - **[RIGHT$(_string_,_len_)](BASIC-String-Functions#RIGHT)** - Return the last up to _byte_ characters of string.
  - **[RND(_integer_)](BASIC-Math-Functions#RN)** - Return new or previous psuedo-random number or seeds the random number generator.
  - **RUN {_lineref_}** - Start program execution at first or specified line.
