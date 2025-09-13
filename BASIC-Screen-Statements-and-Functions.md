@@ -1,13 +1,3 @@
-# CLS
-
-**TYPE:** [_Extended BASIC screen statement](BASIC-Statement-and-Function-Types)
-
-***
-# CLS COLOR
-
-**TYPE:** [_plusBASIC screen statement](BASIC-Statement-and-Function-Types)
-
-***
 # SCREEN
 
 **TYPE:** [_plusBASIC v0.16d_ screen statement](BASIC-Statement-and-Function-Types)
@@ -52,6 +42,16 @@
 > Selects the 80=column screen.
 
 </details>
+
+***
+# CLS
+
+**TYPE:** [_Extended BASIC screen statement](BASIC-Statement-and-Function-Types)
+
+***
+# CLS COLOR
+
+**TYPE:** [_plusBASIC screen statement](BASIC-Statement-and-Function-Types)
 
 ***
 # SET COLOR
