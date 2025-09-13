@@ -71,8 +71,8 @@ _**Note:**  This is a work in progress.  Please mind the dust while we flesh out
  - **[LOAD SCREEN](BASIC-Screen-IO-Statements-and-Functions#load-screen) and [SAVE SCREEN](BASIC-Screen-IO-Statements-and-Functions#save-screen)** - Load or save text screen contents from or to file. 
  - **[LOCATE](BASIC-Text-Cursor-Statements-and-Functions#LOCATE), [CURSOROFFSET](BASIC-Text-Cursor-Statements-and-Functions#CURSOROFFSET), [CURSORX](BASIC-Text-Cursor-Statements-and-Functions#CURSORX), and [CURSORY](BASIC-Text-Cursor-Statements-and-Functions#CURSORY)** - Set or return cursor location.
  - **[SET BORDER](BASIC-Screen-Statements-and-Functions#set-color) and [RESET BORDER](BASIC-Screen-Statements-and-Functions#reset-border)** - Set or reset border character and colors.
- - **[GETBORDERCHR](BASIC-Border-Statements-and-Functions#getborderchr), [GETBORDERCHR$](BASIC-Border-Statements-and-Functions#getborderchr-1), 
-[GETBORDERCOLOR](BASIC-Border-Statements-and-Functions#getbordercolor), and [GETBORDERCOLOR$](BASIC-Border-Statements-and-Functions#getbordercolor-1)** - 
+ - **[GETBORDERCHR](BASIC-Screen-Statements-and-Functions#getborderchr), [GETBORDERCHR$](BASIC-Screen-Statements-and-Functions#getborderchr-1), 
+[GETBORDERCOLOR](BASIC-Screen-Statements-and-Functions#getbordercolor), and [GETBORDERCOLOR$](BASIC-Screen-Statements-and-Functions#getbordercolor-1)** - 
 Get current border character or colors.
  - **[SET COLOR](BASIC-Screen-Statements-and-Functions#set-color) and [GETCOLOR](BASIC-Screen-Statements-and-Functions#getcolor)** - Set or get default screen printing colors.
  - **[SET CURSOR](BASIC-Text-Cursor-Statements-and-Functions#SET-CURSOR), and [CLEAR CURSOR](BASIC-Text-Cursor-Statements-and-Functions#CLEAR-CURSOR)** - Enable or disable display of cursor on screen or temporarily hide the cursor.
