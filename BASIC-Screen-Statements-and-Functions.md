@@ -1,6 +1,6 @@
 # SCREEN
 
-**TYPE:** [_plusBASIC v0.16d_ screen statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC v0.16d_ screen statement
 
 **FORMAT:** SCREEN  *[text_screen]* , *[graphic_mode]* , *[sprites]* , *[text_priority]*, *[remap_border]* 
 
@@ -46,17 +46,17 @@
 ***
 # CLS
 
-**TYPE:** [_Extended BASIC screen statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _Extended BASIC_ screen statement
 
 ***
 # CLS COLOR
 
-**TYPE:** [_plusBASIC screen statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC v0.23f_ screen statement
 
 ***
 # SET COLOR
 
-**TYPE:** [_plusBASIC_ screen statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC v0.18f_ screen statement
 
 **FORMAT:** SET COLOR _fgcolor_ , _bgcolor_ ...
 
@@ -75,7 +75,7 @@
 ***
 # GETCOLOR
 
-**TYPE:** [_plusBASIC_ screen statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ screen statement
 
 **FORMAT:** GETCOLOR
 
@@ -86,7 +86,7 @@
 ***
 # SET BORDER
 
-**TYPE:** [_plusBASIC v0.16d_ screen statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC v0.16d_ screen statement
 
 **FORMAT:** SET BORDER  { CHR _character_ } { COLOR _fgcolor_ , _bgcolor_ }
 
@@ -123,7 +123,7 @@ Sets the border character to the at sign and colors to black on white.
 ***
 # RESET BORDER
 
-**TYPE:** [_plusBASIC v0.16d_ screen statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC v0.16d_ screen statement
 
 **FORMAT:** RESET BORDER
 
