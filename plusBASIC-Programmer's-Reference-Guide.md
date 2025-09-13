@@ -78,6 +78,7 @@ Get current border character or colors.
  - **[SET CURSOR](BASIC-Text-Cursor-Statements-and-Functions#SET-CURSOR), and [CLEAR CURSOR](BASIC-Text-Cursor-Statements-and-Functions#CLEAR-CURSOR)** - Enable or disable display of cursor on screen or temporarily hide the cursor.
 
 ### Bitmap Graphics Statements and Functions
+ - **[COLOR](https://github.com/fvdhoef/aquarius-plus/wiki/BASIC-Bitmap-Statements-and-Functions#color)** - Set bitmap screen drawing colors.
  - **[LOAD BITMAP](BASIC-BITMAP-File-Statements#load-bitmap), [LOAD COLORMAP](BASIC-BITMAP-File-Statements#load-colormap), [SAVE BITMAP](BASIC-BITMAP-File-Statements#save-bitmap), and [SAVE COLORMAP](BASIC-BITMAP-File-Statements#save-colormap)** - Load or save bitmap data.
 
 ### Sprite and Tilemap Statements and Functions
