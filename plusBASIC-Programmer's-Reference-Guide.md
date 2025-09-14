@@ -96,6 +96,9 @@ Get current border character or colors.
  - **TILEOFFSET and TILEOFFSET()** - Return first available tile index.
 
 ### System Statements and Functions
+  - **[RUN](BASIC-RUN-Command-and-ARGS-Functions#run)** - Execute a program in memory or load and execute a program file.
+  - **[ARGS](BASIC-RUN-Command-and-ARGS-Functions#args)**  - Return number of argument supplied to RUN statement.
+  - **[ARGS$](BASIC-RUN-Command-and-ARGS-Functions#args-1)** - Return specified argument supplied to RUN statement.
   - **[DATE$](BASIC-DATE-and-TIME-Functions#DATE), [TIME$](BASIC-DATE-and-TIME-Functions#TIME), and [DATETIME$](BASIC-DATE-and-TIME-Functions#DATETIME)** - Return current date and or time
   - **[JOY()](BASIC-JOY-Function#joy) and [JOY$()](BASIC-JOY-Function#joy-1)** - Return game pad or Xbox controller status.
   - **[PAUSE](BASIC-PAUSE-Statement#PAUSE) and [PAUSE UNTIL](BASIC-PAUSE-Statement#PAUSE-UNTIL)** - Suspend program execution.
