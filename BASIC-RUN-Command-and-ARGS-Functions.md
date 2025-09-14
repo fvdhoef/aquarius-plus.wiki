@@ -46,3 +46,27 @@ RUN 500
  - If the file is a BASIC program, execution starts at the beginning of the program.
  - If the file is a binary executable program, execution starts at the address specified in the file header.
 
+***
+# ARGS
+
+**TYPE:** _plusBASIC v0.21z_ System Function
+
+**FORMAT:** ARGS
+
+**Action:** Returns the number of arguments passed to a program `RUN` from a file.
+ - Currently returns `1` after a program file is run.
+ - Returns `0` after a `NEW`, `LOAD` of a BASIC program, or hard or soft reset.
+
+***
+# ARGS$
+
+**TYPE:** _plusBASIC v0.21z_ System Function
+
+**FORMAT:** ARGS$(_arg_num_)
+
+**Action:** Returns a `RUN` argument.
+ - _arg_num_ is the positional index of the specified argument.
+ - `ARGS$(0)` returns the filespec supplied to the `RUN` command.
+ - `Illegal quantity error` results if _arg_num_ is less than `0` or greater than or equal to the value of `ARGS`
+ - Passing additional arguments after the program filespec is not yet supported.
+
