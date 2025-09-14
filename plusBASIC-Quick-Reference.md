@@ -305,8 +305,8 @@ Quick Reference Guide
  - **[RGBHEX$(_string_{,_char_})](BASIC-Palette-Statements-and-Functions#RGBHEX)** - Convert binary RGB value to decimal red,green, and blue.
  - **[RIGHT$(_string_,_len_)](BASIC-String-Functions#RIGHT)** - Return the last up to _byte_ characters of string.
  - **[RND(_integer_)](BASIC-Math-Functions#RN)** - Return new or previous psuedo-random number or seeds the random number generator.
- - **RUN {_lineref_}** - Start program execution at first or specified line.
- - **RUN _filespec_** - Load a.0nd runs specified program, cartridge image, or FPGA core.
+ - **[RUN {_lineref_}](BASIC-RUN-Command#RUN)** - Start program execution at first or specified line.
+ - **[RUN _filespec_](BASIC-RUN-Command#RUN)** - Load a.d runs specified program, cartridge image, or FPGA core.
  - **[SAVE _filespec_{,ASC|CAQ|BIN}](BASIC-SAVE-and-APPEND-Statements#SAVE)** - Save BASIC program to CAQ or ASCII or raw tokenized file.
  - **[SAVE _filespec_,{@_page_,}_address_,_length_](BASIC-SAVE-and-APPEND-Statements#SAVE)** - Save memory to binary file.
  - **[SAVE _filespec_,\*_array_](BASIC-SAVE-and-APPEND-Statements#SAVE)** - Save numeric or string array data to file.
