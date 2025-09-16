@@ -7,7 +7,7 @@
   * [Foreword](#Foreword)
   * [Acknowledgements](#Acknowledgements)
   * [Colophon](#Colophon)
-* [Overview](AquariusPlus-User-Guide---An-Overview)
+* [Overview](AquariusPlus-User-Guide-%E2%80%90-An-Overview)
   * [Introduction](AquariusPlus-User-Guide%3A-An-Overview#Introduction)
   * [A Brief History](AquariusPlus-User-Guide%3A-An-Overview#a-brief-history)
   * [System Architecture](AquariusPlus-User-Guide%3A-An-Overview#System-Architecture)
