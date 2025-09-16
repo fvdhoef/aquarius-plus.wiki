@@ -47,7 +47,7 @@ Many versions of the **Aquarius<sup>+</sup>** came with [**starter software**](h
 ## Summary ##
 In this section on **Setting Up the System** we discussed [how to acquire an **Aquarius<sup>+</sup>**](#acquiring-an-aquarius)), including options for both [the emulator](#aquarius-emulator) and [physical hardware](#aquarius-hardware). Next, we covered how to [plug everything in](#plugging-everything-in), followed by how to [update the system](#updating-the-system) both in terms of the [hardware](#hardware-updates) and the [demo software](#demo-software-updates) on the **SD card**.
 
-In the [**next section**](AquariusPlus-User-Guide%3A-Using-the-System), we'll discuss [how to start using your **Aquarius<sup>+</sup>** system.](AquariusPlus-User-Guide%3A-Using-the-System) to make it do interesting and useful things with **plusBASIC**.
+In the [**next section**](AquariusPlus-User-Guide-%E2%80%90-Using-the-System), we'll discuss [how to start using your **Aquarius<sup>+</sup>** system.](AquariusPlus-User-Guide-%E2%80%90-Using-the-System) to make it do interesting and useful things with **plusBASIC**.
 
 If you want to go to another section, visit the [**Table of Contents**](AquariusPlus-User-Guide#Table-of-Contents).
 

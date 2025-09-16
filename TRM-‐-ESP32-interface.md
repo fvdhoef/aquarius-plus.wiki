@@ -91,7 +91,7 @@ Writing a 1 to _Transmit start-of-message_ will transmit a start-of-message to i
 
 ### KEYMODE
 
-See the page on the [keyboard buffer](TRM%3A-Keyboard-buffer) for more info.
+See the page on the [keyboard buffer](TRM-%E2%80%90-Keyboard-buffer) for more info.
 
 #### Request
 

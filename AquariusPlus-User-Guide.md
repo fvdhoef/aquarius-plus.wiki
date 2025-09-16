@@ -8,21 +8,21 @@
   * [Acknowledgements](#Acknowledgements)
   * [Colophon](#Colophon)
 * [Overview](AquariusPlus-User-Guide-%E2%80%90-An-Overview)
-  * [Introduction](AquariusPlus-User-Guide%3A-An-Overview#Introduction)
-  * [A Brief History](AquariusPlus-User-Guide%3A-An-Overview#a-brief-history)
-  * [System Architecture](AquariusPlus-User-Guide%3A-An-Overview#System-Architecture)
-  * [BASIC and plusBASIC](AquariusPlus-User-Guide%3A-An-Overview#BASIC-and-plusBASIC)
-  * [Other Languages](AquariusPlus-User-Guide%3A-An-Overview#Other-Languages)
-* [Setting Up the System](AquariusPlus-User-Guide%3A-Setting-Up-the-System)
-  * [Acquiring an Aquarius<sup>+</sup>](AquariusPlus-User-Guide%3A-Setting-Up-the-System#acquiring-an-aquarius)
-  * [Plugging Everything In](AquariusPlus-User-Guide%3A-Setting-Up-the-System#plugging-everything-in)
-  * [Updating the System](AquariusPlus-User-Guide%3A-Setting-Up-the-System#updating-the-system)
-* [Using the System](AquariusPlus-User-Guide%3A-Using-the-System)
-  * [Command Line](AquariusPlus-User-Guide%3A-Using-the-System#Command-Line)
-  * [Immediate Mode](AquariusPlus-User-Guide%3A-Using-the-System#Immediate-Mode)
-  * [Programming Mode](AquariusPlus-User-Guide%3A-Using-the-System#Programming-Mode)
-  * [Program Editors](AquariusPlus-User-Guide%3A-Using-the-System#Program-Editors)
-  * [plusBASIC Shortcuts](AquariusPlus-User-Guide%3A-Using-the-System#plusbasic-shortcuts)
+  * [Introduction](AquariusPlus-User-Guide-%E2%80%90-An-Overview#Introduction)
+  * [A Brief History](AquariusPlus-User-Guide-%E2%80%90-An-Overview#a-brief-history)
+  * [System Architecture](AquariusPlus-User-Guide-%E2%80%90-An-Overview#System-Architecture)
+  * [BASIC and plusBASIC](AquariusPlus-User-Guide-%E2%80%90-An-Overview#BASIC-and-plusBASIC)
+  * [Other Languages](AquariusPlus-User-Guide-%E2%80%90-An-Overview#Other-Languages)
+* [Setting Up the System](AquariusPlus-User-Guide-%E2%80%90-Setting-Up-the-System)
+  * [Acquiring an Aquarius<sup>+</sup>](AquariusPlus-User-Guide-%E2%80%90-Setting-Up-the-System#acquiring-an-aquarius)
+  * [Plugging Everything In](AquariusPlus-User-Guide-%E2%80%90-Setting-Up-the-System#plugging-everything-in)
+  * [Updating the System](AquariusPlus-User-Guide-%E2%80%90-Setting-Up-the-System#updating-the-system)
+* [Using the System](AquariusPlus-User-Guide-%E2%80%90-Using-the-System)
+  * [Command Line](AquariusPlus-User-Guide-%E2%80%90-Using-the-System#Command-Line)
+  * [Immediate Mode](AquariusPlus-User-Guide-%E2%80%90-Using-the-System#Immediate-Mode)
+  * [Programming Mode](AquariusPlus-User-Guide-%E2%80%90-Using-the-System#Programming-Mode)
+  * [Program Editors](AquariusPlus-User-Guide-%E2%80%90-Using-the-System#Program-Editors)
+  * [plusBASIC Shortcuts](AquariusPlus-User-Guide-%E2%80%90-Using-the-System#plusbasic-shortcuts)
 
 ## Foreword ##
 The **Aquarius<sup>+</sup>** is an open-source 8-bit Z80-based computer system developed as a successor to the **Mattel Aquarius** computer. It has two hardware implementations, the [Standard Edition](Quick-Start) and the [Mini Edition](Quick-Start-Mini), and also has emulators for Windows, MacOS, and Linux, all kept in parity with each other as system updates are released. In reimagining the system, it became apparent that new commands would be required to take advantage of the extended features of the **Aquarius<sup>+</sup>**, so a revised BASIC language, **plusBASIC**, was created to achieve backwards compatibility with original software, and so that new commands, functions, and objects could be incorporated into the lexicon.
@@ -47,7 +47,7 @@ This section describes the processes, standards, and accommodations used in edit
 * The page **title** for all subsequent pages in this guide shall use **"AquariusPlus User Guide: "** as a prefix:
   * This is done because the Wiki engine cannot save/display the **+** symbol correctly as part of the page name.
   * For example, a page on **sprites** would be titled `AquariusPlus User Guide: Sprites`
-  * The inline LINK to the previous example would be `[Aquarius<sup>+</sup> User Guide: Sprites](AquariusPlus-User-Guide%3A-Sprites)`. Note that the `COLON` must be replaced with `%3A` in the link, due to the way GH Wiki delimits text.
+  * The inline LINK to the previous example would be `[Aquarius<sup>+</sup> User Guide: Sprites](AquariusPlus-User-Guide-%E2%80%90-Sprites)`. Note that the `COLON` must be replaced with `%3A` in the link, due to the way GH Wiki delimits text.
 * When referencing the **ENTER/RETURN** key, the following Markdown code should be used: `**ENTER/RETURN**`.
 * For key Aquarius<sup>+</sup> **terms** that are mentioned in the body of a page which have no corresponding links to other pages, use the following markdown examples as a guide:
   * **Aquarius<sup>+</sup>** = `**Aquarius<sup>+</sup>**`

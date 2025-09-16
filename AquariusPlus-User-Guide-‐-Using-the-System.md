@@ -199,6 +199,6 @@ There are some situations where the **Aquarius<sup>+</sup>** will either appear 
 ## Summary ##
 In this section on **Using the System** we talked about the [**Command Line**](#command-line). Then we discussed both [**Immediate Mode**](#immediate-mode) and [**Programming Mode**](#programming-mode), where we covered [organizing a **plusBASIC program**](#organizing-a-plusbasic-program) and how to use [**Program Editors**](#program-editors). Finally, we offered some [**plusBASIC Shortcuts**](#plusbasic-shortcuts) to make using the **Aquarius<sup>+</sup>** easier.
 
-In the [**next section**](AquariusPlus-User-Guide%3A-Writing-a-plusBASIC-Program), we'll take what we've learned here and we'll start [writing a **plusBASIC** program](AquariusPlus-User-Guide%3A-Writing-a-plusBASIC-Program).
+In the [**next section**](AquariusPlus-User-Guide-%E2%80%90-Writing-a-plusBASIC-Program), we'll take what we've learned here and we'll start [writing a **plusBASIC** program](AquariusPlus-User-Guide-%E2%80%90-Writing-a-plusBASIC-Program).
 
 If you want to go to another section, visit the [**Table of Contents**](AquariusPlus-User-Guide#Table-of-Contents).

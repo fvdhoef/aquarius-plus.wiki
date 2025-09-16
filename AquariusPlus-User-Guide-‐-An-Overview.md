@@ -103,6 +103,6 @@ Writing programs for the **Aquarius<sup>+</sup>** is not limited to **plusBASIC*
 ## Summary ##
 In this **Overview** we [**introduced**](#introduction) you to this **Aquarius<sup>+</sup> User Guide**, discussing its purpose. We went on to cover the [**history**](#a-brief-history) of both the **Mattel Aquarius** and the **Aquarius<sup>+</sup>**, including events and details that brought the platform to its current state. We established analogies to compare the differences in [**system architecture**](#system-architecture) between the two systems. And finally, we introduced [**plusBASIC**](#basic-and-plusbasic) and [**other languages**](#other-languages) that can be used to write programs for the **Aquarius<sup>+</sup>**.
 
-In the [**next section**](AquariusPlus-User-Guide%3A-Setting-Up-the-System), we'll discuss [**how to set up your **Aquarius<sup>+</sup>** environment**](AquariusPlus-User-Guide%3A-Setting-Up-the-System).
+In the [**next section**](AquariusPlus-User-Guide-%E2%80%90-Setting-Up-the-System), we'll discuss [**how to set up your **Aquarius<sup>+</sup>** environment**](AquariusPlus-User-Guide-%E2%80%90-Setting-Up-the-System).
 
 If you want to go to another section, visit the [**Table of Contents**](AquariusPlus-User-Guide#Table-of-Contents).
