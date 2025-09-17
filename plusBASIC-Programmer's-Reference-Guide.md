@@ -21,7 +21,7 @@ _**Note:**  This is a work in progress.  Please mind the dust while we flesh out
  - **[INT()](BASIC-Math-Functions#INT)** - Return expression rounded down to nearest integer.
  - **[RND()](BASIC-Math-Functions#RND)** - Return new or previous psuedo-random number or seeds the random number generator.
  - **[SIN()](BASIC-Math-Functions#SIN), [COS()](BASIC-Math-Functions#COS), [TAN()](BASIC-Math-Functions#TAN), [ATN()](BASIC-Math-Functions#ATN)** - Return sine, cosine, tangent, and arctangent of argument.
- - **[SQR()](BASIC-Math-Functions#AQR), [LOG()](BASIC-Math-Functions#LOG), and [EXP()](BASIC-Math-Functions#EXP)** - Return square root, natural logarithm, and argument to the power of _e_.
+ - **[SQR()](BASIC-Math-Functions#SQR), [LOG()](BASIC-Math-Functions#LOG), and [EXP()](BASIC-Math-Functions#EXP)** - Return square root, natural logarithm, and argument to the power of _e_.
 
 ### String Statements and Functions
  - **[LEFT$()](BASIC-String-Functions#LEFT) and [RIGHT$()](BASIC-String-Functions#RIGHT)** - Return left and right sections of a string.
