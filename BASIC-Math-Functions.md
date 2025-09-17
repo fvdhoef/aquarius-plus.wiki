@@ -7,24 +7,28 @@
 **Action:** Returns the [absolute value](https://en.wikipedia.org/wiki/Absolute_value) of a number (the number alone, without a plus or minus sign).  The value returned is always positive.
   - _expr_ is the numeric expression to be evaluated.
 
-***Examples:***
+<details><summary>Examples:</summary>
 
-    PRINT ABS(-1)
-
+```
+PRINT ABS(-1)
+```
 > Prints `1` the absolute value of -1.
 
-    X=ABS(-65)
-    PRINT X
-
+```
+X=ABS(-65)
+PRINT X
+```
 > Prints `65` the absolute value of -65.
 
-    Y=ABS(-18+X)
-    PRINT Y
-
+```
+Y=ABS(-18+X)
+PRINT Y
+```
 > Prints `83` the absolute value of the sum of the variable X from the previous example and the numeric literal -18.
 
----
+</details>
 
+***
 # ATN
 
 **TYPE:** [_Extended BASIC_ Floating-Point Function](BASIC-Statement-and-Function-Types)
@@ -34,15 +38,16 @@
 **Action:** Returns the [arc tangent](https://en.wikipedia.org/wiki/Inverse_trigonometric_functions) of the numeric _float_ argument.
   - _float_ is floating number to be evaluated.
 
+<details><summary>Examples:</summary>
 
-***Examples:***
-
-    PRINT ATN(1)
-
+```
+PRINT ATN(1)
+```
 > Prints ~π/4 ( replace with actual value returned from AQ+ )~
 
----
+</details>
 
+***
 # COS
 
 **TYPE:** [_BASIC_ Floating-Point Function](BASIC-Statement-and-Function-Types)
@@ -54,15 +59,16 @@
 This mathematical function calculates the [cosine](https://en.wikipedia.org/wiki/Sine_and_cosine) of the number,
 where the number is an angle in radians.
 
-***Examples:***
+<details><summary>Examples:</summary>
 
 ```
 10 PRINT COS(0)
 20 X = COS( Y * 3.14159 / 180 ) : REM CONVERT DEGREES TO RADIANS
 ```
 
----
+</details>
 
+***
 # EXP
 
 **TYPE:** [_BASIC_ Floating-Point Function](BASIC-Statement-and-Function-Types)
@@ -76,15 +82,16 @@ This mathematical function calculates the [constant e
 raised to the power of the number given. A values greater
 than approximately 87.33655 cause an [Overflow Error](plusBASIC-Error-Messages) to occur.
 
-***EXAMPLES of EXP Function:***
+<details><summary>Examples:</summary>
 
 ```
 10 PRINT EXP ( 1 )
 20 X = Y * EXP ( Z * Q )
 ```
 
----
+</details>
 
+***
 # INT
 
 **TYPE:** [_BASIC_ Integer Function](BASIC-Statement-and-Function-Types)
@@ -94,19 +101,21 @@ than approximately 87.33655 cause an [Overflow Error](plusBASIC-Error-Messages) 
 **Action:** Returns the integer value of the expression. If the expression is positive, the fractional part is left off. If the expression is negative, any fraction causes the next lower integer to be returned.
 
 
-_EXAMPLES of INT Function:_
+<details><summary>Examples:</summary>
 
+```
+A = INT(A+.5)`
+```
+> Rounds A to nearest whole number
 
-`A = INT(A+.5)`
+```
+120 PRINT INT(99.4343), INT(-12.34)
+```
+>Prints  `99` and `-13`
 
-Round A to nearest whole number
+</details>
 
-`120 PRINT INT(99.4343), INT(-12.34)`
-
-Prints  `99` and `-13`
-
----
-
+***
 # LOG
 
 **TYPE:** [_BASIC_ Floating-Point Function](BASIC-Statement-and-Function-Types)
@@ -120,18 +129,19 @@ argument. If the value of the argument is zero or negative the BASIC
 error message [?ILLEGAL QUANTITY](plusBASIC-Error-Messages) will occur.
 
 
-***EXAMPLES of LOG Function:***
+<details><summary>Examples:</summary>
 
 ```
 25 PRINT LOG(45/7)
-   1.86075
 ```
+> Prints    1.86075
 
+```
+10 NUM=LOG(ARG)/LOG(10)
+```
+?Calculates the LOG of ARG to the base 10 :
 
-Calculates the LOG of ARG to the base 10 :
-`10 NUM=LOG(ARG)/LOG(10)`  
-
----
+</details>
 
 # RND
 
