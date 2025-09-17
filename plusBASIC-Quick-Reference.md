@@ -49,7 +49,7 @@ Quick Reference Guide
    - **_expression_ <= _expression_** - True if first expression is less than or equal to second expression.
  - *Logical operators* perform the corresponding boolean operation on the bits of the each integer expression.
    - **NOT _integer_** - Sets resulting bit to 1 if the operand bit is 0.
-   - **_integer_ AND _integer_** - Sets resulting bit to 1 if both operand bits are 1.
+   - **_integer_ [AND](BASIC-AND-Operator#AND) _integer_** - Sets resulting bit to 1 if both operand bits are 1.
    - **_integer_ OR _integer_** - Sets the resulting bit to 1 if either operand bit is 1.
    - **_integer_ XOR _integer_** - Sets resulting bit to 1 if one operand bits is 1, and the other is 0.
  - *String operators* create new temporary string.
