@@ -14,7 +14,7 @@
 
 ## plusBASIC Statements and Functions
 
-_**Note:**  This is a work in progress.  Please mind the dust while we flesh out these reference materials. [Old Table of Contents](plusBASIC-Programmer's-Reference-Old-TOC)_
+_**Note:**  This is a work in progress.  Please mind the dust while we flesh out these reference materials.
 
 ### Math Functions
  - **[ABS()](BASIC-Math-Functions#abs) and [SGN()](BASIC-Math-Functions#sgn)** - Return absolute value  and signum of argument.
