@@ -2,7 +2,7 @@
 
 ## plusBASIC Programming Concepts
 
-- **[Numeric and String Literals](BASIC-Numeric-and-String-Literal#bad)**
+- **[Numeric and String Literals](BASIC-Numeric-and-String-Literal)**
 - **[Variable and Arrays](BASIC-Variable-and-Arrays)**
 - **[Line Numbers and Labels](Line-Numbers-and-Labels)**
 
