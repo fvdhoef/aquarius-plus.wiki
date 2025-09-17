@@ -7,10 +7,10 @@
 - **[Line Numbers and Labels](Line-Numbers-and-Labels)**
 
 ## plusBASIC Operators
- - **[Arithmetic Operators](BASIC-Expressions-and-Operators#arithmetic-operators)** - `+` `-` `*` `/` `MOD` `^` 
- - **[Relational Operators](BASIC-Expressions-and-Operators#relational-operators)** - `=` `<>` `<` `>` `<=` `>=` 
- - **[Logical Operators](BASIC-Expressions-and-Operators#logical-operators)** - `NOT` `OR` `AND` `XOR`
- - **[String Operators](BASIC-Expressions-and-Operators#string-operations)** - `+` `%`  
+ - **[Arithmetic Operators](BASIC-Expressions-and-Operators#arithmetic-Operators)** - `+` `-` `*` `/` `MOD` `^` 
+ - **[Relational Operators](BASIC-Expressions-and-Operators#Relational-Operators)** - `=` `<>` `<` `>` `<=` `>=` 
+ - **[Logical Operators](BASIC-Expressions-and-Operators#Logical-Operators)** - `NOT` `OR` `AND` `XOR`
+ - **[String Operators](BASIC-Expressions-and-Operators#String-Operations)** - `+` `%`  
 
 ## plusBASIC Statements and Functions
 
@@ -29,7 +29,7 @@ _**Note:**  This is a work in progress.  Please mind the dust while we flesh out
  - **[STRING$()](BASIC-STRING-Function)** - Create string of repeated character.
  - **[TRIM$()](BASIC-String-Functions#TRIM), [TRIML$()](BASIC-String-Functions#TRIML), and [TRIML$()](BASIC-String-Functions#TRIML)** - Remove characters from one or both ends of a string.
  - **[FILEDIR$()](BASIC-String-Functions#FILEDIR), [FILEEXT$()](BASIC-String-Functions#FILEEXT), [TRIMDIR$()](BASIC-String-Functions#TRIMDIR) and [TRIMEXT$()](BASIC-String-Functions#TRIMEXT)** - Extract and remove path or extension from filespec.
- - **[DEF BYTELIST](BASIC-Stringlist-Statements#def-bytelist) and [DEF INTLIST](BASIC-Stringlist-Statements#def-intlist)** - Create a string list of 8-bit or 16-bit values.
+ - **[DEF BYTELIST](BASIC-Stringlist-Statements#DEF-BYTELISt) and [DEF INTLIST](BASIC-Stringlist-Statements#DEF-INTLIST)** - Create a string list of 8-bit or 16-bit values.
 
 ### Conversion Functions
  - **[ASC()](BASIC-Conversion-Functions#ASC) and [CHR$()](BASIC-Conversion-Functions#ASC)** - Convert string to and from numeric ASCII code.
@@ -61,34 +61,34 @@ _**Note:**  This is a work in progress.  Please mind the dust while we flesh out
  - **[SAVE and APPEND](BASIC-SAVE-and-APPEND-Statements)** - Save program or data or append data to file.
 
 ### Palette Statements and Functions
- - **[DEF RGBLIST](BASIC-PALETTE-Statements-and-Functions#def-rgblist)** - Define a binary string list of RGB values.
- - **[LOAD PALETTE](BASIC-PALETTE-Statements-and-Functions#load-palette) and [SAVE PALETTE](BASIC-PALETTE-Statements-and-Functions#save-palette)** - Load or save palette from or to file. 
- - **[SET PALETTE](BASIC-PALETTE-Statements-and-Functions#set-palette) and [RESET PALETTE](BASIC-PALETTE-Statements-and-Functions#reset-palette)** - Set  or reset palette RGB values.
- - **[GETPALETTE()](BASIC-PALETTE-Statements-and-Functions#set-palette)** - Return palette RGB values.
- - **[RGB()](BASIC-PALETTE-Statements-and-Functions#rgb) and [RGB$()](BASIC-PALETTE-Statements-and-Functions#rgb-1)** - Convert an RGB triplet oy string an integer RGB value.
+ - **[DEF RGBLIST](BASIC-PALETTE-Statements-and-Functions#DEF-RGBLIST)** - Define a binary string list of RGB values.
+ - **[LOAD PALETTE](BASIC-PALETTE-Statements-and-Functions#LOAD-PALETTE) and [SAVE PALETTE](BASIC-PALETTE-Statements-and-Functions#SAVE-PALETTE)** - Load or save palette from or to file. 
+ - **[SET PALETTE](BASIC-PALETTE-Statements-and-Functions#SET-PALETTE) and [RESET PALETTE](BASIC-PALETTE-Statements-and-Functions#RESET-PALETTE)** - Set  or reset palette RGB values.
+ - **[GETPALETTE()](BASIC-PALETTE-Statements-and-Functions#SET-PALETTE)** - Return palette RGB values.
+ - **[RGB()](BASIC-PALETTE-Statements-and-Functions#RGB) and [RGB$()](BASIC-PALETTE-Statements-and-Functions#RGB-1)** - Convert an RGB triplet oy string an integer RGB value.
  - **RGBDEC$() and RGBHEX$()** - Convert an integer RGB value to a string of decimal or hexadecimal red, green, and blue values.
 
 ### Text Screen Statements and Functions
  - **[COPY](BASIC-Screen-IO-Statements-and-Functions#COPY)** - Copy text screen to serial printer or to and from paged memory.
- - **[LOAD SCREEN](BASIC-Screen-IO-Statements-and-Functions#load-screen) and [SAVE SCREEN](BASIC-Screen-IO-Statements-and-Functions#save-screen)** - Load or save text screen contents from or to file. 
+ - **[LOAD SCREEN](BASIC-Screen-IO-Statements-and-Functions#LOAD-SCREEN) and [SAVE SCREEN](BASIC-Screen-IO-Statements-and-Functions#SAVE-SCREEN)** - Load or save text screen contents from or to file. 
  - **[LOCATE](BASIC-Text-Cursor-Statements-and-Functions#LOCATE), [CURSOROFFSET](BASIC-Text-Cursor-Statements-and-Functions#CURSOROFFSET), [CURSORX](BASIC-Text-Cursor-Statements-and-Functions#CURSORX), and [CURSORY](BASIC-Text-Cursor-Statements-and-Functions#CURSORY)** - Set or return cursor location.
- - **[SET BORDER](BASIC-Screen-Statements-and-Functions#set-color) and [RESET BORDER](BASIC-Screen-Statements-and-Functions#reset-border)** - Set or reset border character and colors.
- - **[GETBORDERCHR](BASIC-Screen-Statements-and-Functions#getborderchr), [GETBORDERCHR$](BASIC-Screen-Statements-and-Functions#getborderchr-1), 
-[GETBORDERCOLOR](BASIC-Screen-Statements-and-Functions#getbordercolor), and [GETBORDERCOLOR$](BASIC-Screen-Statements-and-Functions#getbordercolor-1)** - 
+ - **[SET BORDER](BASIC-Screen-Statements-and-Functions#SET-COLOR) and [RESET BORDER](BASIC-Screen-Statements-and-Functions#RESET-BORDER)** - Set or reset border character and colors.
+ - **[GETBORDERCHR](BASIC-Screen-Statements-and-Functions#GETBORDERCHR), [GETBORDERCHR$](BASIC-Screen-Statements-and-Functions#GETBORDERCHR-1), 
+[GETBORDERCOLOR](BASIC-Screen-Statements-and-Functions#GETBORDERCOLOR), and [GETBORDERCOLOR$](BASIC-Screen-Statements-and-Functions#GETBORDERCOLOR-1)** - 
 Get current border character or colors.
- - **[SET COLOR](BASIC-Screen-Statements-and-Functions#set-color) and [GETCOLOR](BASIC-Screen-Statements-and-Functions#getcolor)** - Set or get default screen printing colors.
+ - **[SET COLOR](BASIC-Screen-Statements-and-Functions#SET-COLOR) and [GETCOLOR](BASIC-Screen-Statements-and-Functions#GETCOLOR)** - Set or get default screen printing colors.
  - **[SET CURSOR](BASIC-Text-Cursor-Statements-and-Functions#SET-CURSOR), and [CLEAR CURSOR](BASIC-Text-Cursor-Statements-and-Functions#CLEAR-CURSOR)** - Enable or disable display of cursor on screen or temporarily hide the cursor.
 
 ### Bitmap Graphics Statements and Functions
- - **[COLOR](https://github.com/fvdhoef/aquarius-plus/wiki/BASIC-Bitmap-Statements-and-Functions#color)** - Set bitmap screen drawing colors.
- - **[LOAD BITMAP](BASIC-BITMAP-File-Statements#load-bitmap), [LOAD COLORMAP](BASIC-BITMAP-File-Statements#load-colormap), [SAVE BITMAP](BASIC-BITMAP-File-Statements#save-bitmap), and [SAVE COLORMAP](BASIC-BITMAP-File-Statements#save-colormap)** - Load or save bitmap data.
+ - **[COLOR](https://github.com/fvdhoef/aquarius-plus/wiki/BASIC-Bitmap-Statements-and-Functions#COLOR)** - Set bitmap screen drawing colors.
+ - **[LOAD BITMAP](BASIC-BITMAP-File-Statements#LOAD-BITMAP), [LOAD COLORMAP](BASIC-BITMAP-File-Statements#LOAD-COLORMAP), [SAVE BITMAP](BASIC-BITMAP-File-Statements#save-bitmap), and [SAVE COLORMAP](BASIC-BITMAP-File-Statements#SAVE-COLORMAP)** - Load or save bitmap data.
 
 ### Sprite and Tilemap Statements and Functions
- - **[DEF ATTRLIST](BASIC-Stringlist-Statements#def-attrlist), [DEF PALETTELIST](BASIC-Stringlist-Statements#def-palletelist) and [DEF TILELIST](BASIC-Stringlist-Statements#def-tilelist)** - Create a string list of spritle/tile attributes, palette numbers, or tile indexes.
- - **[DEF SPRITE](BASIC-SPRITE-Statements-and-Functions#def-sprite), [SET SPRITE](BASIC-SPRITE-Statements-and-Functions#set-sprite) and [GETSPRITE$](BASIC-SPRITE-Statements-and-Functions#setsprite)** - Create a sprite definition and set and return sprite properties.
+ - **[DEF ATTRLIST](BASIC-Stringlist-Statements#DEF-ATTRLIST), [DEF PALETTELIST](BASIC-Stringlist-Statements#DEF-PALLETELIST) and [DEF TILELIST](BASIC-Stringlist-Statements#def-tilelist)** - Create a string list of spritle/tile attributes, palette numbers, or tile indexes.
+ - **[DEF SPRITE](BASIC-SPRITE-Statements-and-Functions#DEF-SPRITE), [SET SPRITE](BASIC-SPRITE-Statements-and-Functions#SET-SPRITE) and [GETSPRITE$](BASIC-SPRITE-Statements-and-Functions#SETSPRITE)** - Create a sprite definition and set and return sprite properties.
  - **[SET TILE](BASIC-SET-TILE-Statement) and [GETTILE$](BASIC-GETTILE$-Function)** - Write and read tile definition to and from Video RAM.
- - **[LOAD TILESET](BASIC-Tile-File-Statements#load-tileset), and [SAVE TILESET](BASIC-Tile-File-Statements#save-tileset)** - Load or save tilemap from or to file. 
- - **[LOAD TILEMAP](BASIC-Tile-File-Statements#load-tilemap), and [SAVE TILEMAP](BASIC-Tile-File-Statements#save-tilemap)** - Load or save tilemap definitions from file. 
+ - **[LOAD TILESET](BASIC-Tile-File-Statements#LOAD-TILESET), and [SAVE TILESET](BASIC-Tile-File-Statements#SAVE-TILESET)** - Load or save tilemap from or to file. 
+ - **[LOAD TILEMAP](BASIC-Tile-File-Statements#LOAD-TILEMAP), and [SAVE TILEMAP](BASIC-Tile-File-Statements#SAVE-TILEMAP)** - Load or save tilemap definitions from file. 
  - **[FILL TILEMAP](BASIC-FILL-TILEMAP-Statement)** - Fill tilemap with specified tile, attributes and palette.
  - **[GET TILEMAP](BASIC-GET-TILEMAP-Statement) and [PUT TILEMAP](BASIC-PUT-TILEMAP-Statement)** - Copy clip from array or string variable from and to tilemap.
  - **[SET TILEMAP](BASIC-SET-TILEMAP-Statement) and TILEMAP()** - Set and return tilemap cell contents.
@@ -101,6 +101,6 @@ Get current border character or colors.
   - **[ARGS$](BASIC-RUN-Command-and-ARGS-Functions#ARGS-1)** - Return specified argument supplied to RUN statement.
   - **[CALL](BASIC-CALL-Statement#CALL** - Execute a machine language routine.
   - **[DATE$](BASIC-DATE-and-TIME-Functions#DATE), [TIME$](BASIC-DATE-and-TIME-Functions#TIME), and [DATETIME$](BASIC-DATE-and-TIME-Functions#DATETIME)** - Return current date and or time
-  - **[JOY()](BASIC-JOY-Function#joy) and [JOY$()](BASIC-JOY-Function#joy-1)** - Return game pad or Xbox controller status.
+  - **[JOY()](BASIC-JOY-Function#joy) and [JOY$()](BASIC-JOY-Function#JOY-1)** - Return game pad or Xbox controller status.
   - **[PAUSE](BASIC-PAUSE-Statement#PAUSE) and [PAUSE UNTIL](BASIC-PAUSE-Statement#PAUSE-UNTIL)** - Suspend program execution.
   - **[TIMER](BASIC-DATE-and-TIME-Functions#TIMER)** - Set, reset or query jiffy countdown timer.
