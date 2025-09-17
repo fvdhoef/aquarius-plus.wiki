@@ -1,6 +1,14 @@
 Quick Reference Guide
 <!-- Do not edit this page. Contents are copied from file quickref_wiki.md which is generated from README.md-->
 
+<!-- Check Box key
+  [ ] - Either not documented, or documented but not linked
+  [.] - Stub has been added to documentation
+  [-] - Incomplete entry in documentation
+  [x] - Documentation is complete
+  [!] - Bug fix required in plusBASIC
+-->
+
 ## Literals
   - _Numeric literals_ evaluate to floating point or integer numbers.
     - **{_+_|_-_}{_digit_...|{_digit_}{_._}{_digit_...}}{_E_{_+_|_-_}_digit_...}** - A floating point decimal number.
@@ -53,15 +61,15 @@ Quick Reference Guide
  - **'comment** - Shortcut for REM. Valid at the beginning of a line, or after a statement terminating colon.
 
 ## Statements and Functions
- - **[ABS(_float_)](BASIC-Math-Functions#AB)** - Return absolute value of expression.
+ - **[ABS(_float_)](BASIC-Math-Functions#ABS)** - Return absolute value of expression.
  - **[APPEND _filespec_,^_strvar_](BASIC-SAVE-and-APPEND-Statements#APPEND)** - Append string to file.
  - **[APPEND _filespec_,_address_,_length_](BASIC-SAVE-and-APPEND-Statements#APPEND)** - Append memory to binary file.
  - **ARGS  _arg_{,...} {RETURN _var_{,...}}** - Specify subroutine arguments and return variables.
  - **[ARGS](BASIC-RUN-Command-and-ARGS-Functions#ARGS)** - Return number of RUN arguments
  - **[ARGS$(_argno_)](BASIC-RUN-Command-and-ARGS-Functions#ARGS-1)** - Return RUN argument number _index_.
- - **[ASC(_string_{,_pos_})](BASIC-Conversion-Functions#AS)** - Return ASCII value of specified character in _string_.
- - **[ASC$(_hexstring_)](BASIC-Conversion-Functions#ASC)** - Convert hexadecimal string to ASCII string.
- - **[ATN(_float_)](BASIC-Math-Functions#AT)** - Return arctangent of argument.
+ - **[ASC(_string_{,_pos_})](BASIC-Conversion-Functions#ASC)** - Return ASCII value of specified character in _string_.
+ - **[ASC$(_hexstring_)](BASIC-Conversion-Functions#ASC-1)** - Convert hexadecimal string to ASCII string.
+ - **[ATN(_float_)](BASIC-Math-Functions#ATN)** - Return arctangent of argument.
  - **ATTR(_fgcolor_,_bgcolor_)** - Build color attribute byte.
  - **ATTR$(_fgcolor_,_bgcolor_,_count_)** - Build color attributes string.
  - **BIN$()** - _Not implemented_
@@ -71,7 +79,7 @@ Quick Reference Guide
  - **[CALL {@_page_,}_address_ {ARGS _hl_,_de_,_bc_}](BASIC-CALL-Statement#CALL)** - Executes machine language routine at address, optionally passing arguments into the associated registers.
  - **CALL MODULE** - _Proposed enhancement._
  - **[CD {_dirname_}](BASIC-Filesystem-Statements-and-Functions#CD)** - Display current path or change directory.
- - **[CD$](BASIC-Filesystem-Statements-and-Functions#CD)** - Return current path.
+ - **[CD$](BASIC-Filesystem-Statements-and-Functions#CD-1)** - Return current path.
  - **[CHR$(_byte_)](BASIC-Conversion-Functions#CHR)** - Convert ASCII value to string.
  - **CIRCLE (_x_,_y_),_radius_{,{_color_}{,{_start_},{_end_}{,_aspect_}}}** - _Not implemented._
  - **[CLEAR {_integer_{,_address_}}](BASIC-CLEAR-Statement#CLEAR)** - Clear all variables, optionally allocating string text space and top of BASIC RAM.
@@ -96,7 +104,7 @@ Quick Reference Guide
  - **COPY «!_ext_addr_»|«@_page_,_address_» TO SCREEN {CHR|ATTR}** - Copy paged memory to screen.
  - **[COPY FILE _filespec_ TO _filespec_](BASIC-Variable-and-Memory-Statements-and-Functions#COPY-FILE)** - Copy file.
  - **COPY SCREEN {CHR|ATTR} TO «!_ext_addr_»|«@_page_,_address_» {FAST}** - Copy screen to paged memory.
- - **[COS(_float_)](BASIC-Math-Functions#CO)** - Return cosine of argument.
+ - **[COS(_float_)](BASIC-Math-Functions#COS)** - Return cosine of argument.
  - **CSAVE _filename_|\*_array_** - Save program or array data to cassette.
  - **[CURSOROFFSET](BASIC-Text-Cursor-Statements-and-Functions#CURSOROFFSET)** - Return text screen relative address at cursor location.
  - **[CURSORX](BASIC-Text-Cursor-Statements-and-Functions#CURSORX)** - Return text screen cursor column.
@@ -105,7 +113,7 @@ Quick Reference Guide
  - **[DATE$](BASIC-DATE-and-TIME-Functions#DATE)** - Return the current date.
  - **[DATETIME$](BASIC-DATE-and-TIME-Functions#DATETIME)** - Return the current date and time.
  - **DEC _numvar_** - Decrement numeric variable.
- - **[DEC(_hexstring_)](BASIC-Conversion-Functions#DE)** - Convert hexadecimal string to long.
+ - **[DEC(_hexstring_)](BASIC-Conversion-Functions#DEC)** - Convert hexadecimal string to long.
  - **[DEEK(«!_ext_addr_»|«@_page_,_address_»)](BASIC-PEEK-and-DEEK-Functions#DEEK)** - Read integer from memory.
  - **[DEF ATTRLIST _strvar_=_attr_,...](BASIC-Stringlist-Statements#DEF-ATTRLIST)** - Create a string list of sprite and/or tile attributes.
  - **[DEF BYTELIST _strvar_=_byte_,...](BASIC-Stringlist-Statements#DEF-BYTELIST)** - Create a string list of bytes.
@@ -122,15 +130,15 @@ Quick Reference Guide
  - **[DEL _filespec_](BASIC-Filesystem-Statements-and-Functions#DEL)** - Delete file or directory.
  - **[DIM _array_(_dim_{,...}),...](BASIC-DIM-Statement#DIM)** - Create and allocate one or more arrays.
  - **[DIM _array_(_dim_{,...})=expr,...](BASIC-DIM-Statement#DIM)** - Create and populate array.
- - **[DIM(\*_array_)](BASIC-DIM-Statement#DI)** - Return number of dimensions in array.
- - **[DIM(\*_array_,_dim_)](BASIC-DIM-Statement#DI)** - Return size of array dimension.
+ - **[DIM(\*_array_)](BASIC-DIM-Statement#DIM)** - Return number of dimensions in array.
+ - **[DIM(\*_array_,_dim_)](BASIC-DIM-Statement#DIM)** - Return size of array dimension.
  - **[DIR {_dirspec_}](BASIC-Filesystem-Statements-and-Functions#DIR)** - Display disk directory.
  - **[DOKE {«!_ext_addr_»|«@_page_,_address_»,_integer_{;...}](BASIC-POKE-and-DOKE-Statements#DOKE)** - Write one or more integers to memory.
  - **DRAW _command_string_** - _Not implemented._
  - **DRAW TEXT (_col_,_row)_),_string_** - _Not implemented._
  - **DUMP VARS "_filespec_"** - Dump system and BASIC variables to YAML file.
  - **EDIT {_lineref_}** - _Not implemented._
- - **[END](BASIC-Flow-Control-Statements#EN)** - Terminate program execution.
+ - **[END](BASIC-Flow-Control-Statements#END)** - Terminate program execution.
  - **ENDKEY** - Return key used to exit enhanced INPUT.
  - **ERASE _\*array_{,_\*array_...}** - Delete arrays.
  - **EVAL(_string_)** - Evaluate expression in string.
@@ -179,21 +187,21 @@ Quick Reference Guide
  - **[HEX$(_string_)](BASIC-Conversion-Functions#HEX)** - Convert ASCII string into hexadecimal string.
  - **[IF _expression_ GOTO _linefref_|THEN _lineno_|_statement_](BASIC-Flow-Control-Statements#IF)** - Branch to line or execute statements if expression evaluates to true.
  - **[IN(_port_)](BASIC-System-Statements-and-Functions#IN)** - Read byte from Z80 I/O port.
- - **[IN$(_port_,_length_)](BASIC-System-Statements-and-Functions#IN)** - Read multiple bytes from Z80 I/O port.
+ - **[IN$(_port_,_length_)](BASIC-System-Statements-and-Functions#IN-1)** - Read multiple bytes from Z80 I/O port.
  - **INC _numvar_** - Increment numeric variable.
  - **INDEX(\*_array_,_string_)** - Search for string in element of array
  - **INMEM({@_page_,}_address_,_string_)** - Search for string in memory.
- - **[INT(_expression_)](BASIC-Math-Functions#IN)** - Return expression rounded down to nearest integer.
- - **[INT(_string_{,_offset_})](BASIC-Conversion-Functions#IN)** - Convert two consecutive bytes in string to signed integer.
+ - **[INT(_expression_)](BASIC-Math-Functions#INT)** - Return expression rounded down to nearest integer.
+ - **[INT(_string_{,_offset_})](BASIC-Conversion-Functions#INT)** - Convert two consecutive bytes in string to signed integer.
  - **INKEY** - Return ASCII code of most recently pressed key.
  - **INKEY$** - Return most recently pressed key as string.
  - **INPUT {_stringliteral_;}_var_{,...}** - Prompt for keyboard input and assigns entries to variables.
  - **INPUT (_col_,_row_),_minlen_,_maxlen_,INT _var_** - Enhanced keyboard input routine.
  - **INSTR({_offset_,}_haystack_,_needle)** - Search for string _needle_ in string _haystack_.
  - **JOIN \*_array$_ INTO _string_ DEL _delimiter_** - Join string array elements into delimited string.
- - **[JOY(_stick_)](BASIC-JOY-Function#JO)** - Read one or both game controllers.
- - **[JOY$(_id_)](BASIC-JOY-Function#JOY)** - Read wireless game controller.
- - **[KEY({_keycode_|_string_})](BASIC-KEY-Functions#KE)** - Check if key is currently pressed.
+ - **[JOY(_stick_)](BASIC-JOY-Function#JOY)** - Read one or both game controllers.
+ - **[JOY$(_id_)](BASIC-JOY-Function#JOY-1)** - Read wireless game controller.
+ - **[KEY({_keycode_|_string_})](BASIC-KEY-Functions#KEY)** - Check if key is currently pressed.
  - **[LEFT$(_string_,_len_)](BASIC-String-Functions#LEFT)** - Return the first up to _len_ characters of string.
  - **LEN(_string_)** - Return length of string.
  - **LEN(\*_array_)** - Return total length of array data.
@@ -227,7 +235,7 @@ Quick Reference Guide
  - **[LOAD TILESET OFFSET _tileno_,_filespec_](BASIC-Tile-File-Statements#LOAD-TILESET-OFFSET)** - Load tile definitions relative to end of tilemap/bitmap.
  - **[LOAD TRACK _filespec_](BASIC-TRACK-Statements#LOAD-TRACK)** - Load tracker file track into tracker player buffer.
  - **[LOCATE _x_,_y_](BASIC-Text-Cursor-Statements-and-Functions#LOCATE)** - Move text cursor to specified position.
- - **[LOG(_float_)](BASIC-Math-Functions#LO)** - Return natural logarithm of argument.
+ - **[LOG(_float_)](BASIC-Math-Functions#LOG)** - Return natural logarithm of argument.
  - **[LONG(_string_{,_offset_})](BASIC-Conversion-Functions#LONG)** - Convert four consecutive bytes in string to unsigned long.
  - **[LONG$(_long_)](BASIC-Conversion-Functions#LONG-1)** - Convert long to unsigned four byte binary string.
  - **[LOOP TRACK {_filespec_}](BASIC-TRACK-Statements#LOOP-TRACK)** - Play specified or previously loaded tracker file repeatedly.
@@ -270,7 +278,7 @@ Quick Reference Guide
  - **[POKE «!_ext_addr_»|«{@_page_,}_address_»,_byte_|_string_{;..}.](BASIC-POKE-and-DOKE-Statements#POKE)** - Write bytes and/or strings to memory.
  - **[POKE COLOR _address_,_byte_|_string_{;...}](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements#POKE-COLOR)** - Write bytes and/or strings to color RAM.
  - **[POKE SCREEN _address_,_byte_|_string_{;...}](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements#POKE-SCREEN)** - Write bytes and/or strings to screen RAM.
- - **[POS(_expression__)](BASIC-Text-Cursor-Statements-and-Functions#PO)** - Return cursor position in current line.
+ - **[POS(_expression__)](BASIC-Text-Cursor-Statements-and-Functions#POS)** - Return cursor position in current line.
  - **[POSX](BASIC-Bloxel-and-Pixel-Functions#POSX)** - Return last pixel or bloxel x-position.
  - **[POSY](BASIC-Bloxel-and-Pixel-Functions#POSY)** - Return 1bpp pixel or bloxel y-position.
  - **[PRESET (_x_,_y_)](BASIC-Bloxel-and-Pixel-Functions#PRESET)** - Erase bloxel or pixel.
@@ -299,12 +307,12 @@ Quick Reference Guide
  - **RESTORE BITMAP|TILEMAP** - _Not implemented._
  - **RESTORE SCREEN** - Copy respective screen buffer to current text screen.
  - **[RETURN {_expression_{,...}}](BASIC-Flow-Control-Statements#RETURN)** - Resume program execution after GOSUB, optionally returning results.
- - **[RGB(_r_,_g_,_b_|_rgbstr_)](BASIC-Palette-Statements-and-Functions#RG)** - Return integer representing a single palette entry.
- - **[RGB$(_r_,_g_,_b_|_rgbstr_)](BASIC-Palette-Statements-and-Functions#RGB)** - Return string representing a single palette entry.
+ - **[RGB(_r_,_g_,_b_|_rgbstr_)](BASIC-Palette-Statements-and-Functions#RGB)** - Return integer representing a single palette entry.
+ - **[RGB$(_r_,_g_,_b_|_rgbstr_)](BASIC-Palette-Statements-and-Functions#RGB-1)** - Return string representing a single palette entry.
  - **[RGBDEC$(_string_{,_char_})](BASIC-Palette-Statements-and-Functions#RGBDEC)** - Convert binary RGB value to decimal red,green, and blue.
  - **[RGBHEX$(_string_{,_char_})](BASIC-Palette-Statements-and-Functions#RGBHEX)** - Convert binary RGB value to decimal red,green, and blue.
  - **[RIGHT$(_string_,_len_)](BASIC-String-Functions#RIGHT)** - Return the last up to _byte_ characters of string.
- - **[RND(_integer_)](BASIC-Math-Functions#RN)** - Return new or previous psuedo-random number or seeds the random number generator.
+ - **[RND(_integer_)](BASIC-Math-Functions#RND)** - Return new or previous psuedo-random number or seeds the random number generator.
  - **[RUN {_lineref_}](BASIC-RUN-Command-and-ARGS-Functions#RUN)** - Start program execution at first or specified line.
  - **[RUN _filespec_](BASIC-RUN-Command-and-ARGS-Functions#RUN)** - Load a.d runs specified program, cartridge image, or FPGA core.
  - **[SAVE _filespec_{,ASC|CAQ|BIN}](BASIC-SAVE-and-APPEND-Statements#SAVE)** - Save BASIC program to CAQ or ASCII or raw tokenized file.
@@ -355,11 +363,11 @@ Quick Reference Guide
  - **[SET TRACK LOOP {ON|OFF}](BASIC-TRACK-Statements#SET-TRACK-LOOP)** - Set loop status of active or paused track.
  - **[SET TRACK SPEED _hertz_](BASIC-TRACK-Statements#SET-TRACK-SPEED)** - Set tracker playback rate.
  - **[SET USRINT ON|OFF](BASIC-System-Statements-and-Functions#SET-USRINT)** - Enable disable user interrupt.
- - **[SGN(_expression_)](BASIC-Math-Functions#SG)** - Return signum of expression.
- - **[SIN(_float_)](BASIC-Math-Functions#SI)** - Return sine of argument.
+ - **[SGN(_expression_)](BASIC-Math-Functions#SGN)** - Return signum of expression.
+ - **[SIN(_float_)](BASIC-Math-Functions#SIN)** - Return sine of argument.
  - **SOUND (_duration_,_frequency_)** - Generate a tone through the television speaker.
  - **SPLIT _string_ INTO \*_array$_ DEL _delimiter_** - Split delimited string into string array elements.
- - **[SQR(_float)](BASIC-Math-Functions#SQ)** - Return square root of argument.
+ - **[SQR(_float)](BASIC-Math-Functions#SQR)** - Return square root of argument.
  - **STASH BITMAP** - _Not implemented._
  - **STASH SCREEN** - Copy current text screen to respective screen buffer.
  - **STASH TILEMAP** - _Not implemented._
@@ -372,7 +380,7 @@ Quick Reference Guide
  - **SWAP SCREEN** - Swap current text screen with respective screen buffer.
  - **SWAP TILEMAP** - _Not implemented._
  - **SWAP VARS _var_,_var_** - Swap contents of two variables.
- - **[TAN(_float_)](BASIC-Math-Functions#TA)** - Return tangent of argument.
+ - **[TAN(_float_)](BASIC-Math-Functions#TAN)** - Return tangent of argument.
  - **[TILEMAP(_x_,_y_)](BASIC-TILEMAP-Functions#TILEMAP)** - Return tile index and properties in tile cell.
  - **[TILEMAPX](BASIC-TILEMAP-Functions#TILEMAPX)** - Return X-offset of tilemap.
  - **[TILEMAPY](BASIC-TILEMAP-Functions#TILEMAPY)** - Return X-offset of tilemap.
@@ -398,11 +406,11 @@ Quick Reference Guide
  - **UPRKEY$** - Return uppercased string containing last key pressed.
  - **USE CHRSET _0_|_1_|_filespec_** - Copy specified character set to character RAM.
  - **USE SCREEN {@_page_,}_text_mode_,_gfx_mode_** - _Not implemented._
- - **[USR(_float_)](BASIC-USR-Function#US)** - Call user-defined machine language routine passing argument and returning result.
- - **[VAL(_string_)](BASIC-Conversion-Functions#VA)** - Convert ASCII string to floating point number.
+ - **[USR(_float_)](BASIC-USR-Function#USR)** - Call user-defined machine language routine passing argument and returning result.
+ - **[VAL(_string_)](BASIC-Conversion-Functions#VAL)** - Convert ASCII string to floating point number.
  - **VARPTR(_var{$}_|\*_array{$}_)** - Return address of variable, array element, or array
- - **[VER(_expression_)](BASIC-System-Statements-and-Functions#VE)** - Return System or plusBASIC version as integer.
- - **[VER$(_expression_)](BASIC-System-Statements-and-Functions#VER)** - Return System or plusBASIC version as printable string.
+ - **[VER(_expression_)](BASIC-System-Statements-and-Functions#VER)** - Return System or plusBASIC version as integer.
+ - **[VER$(_expression_)](BASIC-System-Statements-and-Functions#VER-1)** - Return System or plusBASIC version as printable string.
  - **[WAIT _port_,_xor_mask_{,_and_mask_}](BASIC-System-Statements-and-Functions#WAIT)** - Pause until specifie bit pattern received from IO port.
  - **[WORD(_string_{,_offset_})](BASIC-Conversion-Functions#WORD)** - Convert two consecutive bytes in string to unsigned integer.
  - **[WORD$(_integer_)](BASIC-Conversion-Functions#WORD-1)** - Convert integer to unsigned two byte binary string.
