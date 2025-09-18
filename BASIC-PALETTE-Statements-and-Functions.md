@@ -49,7 +49,7 @@ LOAD PALETTE 0,"grayscale.pal"
 **FORMAT:** SAVES PALETTE *palette* , *filespec*
 
 **Action:** Saves specified palette definition to a file.
- - *palette* is the palette number to be loaded (see [SET PALETTE](BASIC-SET-PALETTE-Statement)).
+ - *palette* is the palette number to be loaded (see [SET PALETTE](#SET-PALETTE)).
  - *filespec* is a string expression containing an optional path and the full file name.
  - The resuling file is 32 bytes long and contain the binary palette definition as returned by `GET_PALLETE$()`.
 
