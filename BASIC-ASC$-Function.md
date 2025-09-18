@@ -2,7 +2,7 @@
 
 # ASC$
 
-**TYPE:** [_plusBASIC_ String Function](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ string function
 
 ***
 

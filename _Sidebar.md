@@ -29,7 +29,7 @@
     - [plusBASIC QuickRef](plusBASIC-Quick-Reference)
     - [plusBASIC Programmer's Reference Guide](plusBASIC-Programmer's-Reference-Guide)
     - [plusBASIC Tutorials](plusBASIC-Tutorials)
-    - [plusBASIC Statement and Function Types](BASIC-Statement-and-Function-Types)
+    - [plusBASIC Statement and Function Types
     - [plusBASIC Error Messages](plusBASIC-Error-Messages)
     - [plusBASIC ASCII Table](plusBASIC-ASCII-Table)
     - [plusBASIC Glossary of Terms](plusBASIC-Glossary-of-Terms)

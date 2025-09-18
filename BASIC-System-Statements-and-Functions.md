@@ -18,7 +18,7 @@ Coming soon.
 
 # IN
 
-**TYPE:** [_USB BASIC_ system function](BASIC-Statement-and-Function-Types)
+**TYPE:** _USB BASIC_ system function
 
 ***
 
@@ -56,7 +56,7 @@ Coming soon.
 
 # OUT
 
-**TYPE:** [_USB BASIC_ system statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _USB BASIC_ System statement
 
 ***
 **FORMAT:**  OUT _port_ , _byte_
@@ -80,7 +80,7 @@ Coming soon.
 ***
 plusBASIC _v0.22w_ enhancements
 
-**TYPE:** [_plusBASIC_ system statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ system statement_
 
 ***
 **FORMAT:**  OUT _port_ , _bytes_ { ; _port_ , _bytes_ ...}
@@ -108,7 +108,7 @@ Coming soon.
 
 # SET FAST
 
-**TYPE:** [_plusBASIC_ system statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ system statement_
 
 ***
 

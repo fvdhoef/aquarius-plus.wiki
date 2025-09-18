@@ -1,6 +1,6 @@
 # ON ... GOTO
 
-**TYPE:** [_BASIC_ flow control statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _BASIC_ flow control statement
 
 **FORMAT:** ON _expression_ GOTO _lineref_list_
 
@@ -21,7 +21,7 @@ next executable statement.
 ***
 # ON ... GOSUB
 
-**TYPE:** [_BASIC_ flow control statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _BASIC_ flow control statement
 
 **FORMAT:** ON _expression_ GOSUB _lineref_list_
 
@@ -33,7 +33,7 @@ _plusBASIC enhancement_
 
 # ON ERROR GOTO
 
-**TYPE:** [_plusBASIC_ flow control statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ flow control statement
 
 **FORMAT:** ON ERROR GOTO _lineref_
 

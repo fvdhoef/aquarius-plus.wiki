@@ -1,6 +1,6 @@
 # DATE$
 
-**TYPE:** [_plusBASIC_ System function](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ system function
 
 **FORMAT:** DATE$
 
@@ -22,7 +22,7 @@ PRINT RIGHT$(DATE$,6_ `
 ***
 # TIME$
 
-**TYPE:** [_plusBASIC_ System function](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ system function
 
 **FORMAT:** TIME$
 
@@ -46,7 +46,7 @@ PRINT LEFT$(DATE$,4)
 ***
 # DATETIME$
 
-**TYPE:** [_plusBASIC_ System function](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ system function
 
 **FORMAT:** DATETIME$ 
 
@@ -67,7 +67,7 @@ PRINT DATETIME$
 ***
 # TIMER
 
-**TYPE:** [_plusBASIC_ systen pseudovariable](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ systen pseudovariable
 
 **FORMAT:** TIMER = _count_
 

@@ -1,8 +1,6 @@
 # CLOAD
 
-**TYPE:** [_BASIC_ Statement](BASIC-Statement-and-Function-Types)
-
-***
+**TYPE:** _BASIC_ I/O Statement
 
 **FORMAT:** CLOAD  "file-name"
 

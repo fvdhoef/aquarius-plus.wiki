@@ -1,6 +1,6 @@
 # CONT
 
-**TYPE:** [_BASIC_ Flow Control Command](BASIC-Statement-and-Function-Types)
+**TYPE:** _BASIC_ Flow Control Command
 
 **FORMAT:** CONT
 
@@ -32,7 +32,7 @@ Type the command `PRINT C` to see how far the Aquarius has gotten.  Then use `CO
 
 # END
 
-**TYPE:** [_BASIC_ Flow Control Statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _BASIC_ Flow Control Statement
 
 **FORMAT:** END
 
@@ -57,7 +57,7 @@ _EXAMPLES of END Statement:_
 
 # FOR ... TO ... [STEP] ... [NEXT](BASIC-Flow-Control-Commands#next)
 
-**TYPE:** [_BASIC_ Flow Control Statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _BASIC_ Flow Control Statement
 
 **FORMAT:** FOR _variable_ = _start_ TO _limit_ [ STEP _increment_ ]
 
@@ -114,7 +114,7 @@ _EXAMPLES of FOR...TO...STEP... Statement:_
 
 # GOSUB
 
-**TYPE:** [_BASIC_ Flow Control Statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _BASIC_ Flow Control Statement
 
 **FORMAT:** GOSUB _line_number_ 
 
@@ -164,7 +164,7 @@ Each time the program executes a `GOSUB`, 5 bytes (including a `GOSUB` token, th
 
 # RETURN
 
-**TYPE:** [_BASIC_ Flow Control Statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _BASIC_ Flow Control Statement
 
 **FORMAT:** RETURN
 
@@ -189,7 +189,7 @@ _EXAMPLES of RETURN Statement:_
 
 # GOTO
 
-**TYPE:** [_BASIC_ Flow Control Statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _BASIC_ Flow Control Statement
 
 **FORMAT:** GOTO _line_number_ 
 
@@ -216,7 +216,7 @@ _EXAMPLES of GOTO Statement:_
 
 # IF ... THEN ...
 
-**TYPE:** [_BASIC_ Flow Control Statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _BASIC_ Flow Control Statement
 
 **FORMAT:**  IF _numeric_ THEN _line number_ or _label_
 **FORMAT:**  IF _numeric_ GOTO _line number_ or _label_
@@ -279,7 +279,7 @@ next statement, line 120.
 
 # NEXT
 
-**TYPE:** [_BASIC_ Flow Control Statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _BASIC_ Flow Control Statement
 
 **FORMAT:** NEXT [_counter_][,_counter_]...
 
@@ -328,7 +328,7 @@ _EXAMPLES of NEXT Statement:_
 
 # STOP
 
-**TYPE:** [_BASIC_ Flow Control Statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _BASIC_ Flow Control Statement
 
 **FORMAT:** STOP
 

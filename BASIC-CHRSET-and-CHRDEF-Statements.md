@@ -1,6 +1,6 @@
 # LOAD CHRSET
 
-**TYPE:** [_plusBASIC_ _v0.14c_ disk statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ _v0.14c_ disk statement
 
 ***
 
@@ -21,7 +21,7 @@
 
 # SAVE CHRSET
 
-**TYPE:** [_plusBASIC_ _v022.x_ disk statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ _v022.x_ disk statement
 
 **FORMAT:** SAVE CHARSET *filespec*
 
@@ -39,7 +39,7 @@
 
 # USE CHRSET
 
-**TYPE:** [_plusBASIC_ _v0.21a_ graphics statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ _v0.21a_ graphics statement
 
 ***
 
@@ -60,7 +60,7 @@
 
 # GETCHRSET
 
-**TYPE:** [_plusBASIC_  _v0.21w_ graphics statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_  _v0.21w_ graphics statement
 
 ***
 
@@ -76,7 +76,7 @@
 
 # SETCHRDEF
 
-**TYPE:** [_plusBASIC_ _v022.x_ graphics statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ _v022.x_ graphics statement
 
 ***
 
@@ -91,7 +91,7 @@
 
 # GETCHRDEF
 
-**TYPE:** [_plusBASIC_ _v022.x_ graphics statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ _v022.x_ graphics statement
 
 ***
 

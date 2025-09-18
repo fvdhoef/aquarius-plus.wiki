@@ -1,6 +1,6 @@
 # USR
 
-**TYPE:** [BASIC Floating-Point Function](BASIC-Statement-and-Function-Types)
+**TYPE:** BASIC Floating-Point Function
 
 **FORMAT:** USR(_numeric_)
 

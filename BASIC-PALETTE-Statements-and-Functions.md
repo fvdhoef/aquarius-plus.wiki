@@ -2,7 +2,7 @@ _**ToDo:** Add RGB(string), RGB$(string), RGBDEC$(), RGBHEX$() and plusBASIC ver
 
 # DEF RGBLIST
 
-**TYPE:** [_plusBASIC_ graphics statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ graphics statement
 
 **FORMAT:** DEF RGBLIST _var$_ = _rgb_values_
 
@@ -20,7 +20,7 @@ _**ToDo:** Add RGB(string), RGB$(string), RGBDEC$(), RGBHEX$() and plusBASIC ver
 
 # LOAD PALETTE
 
-**TYPE:** [_plusBASIC_ disk statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ disk statement
 
 **FORMAT:** LOAD PALETTE *palette* , *filespec*
 
@@ -44,7 +44,7 @@ LOAD PALETTE 0,"grayscale.pal"
 ***
 # SAVE PALETTE
 
-**TYPE:** [_plusBASIC_ disk statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ disk statement
 
 **FORMAT:** SAVES PALETTE *palette* , *filespec*
 
@@ -65,7 +65,7 @@ SAVE PALETTE 2,"rgb.pal"
 ***
 # SET PALETTE
 
-**TYPE:** [_plusBASIC_ graphics statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ graphics statement
 
 **FORMAT:** SET PALETTE *palette* TO *rgb_list*
 
@@ -128,7 +128,7 @@ SET PALETTE 1 INDEX 8 TO P$
 ***
 # RESET PALETTE
 
-**TYPE:** [_plusBASIC_ graphics statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ graphics statement
 
 **FORMAT:** RESET PALETTE *palette*
 
@@ -161,7 +161,7 @@ PRINT MID$(H$,J+4,1);MID$(H$,J+1,2)
 ***
 # RGB
 
-**TYPE:** [_plusBASIC_ graphics function](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ graphics function
 
 **FORMAT:** RGB( _red_ , _green_ , _blue_ )
 
@@ -182,7 +182,7 @@ PRINT MID$(H$,J+4,1);MID$(H$,J+1,2)
 ***
 # RGB$
 
-**TYPE:** [_plusBASIC_ graphics function](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ graphics function
 
 **FORMAT:** RGB$( _red_ , _green_ , _blue_ )
 

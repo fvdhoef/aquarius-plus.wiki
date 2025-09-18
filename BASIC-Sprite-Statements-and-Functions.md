@@ -1,6 +1,6 @@
 # DEF SPRITE
 
-**TYPE:** [_plusBASIC_ graphics statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ graphics statement
 
 **FORMAT:** DEF SPRITE _spritedef_ , _def_list_
 
@@ -37,7 +37,7 @@ Action: As above, but creates the _sprite definition_ from a string list.
 ***
 # SET SPRITE
 
-**TYPE:** [_plusBASIC_ graphics statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ graphics statement
 
 **FORMAT:** SET SPRITE _spritedef_ _commandlist_ [ ; _commandlist_ ...]
 
@@ -90,7 +90,7 @@ Action: As above, but creates the _sprite definition_ from a string list.
 ***
 # GETSPRITE$
 
-**TYPE:** [_plusBASIC_ graphics function](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ graphics function
 
 **FORMAT:** GETSPRITE$ ( _spritedef_ )
 

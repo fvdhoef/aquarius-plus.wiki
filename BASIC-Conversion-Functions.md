@@ -1,6 +1,6 @@
 # ASC
 
-**TYPE:** [_BASIC_ Conversion Function](BASIC-Statement-and-Function-Types)
+**TYPE:** _BASIC_ Conversion Function
 
 ***
 
@@ -41,7 +41,7 @@ _plusBASIC v0.23h enhancement_
 
 # ASC$
 
-**TYPE:** [_plusBASIC_ String Function](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ string function
 
 ***
 
@@ -74,7 +74,7 @@ PRINT ASC$("30313233")
 
 # BYTE
 
-**TYPE:** [_plusBASIC_ Conversion Function](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ Conversion Function
 
 ***
 
@@ -114,7 +114,7 @@ FORMAT: BYTE ( string , pos )
 
 # CHR$
 
-**TYPE:** [_BASIC_ String Function](BASIC-Statement-and-Function-Types)
+**TYPE:** _BASIC_ String Function
 
 ***
 
@@ -142,7 +142,7 @@ _number_ may be in the range -255 to 255.
 
 # DEC
 
-**TYPE:** [_USB BASIC_ Conversion Function](BASIC-Statement-and-Function-Types)
+**TYPE:** _USB BASIC_ Conversion Function
 
 ***
 
@@ -171,7 +171,7 @@ PRINT DEC("fffff")
 
 # HEX$
 
-**TYPE:** [_USB BASIC_ string function](BASIC-Statement-and-Function-Types)
+**TYPE:** _USB BASIC_ string function
 
 ***
 
@@ -195,7 +195,7 @@ _plusBASIC enhancement_
  - _address_ can be in the range -65535 and 65535 ($0000 to $FFFF).
 
 ***
-**TYPE:** [_plusBASIC_ string function](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ string function
 
 **FORMAT:** HEX$ ( _string_ )
 
@@ -215,7 +215,7 @@ _plusBASIC enhancement_
 
 # INT
 
-**TYPE:** [_BASIC_ Conversion Function](BASIC-Statement-and-Function-Types)
+**TYPE:** _BASIC_ Conversion Function
 
 ---
 
@@ -236,7 +236,7 @@ _plusBASIC enhancement_
 ***
 
 # LWR
-**TYPE:** [_BASIC_ Conversion Function](BASIC-Statement-and-Function-Types)
+**TYPE:** _BASIC_ Conversion Function
 
 **FORMAT:** LWR (_number_)
 
@@ -259,7 +259,7 @@ _plusBASIC enhancement_
 
 # LWR$
 
-**TYPE:** [_BASIC_ String Function](BASIC-Statement-and-Function-Types)
+**TYPE:** _BASIC_ String Function
 
 ***
 
@@ -285,7 +285,7 @@ _plusBASIC enhancement_
 
 # STR$
 
-**TYPE:** [_BASIC_ String Function](BASIC-Statement-and-Function-Types)
+**TYPE:** _BASIC_ String Function
 
 **FORMAT:** STR$(_numeric_)
 
@@ -308,7 +308,7 @@ _EXAMPLES of STR$ Function:_
 
 # VAL
 
-**TYPE:** [BASIC Conversion Function](BASIC-Statement-and-Function-Types)
+**TYPE:** BASIC Conversion Function
 
 **FORMAT:** VAL(_string_)
 
@@ -328,11 +328,11 @@ _EXAMPLE of VAL Function:_
 
 # WORD
 
-**TYPE:** [_BASIC_ ***
+**TYPE:** _BASIC_ ***
 
 # WORD
 
-**TYPE:** [_BASIC_ Conversion Function](BASIC-Statement-and-Function-Types)
+**TYPE:** _BASIC_ Conversion Function
 
 ---
 
@@ -351,7 +351,7 @@ _EXAMPLE of VAL Function:_
   - Illegal quantity results if the length of _string_ is less than or equal to _pos_.
 
 
- Function](BASIC-Statement-and-Function-Types)
+ Function
 
 ---
 

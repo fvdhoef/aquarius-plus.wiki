@@ -1,6 +1,6 @@
 # LIST
 
-**TYPE:** [BASIC Command](BASIC-Statement-and-Function-Types)
+**TYPE:** BASIC Command
 
 **FORMAT:** LIST [[_first_line_]
 
@@ -41,11 +41,11 @@ LIST used in Program Mode:
 
 # LIST$()
 
-**TYPE:** [BASIC System Command](BASIC-Statement-and-Function-Types)
+**TYPE:** BASIC System Command
 
 ***
 
 # LLIST
 
-**TYPE:** [BASIC Command](BASIC-Statement-and-Function-Types)
+**TYPE:** BASIC Command
 

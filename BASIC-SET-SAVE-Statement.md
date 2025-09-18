@@ -1,6 +1,6 @@
 # SET SAVE
 
-**TYPE:** [_plusBASIC_ system statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ system statement_
 
 ***
 

@@ -1,6 +1,6 @@
 # LOAD PALETTE
 
-**TYPE:** [_plusBASIC_ disk statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ disk statement
 
 ***
 

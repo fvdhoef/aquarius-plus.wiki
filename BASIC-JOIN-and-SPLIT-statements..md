@@ -1,6 +1,6 @@
 # JOIN
 
-**TYPE:** [_plusBASIC_ string statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ string statement
 
 **FORMAT:** JOIN \* _string_array_ INTO _string_variable_ DEL _delimiter_
 
@@ -9,7 +9,7 @@
 *** 
 # SPLIT
 
-**TYPE:** [_plusBASIC_ string statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ string statement
 
 **FORMAT:** SPLIT string$ INTO *array$ DEL delimiter
 

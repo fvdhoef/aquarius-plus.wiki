@@ -1,6 +1,6 @@
 # PAUSE
 
-**TYPE:** [_plusBASIC_ system statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ system statement_
 
 ***
 
@@ -45,7 +45,7 @@ PAUSE 60
 
 # PAUSE UNTIL
 
-**TYPE:** [_plusBASIC v0.24h_ system statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC v0.24h_ system statement
 
 **FORMAT:** PAUSE UNTIL _condition_
 

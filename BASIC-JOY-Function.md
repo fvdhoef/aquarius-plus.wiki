@@ -1,6 +1,6 @@
 # JOY
 
-**TYPE:** _USB BASIC_ [system statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _USB BASIC_ [system statement
 
 **FORMAT:** JOY ( _stick_ )
 
@@ -50,7 +50,7 @@ _**Note:** Simultaneous multiple presses generate a combination of their individ
 
 <details><summary>Extended Hand Controller Functions</summary>
 
-**TYPE:** _plusBASIC v0.24g_ [system functions](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC v0.24g_ [system functions
 
 **FORMAT:** JOYx ( _argument_ )
 
@@ -101,7 +101,7 @@ _3_ - Compatible with both the hand controller and an Atari style joystick with 
 ***
 # JOY$
 
-**TYPE:** _plusBASIC_ [system statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ [system statement
 
 **FORMAT:** JOY$ ( _controller_ )
 
@@ -174,7 +174,7 @@ _3_ - Compatible with both the hand controller and an Atari style joystick with 
 
 <details><summary>Extended Bluetooth Controller Functions</summary>
 
-**TYPE:** _plusBASIC v0.24e_ [system functions](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC v0.24e_ [system functions
 
 **FORMAT:** JOYxx ( _argument_)
 

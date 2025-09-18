@@ -1,6 +1,6 @@
 # LOAD
 
-**TYPE:** [_USB BASIC_ disk statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _USB BASIC_ disk statement
 
 ***
 

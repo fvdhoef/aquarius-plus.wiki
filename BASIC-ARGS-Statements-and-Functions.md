@@ -1,6 +1,6 @@
 # ARGS
 
-**TYPE:** [_plusBASIC_ system pseudo-variable](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ system function
 
 **FORMAT:** ARGS
 
@@ -12,7 +12,7 @@
 
 # ARGS
 
-**TYPE:** [_plusBASIC_ system statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ system statement_t_
 
 **FORMAT:** ARGS arg { , arg ... }
 
@@ -36,7 +36,7 @@ Ok
 
 # ARGS$
 
-**TYPE:** [_plusBASIC_ system function](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ system function
 
 **FORMAT:** ARGS$(argnum)
 
@@ -48,7 +48,7 @@ Ok
 
 # GETARGS
 
-**TYPE:** [_plusBASIC_ system statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ system statement_t_
 
 **FORMAT:** GETARGS var { , var ... }
 

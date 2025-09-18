@@ -1,6 +1,6 @@
 # FILL TILEMAP
 
-**TYPE:** [_plusBASIC_ graphics statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ graphics statement
 
 ***
 **FORMAT:** FILL TILEMAP ( _startcol_ , _startrow_ ) - ( _endcol_ , _endrow_ ) TILE _tile_ ATTR _attrs_ PALETTE _palette_

@@ -1,6 +1,6 @@
 # LEFT$
 
-**TYPE:** _BASIC_ [String Function](BASIC-Statement-and-Function-Types)
+**TYPE:** _BASIC_ [String Function
 
 **FORMAT:** LEFT$(_string_,_integer_)
 
@@ -23,7 +23,7 @@ then a null string (of zero length) is returned.
 
 # MID$
 
-**TYPE:** _BASIC_ [String Function](BASIC-Statement-and-Function-Types)
+**TYPE:** _BASIC_ [String Function
 
 **FORMAT:** MID$(_string_,_numeric-1_[,_numeric-2_])
 
@@ -47,7 +47,7 @@ GOOD EVENING
 
 # RIGHT$
 
-**TYPE:** _BASIC_ [String Function](BASIC-Statement-and-Function-Types)
+**TYPE:** _BASIC_ [String Function
 
 **FORMAT:** RIGHT$(_string_,_numeric_)
 
@@ -67,7 +67,7 @@ Computer
 ***
 # TRIM$
 
-**TYPE:** plusBASIC _v0.21x_ [String Function](BASIC-Statement-and-Function-Types)
+**TYPE:** plusBASIC _v0.21x_ [String Function
 
 **FORMAT:** TRIM$ ( _string_ )
 
@@ -117,7 +117,7 @@ TRIM$("#*#abc#*#","*#")
 ***
 # TRIML$
 
-**TYPE:** plusBASIC _v0.21x_ [String Function](BASIC-Statement-and-Function-Types)
+**TYPE:** plusBASIC _v0.21x_ [String Function
 
 **FORMAT:** TRIML$ ( _string_ )
 
@@ -163,7 +163,7 @@ TRIML$("#*#abc#*#","*#")
 ***
 # TRIMR$
 
-**TYPE:** plusBASIC _v0.21x_ [String Function](BASIC-Statement-and-Function-Types)
+**TYPE:** plusBASIC _v0.21x_ [String Function
 
 **FORMAT:** TRIMR$ ( _string_ )
 
@@ -209,7 +209,7 @@ TRIMR$("#*#abc#*#","*#")
 ***
 # FILEDIR$
 
-**TYPE:** plusBASIC _v0.21i_ [String Function](BASIC-Statement-and-Function-Types)
+**TYPE:** plusBASIC _v0.21i_ [String Function
 
 **FORMAT:** FILEDIR$ ( _filespec_ )
 
@@ -244,7 +244,7 @@ FILEDIR$("a/")
 ***
 # FILEEXT$
 
-**TYPE:** plusBASIC _v0.21i_ [String Function](BASIC-Statement-and-Function-Types)
+**TYPE:** plusBASIC _v0.21i_ [String Function
 
 **FORMAT:** FILEDIR$ ( _filespec_ )
 
@@ -279,7 +279,7 @@ FILEEXT$("a/")
 ***
 # TRIMDIR$
 
-**TYPE:** plusBASIC _v0.21i_ [String Function](BASIC-Statement-and-Function-Types)
+**TYPE:** plusBASIC _v0.21i_ [String Function
 
 **FORMAT:** TRIMDIR$ ( _filespec_ )
 
@@ -314,7 +314,7 @@ TRIMDIR$("a/")
 ***
 # TRIMEXT$
 
-**TYPE:** plusBASIC _v0.21i_ [String Function](BASIC-Statement-and-Function-Types)
+**TYPE:** plusBASIC _v0.21i_ [String Function
 
 **FORMAT:** TRIMEXT$ ( _filespec_ )
 

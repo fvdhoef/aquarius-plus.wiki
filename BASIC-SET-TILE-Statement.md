@@ -1,6 +1,6 @@
 # SET TILE
 
-**TYPE:** [_plusBASIC_ graphics statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ graphics statement
 
 **FORMAT:** SET TILE _tile_ TO _tiledata_
 

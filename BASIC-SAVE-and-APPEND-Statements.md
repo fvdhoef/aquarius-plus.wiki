@@ -1,6 +1,6 @@
 # SAVE and APPEND
 
-**TYPE:** [_plusBASIC_ disk statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ disk statement
 
 ***
 
@@ -128,7 +128,7 @@ SAVE "text.arry",*G$
 
 # SAVE SCREEN
 
-**TYPE:** [_plusBASIC_ disk statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ disk statement
 
 ***
 **FORMAT:** SAVE SCREEN *filespec*

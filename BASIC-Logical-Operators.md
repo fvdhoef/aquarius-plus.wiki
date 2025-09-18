@@ -1,6 +1,6 @@
 # NOT
 
-**TYPE:** [_BASIC_ Logical Operator](BASIC-Statement-and-Function-Types)
+**TYPE:** _BASIC_ Logical Operator
 
 **FORMAT:** NOT _numeric_
 
@@ -29,7 +29,7 @@ NOTE: To find the value of NOT use the expression X=(-(X+1)). The two's compleme
 ***
 # AND
 
-**TYPE:** [_BASIC_ Logical Operator](BASIC-Statement-and-Function-Types)
+**TYPE:** _BASIC_ Logical Operator
 
 **FORMAT:** _numeric_ AND _numeric_
 
@@ -107,7 +107,7 @@ When evaluating a number for truth or falsehood, the computer assumes the number
 ***
 # OR
 
-**TYPE:** [_BASIC_ Logical Operator](BASIC-Statement-and-Function-Types)
+**TYPE:** _BASIC_ Logical Operator
 
 **FORMAT:** _operand_ OR _operand_
 

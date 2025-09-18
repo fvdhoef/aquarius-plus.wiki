@@ -1,6 +1,6 @@
 # POS
 
-**TYPE:** [BASIC Screen Integer Function](BASIC-Statement-and-Function-Types)
+**TYPE:** BASIC Screen Integer Function
 
 **FORMAT:** POS(_dummy_)
 

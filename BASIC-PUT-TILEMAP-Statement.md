@@ -1,6 +1,6 @@
 # PUT TILEMAP
 
-**TYPE:** [_plusBASIC_ graphics statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ graphics statement
 
 ***
 **FORMAT:** PUT TILEMAP ( _column_ , _row_ ) , *_arrayname_

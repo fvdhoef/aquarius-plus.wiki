@@ -1,6 +1,6 @@
 # GET TILEMAP
 
-**TYPE:** [_plusBASIC_ graphics statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ graphics statement
 
 ***
 **FORMAT:** GET TILEMAP ( _startcol_ , _startrow_ ) - ( _endcol_ , _endrow_ ) , *_arrayname_

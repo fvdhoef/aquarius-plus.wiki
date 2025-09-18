@@ -2,7 +2,7 @@ BASIC Filesystem Statements and Functions
 
 # CD
 
-**TYPE:** [_USB BASIC_ filesystem statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _USB BASIC_ filesystem statement
 
 **FORMAT:** CD
 
@@ -58,7 +58,7 @@ CD ".."
 
 # CD$
 
-**TYPE:** [_plusBASIC_ filesystem function](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ filesystem function
 
 ---
 
@@ -79,7 +79,7 @@ PRINT D$
 
 # DEL
 
-**TYPE:** _USB BASIC_ [filesystem statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _USB BASIC_ [filesystem statement
 
 **FORMAT:** DEL _path_spec_
 
@@ -90,7 +90,7 @@ PRINT D$
 
 # DIR
 
-**TYPE:** _USB BASIC_ [filesystem statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _USB BASIC_ [filesystem statement
 
 **FORMAT:** DIR
 
@@ -108,7 +108,7 @@ PRINT D$
 ***
 # MKDIR
 
-**TYPE:** [_USB BASIC_ filesystem statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _USB BASIC_ filesystem statement
 
 **FORMAT:** NKDIR _path_spec_
 

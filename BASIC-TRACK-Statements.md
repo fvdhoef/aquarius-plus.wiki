@@ -1,5 +1,5 @@
 # PLAY TRACK 
-**TYPE:** [_BASIC_ System statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _BASIC_ System statement
 ***
 
 **FORMAT:** PLAY TRACK 

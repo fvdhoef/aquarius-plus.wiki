@@ -1,6 +1,6 @@
 # COLOR
 
-**TYPE:** [_plusBASIC_ graphics statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ graphics statement
 
 **FORMAT:** COLOR _fgcolor_ , _bgcolor_
 

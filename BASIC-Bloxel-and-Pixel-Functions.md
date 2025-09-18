@@ -1,6 +1,6 @@
 # PSET
 
-**TYPE:** [_plusBASIC_ graphics statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ graphics statement
 
 **FORMAT:** PSET ( _x-coordinate_ , _y-coordinate_ )
 
@@ -41,7 +41,7 @@
 
 # PRESET
 
-**TYPE:** [_plusBASIC_ graphics statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ graphics statement
 
 **FORMAT:** PRESET ( _x-coordinate_ , _y-coordinate_ )
 
@@ -51,7 +51,7 @@
 
 # POINT
 
-**TYPE:** [_plusBASIC_ graphics function](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ graphics function
 
 **FORMAT:** POINT ( _x-coordinate_ , _y-coordinate_ )
 
@@ -64,12 +64,12 @@
 
 # POSX
 
-**TYPE:** [_plusBASIC_ graphics function](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ graphics function
 
 **FORMAT:** POSX
 
 # POSY
 
-**TYPE:** [_plusBASIC_ graphics function](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ graphics function
 
 **FORMAT:** POSY

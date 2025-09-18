@@ -1,6 +1,6 @@
 # POKE SCREEN
 
-**TYPE:** [_plusBASIC_ graphics statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ graphics statement
 
 ---
 
@@ -23,7 +23,7 @@
 
 # POKE COLOR
 
-**TYPE:** [_plusBASIC_ graphics statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ graphics statement
 
 ---
 

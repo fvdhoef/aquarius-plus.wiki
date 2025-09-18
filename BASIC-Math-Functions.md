@@ -1,6 +1,6 @@
 # ABS
 
-**TYPE:** [_BASIC_ Numeric Function](BASIC-Statement-and-Function-Types)
+**TYPE:** _BASIC_ Numeric Function
 
 **FORMAT:** ABS(_number_)
 
@@ -31,7 +31,7 @@ PRINT Y
 ***
 # ATN
 
-**TYPE:** [_Extended BASIC_ Floating-Point Function](BASIC-Statement-and-Function-Types)
+**TYPE:** _Extended BASIC_ Floating-Point Function
 
 **FORMAT:** ATN(_number_)
 
@@ -50,7 +50,7 @@ PRINT ATN(1)
 ***
 # COS
 
-**TYPE:** [_BASIC_ Floating-Point Function](BASIC-Statement-and-Function-Types)
+**TYPE:** _BASIC_ Floating-Point Function
 
 **FORMAT:** COS(_number_)
 
@@ -71,7 +71,7 @@ where the number is an angle in radians.
 ***
 # EXP
 
-**TYPE:** [_BASIC_ Floating-Point Function](BASIC-Statement-and-Function-Types)
+**TYPE:** _BASIC_ Floating-Point Function
 
 **FORMAT:** EXP(_number_)
 
@@ -94,7 +94,7 @@ than approximately 87.33655 cause an [Overflow Error](plusBASIC-Error-Messages) 
 ***
 # INT
 
-**TYPE:** [_BASIC_ Integer Function](BASIC-Statement-and-Function-Types)
+**TYPE:** _BASIC_ Integer Function
 
 **FORMAT:** INT(_numeric_)
 
@@ -118,7 +118,7 @@ A = INT(A+.5)`
 ***
 # LOG
 
-**TYPE:** [_BASIC_ Floating-Point Function](BASIC-Statement-and-Function-Types)
+**TYPE:** _BASIC_ Floating-Point Function
 
 **FORMAT:** LOG(_numeric_)
 
@@ -145,7 +145,7 @@ error message [?ILLEGAL QUANTITY](plusBASIC-Error-Messages) will occur.
 
 # RND
 
-**TYPE:** [BASIC Floating-Point Function](BASIC-Statement-and-Function-Types)
+**TYPE:** BASIC Floating-Point Function
 
 **FORMAT:** RND(_numeric_)
 
@@ -186,7 +186,7 @@ Random numbers between upper (U) and lower (L) limits:
 
 # SGN
 
-**TYPE:** [_BASIC_ Integer Function](BASIC-Statement-and-Function-Types)
+**TYPE:** _BASIC_ Integer Function
 
 **FORMAT:** SGN(_numeric_)
 
@@ -205,7 +205,7 @@ Jump to 100 if DV=negative, 200 if DV=0, 300 if DV=positive:
 
 # SIN
 
-**TYPE:** [_BASIC_ Floating-Point Function](BASIC-Statement-and-Function-Types)
+**TYPE:** _BASIC_ Floating-Point Function
 
 **FORMAT:** SIN(_numeric_)
 
@@ -225,7 +225,7 @@ SIN gives you the [sine](https://en.wikipedia.org/wiki/Sine_and_cosine) of the _
 
 # SQR
 
-**TYPE:** [_BASIC_ Floating-Point Function](BASIC-Statement-and-Function-Types)
+**TYPE:** _BASIC_ Floating-Point Function
 
 **FORMAT:** SQR(_numeric_)
 
@@ -251,7 +251,7 @@ READY
 
 # TAN
 
-**TYPE:** [BASIC Floating-Point Function](BASIC-Statement-and-Function-Types)
+**TYPE:** BASIC Floating-Point Function
 
 **FORMAT:** TAN(_numeric_)
 

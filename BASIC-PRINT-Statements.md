@@ -1,6 +1,6 @@
 # PRINT
 
-**TYPE:** [_BASIC_ I/O Statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _BASIC_ I/O Statement
 
 **FORMAT:** PRINT [_variable_][_,_/_;_ _variable_]...
 
@@ -61,7 +61,7 @@ _EXAMPLES of PRINT Statement:_
 
 # LPRINT
 
-**TYPE:** [_BASIC_ I/O Statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _BASIC_ I/O Statement
 
 **FORMAT:** LPRINT [_variable_][_,/;_ _variable_]...
 

@@ -1,6 +1,6 @@
 # COPY
 
-**TYPE:** [_BASIC_ I/O Statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _BASIC_ I/O Statement
 ***
 **FORMAT:** COPY
 
@@ -17,7 +17,7 @@
 ***
 # LOAD SCREEN
 
-**TYPE:** [_plusBASIC v0.22o_ disk statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC v0.22o_ disk statement
 
 **FORMAT:** LOAD SCREEN *filespec*
 
@@ -29,7 +29,7 @@
 ***
 # SAVE SCREEN
 
-**TYPE:** [_plusBASIC v0.22o_ disk statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC v0.22o_ disk statement
 
 **FORMAT:** LOAD SCREEN *filespec*
 

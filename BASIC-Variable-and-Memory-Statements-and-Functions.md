@@ -1,6 +1,6 @@
 # CLEAR
 
-**TYPE:** [BASIC memory statement](BASIC-Statement-and-Function-Types)
+**TYPE:** BASIC memory statement
 
 ***
 
@@ -28,7 +28,7 @@
 ***
 _plusBASIC v0.22v enhancement_
 
-**TYPE:** [plusBASIC system statement](BASIC-Statement-and-Function-Types)
+**TYPE:** plusBASIC system statement
 
 **FORMAT:** CLEAR _array_list_
 
@@ -40,7 +40,7 @@ _plusBASIC v0.22v enhancement_
 ***
 # COMPARE
 
-**TYPE:** [_plusBASIC_ relational function](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ relational function
 
 ***
 **FORMAT:** COMPARE ( * _array1_, * _array2_ )
@@ -99,7 +99,7 @@ PRINT COMPARE(*A,*B)
 ***
 # COPY
 
-**TYPE:** [_plusBASIC_ Memory Statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ Memory Statement
 
 **FORMAT:** COPY _source_ , _length_ TO _destination_
 
@@ -154,7 +154,7 @@ PRINT COMPARE(*A,*B)
 
 # LEN
 
-**TYPE:** _BASIC_ [Variable Function](BASIC-Statement-and-Function-Types)
+**TYPE:** _BASIC_ [Variable Function
 
 **FORMAT:** LEN ( _string_ )
 

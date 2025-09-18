@@ -1,6 +1,6 @@
 # TAB
 
-**TYPE:** [_BASIC_ String Function](BASIC-Statement-and-Function-Types)
+**TYPE:** _BASIC_ String Function
 
 **FORMAT:** TAB(_numeric_)
 

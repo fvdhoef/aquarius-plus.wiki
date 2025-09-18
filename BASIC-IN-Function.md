@@ -2,7 +2,7 @@
 
 # IN
 
-**TYPE:** [_USB BASIC_ system function](BASIC-Statement-and-Function-Types)
+**TYPE:** _USB BASIC_ system function
 
 ***
 

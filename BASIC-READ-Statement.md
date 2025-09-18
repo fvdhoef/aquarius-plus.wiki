@@ -1,6 +1,6 @@
 # READ
 
-**TYPE:** [_BASIC_ I/O Statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _BASIC_ I/O Statement
 
 **FORMAT:** READ _variable_[,_variable_]...
 

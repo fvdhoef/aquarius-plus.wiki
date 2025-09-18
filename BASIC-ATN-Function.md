@@ -1,6 +1,6 @@
 # ATN
 
-**TYPE:** [_BASIC_ arithmetic function](BASIC-Statement-and-Function-Types)
+**TYPE:** _BASIC_ arithmetic function
 
 ***
 

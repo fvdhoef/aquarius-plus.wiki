@@ -1,6 +1,6 @@
 # LOCATE
 
-**TYPE:** [_Extended BASIC_ screen statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _Extended BASIC_ screen statement
 
 **FORMAT:** LOCATE _column_ , _row_
 
@@ -30,7 +30,7 @@ CLS:LOCATE 19,11:PRINT"&"
 
 # CURSOROFFSET
 
-**TYPE:** [_plusBASIC v0.26_ screen function](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC v0.26_ screen function
 
 **FORMAT:** CURSOROFFSET
 
@@ -54,7 +54,7 @@ LOCATE 7,9:PRINT CURSOR OFFSET
 ***
 # CURSORX
 
-**TYPE:** [_plusBASIC screen function](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC screen function
 
 **FORMAT:** CURSORX
 
@@ -77,7 +77,7 @@ LOCATE 9,11:PRINT CURSORX
 ***
 # CURSORY
 
-**TYPE:** [_plusBASIC v0.26_ screen function](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC v0.26_ screen function
 
 **FORMAT:** CURSORY
 
@@ -101,7 +101,7 @@ LOCATE 5,13:PRINT CURSORY
 ***
 # POS
 
-**TYPE:** [_BASIC_ function](BASIC-Statement-and-Function-Types)
+**TYPE:** _BASIC_ function
 
 **FORMAT:** POS(_arg_)
 
@@ -126,7 +126,7 @@ PRINT "abc";POS(0)
 ***
 # CLEAR CURSOR
 
-**TYPE:** [_plusBASIC_ screen function](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ screen function
 
 ***
 **FORMAT:** CLEAR CURSOR
@@ -147,7 +147,7 @@ CLEAR CURSOR:POKE SCREEN 41,"Foo":PAUSE
 
 # SET CURSOR
 
-**TYPE:** [_plusBASIC_ screen function](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ screen function
 
 ***
 **FORMAT:** SET CURSOR _state_

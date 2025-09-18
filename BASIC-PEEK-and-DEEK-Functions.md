@@ -1,6 +1,6 @@
 # PEEK
 
-**TYPE:** [_BASIC_ System Function](BASIC-Statement-and-Function-Types)
+**TYPE:** _BASIC_ System Function
 
 **FORMAT:** PEEK ( _address_ )
 
@@ -33,7 +33,7 @@ See Also :
 ---
 
 # PEEK$
-**TYPE:** [_plusBASIC_ System Function](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ system function
 
 **FORMAT:** PEEK$ ( _address_ , _length_ )
 
@@ -60,7 +60,7 @@ See Also :
 ---
 
 # DEEK
-**TYPE:** [_plusBASIC_ System Function](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ system function
 
 **FORMAT:** DEEK ( _address_ )
 
@@ -86,7 +86,7 @@ Action: Same as above, but reads a two-byte (16-bits) binary value from a given 
 
 # PEEKSCREEN
 
-**TYPE:** [_plusBASIC_ System Function](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ system function
 
 **FORMAT:** PEEKSCREEN ( _offset_ )
 
@@ -94,13 +94,13 @@ Action: Same as above, but reads a two-byte (16-bits) binary value from a given 
 
 # PEEKSCREEN$
 
-**TYPE:** [_plusBASIC_ System Function](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ system function
 
 **FORMAT:** PEEKSCREEN$ ( _offset_ , _length )
 
 # PEEKCOLOR
 
-**TYPE:** [_plusBASIC_ System Function](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ system function
 
 **FORMAT:** PEEKCOLOR ( _offset_ )
 
@@ -108,7 +108,7 @@ Action: Same as above, but reads a two-byte (16-bits) binary value from a given 
 
 # PEEKCOLOR$
 
-**TYPE:** [_plusBASIC_ System Function](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ system function
 
 **FORMAT:** PEEKCOLOR$ ( _offset_ , _length )
 

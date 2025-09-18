@@ -7,7 +7,7 @@ As the native development environment for the **Aquarius<sup>+</sup>**, **plusBA
 * [plusBASIC QuickRef](plusBASIC-Quick-Reference) (Auto-Generated)
 * [plusBASIC Programmer's Reference Guide](plusBASIC-Programmer's-Reference-Guide)
 * [plusBASIC Tutorials](plusBASIC-Tutorials)
-* [plusBASIC Statement and Function Types](BASIC-Statement-and-Function-Types)
+* [plusBASIC Statement and Function Types
 * [plusBASIC Error Messages](plusBASIC-Error-Messages)
 * [plusBASIC Glossary of Terms](plusBASIC-Glossary-of-Terms)
 * [plusBASIC Optimization Examples](plusBASIC-Optimization-Examples)

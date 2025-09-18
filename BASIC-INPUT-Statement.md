@@ -1,6 +1,6 @@
 # INPUT
 
-**TYPE:** [_BASIC_ I/O Statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _BASIC_ I/O Statement
 
 **FORMAT:** INPUT ["\<prompt\>";] _variable list_
 

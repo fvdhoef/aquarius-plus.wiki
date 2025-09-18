@@ -1,6 +1,6 @@
 # DEF ATTRLIST
 
-**TYPE:** [_plusBASIC_ string statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ string statement
 
 **FORMAT:** DEF ATTRLIST _var$_ = _attribute_list_
 
@@ -43,7 +43,7 @@ DEF ATTRLIST A$ = "PH", "PV", "PD",
 ***
 # DEF BYTELIST
 
-**TYPE:** [_plusBASIC_ string statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ string statement
 
 **FORMAT:** DEF BYTELIST _var$_ = _byte_list_
 
@@ -55,7 +55,7 @@ DEF ATTRLIST A$ = "PH", "PV", "PD",
 ***
 # DEF INTLIST
 
-**TYPE:** [_plusBASIC_ string statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ string statement
 
 **FORMAT:** DEF INTLIST _var$_ = _integer_list_
 
@@ -67,7 +67,7 @@ DEF ATTRLIST A$ = "PH", "PV", "PD",
 ***
 # DEF PALETTELIST
 
-**TYPE:** [_plusBASIC_ graphics statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ graphics statement
 
 **FORMAT:** DEF PALETTELIST _var$_ = _palette_list_
 
@@ -86,7 +86,7 @@ DEF ATTRLIST A$ = "PH", "PV", "PD",
 ***
 # DEF TILELIST
 
-**TYPE:** [_plusBASIC_ string statement](BASIC-Statement-and-Function-Types)
+**TYPE:** _plusBASIC_ string statement
 
 **FORMAT:** DEF TILELIST _var$_ = _tile_list_
 

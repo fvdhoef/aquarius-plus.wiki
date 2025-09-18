@@ -1,6 +1,6 @@
 # DEF INTLIST
 
-**TYPE:** _plusBASIC_ system statement
+**TYPE:** _plusBASIC_ system statement_t
 
 ***
 
