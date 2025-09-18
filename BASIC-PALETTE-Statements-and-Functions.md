@@ -25,7 +25,7 @@ _**ToDo:** Add RGB(string), RGB$(string), RGBDEC$(), RGBHEX$() and plusBASIC ver
 **FORMAT:** LOAD PALETTE *palette* , *filespec*
 
 **Action:** Loads palette definition from a file and writes it to the specified palette.
- - *palette* is the palette number to be loaded (see [SET PALETTE](BASIC-SET-PALETTE-Statement)).
+ - *palette* is the palette number to be loaded (see [SET PALETTE](#SET-PALETTE)).
  - *filespec* is a string expression containing an optional path and the full file name.
  - If the file is 32 bytes long, it is assumed to be a binary palette definition as returned by `GET_PALLETE$()`.
  - If the file is 64 bytes long. it is assumed to be hexadecimal representation of a binary palette definition.
