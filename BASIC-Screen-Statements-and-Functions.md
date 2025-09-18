@@ -130,7 +130,7 @@ Sets the border character to the at sign and colors to black on white.
 **Action:** Resets the text screen border character and colors.
   - The border character is set to space.
   - The border colors are set to the current default colors.
-    - See **[SET COLOR](BASIC-Screen-Statements-and-Functions#set-color)** for details.
+    - See **[SET COLOR](BASIC-Screen-Statements-and-Functions#SET-COLOR)** for details.
   - If the border offset has not been remapped, **CLS** will also reset the border.
   - **PRINT CHR$(11)** always resets the border.
 
