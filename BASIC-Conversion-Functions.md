@@ -161,13 +161,17 @@ _number_ may be in the range -255 to 255.
 PRINT DEC("fffff")
 ```
 > Returns `Overflow error` because all five characters at the beginning of the string are valid hexadecimal digits (`#FFFFF`), but their value exceeds 65535.
-***
 
+***
+# FLOAT
+
+***
+# FLOAT$
+
+***
 # HEX$
 
 **TYPE:** _USB BASIC_ string function
-
-***
 
 **FORMAT:** HEX$ ( _number_ )
 
@@ -206,12 +210,9 @@ _plusBASIC enhancement_
 > Prints ` 203132 `
 
 ***
-
 # INT
 
 **TYPE:** _BASIC_ Conversion Function
-
----
 
 **FORMAT:** INT ( _string_ )
 
@@ -228,7 +229,12 @@ _plusBASIC enhancement_
   - Illegal quantity results if the length of _string_ is less than or equal to _pos_.
 
 ***
+# LONG
 
+***
+# LONG$
+
+***
 # LWR
 **TYPE:** _BASIC_ Conversion Function
 
