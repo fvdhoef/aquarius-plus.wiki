@@ -88,7 +88,7 @@ Quick Reference Guide
  - **[CLEAR CURSOR](BASIC-Text-Cursor-Statements-and-Functions#clear-cursor)** - Temporarily remove cursor from screen.
  - **CLEAR KEYS** - Clear keyboard and autotype buffers.
  - **CLOAD {{?}_filename_}|\*_array_** - Load or verify program or load array data from cassette.
- - **[CLOSE #_channel_](BASIC-File-Statements-and-Functions#close-#)** - Close file.
+ - **[CLOSE #_channel_](BASIC-File-Statements-and-Functions#close)** - Close file.
  - **[CLS {_fgcolor_,_bgcolor_}](BASIC-Screen-Statements-and-Functions#cls)** - Clear the text screen.
  - **[CLS COLOR {_fgcolor_,_bgcolor_}](BASIC-Screen-Statements-and-Functions#cls-color)** - Fill Color RAM with current or specified foreground and background colors.
  - **[COLOR _fgcolor_{,_bgcolor_}](BASIC-Bitmap-Statements-and-Functions#color)** - Set or get bitmap default color(s).
@@ -292,7 +292,7 @@ Quick Reference Guide
  - **[PUT TILEMAP (_x_,y_),\*_array_|^_strvar_](BASIC-PUT-TILEMAP-Statement#put-tilemap)** - Copy clip from array or string variable to tilemap.
  - **[READ _var_{,...}](BASIC-READ-Statement#read)** - Read values from DATA statements into variables.
  - **[READ \*_array_{,...}](BASIC-READ-Statement#read)** - Read values from DATA statements into an array.
- - **[READ #_channel_,^_strvar_,_length_)](BASIC-File-Statements-and-Functions#read-#)** - Read string from open file.
+ - **[READ #_channel_,^_strvar_,_length_)](BASIC-File-Statements-and-Functions#read)** - Read string from open file.
  - **[REM _text_](BASIC-REM-Statement#rem)** - Denotes comment.
  - **RENAME _filespec_ TO _filespec_** - Rename file or directory
  - **RESUME _lineref_** - Clear error condition and continues program execution at specified line
@@ -414,5 +414,5 @@ Quick Reference Guide
  - **[WAIT _port_,_xor_mask_{,_and_mask_}](BASIC-System-Statements-and-Functions#wait)** - Pause until specifie bit pattern received from IO port.
  - **[WORD(_string_{,_offset_})](BASIC-Conversion-Functions#word)** - Convert two consecutive bytes in string to unsigned integer.
  - **[WORD$(_integer_)](BASIC-Conversion-Functions#word-1)** - Convert integer to unsigned two byte binary string.
- - **[WRITE #_channel_,^_strvar_](BASIC-File-Statements-and-Functions#write-#)** - Write string to open file.
+ - **[WRITE #_channel_,^_strvar_](BASIC-File-Statements-and-Functions#write)** - Write string to open file.
  - **WRITE KEYS _string_** - Write string to auto-type buffer.
