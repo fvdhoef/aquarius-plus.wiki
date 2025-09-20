@@ -1,4 +1,4 @@
-## LOAD TILEMAP
+# LOAD TILEMAP
 **FORMAT:** LOAD TILEMAP *filespec*
 
 **Action:** Loads tilemap file into Video RAM.
@@ -7,7 +7,7 @@
  - `Bad file error` results if the file is not a valid tilemap file.
  - `File not found error ` results if the file does not exist.
 
-## LOAD TILESET
+# LOAD TILESET
 _**Note:** Tile definitions can also be loaded from a string array file (See **SET TILE**)_
 
 **FORMAT:** LOAD TILESET *filespec*
@@ -31,13 +31,13 @@ _**Note:** Tile definitions can also be loaded from a string array file (See **S
     - _1bpp bitmap mode: 288
     - _4bpp bitmap mode: 500
 
-## SAVE TILEMAP
+# SAVE TILEMAP
 **FORMAT:** SAVE TILEMAP *filespec*
 
 **Action:** Saves tilemap from Video RAM to file.
   - The entire tilemap is saved into a _standard format_ tilemap file.
 
-## SAVE TILESET
+# SAVE TILESET
 **FORMAT:** SAVE TILESET *filespec* , _index_ , _count_
 
 **Action:** Saves contiguous set of tile definitions from Video RAM to file.
