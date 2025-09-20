@@ -1,4 +1,4 @@
-## LOAD BITMAP
+# LOAD BITMAP
 
 **FORMAT:** LOAD BITMAP *filespec*
 
@@ -8,7 +8,7 @@
  - Error 49, `Bad file` results if the file is not a valid bitmap file.
  - Error 50, `File not found` results if the file does not exist.
 
-## LOAD COLORMAP
+# LOAD COLORMAP
 
 **FORMAT:** LOAD COLORMAP *filespec*
 
@@ -18,7 +18,7 @@
  - Error 49, `Bad file` results if the file is not a valid color map file.
  - Error 50, `File not found` results if the file does not exist.
 
-## SAVE BITMAP
+# SAVE BITMAP
 
 **FORMAT:** SAVE BITMAP *filespec*
 
@@ -26,7 +26,7 @@
  - The bitmap is saved in 1bpp or 4bpp _Standard_ format.
    - See [Bitmap File Formats](Resource-Graphics#bitmap-file-format).
 
-## SAVE COLORMAP
+# SAVE COLORMAP
 
 **FORMAT:** SAVE COLORMAP *filespec*
 
