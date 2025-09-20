@@ -65,22 +65,3 @@ DEF ATTRLIST A$ = "PH", "PV", "PD",
   - Numbers less than 0 are treated as twos-complement, resulting in binary value of 65536 + number.
 
 ***
-# DEF PALETTELIST
-
-**TYPE:** _plusBASIC_ graphics statement
-
-**FORMAT:** DEF PALETTELIST _var$_ = _palette_list_
-
-**Action:** Creates a color palette list.
- - _var$_ is a simple string variable which will contain the list.
- - palette_list is a comma-separated list of palette numbers.
-     - _[Illegal Quantity error](plusBASIC-Error-Messages)_ results if the palette number is not in the range `0` through `3`.
-
-<details><summary>Example</summary>
-
- DEF PALETTELIST C$ = 2,2,3 `
-> Creates a color palette list consisting of palette numbers 2, 2, and 3. 
-
-</details>
-
-***
