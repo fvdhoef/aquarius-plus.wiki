@@ -83,7 +83,7 @@ Quick Reference Guide
  - **[CHR$(_byte_)](BASIC-Conversion-Functions#chr)** - Convert ASCII value to string.
  - **CIRCLE (_x_,_y_),_radius_{,{_color_}{,{_start_},{_end_}{,_aspect_}}}** - _Not implemented._
  - **[CLEAR {_integer_{,_address_}}](BASIC-CLEAR-Statement#clear)** - Clear all variables, optionally allocating string text space and top of BASIC RAM.
- - **[CLEAR \*_array_{,...}](BASIC-CLEAR-Statement#clear)** - Clear numeric or string array data.
+ - **[CLEAR \*_array_{,...}](BASIC-Variable-and-Memory-Statements-and-Functions#clear)** - Clear numeric or string array data.
  - **CLEAR BITMAP {_fgcolor_,_bgcolor_}** - Clear bitmap layer.
  - **[CLEAR CURSOR](BASIC-Text-Cursor-Statements-and-Functions#clear-cursor)** - Temporarily remove cursor from screen.
  - **CLEAR KEYS** - Clear keyboard and autotype buffers.
@@ -93,17 +93,17 @@ Quick Reference Guide
  - **[CLS COLOR {_fgcolor_,_bgcolor_}](BASIC-Screen-Statements-and-Functions#cls-color)** - Fill Color RAM with current or specified foreground and background colors.
  - **[COLOR _fgcolor_{,_bgcolor_}](BASIC-Bitmap-Statements-and-Functions#color)** - Set or get bitmap default color(s).
  - **[COMPARE (*_array_,*_array_)](BASIC-Variable-and-Memory-Statements-and-Functions#compare)** - Compare the binary contents of two numeric arrays.
- - **[COMPARE ({Â«!_ext_addr_Â»|Â«{@_page_,}_address_Â»,Â«!_ext_addr_Â»|Â«{@_page_,}_address_Â»,_length_)](BASIC-Variable-and-Memory-Statements-and-Functions#compare)** - Compare two blocks of memory.
+ - **[COMPARE ({«!_ext_addr_»|«{@_page_,}_address_»,«!_ext_addr_»|«{@_page_,}_address_»,_length_)](BASIC-Variable-and-Memory-Statements-and-Functions#compare)** - Compare two blocks of memory.
  - **COMPARE (_filespec_,_filespec_)** - _Not implemented._
  - **[CONT](BASIC-Flow-Control-Statements#cont)** - Resume program execution after STOP, Ctrl-C/Escape, or error.
  - **[COPY](BASIC-Screen-IO-Statements-and-Functions#copy)** - Copy text screen to serial printer.
  - **[COPY \*_array_ TO \*array](BASIC-Variable-and-Memory-Statements-and-Functions#copy)** - Copy contents of one numeric array to another.
- - **[COPY \*_array_ TO Â«!_ext_addr_Â»|Â«{@_page_,}_address_Â» {FAST}](BASIC-Variable-and-Memory-Statements-and-Functions#copy)** - Copy numeric array contents to memory.
- - **[COPY Â«!_ext_addr_Â»|Â«{@_page_,}_address_Â»,_length_ TO Â«!_ext_addr_Â»|Â«{@_page_,}_address_Â» {FAST}](BASIC-Variable-and-Memory-Statements-and-Functions#copy)** - Copy bytes from one section of memory to another.
- - **COPY Â«!_ext_addr_Â»|Â«{@_page_,}_address_Â»{,_length(=_} TO \*_array_** - Copy memory to array contents.
- - **COPY Â«!_ext_addr_Â»|Â«@_page_,_address_Â» TO SCREEN {CHR|ATTR}** - Copy paged memory to screen.
- - **[COPY FILE _filespec_ TO _filespec_](BASIC-Variable-and-Memory-Statements-and-Functions#copy-file)** - Copy file.
- - **COPY SCREEN {CHR|ATTR} TO Â«!_ext_addr_Â»|Â«@_page_,_address_Â» {FAST}** - Copy screen to paged memory.
+ - **[COPY \*_array_ TO «!_ext_addr_»|«{@_page_,}_address_» {FAST}](BASIC-Variable-and-Memory-Statements-and-Functions#copy)** - Copy numeric array contents to memory.
+ - **[COPY «!_ext_addr_»|«{@_page_,}_address_»,_length_ TO «!_ext_addr_»|«{@_page_,}_address_» {FAST}](BASIC-Variable-and-Memory-Statements-and-Functions#copy)** - Copy bytes from one section of memory to another.
+ - **COPY «!_ext_addr_»|«{@_page_,}_address_»{,_length(=_} TO \*_array_** - Copy memory to array contents.
+ - **COPY «!_ext_addr_»|«@_page_,_address_» TO SCREEN {CHR|ATTR}** - Copy paged memory to screen.
+ - **COPY FILE _filespec_ TO _filespec_** - Copy file.
+ - **COPY SCREEN {CHR|ATTR} TO «!_ext_addr_»|«@_page_,_address_» {FAST}** - Copy screen to paged memory.
  - **[COS(_float_)](BASIC-Math-Functions#cos)** - Return cosine of argument.
  - **CSAVE _filename_|\*_array_** - Save program or array data to cassette.
  - **[CURSOROFFSET](BASIC-Text-Cursor-Statements-and-Functions#cursoroffset)** - Return text screen relative address at cursor location.
@@ -114,13 +114,13 @@ Quick Reference Guide
  - **[DATETIME$](BASIC-DATE-and-TIME-Functions#datetime)** - Return the current date and time.
  - **DEC _numvar_** - Decrement numeric variable.
  - **[DEC(_hexstring_)](BASIC-Conversion-Functions#dec)** - Convert hexadecimal string to long.
- - **[DEEK(Â«!_ext_addr_Â»|Â«@_page_,_address_Â»)](BASIC-PEEK-and-DEEK-Functions#deek)** - Read integer from memory.
+ - **[DEEK(«!_ext_addr_»|«@_page_,_address_»)](BASIC-PEEK-and-DEEK-Functions#deek)** - Read integer from memory.
  - **[DEF ATTRLIST _strvar_=_attr_,...](BASIC-Stringlist-Statements#def-attrlist)** - Create a string list of sprite and/or tile attributes.
  - **[DEF BYTELIST _strvar_=_byte_,...](BASIC-Stringlist-Statements#def-bytelist)** - Create a string list of bytes.
  - **DEF FN _var_(_var_) = _expression_** - Define user-defined function.
  - **[DEF INTLIST _strvar_=_integer_,...](BASIC-Stringlist-Statements#def-intlist)** - Create a string list of integers.
- - **[DEF PALETTELIST _strvar_=_palette_,...](BASIC-Stringlist-Statements#def-palettelist)** - Create a string list of palette numbers.
- - **[DEF RGBLIST _strvar_=_r_,_g_,_b_|_rgbstr_;...](BASIC-Stringlist-Statements#def-rgblist)** - Create a string list of RGB values.
+ - **[DEF PALETTELIST _strvar_=_palette_,...](BASIC-Palette-Statements-and-Functions#def-palettelist)** - Create a string list of palette numbers.
+ - **[DEF RGBLIST _strvar_=_r_,_g_,_b_|_rgbstr_;...](BASIC-Palette-Statements-and-Functions#def-rgblist)** - Create a string list of RGB values.
  - **[DEF SPRITE _strvar_= _spritle_, _x-offset_, _y-offset_ ;...](BASIC-Sprite-Statements-and-Functions#def-sprite)** - Create a sprite definition.
  - **[DEF SPRITE _strvar_= ( _cols_, _rows_ ) , _spritle_](BASIC-Sprite-Statements-and-Functions#def-sprite)** - Create a sprite definition.
  - **[DEF SPRITE _strvar_=^_strvar_](BASIC-Sprite-Statements-and-Functions#def-sprite)** - Create a sprite definition.
@@ -133,7 +133,7 @@ Quick Reference Guide
  - **[DIM(\*_array_)](BASIC-DIM-Statement#dim)** - Return number of dimensions in array.
  - **[DIM(\*_array_,_dim_)](BASIC-DIM-Statement#dim)** - Return size of array dimension.
  - **[DIR {_dirspec_}](BASIC-Filesystem-Statements-and-Functions#dir)** - Display disk directory.
- - **[DOKE {Â«!_ext_addr_Â»|Â«@_page_,_address_Â»,_integer_{;...}](BASIC-POKE-and-DOKE-Statements#doke)** - Write one or more integers to memory.
+ - **[DOKE {«!_ext_addr_»|«@_page_,_address_»,_integer_{;...}](BASIC-POKE-and-DOKE-Statements#doke)** - Write one or more integers to memory.
  - **DRAW _command_string_** - _Not implemented._
  - **DRAW TEXT (_col_,_row)_),_string_** - _Not implemented._
  - **DUMP VARS "_filespec_"** - Dump system and BASIC variables to YAML file.
@@ -213,7 +213,7 @@ Quick Reference Guide
  - **[LIST$(_lineno_|NEXT)](BASIC-LIST-Statements-and-Functions#list-1)** - Detokenize program line.
  - **[LLIST {_lineref_}](BASIC-LIST-Statements-and-Functions#llist)** - Outputs program lines to printer starting at beginning of program or specified line.
  - **[LOAD _filespec_](BASIC-LOAD-Statement#load)** - Load BASIC program into memory.
- - **[LOAD _filespec_,Â«!_ext_addr_Â»|Â«{@_page_,}_address_Â»](BASIC-LOAD-Statement#load)** - Load binary file into memory.
+ - **[LOAD _filespec_,«!_ext_addr_»|«{@_page_,}_address_»](BASIC-LOAD-Statement#load)** - Load binary file into memory.
  - **[LOAD _filespec_,\*_array_](BASIC-LOAD-Statement#load)** - Load binary file data into numeric or string array.
  - **[LOAD _filespec_,\*_array_,ASC](BASIC-LOAD-Statement#load)** - Load multi-line ASCII file into string array.
  - **[LOAD _filespec_,^_string_](BASIC-LOAD-Statement#load)** - Load up to 255 characters of file into string variable.
@@ -266,16 +266,16 @@ Quick Reference Guide
  - **[PAUSE _jiffies_](BASIC-PAUSE-Statement#pause)** - Pauses program execution for the specified amount of time.
  - **[PAUSE UNTIL _expression_](BASIC-PAUSE-Statement#pause-until)** - Pauses program execution until _expression_ evaluates to true.
  - **[PAUSE TRACK](BASIC-TRACK-Statements#pause-track)** - Pause currently playing track.
- - **[PEEK(Â«!_ext_addr_Â»|Â«{@_page_,}_address_Â»)](BASIC-PEEK-and-DEEK-Functions#peek)** - Read byte from memory.
- - **[PEEK$(Â«!_ext_addr_Â»|Â«{@_page_,}_address_Â»,_length_)](BASIC-PEEK-and-DEEK-Functions#peek-1)** - Read string from memory.
+ - **[PEEK(«!_ext_addr_»|«{@_page_,}_address_»)](BASIC-PEEK-and-DEEK-Functions#peek)** - Read byte from memory.
+ - **[PEEK$(«!_ext_addr_»|«{@_page_,}_address_»,_length_)](BASIC-PEEK-and-DEEK-Functions#peek-1)** - Read string from memory.
  - **[PEEKCOLOR(_address_)](BASIC-PEEK-and-DEEK-Functions#peekcolor)** - Read byte from color RAM.
  - **[PEEKCOLOR$(_address_,_length_)](BASIC-PEEK-and-DEEK-Functions#peekcolor-1)** - Read string from color RAM.
  - **[PEEKSCREEN(_address_)](BASIC-PEEK-and-DEEK-Functions#peekscreen)** - Read byte from screen RAM.
  - **[PEEKSCREEN$(_address_,_length_)](BASIC-PEEK-and-DEEK-Functions#peekscreen-1)** - Read string from screen RAM.
- - **[PLAY SAMPLE Â«!_ext_addr_Â»|Â«@_page_,_address_Â»](BASIC-PLAY-SAMPLE-Statement#play-sample)** - Play digital sample from previously loaded file.
+ - **[PLAY SAMPLE «!_ext_addr_»|«@_page_,_address_»](BASIC-PLAY-SAMPLE-Statement#play-sample)** - Play digital sample from previously loaded file.
  - **[PLAY TRACK \{_filespec_}](BASIC-TRACK-Statements#play-track)** - Play specified or previously loaded tracker file.
  - **[POINT(_x_,_y_)](BASIC-Bloxel-and-Pixel-Functions#point)** - Return status of bloxel or pixel.
- - **[POKE Â«!_ext_addr_Â»|Â«{@_page_,}_address_Â»,_byte_|_string_{;..}.](BASIC-POKE-and-DOKE-Statements#poke)** - Write bytes and/or strings to memory.
+ - **[POKE «!_ext_addr_»|«{@_page_,}_address_»,_byte_|_string_{;..}.](BASIC-POKE-and-DOKE-Statements#poke)** - Write bytes and/or strings to memory.
  - **[POKE COLOR _address_,_byte_|_string_{;...}](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements#poke-color)** - Write bytes and/or strings to color RAM.
  - **[POKE SCREEN _address_,_byte_|_string_{;...}](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements#poke-screen)** - Write bytes and/or strings to screen RAM.
  - **[POS(_expression__)](BASIC-Text-Cursor-Statements-and-Functions#pos)** - Return cursor position in current line.

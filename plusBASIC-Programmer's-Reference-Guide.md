@@ -10,7 +10,7 @@
  - **[Arithmetic Operators](BASIC-Expressions-and-Operators#arithmetic-operators)** - `+` `-` `*` `/` `MOD` `^` 
  - **[Relational Operators](BASIC-Expressions-and-Operators#relational-operators)** - `=` `<>` `<` `>` `<=` `>=` 
  - **[Logical Operators](BASIC-Expressions-and-Operators#logical-operators)** - `NOT` `OR` `AND` `XOR`
- - **[String Operators](BASIC-Expressions-and-Operators#string-operations)** - `+` `%`  
+ - **[String Operators](BASIC-Expressions-and-Operators#string-operators)** - `+` `%`  
 
 ## plusBASIC Statements and Functions
 
@@ -61,11 +61,11 @@ _**Note:**  This is a work in progress.  Please mind the dust while we flesh out
  - **[SAVE and APPEND](BASIC-SAVE-and-APPEND-Statements)** - Save program or data or append data to file.
 
 ### Palette Statements and Functions
- - **[DEF RGBLIST](BASIC-PALETTE-Statements-and-Functions#def-rgblist)** - Define a binary string list of RGB values.
- - **[LOAD PALETTE](BASIC-PALETTE-Statements-and-Functions#load-palette) and [SAVE PALETTE](BASIC-PALETTE-Statements-and-Functions#save-palette)** - Load or save palette from or to file. 
- - **[SET PALETTE](BASIC-PALETTE-Statements-and-Functions#set-palette) and [RESET PALETTE](BASIC-PALETTE-Statements-and-Functions#reset-palette)** - Set  or reset palette RGB values.
- - **[GETPALETTE()](BASIC-PALETTE-Statements-and-Functions#set-palette)** - Return palette RGB values.
- - **[RGB()](BASIC-PALETTE-Statements-and-Functions#rgb) and [RGB$()](BASIC-PALETTE-Statements-and-Functions#rgb-1)** - Convert an RGB triplet oy string an integer RGB value.
+ - **[DEF RGBLIST](BASIC-Palette-Statements-and-Functions#def-rgblist)** - Define a binary string list of RGB values.
+ - **[LOAD PALETTE](BASIC-Palette-Statements-and-Functions#load-palette) and [SAVE PALETTE](BASIC-Palette-Statements-and-Functions#save-palette)** - Load or save palette from or to file. 
+ - **[SET PALETTE](BASIC-Palette-Statements-and-Functions#set-palette) and [RESET PALETTE](BASIC-Palette-Statements-and-Functions#reset-palette)** - Set  or reset palette RGB values.
+ - **[GETPALETTE()](BASIC-Palette-Statements-and-Functions#set-palette)** - Return palette RGB values.
+ - **[RGB()](BASIC-Palette-Statements-and-Functions#rgb) and [RGB$()](BASIC-Palette-Statements-and-Functions#rgb-1)** - Convert an RGB triplet oy string an integer RGB value.
  - **RGBDEC$() and RGBHEX$()** - Convert an integer RGB value to a string of decimal or hexadecimal red, green, and blue values.
 
 ### Text Screen Statements and Functions
