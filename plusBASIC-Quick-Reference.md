@@ -82,7 +82,7 @@ Quick Reference Guide
  - **[CD$](BASIC-Filesystem-Statements-and-Functions#cd-1)** - Return current path.
  - **[CHR$(_byte_)](BASIC-Conversion-Functions#chr)** - Convert ASCII value to string.
  - **CIRCLE (_x_,_y_),_radius_{,{_color_}{,{_start_},{_end_}{,_aspect_}}}** - _Not implemented._
- - **[CLEAR {_integer_{,_address_}}](BASIC-CLEAR-Statement#clear)** - Clear all variables, optionally allocating string text space and top of BASIC RAM.
+ - **[CLEAR {_integer_{,_address_}}](BASIC-Variable-and-Memory-Statements-and-Functions#clear)** - Clear all variables, optionally allocating string text space and top of BASIC RAM.
  - **[CLEAR \*_array_{,...}](BASIC-Variable-and-Memory-Statements-and-Functions#clear)** - Clear numeric or string array data.
  - **CLEAR BITMAP {_fgcolor_,_bgcolor_}** - Clear bitmap layer.
  - **[CLEAR CURSOR](BASIC-Text-Cursor-Statements-and-Functions#clear-cursor)** - Temporarily remove cursor from screen.
@@ -115,16 +115,16 @@ Quick Reference Guide
  - **DEC _numvar_** - Decrement numeric variable.
  - **[DEC(_hexstring_)](BASIC-Conversion-Functions#dec)** - Convert hexadecimal string to long.
  - **[DEEK(«!_ext_addr_»|«@_page_,_address_»)](BASIC-PEEK-and-DEEK-Functions#deek)** - Read integer from memory.
- - **[DEF ATTRLIST _strvar_=_attr_,...](BASIC-Stringlist-Statements#def-attrlist)** - Create a string list of sprite and/or tile attributes.
+ - **[DEF ATTRLIST _strvar_=_attr_,...](BASIC-Sprite-Statements-and-Functions#def-attrlist)** - Create a string list of sprite and/or tile attributes.
  - **[DEF BYTELIST _strvar_=_byte_,...](BASIC-Stringlist-Statements#def-bytelist)** - Create a string list of bytes.
  - **DEF FN _var_(_var_) = _expression_** - Define user-defined function.
  - **[DEF INTLIST _strvar_=_integer_,...](BASIC-Stringlist-Statements#def-intlist)** - Create a string list of integers.
- - **[DEF PALETTELIST _strvar_=_palette_,...](BASIC-Palette-Statements-and-Functions#def-palettelist)** - Create a string list of palette numbers.
+ - **[DEF PALETTELIST _strvar_=_palette_,...](BASIC-Sprite-Statements-and-Functions#def-palettelist)** - Create a string list of palette numbers.
  - **[DEF RGBLIST _strvar_=_r_,_g_,_b_|_rgbstr_;...](BASIC-Palette-Statements-and-Functions#def-rgblist)** - Create a string list of RGB values.
  - **[DEF SPRITE _strvar_= _spritle_, _x-offset_, _y-offset_ ;...](BASIC-Sprite-Statements-and-Functions#def-sprite)** - Create a sprite definition.
  - **[DEF SPRITE _strvar_= ( _cols_, _rows_ ) , _spritle_](BASIC-Sprite-Statements-and-Functions#def-sprite)** - Create a sprite definition.
  - **[DEF SPRITE _strvar_=^_strvar_](BASIC-Sprite-Statements-and-Functions#def-sprite)** - Create a sprite definition.
- - **[DEF TILELIST _strvar_=_tileno_,...](BASIC-Tile-Statements-and-Functions#def-tilelist)** - Create a string list of tile indexes.
+ - **[DEF TILELIST _strvar_=_tileno_,...](BASIC-Sprite-Statements-and-Functions#def-tilelist)** - Create a string list of tile indexes.
  - **[DEF USR=_address_](BASIC-System-Statements-and-Functions#def-usr)** - Set USR() machine language routine address.
  - **[DEF USRINT=_address_](BASIC-System-Statements-and-Functions#def-usrint)** - Set user interupt machine language routine address.
  - **[DEL _filespec_](BASIC-Filesystem-Statements-and-Functions#del)** - Delete file or directory.
