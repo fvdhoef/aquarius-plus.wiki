@@ -84,10 +84,10 @@ Get current border character or colors.
  - **[LOAD BITMAP](BASIC-BITMAP-File-Statements#load-bitmap), [LOAD COLORMAP](BASIC-BITMAP-File-Statements#load-colormap), [SAVE BITMAP](BASIC-BITMAP-File-Statements#save-bitmap), and [SAVE COLORMAP](BASIC-BITMAP-File-Statements#save-colormap)** - Load or save bitmap data.
 
 ### Sprite and Tilemap Statements and Functions
- - **[DEF ATTRLIST](BASIC-Stringlist-Statements#def-attrlist), [DEF PALETTELIST](BASIC-Stringlist-Statements#def-palletelist) and [DEF TILELIST](BASIC-Stringlist-Statements#def-tilelist)** - Create a string list of spritle/tile attributes, palette numbers, or tile indexes.
- - **[DEF SPRITE](BASIC-Sprite-Statements-and-Functions#def-sprite), [SET SPRITE](BASIC-Sprite-Statements-and-Functions#set-sprite) and [GETSPRITE$](BASIC-Sprite-Statements-and-Functions#getsprite)** - Create a sprite definition and set and return sprite properties.
  - **[SET TILE](BASIC-SET-TILE-Statement) and [GETTILE$](BASIC-GETTILE$-Function)** - Write and read tile definition to and from Video RAM.
  - **[LOAD TILESET](BASIC-Tile-File-Statements#load-tileset), and [SAVE TILESET](BASIC-Tile-File-Statements#save-tileset)** - Load or save tilemap from or to file. 
+ - **[DEF ATTRLIST](BASIC-Sprite-Statements#def-attrlist), [DEF PALETTELIST](BASIC-Sprite-Statements#def-palletelist) and [DEF TILELIST](BASIC-Sprite-Statements#def-tilelist)** - Create a string list of spritle/tile attributes, palette numbers, or tile indexes.
+ - **[DEF SPRITE](BASIC-Sprite-Statements-and-Functions#def-sprite), [SET SPRITE](BASIC-Sprite-Statements-and-Functions#set-sprite) and [GETSPRITE$](BASIC-Sprite-Statements-and-Functions#getsprite)** - Create a sprite definition and set and return sprite properties.
  - **[LOAD TILEMAP](BASIC-Tile-File-Statements#load-tilemap), and [SAVE TILEMAP](BASIC-Tile-File-Statements#save-tilemap)** - Load or save tilemap definitions from file. 
  - **[FILL TILEMAP](BASIC-FILL-TILEMAP-Statement)** - Fill tilemap with specified tile, attributes and palette.
  - **[GET TILEMAP](BASIC-GET-TILEMAP-Statement) and [PUT TILEMAP](BASIC-PUT-TILEMAP-Statement)** - Copy clip from array or string variable from and to tilemap.
