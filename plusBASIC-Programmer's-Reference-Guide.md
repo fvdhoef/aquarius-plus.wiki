@@ -7,7 +7,7 @@
 - **[Line Numbers and Labels](Line-Numbers-and-Labels)**
 
 ## plusBASIC Operators
- - **[Arithmetic Operators](BASIC-Expressions-and-Operators#arithmetic-Operators)** - `+` `-` `*` `/` `MOD` `^` 
+ - **[Arithmetic Operators](BASIC-Expressions-and-Operators#arithmetic-operators)** - `+` `-` `*` `/` `MOD` `^` 
  - **[Relational Operators](BASIC-Expressions-and-Operators#relational-operators)** - `=` `<>` `<` `>` `<=` `>=` 
  - **[Logical Operators](BASIC-Expressions-and-Operators#logical-operators)** - `NOT` `OR` `AND` `XOR`
  - **[String Operators](BASIC-Expressions-and-Operators#string-operations)** - `+` `%`  
