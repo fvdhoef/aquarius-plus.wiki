@@ -2,8 +2,6 @@
 
 **TYPE:** _BASIC_ Conversion Function
 
-***
-
 **FORMAT:** ASC ( _string_ )
 
 **Action:** Returns a number from 0 to 255 corresponding to the ASCII value of the first character in the string.
@@ -43,8 +41,6 @@ _plusBASIC v0.23h enhancement_
 
 **TYPE:** _plusBASIC_ string function
 
-***
-
 **FORMAT:** ASC$ ( _hexstring_ )
 
 **Action:** Convert hex_string to an ASCII string.
@@ -75,8 +71,6 @@ PRINT ASC$("30313233")
 # BYTE
 
 **TYPE:** _plusBASIC_ Conversion Function
-
-***
 
 **FORMAT:** BYTE ( _string_ )
 
@@ -240,7 +234,7 @@ _plusBASIC enhancement_
 
 **FORMAT:** LWR (_number_)
 
-**Action:** Returns the ASCII code of the lower case equivalent of the specified character.
+**Action:** Returns the ASCII code of the lowercase equivalent of the specified character.
 
 - _number_ is an expression evaluating to the ASCII code of the character to be converted.
 -  [Illegal Quantity error](plusBASIC-Error-Messages) results if _number_ is not in the range -256 through 255.
@@ -250,7 +244,7 @@ _plusBASIC enhancement_
 
 **FORMAT:** LWR (_string_)
 
-**Action:** Returns the ASCII code of the lower case equivalent of the first character of the specified string.
+**Action:** Returns the ASCII code of the lowercase equivalent of the first character of the specified string.
 
  - _string_ is a string expression containing the character to be converted.
  -  [Illegal Quantity error](plusBASIC-Error-Messages) results if _string_ has a length of 0.
@@ -265,7 +259,7 @@ _plusBASIC enhancement_
 
 **FORMAT:** LWR$ (_number_)
 
-**Action:** Returns a one character string containing the lower case equivalent of the specified character.
+**Action:** Returns a one character string containing the lowercase equivalent of the specified character.
 
 - _number_ is an expression evaluating to the ASCII code of the character to be converted.
 -  [Illegal Quantity error](plusBASIC-Error-Messages) results if _number_ is not in the range -256 through 255.
@@ -275,7 +269,7 @@ _plusBASIC enhancement_
 
 **FORMAT:** LWR$ (_string_)
 
-**Action:** Returns a string in which all the upper case characters or replaced with their lower case equivalents.
+**Action:** Returns a string in which all the uppercase characters or replaced with their lowercase equivalents.
 
  - _string_ is a string expression containing the string to be converted.
  - ASCII codes 65 through 90 (`A` - `Z`) are converted to 97 through 122 (`a` - `z`), respectively,
@@ -304,8 +298,51 @@ _EXAMPLES of STR$ Function:_
 15000     15000
 ```
 
-***
+# UPR
+**TYPE:** _BASIC_ Conversion Function
 
+**FORMAT:** UPR (_number_)
+
+**Action:** Returns the ASCII code of the uppercase equivalent of the specified character.
+
+- _number_ is an expression evaluating to the ASCII code of the character to be converted.
+-  [Illegal Quantity error](plusBASIC-Error-Messages) results if _number_ is not in the range -256 through 255.
+  - Values in the range -256 through -1 are evaluated as 0 through 255, respectively.
+ - ASCII codes 97 through 122 (`a` - `z`) are converted to 65 through 90 (`A` - `Z`), respectively,
+   - No other characters are changed.
+
+**FORMAT:** UPR (_string_)
+
+**Action:** Returns the ASCII code of the uppercase equivalent of the first character of the specified string.
+
+ - _string_ is a string expression containing the character to be converted.
+ -  [Illegal Quantity error](plusBASIC-Error-Messages) results if _string_ has a length of 0.
+ - ASCII codes 97 through 122 (`a` - `z`) are converted to 65 through 90 (`A` - `Z`), respectively,
+   - No other characters are changed.
+
+# UPR$
+
+**TYPE:** _BASIC_ String Function
+
+**FORMAT:** UPR$ (_number_)
+
+**Action:** Returns a one character string containing the uppercase equivalent of the specified character.
+
+- _number_ is an expression evaluating to the ASCII code of the character to be converted.
+-  [Illegal Quantity error](plusBASIC-Error-Messages) results if _number_ is not in the range -256 through 255.
+  - Values in the range -256 through -1 are evaluated as 0 through 255, respectively.
+ - ASCII codes 97 through 122 (`a` - `z`) are converted to 65 through 90 (`A` - `Z`), respectively,
+   - No other characters are changed.
+
+**FORMAT:** UPR$ (_string_)
+
+**Action:** Returns a string in which all the uppercase characters or replaced with their lowercase equivalents.
+
+ - _string_ is a string expression containing the string to be converted.
+ - ASCII codes 97 through 122 (`a` - `z`) are converted to 65 through 90 (`A` - `Z`), respectively,
+   - No other characters are changed.
+
+***
 # VAL
 
 **TYPE:** BASIC Conversion Function
