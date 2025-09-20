@@ -161,9 +161,7 @@ Quick Reference Guide
  - **[FOR _var_=_expression_ TO _expression_ {STEP _expression_]](BASIC-Flow-Control-Statements#for)** - Initiate a _FOR_ loop.
  - **FRE(_float_|_string_)** - Return amount of unused variable and array or string space (after forcing garage collection).
  - **GET ARGS _var_{,...}** - Read arguments from argument list after `GOSUB`.
- - **[GET SCREEN (_x_,y_)-(_x_,_y_) \*_array_|^_strvar_](BASIC-GETSCREEN-Statement#get-screen)** - Copy text screen clip to array or string variable.
- - **[GET SCREEN CHRS (_x_,y_)-(_x_,_y_) \*_array_|^_strvar_](BASIC-GETSCREEN-Statement#get-screen-chrs)** - Copy text screen clip to array or string variable.
- - **[GET SCREEN COLORS (_x_,y_)-(_x_,_y_) \*_array_|^_strvar_](BASIC-GETSCREEN-Statement#get-screen-colors)** - Copy text screen clip to array or string variable.
+ - **[GET SCREEN {CHRS|COLORS} (_x_,y_)-(_x_,_y_) \*_array_|^_strvar_](BASIC-GET-SCREEN-Statement#get-screen)** - Copy text screen clip to array or string variable.
  - **[GET TILEMAP (_x_,y_)-(_x_,_y_) \*_array_|^_strvar_](BASIC-GETTILE$-Function#get-tilemap)** - Copy tilemap clip to array or string variable.
  - **GETCHRDEF$(_char_)** - Return character definition.
  - **[GETBORDERCHR](BASIC-Screen-Statements-and-Functions#getborderchr)** - Return screen border character.
@@ -229,9 +227,7 @@ Quick Reference Guide
  - **LOAD SCREEN ATTR _filespec_** - Load text colors from file.
  - **LOAD SCREEN CHR _filespec_** - _Not implemented_
  - **[LOAD TILEMAP _filespec_](BASIC-Tile-File-Statements#load-tilemap)** - Load tile map into Video RAM.
- - **[LOAD TILESET _filespec_](BASIC-Tile-File-Statements#load-tileset)** - Load tile definitions to Video RAM.
- - **[LOAD TILESET INDEX _tileno_,_filespec_](BASIC-Tile-File-Statements#load-tileset-index)** - Load tile definitions relative to start of Video RAM.
- - **[LOAD TILESET OFFSET _tileno_,_filespec_](BASIC-Tile-File-Statements#load-tileset-offset)** - Load tile definitions relative to end of tilemap/bitmap.
+ - **[LOAD TILESET {INDEX _tileno_|OFFSET _tileofs_}  _filespec_](BASIC-Tile-File-Statements#load-tileset)** - Load tile definitions to Video RAM.
  - **[LOAD TRACK _filespec_](BASIC-TRACK-Statements#load-track)** - Load tracker file track into tracker player buffer.
  - **[LOCATE _x_,_y_](BASIC-Text-Cursor-Statements-and-Functions#locate)** - Move text cursor to specified position.
  - **[LOG(_float_)](BASIC-Math-Functions#log)** - Return natural logarithm of argument.
@@ -285,9 +281,7 @@ Quick Reference Guide
  - **PSG _register_,_byte_{,...}** - Write bytes to PSG register
  - **PSG _register_,_byte_{;...}** - Not implemented
  - **[PSET (_x_,_y_)](BASIC-Bloxel-and-Pixel-Functions#pset)** - Draw bloxel or pixel.
- - **[PUT SCREEN (_x_,y_) \*_array_|^_strvar_](BASIC-PUT-SCREEN-Statement#put-screen)** - Copy clip from array or string variable to text screen.
- - **[PUT SCREEN CHR (_x_,y_) \*_array_|^_strvar_](BASIC-PUT-SCREEN-Statement#put-screen-chr)** - Copy clip from array or string variable to text screen.
- - **[PUT SCREEN ATTR (_x_,y_) \*_array_|^_strvar_](BASIC-PUT-SCREEN-Statement#put-screen-attr)** - Copy clip from array or string variable to text screen.
+ - **[PUT SCREEN {CHR|ATTR} (_x_,y_) \*_array_|^_strvar_](BASIC-PUT-SCREEN-Statement#put-screen)** - Copy clip from array or string variable to text screen.
  - **[PUT TILEMAP (_x_,y_),\*_array_|^_strvar_](BASIC-PUT-TILEMAP-Statement#put-tilemap)** - Copy clip from array or string variable to tilemap.
  - **[READ _var_{,...}](BASIC-READ-Statement#read)** - Read values from DATA statements into variables.
  - **[READ \*_array_{,...}](BASIC-READ-Statement#read)** - Read values from DATA statements into an array.
