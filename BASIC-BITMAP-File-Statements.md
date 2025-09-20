@@ -1,4 +1,5 @@
 ## LOAD BITMAP
+
 **FORMAT:** LOAD BITMAP *filespec*
 
 **Action:** Loads bitmap file into Video RAM.
@@ -8,6 +9,7 @@
  - Error 50, `File not found` results if the file does not exist.
 
 ## LOAD COLORMAP
+
 **FORMAT:** LOAD COLORMAP *filespec*
 
 **Action:** Loads a color map file into Video RAM.
@@ -17,6 +19,7 @@
  - Error 50, `File not found` results if the file does not exist.
 
 ## SAVE BITMAP
+
 **FORMAT:** SAVE BITMAP *filespec*
 
 **Action:** Saves bitmap file into Video RAM.
@@ -24,6 +27,7 @@
    - See [Bitmap File Formats](Resource-Graphics#bitmap-file-format).
 
 ## SAVE COLORMAP
+
 **FORMAT:** SAVE COLORMAP *filespec*
 
 **Action:** Saves color map from Video RAM to a file.
