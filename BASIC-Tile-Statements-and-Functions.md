@@ -2,8 +2,6 @@
 
 **TYPE:** _plusBASIC_ graphics function
 
-***
-
 **FORMAT:** GETTILE$ ( _tile_ )
 
 **Action:** Returns the pixel date of the specified tile.
