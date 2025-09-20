@@ -84,7 +84,7 @@ Get current border character or colors.
  - **[LOAD BITMAP](BASIC-BITMAP-File-Statements#load-bitmap), [LOAD COLORMAP](BASIC-BITMAP-File-Statements#load-colormap), [SAVE BITMAP](BASIC-BITMAP-File-Statements#save-bitmap), and [SAVE COLORMAP](BASIC-BITMAP-File-Statements#save-colormap)** - Load or save bitmap data.
 
 ### Sprite and Tilemap Statements and Functions
- - **[SET TILE](BASIC-SET-TILE-Statement) and [GETTILE$](BASIC-GETTILE$-Function)** - Write and read tile definition to and from Video RAM.
+ - **[SET TILE](BASIC-Tile-Statements-and-Functions#set-tile) and [GETTILE$](BASIC-Tile-Statements-and-Functions#gettile)** - Write and read tile definition to and from Video RAM.
  - **[LOAD TILESET](BASIC-Tile-File-Statements#load-tileset), and [SAVE TILESET](BASIC-Tile-File-Statements#save-tileset)** - Load or save tilemap from or to file. 
  - **[DEF ATTRLIST](BASIC-Sprite-Statements-and-Functions#def-attrlist), [DEF PALETTELIST](BASIC-Sprite-Statements-and-Functions#def-palettelist) and [DEF TILELIST](BASIC-Sprite-Statements-and-Functions#def-tilelist)** - Create a string list of spritle/tile attributes, palette numbers, or tile indexes.
  - **[DEF SPRITE](BASIC-Sprite-Statements-and-Functions#def-sprite), [SET SPRITE](BASIC-Sprite-Statements-and-Functions#set-sprite) and [GETSPRITE$](BASIC-Sprite-Statements-and-Functions#getsprite)** - Create a sprite definition and set and return sprite properties.
