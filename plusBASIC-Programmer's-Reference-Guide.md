@@ -85,7 +85,7 @@ Get current border character or colors.
 
 ### Sprite and Tilemap Statements and Functions
  - **[DEF ATTRLIST](BASIC-Stringlist-Statements#def-attrlist), [DEF PALETTELIST](BASIC-Stringlist-Statements#def-palletelist) and [DEF TILELIST](BASIC-Stringlist-Statements#def-tilelist)** - Create a string list of spritle/tile attributes, palette numbers, or tile indexes.
- - **[DEF SPRITE](BASIC-SPRITE-Statements-and-Functions#def-sprite), [SET SPRITE](BASIC-SPRITE-Statements-and-Functions#set-sprite) and [GETSPRITE$](BASIC-SPRITE-Statements-and-Functions#getsprite)** - Create a sprite definition and set and return sprite properties.
+ - **[DEF SPRITE](BASIC-Sprite-Statements-and-Functions#def-sprite), [SET SPRITE](BASIC-Sprite-Statements-and-Functions#set-sprite) and [GETSPRITE$](BASIC-Sprite-Statements-and-Functions#getsprite)** - Create a sprite definition and set and return sprite properties.
  - **[SET TILE](BASIC-SET-TILE-Statement) and [GETTILE$](BASIC-GETTILE$-Function)** - Write and read tile definition to and from Video RAM.
  - **[LOAD TILESET](BASIC-Tile-File-Statements#load-tileset), and [SAVE TILESET](BASIC-Tile-File-Statements#save-tileset)** - Load or save tilemap from or to file. 
  - **[LOAD TILEMAP](BASIC-Tile-File-Statements#load-tilemap), and [SAVE TILEMAP](BASIC-Tile-File-Statements#save-tilemap)** - Load or save tilemap definitions from file. 
