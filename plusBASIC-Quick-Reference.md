@@ -124,7 +124,7 @@ Quick Reference Guide
  - **[DEF SPRITE _strvar_= _spritle_, _x-offset_, _y-offset_ ;...](BASIC-Sprite-Statements-and-Functions#def-sprite)** - Create a sprite definition.
  - **[DEF SPRITE _strvar_= ( _cols_, _rows_ ) , _spritle_](BASIC-Sprite-Statements-and-Functions#def-sprite)** - Create a sprite definition.
  - **[DEF SPRITE _strvar_=^_strvar_](BASIC-Sprite-Statements-and-Functions#def-sprite)** - Create a sprite definition.
- - **[DEF TILELIST _strvar_=_tileno_,...](BASIC-Stringlist-Statements#def-tilelist)** - Create a string list of tile indexes.
+ - **[DEF TILELIST _strvar_=_tileno_,...](BASIC-Tile-Statements-and-Functions#def-tilelist)** - Create a string list of tile indexes.
  - **[DEF USR=_address_](BASIC-System-Statements-and-Functions#def-usr)** - Set USR() machine language routine address.
  - **[DEF USRINT=_address_](BASIC-System-Statements-and-Functions#def-usrint)** - Set user interupt machine language routine address.
  - **[DEL _filespec_](BASIC-Filesystem-Statements-and-Functions#del)** - Delete file or directory.
@@ -154,8 +154,7 @@ Quick Reference Guide
  - **FILL WORDS {@_page_},_address_,_oount_,_integer_** - Fill block of memory with integer.
  - **FILL BITMAP {BYTES _byte_} {COLOR _fgcolor_, _bgcolor_}** - Fill bitmap and/or colormap with byte and/or color(s).
  - **FILL COLORMAP (_x_,y_)-(_x_,_y_) COLOR _fgcolor_, _bgcolor_** - Fill rectangular section of 1bpp colormap.
- - **[FILL SCREEN {CHR} {(_x_,y_)-(_x_,_y_)} _char_](BASIC-FILL-SCREEN-Statement#fill-screen)** - Fill screen with character and/or colors.
- - **[FILL SCREEN COLOR {(_x_,y_)-(_x_,_y_)} _fgcolor_,_bgcolor_](BASIC-FILL-SCREEN-Statement#fill-screen-color)** - Fill screen with character and/or colors.
+ - **[FILL SCREEN {(_x_,y_)-(_x_,_y_)} {CHR _char) {COLOR _fgcolor_,_bgcolor_}](BASIC-FILL-SCREEN-Statement#fill-screen)** - Fill screen with character and/or colors.
  - **[FILL TILEMAP {(_x_,y_)-(_x_,_y_)} TILE _tileno_ { ATTR _attrs_} { PALETTE _palette_}](BASIC-FILL-TILEMAP-Statement#fill-tilemap)** - Fill tilemap with specified tile, attributes and palette.
  - **[FLOAT(_string_{,_offset_})](BASIC-Conversion-Functions#float)** - Convert four consecutive bytes in string to float.
  - **[FLOAT$(_long_)](BASIC-Conversion-Functions#float-1)** - Convert float to four byte binary string.
