@@ -1,4 +1,4 @@
-Quick Reference Guide
+nvr Reference Guide
 <!-- Do not edit this page. Contents are copied from file quickref_wiki.md which is generated from README.md-->
 
 <!-- Check Box key
@@ -88,7 +88,7 @@ Quick Reference Guide
  - **[CLEAR CURSOR](BASIC-Text-Cursor-Statements-and-Functions#clear-cursor)** - Temporarily remove cursor from screen.
  - **CLEAR KEYS** - Clear keyboard and autotype buffers.
  - **CLOAD {{?}_filename_}|\*_array_** - Load or verify program or load array data from cassette.
- - **[CLOSE #_channel_](BASIC-File-Statements-and-Functions#close)** - Close file.
+ - **[CLOSE #_channel_](BASIC-File-IO-Statements-and-Functions#close)** - Close file.
  - **[CLS {_fgcolor_,_bgcolor_}](BASIC-Screen-Statements-and-Functions#cls)** - Clear the text screen.
  - **[CLS COLOR {_fgcolor_,_bgcolor_}](BASIC-Screen-Statements-and-Functions#cls-color)** - Fill Color RAM with current or specified foreground and background colors.
  - **[COLOR _fgcolor_{,_bgcolor_}](BASIC-Bitmap-Statements-and-Functions#color)** - Set or get bitmap default color(s).
@@ -145,10 +145,10 @@ Quick Reference Guide
  - **EXP(_float_)** - Return argument to the power of mathematical constant _e_.
  - **[FILEDATETIME$(_filespec_)](BASIC-Filesystem-Statements-and-Functions#filedatetime)** - Return file timestamp.
  - **[FILEATTR(_filespec_)](BASIC-Filesystem-Statements-and-Functions#fileattr)** - Return file attribute byte.
- - **[FILEDIR$(_filespec_)](BASIC-Filesystem-Statements-and-Functions#filedir)** - Extract path from filespec. 
- - **[FILEEXT$(_filespec_)](BASIC-Filesystem-Statements-and-Functions#fileext)** - Extract extension from filespec.
+ - **[FILEDIR$(_filespec_)](BASIC-Filespec-Functions#filedir)** - Extract path from filespec. 
+ - **[FILEEXT$(_filespec_)](BASIC-Filespec-Functions#fileext)** - Extract extension from filespec.
  - **[FILELEN(_filespec_)](BASIC-Filesystem-Statements-and-Functions#filelen)** - Return file length.
- - **[FILEPOS({#}_channel_)](BASIC-File-Statements-and-Functions#filepos)** - Return current position in open file.
+ - **[FILEPOS({#}_channel_)](BASIC-File-IO-Statements-and-Functions#filepos)** - Return current position in open file.
  - **[FILESTATUS$(_filespec_)](BASIC-Filesystem-Statements-and-Functions#filestatus)** - Return file information as binary string.
  - **FILL BYTES {@_page_},_address_,_oount_,_byte_** - Fill block of memory with byte.
  - **FILL WORDS {@_page_},_address_,_oount_,_integer_** - Fill block of memory with integer.
@@ -158,11 +158,11 @@ Quick Reference Guide
  - **[FILL TILEMAP {(_x_,y_)-(_x_,_y_)} TILE _tileno_ { ATTR _attrs_} { PALETTE _palette_}](BASIC-FILL-TILEMAP-Statement#fill-tilemap)** - Fill tilemap with specified tile, attributes and palette.
  - **[FLOAT(_string_{,_offset_})](BASIC-Conversion-Functions#float)** - Convert four consecutive bytes in string to float.
  - **[FLOAT$(_long_)](BASIC-Conversion-Functions#float-1)** - Convert float to four byte binary string.
- - **[FOR _var_=_expression_ TO _expression_ {STEP _expression_]](BASIC-Flow-Control-Statements#for)** - Initiate a _FOR_ loop.
+ - **FOR _var_=_expression_ TO _expression_ {STEP _expression_]** - Initiate a _FOR_ loop.
  - **FRE(_float_|_string_)** - Return amount of unused variable and array or string space (after forcing garage collection).
  - **GET ARGS _var_{,...}** - Read arguments from argument list after `GOSUB`.
  - **[GET SCREEN {CHRS|COLORS} (_x_,y_)-(_x_,_y_) \*_array_|^_strvar_](BASIC-GET-SCREEN-Statement#get-screen)** - Copy text screen clip to array or string variable.
- - **[GET TILEMAP (_x_,y_)-(_x_,_y_) \*_array_|^_strvar_](BASIC-GETTILE$-Function#get-tilemap)** - Copy tilemap clip to array or string variable.
+ - **[GET TILEMAP (_x_,y_)-(_x_,_y_) \*_array_|^_strvar_](BASIC-GET-TILEMAP-Statement#get-tilemap)** - Copy tilemap clip to array or string variable.
  - **GETCHRDEF$(_char_)** - Return character definition.
  - **[GETBORDERCHR](BASIC-Screen-Statements-and-Functions#getborderchr)** - Return screen border character.
  - **[GETBORDERCHR$](BASIC-Screen-Statements-and-Functions#getborderchr-1)** - Return screen border character as string.
@@ -177,12 +177,12 @@ Quick Reference Guide
  - **GETSOUNDFAST** - Return `SOUNS FAST` status.
  - **[GETSPEED](BASIC-System-Statements-and-Functions#getspeed)** - Return current turbo setting.
  - **[GETSPRITE$(_spritedef_)](BASIC-Sprite-Statements-and-Functions#getsprite)** - Return attributes of each spritle in the spritedef.
- - **[GETTILE$(_tileno_)](BASIC-GETTILE$-Function#gettile)** - Return tile pixels.
+ - **[GETTILE$(_tileno_)](BASIC-Tile-Statements-and-Functions#gettile)** - Return tile pixels.
  - **[GOSUB _lineref_{:ARGS _expression_{,...} {RETURN _var_{,...}}](BASIC-Flow-Control-Statements#gosub)** - Branch to subroutine with optional call and return arguments.
  - **[GOTO _lineref_](BASIC-Flow-Control-Statements#goto)** - Branch to line specified by line number or label.
  - **[HEX$(_number_)](BASIC-Conversion-Functions#hex)** - Convert byte or integer into hexadecimal string.
  - **[HEX$(_string_)](BASIC-Conversion-Functions#hex)** - Convert ASCII string into hexadecimal string.
- - **[IF _expression_ GOTO _linefref_|THEN _lineno_|_statement_](BASIC-Flow-Control-Statements#if)** - Branch to line or execute statements if expression evaluates to true.
+ - **IF _expression_ GOTO _linefref_|THEN _lineno_|_statement_** - Branch to line or execute statements if expression evaluates to true.
  - **[IN(_port_)](BASIC-System-Statements-and-Functions#in)** - Read byte from Z80 I/O port.
  - **[IN$(_port_,_length_)](BASIC-System-Statements-and-Functions#in-1)** - Read multiple bytes from Z80 I/O port.
  - **INC _numvar_** - Increment numeric variable.
@@ -250,11 +250,11 @@ Quick Reference Guide
  - **[MOUSEY](BASIC-MOUSE-Functions#mousey)** - Return mouse y-position.
  - **[NEXT {_var_,...}](BASIC-Flow-Control-Statements#next)** - Terminate one or more _FOR_ loops.
  - **NEW** - Delete program and clears all variables.
- - **[ON _integer_ GOSUB _lineref_,...](BASIC-ON-Statement#on--gosub)** - `GOSUB` one of several line numbers based on _expression_.
- - **[ON _integer_ GOTO _lineref_,...](BASIC-ON-Statement#on--goto)** - `GOTO` one of several line numbers based on _expression_.
+ - **ON .. _integer_ .. GOSUB _lineref_,...** - `GOSUB` one of several line numbers based on _expression_.
+ - **ON .. _integer_ .. GOTO _lineref_,...** - `GOTO` one of several line numbers based on _expression_.
  - **[ON ERROR GOTO _lineref_](BASIC-ON-Statement#on-error-goto)** - Enable or disable error trapping.
  - **[OFFSET(_column_,_row_)](BASIC-Screen-Statements-and-Functions#offset)** - Return offset into Screen or Color RAM.
- - **[OPEN _filespec_ FOR INPUT|OUTPUT|APPEND|RANDOM as _numvar_](BASIC-File-Statements-and-Functions#open)** - Open file.
+ - **[OPEN _filespec_ FOR INPUT|OUTPUT|APPEND|RANDOM as _numvar_](BASIC-File-IO-Statements-and-Functions#open)** - Open file.
  - **[OUT _port_,_byte_|_string_{,...}{;...}](BASIC-OUT-Statement#out)** - Write to a Z80 port.
  - **[PAD$(_string_,_length_{,_char_})](BASIC-PAD-Function#pad)** - Pad string on left or right with optional fill character.
  - **[PAUSE](BASIC-PAUSE-Statement#pause)** - Halt program execution until key is pressed.
@@ -285,7 +285,7 @@ Quick Reference Guide
  - **[PUT TILEMAP (_x_,y_),\*_array_|^_strvar_](BASIC-PUT-TILEMAP-Statement#put-tilemap)** - Copy clip from array or string variable to tilemap.
  - **[READ _var_{,...}](BASIC-READ-Statement#read)** - Read values from DATA statements into variables.
  - **[READ \*_array_{,...}](BASIC-READ-Statement#read)** - Read values from DATA statements into an array.
- - **[READ #_channel_,^_strvar_,_length_)](BASIC-File-Statements-and-Functions#read)** - Read string from open file.
+ - **[READ #_channel_,^_strvar_,_length_)](BASIC-File-IO-Statements-and-Functions#read)** - Read string from open file.
  - **[REM _text_](BASIC-REM-Statement#rem)** - Denotes comment.
  - **RENAME _filespec_ TO _filespec_** - Rename file or directory
  - **RESUME _lineref_** - Clear error condition and continues program execution at specified line
@@ -333,25 +333,25 @@ Quick Reference Guide
  - **[SET COLOR _fgcolor_,_bgcolor_](BASIC-Screen-Statements-and-Functions#set-color)** - Enable color printing mode.
  - **[SET COLOR OFF](BASIC-Screen-Statements-and-Functions#set-color)** - Disable color printing mode.
  - **[SET CURSOR ON|OFF](BASIC-Text-Cursor-Statements-and-Functions#set-cursor)** - Enable or disable cursor display.
- - **[SET FAST ON|OFF](BASIC-SET-FAST-Statement#set-fast)** - Enable or disable turbo mode.
- - **[SET FILE _channel_ POS TO _long_](BASIC-File-Statements-and-Functions#set-file)** - Set current position in opened file.
+ - **[SET FAST ON|OFF](BASIC-System-Statements-and-Functions#set-fast)** - Enable or disable turbo mode.
+ - **[SET FILE _channel_ POS TO _long_](BASIC-File-IO-Statements-and-Functions#set-file)** - Set current position in opened file.
  - **SET FILE ERROR ON|OFF** - Enable or disable file operations generating BASIC errors.
  - **SET FNKEY _key_ TO _string_** - Set auto-typed text when function key is pressed.
  - **SET KEY _mode_** - Set alternate keyboard port mode.
  - **[SET PALETTE _palette_ {INDEX _index_} TO _rgblist_](BASIC-Palette-Statements-and-Functions#set-palette)** - Set palette entries.
- - **[SET SAVE ASC ON|OFF](BASIC-SET-SAVE-Statement#set-save-asc)** - Enable or disable forced saving of BASIC programs in ASCII format.
+ - **SET SAVE ASC ON|OFF** - Enable or disable forced saving of BASIC programs in ASCII format.
  - **[SET SOUND FAST ON|OFF_](BASIC-System-Statements-and-Functions#set-sound-fast)** - Set whether SOUND is affected by turbo mode.
  - **[SET SPEED _speed_](BASIC-System-Statements-and-Functions#set-speed)** - Set turbo mode.
  - **[SET SPRITE _spritedef_ {ON|OFF} {POS _x_,_y_} {TILE _tilelist_} {PALETTE _palettelist_} {ATTR _attrlist_}](BASIC-Sprite-Statements-and-Functions#set-sprite)** - Set sprite properties.
  - **[SET SPRITE _spritedef_ TILECLIP \*_array_|^_strvar_](BASIC-Sprite-Statements-and-Functions#set-sprite)** - Set sprite to tile indexes and properties in tilemap clip.
  - **[SET SPRITE _spritedef_ TO _proplist_](BASIC-Sprite-Statements-and-Functions#set-sprite)** - Set sprite properties from combined properties list.
  - **[SET SPRITE \* OFF|CLEAR](BASIC-Sprite-Statements-and-Functions#set-sprite)** - Disable or clears all sprites.
- - **[SET TILE _tileno_ TO _tiledata_](BASIC-SET-TILE-Statement#set-tile)** - Write tile definition Video RAM.
+ - **[SET TILE _tileno_ TO _tiledata_](BASIC-Tile-Statements-and-Functions#set-tile)** - Write tile definition Video RAM.
  - **SET TILE_ _tileno_ TO CHR _char_, _fg_color_, _bg_color_** - Convert character definition to tile data and write to Video RAM.
  - **SET TILE \*array$** - Set multiple tiles from tile array.
- - **[SET TILEMAP (_x_,_y_) TO TILE _tileno_ {ATTR _attrs_} {PALETTE _palette_}](BASIC-SET-TILEMAP-Statement#set-tilemap)** - Set tilemap cell to tile index, attributes, and palette.
- - **[SET TILEMAP (_x_,_y_) TO _integer_](BASIC-SET-TILEMAP-Statement#set-tilemap)** - Set tilemap cell to integer represeting combined tile index, attributes, and palette.
- - **[SET TILEMAP OFFSET _x_,_y_](BASIC-SET-TILEMAP-Statement#set-tilemap-offset)** - Scroll tilemap to specified position.
+ - **[SET TILEMAP (_x_,_y_) TO TILE _tileno_ {ATTR _attrs_} {PALETTE _palette_}](BASIC-Tilemap-Statements-and-Functions#set-tilemap)** - Set tilemap cell to tile index, attributes, and palette.
+ - **SET TILEMAP (_x_,_y_) TO _integer_** - Set tilemap cell to integer represeting combined tile index, attributes, and palette.
+ - **[SET TILEMAP OFFSET _x_,_y_](BASIC-Tilemap-Statements-and-Functions#set-tilemap-offset)** - Scroll tilemap to specified position.
  - **[SET TRACK FAST {ON|OFF}](BASIC-TRACK-Statements#set-track-fast)** - Set tracker playback to 50Hz or 60Hz mode.
  - **[SET TRACK LOOP {ON|OFF}](BASIC-TRACK-Statements#set-track-loop)** - Set loop status of active or paused track.
  - **[SET TRACK SPEED _hertz_](BASIC-TRACK-Statements#set-track-speed)** - Set tracker playback rate.
@@ -367,18 +367,18 @@ Quick Reference Guide
  - **[STOP](BASIC-Flow-Control-Statements#stop)** - Interrupt program execution.
  - **[STOP TRACK](BASIC-TRACK-Statements#stop-track)** - Stop currently playing track.
  - **[STR$(_float_)](BASIC-Conversion-Functions#str)** - Convert floating point number to ASCII string.
- - **[STRING$(_length_{,_byte_|_string_})](BASIC-STRING-Function#string)** - Create string of repeated character.
+ - **[STRING$(_length_{,_byte_|_string_})](BASIC-String-Functions#string)** - Create string of repeated character.
  - **STRPTR(_strvar_)** - Return address of text for string variable.
  - **SWAP BITMAP** - _Not implemented._
  - **SWAP SCREEN** - Swap current text screen with respective screen buffer.
  - **SWAP TILEMAP** - _Not implemented._
  - **SWAP VARS _var_,_var_** - Swap contents of two variables.
  - **[TAN(_float_)](BASIC-Math-Functions#tan)** - Return tangent of argument.
- - **[TILEMAP(_x_,_y_)](BASIC-TILEMAP-Functions#tilemap)** - Return tile index and properties in tile cell.
- - **[TILEMAPX](BASIC-TILEMAP-Functions#tilemapx)** - Return X-offset of tilemap.
- - **[TILEMAPY](BASIC-TILEMAP-Functions#tilemapy)** - Return X-offset of tilemap.
- - **[TILEOFFSET](BASIC-TILEMAP-Functions#tileoffset)** - Return first free tile index for current graphics mode.
- - **[TILEOFFSET(_gfx_mode_)](BASIC-TILEMAP-Functions#tileoffset)** - Return first free tile index for specified graphics mode.
+ - **[TILEMAP(_x_,_y_)](BASIC-Tilemap-Statements-and-Functions#tilemap)** - Return tile index and properties in tile cell.
+ - **[TILEMAPX](BASIC-Tilemap-Statements-and-Functions#tilemapx)** - Return X-offset of tilemap.
+ - **[TILEMAPY](BASIC-Tilemap-Statements-and-Functions#tilemapy)** - Return X-offset of tilemap.
+ - **[TILEOFFSET](BASIC-Tile-Statements-and-Functions#tileoffset)** - Return first free tile index for current graphics mode.
+ - **[TILEOFFSET(_gfx_mode_)](BASIC-Tile-Statements-and-Functions#tileoffset)** - Return first free tile index for specified graphics mode.
  - **[TIME$](BASIC-DATE-and-TIME-Functions#time)** - Return the current time.
  - **[TIMER](BASIC-DATE-and-TIME-Functions#timer)** - Return timer count..
  - **[TIMER = _long_](BASIC-DATE-and-TIME-Functions#timer)** - Set and start jiffy timer..
@@ -387,8 +387,8 @@ Quick Reference Guide
  - **[TRACKSPEED](BASIC-TRACK-Statements#trackspeed)** - Return tracker playback speed in Hertz.
  - **[TRACKSTATUS](BASIC-TRACK-Statements#trackstatus)** - Return -1 if track is playing, else 0.
  - **[TRIM$(_string_{,_string_})](BASIC-String-Functions#trim)** - Remove characters from both ends of string.
- - **[TRIMDIR$(_filespec_)](BASIC-Filesystem-Statements-and-Functions#trimdir)** - Remove path from filespec.
- - **[TRIMEXT$(_filespec_)](BASIC-Filesystem-Statements-and-Functions#trimext)** - Remove extension from filespec.
+ - **[TRIMDIR$(_filespec_)](BASIC-Filespec-Functions#trimdir)** - Remove path from filespec.
+ - **[TRIMEXT$(_filespec_)](BASIC-Filespec-Functions#trimext)** - Remove extension from filespec.
  - **[TRIML$(_string_{,_string_})](BASIC-String-Functions#triml)** - Remove characters from left end of string.
  - **[TRIMR$(_string_{,_string_})](BASIC-String-Functions#trimr)** - Remove characters from right end of string.
  - **TRON** - Enable line tracing.
@@ -407,5 +407,5 @@ Quick Reference Guide
  - **[WAIT _port_,_xor_mask_{,_and_mask_}](BASIC-System-Statements-and-Functions#wait)** - Pause until specifie bit pattern received from IO port.
  - **[WORD(_string_{,_offset_})](BASIC-Conversion-Functions#word)** - Convert two consecutive bytes in string to unsigned integer.
  - **[WORD$(_integer_)](BASIC-Conversion-Functions#word-1)** - Convert integer to unsigned two byte binary string.
- - **[WRITE #_channel_,^_strvar_](BASIC-File-Statements-and-Functions#write)** - Write string to open file.
+ - **[WRITE #_channel_,^_strvar_](BASIC-File-IO-Statements-and-Functions#write)** - Write string to open file.
  - **WRITE KEYS _string_** - Write string to auto-type buffer.
