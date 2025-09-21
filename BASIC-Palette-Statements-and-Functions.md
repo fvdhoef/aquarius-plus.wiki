@@ -202,6 +202,16 @@ PRINT MID$(H$,J+4,1);MID$(H$,J+1,2)
 </details>
 
 ***
+# RGBDEC$
+
+_Coming soon._
+
+***
+# RGBHEX$
+
+_Coming soon._
+
+***
 ## The Default Palette
 
 | Index |  RGB  | Color   |  Index |  RGB  | Color        | 
