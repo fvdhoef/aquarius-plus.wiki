@@ -1,15 +1,13 @@
-# SAVE and APPEND
+# SAVE
 
-**TYPE:** _plusBASIC_ disk statement
-
-***
+**TYPE:** _USB BASIC_ disk statement
 
 **FORMAT:** SAVE *filespec*
 
 **Action:** Saves tokenized BASIC program in BAQ format to SD card.
  - *filespec* is a string expression containing an optional path and the full file name.
  
-***Examples:***
+<details><summary>Examples</summary>
 
 ` SAVE "demo.baq" `
 > Saves BASIC program file `demo.baq` from memory into current directory.
@@ -20,39 +18,42 @@
 ` SAVE "/main.baq" `
 > Saves BASIC program file `main.baq` from memory into root directory.
 
-***
+</details>
+
+### _plusBASIC v0.18x enhancement_
 
 **FORMAT:** SAVE *filespec* , ASC
 
 **Action:** As above, but saves untokenized BASIC program to ASCII text file.
  
-***Examples***
+<details><summary>Examples</summary>
 
 ` SAVE "source.bas",ASC `
 > De-tokenizes BASIC program from memory and saves to ASCII file `source.bas` in current directory.
 
-***
+</details>
 
 **FORMAT:** SAVE *filespec* , CAQ
 
 **Action:** As above, but saves program in BAQ format even if [`SET SAVE ASCII ON`](BASIC-SET-SAVE-Statement) is active.
  - The program in memory will save to a text file containing a human-readable BASIC program in ASCII format.
  
-***Examples***
+<details><summary>Examples</summary>
 
 ` SAVE "source.baq",CAQ `
 
-***
+</details>
 
 **FORMAT:** SAVE *filespec* , TOK
 
 **Action:** As above, but saves program as tokenized file without CAQ header.
  
-***Examples***
+<details><summary>Examples</summary>
 
 ` SAVE "source.bas",TOK `
 
-***
+</details>
+
 **FORMAT:** SAVE *filespec* , \* *arrayvar*
 
 **Action:** Saves a BASIC array to a file on the SD card.
@@ -62,7 +63,8 @@
    - A numeric array contains binary data with a length of 4 times the total number of elements bytes.
    - A string array is saved as a series of one byte string lengths each followed by the string text (if any).
  
-***Examples:***
+<details><summary>Examples</summary>
+
 ```
 DIM A(99)
 SAVE "data.arry",*A
@@ -74,6 +76,8 @@ DIM G$(2,12)
 SAVE "text.arry",*G$
 ```
 >  Saves contents of string array `G$()` from memory to file `text.arry` to SD card.
+
+</details>
 
 ***
 **FORMAT:** SAVE *filespec* , \* *arrayvar*, ASC
