@@ -39,3 +39,14 @@
 > Populates string variable T$ with the pixel data from tile 13.
 
 </details>
+
+# TILEOFFSET
+
+**TYPE:** _plusBASIC_ graphics function
+
+**FORMAT:** TILEOFFSET
+
+***
+**FORMAT:** TILEOFFSET ( _gfxmode_ )
+
+_**stub**_
