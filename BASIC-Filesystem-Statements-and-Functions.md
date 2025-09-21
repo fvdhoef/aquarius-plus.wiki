@@ -123,12 +123,6 @@ PRINT D$
 # FILEDATETIME
 
 ***
-# FILEDIR
-
-***
-# FILEEXT
-
-***
 # FILELEN
 
 ***
