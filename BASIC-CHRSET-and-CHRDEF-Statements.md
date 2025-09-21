@@ -2,8 +2,6 @@
 
 **TYPE:** _plusBASIC_ _v0.14c_ disk statement
 
-***
-
 **FORMAT:** LOAD CHARSET *filespec*
 
 **Action:** Loads a binary character ROM file.
@@ -12,13 +10,14 @@
    - It is loaded into the alternate character set buffer but not into character RAM.
  - Error 50, `File not found` results if the file does not exist. (as of v0.17f)
 
-***Example:***
+<details><summary>Examples:</summary>
 
 `LOAD "custchars.chr"`
 > Loads the character ROM file `custchars.chr` into the alternate character set buffer.
 
-***
+</details>
 
+***
 # SAVE CHRSET
 
 **TYPE:** _plusBASIC_ _v022.x_ disk statement
@@ -30,18 +29,18 @@
  - The contents are Character RAM are written to the file.
    - The resulting file will be 2048 bytes long.
 
-***Example:***
+<details><summary>Examples:</summary>
+
 
 `SAVE "savedchars.chr"`
 > Saves current character defininitions to character ROM file `savedchars.chr`.
 
-***
+</details>
 
+***
 # USE CHRSET
 
 **TYPE:** _plusBASIC_ _v0.21a_ graphics statement
-
-***
 
 **FORMAT:** USE CHRSET _chrset_
 
@@ -62,8 +61,6 @@
 
 **TYPE:** _plusBASIC_  _v0.21w_ graphics statement
 
-***
-
 **FORMAT:** GETCHRSET
 
 **Action:** Returns the character set currently in use.
@@ -73,12 +70,9 @@
     - `-1` - The current character set has been altered using the `SET CHRDEF` statement.
 
 ***
-
 # SET CHRDEF
 
 **TYPE:** _plusBASIC_ _v022.x_ graphics statement
-
-***
 
 **FORMAT:**  SET CHRDEF$ _ascii_code_ TO _string_
 
@@ -88,12 +82,9 @@
   - Illegal quantity error results if _ascii_code_ is not in the range '0' through '255' or _string_ is not exactly 8 characters long.
   
 ***
-
 # GETCHRDEF
 
 **TYPE:** _plusBASIC_ _v022.x_ graphics statement
-
-***
 
 **FORMAT:** GETCHRDEF$ ( _ascii_code_ )
 

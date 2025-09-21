@@ -6,10 +6,13 @@
 
 **Action:** Returns the	number of arguments to the RUN statement.
 
-***Examples:***
+<details><summary>Examples:</summary>
 
----
+_Coming soon._
 
+</details>
+
+***
 # ARGS
 
 **TYPE:** _plusBASIC_ system statement_t_
@@ -18,7 +21,7 @@
 
 **Action:** Specifies arguments to pass into a GOSUB subroutine.  This must appear on the same line as, and immediately follow the GOSUB call.
 
-***Examples:***
+<details><summary>Examples:</summary>
 
 ```
 10 GOSUB 1000:ARGS 10,20,30,40
@@ -32,8 +35,9 @@ run
 Ok
 ```
 
----
+</details>
 
+***
 # ARGS$
 
 **TYPE:** _plusBASIC_ system function
@@ -42,10 +46,13 @@ Ok
 
 **Action:** Returns specified argument of the last RUN statement.
 
-***Examples:***
+<details><summary>Examples:</summary>
 
----
+_Coming soon._
 
+</details>
+
+***
 # GETARGS
 
 **TYPE:** _plusBASIC_ system statement_t_
@@ -54,5 +61,9 @@ Ok
 
 **Action:** Parses arguments passed into subroutine
 
-***Examples:***
+<details><summary>Examples:</summary>
+
+_Coming soon._
+
+</details>
 
