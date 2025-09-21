@@ -132,6 +132,9 @@ PRINT D$
 # FILELEN
 
 ***
+# FILESTATUS
+
+***
 # Path-String
 
 A _path-string_ is a string expression containing a path and/or filename.
