@@ -74,7 +74,7 @@
 
 ***
 
-# SETCHRDEF
+# SET CHRDEF
 
 **TYPE:** _plusBASIC_ _v022.x_ graphics statement
 
