@@ -70,3 +70,52 @@ _**stub**_
 **FORMAT:**  STOP TRACK
 
 **Action:**  Stops and "rewinds" the currently loaded and playing track file to the beginning, but does not play the song.
+
+***
+# SET TRACK FAST
+
+**TYPE:** _plusBASIC v???_ System statement
+
+_**stub**_
+
+***
+# SET TRACK LOOP
+
+**TYPE:** _plusBASIC v???_ System statement
+
+_**stub**_
+
+***
+# SET TRACK SPEED
+
+**TYPE:** _plusBASIC v???_ System statement
+
+_**stub**_
+
+***
+# TRACKFAST
+
+**TYPE:** _plusBASIC v???_ System function
+
+_**stub**_
+
+***
+# TRACKLOOP
+
+**TYPE:** _plusBASIC v???_ System function
+
+_**stub**_
+
+***
+# TRACKSPEED
+
+**TYPE:** _plusBASIC v???_ System function
+
+_**stub**_
+
+***
+# TRACKSTATUS
+
+**TYPE:** _plusBASIC v???_ System function
+
+_**stub**_
