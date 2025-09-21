@@ -92,7 +92,7 @@ Get current border character or colors.
  - **[FILL TILEMAP](BASIC-FILL-TILEMAP-Statement)** - Fill tilemap with specified tile, attributes and palette.
  - **[GET TILEMAP](BASIC-GET-TILEMAP-Statement) and [PUT TILEMAP](BASIC-PUT-TILEMAP-Statement)** - Copy clip from array or string variable from and to tilemap.
  - **[SET TILEMAP](BASIC-Tilemap-Statements-and-Functions#set-tilemap) and TILEMAP()** - Set and return tilemap cell contents.
- - **[SET TILEMAP OFFSET](BASIC-SET-TILEMAP-Statement), TILEMAPX, and TILEMAPY** - Set and return tilemap scroll position.
+ - **[SET TILEMAP OFFSET](BASIC-Tilemap-Statements-and-Functions#set-tilemap-offset), TILEMAPX, and TILEMAPY** - Set and return tilemap scroll position.
  - **TILEOFFSET and TILEOFFSET()** - Return first available tile index.
 
 ### System Statements and Functions
