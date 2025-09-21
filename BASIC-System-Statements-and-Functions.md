@@ -102,10 +102,17 @@ plusBASIC _v0.22w_ enhancements
 ` OUT $EA,17;$EB,$"0468" `
 > Sets the second color of palette 1 to RGB values 6, 4, and 8, respectively.
 
+***
 # PAUSE
 
-Coming soon.
+_Coming soon._
 
+***
+# SET BREAK
+
+_Coming soon._
+
+***
 # SET FAST
 
 **TYPE:** _plusBASIC_ system statement_
@@ -125,33 +132,36 @@ Coming soon.
 ***
 # SET SOUND FAST
 
-_Coming soon.*_
+_Coming soon._
 
 ***
 # SET SPEED
 
-Coming soon.
+_Coming soon._
+
 
 ***
 
 # SET USRINT
 
-Coming soon.
+_Coming soon._
+
 
 ***
 
 # VER
 
-Coming soon.
+_Coming soon._
+
 
 ***
 
 # VER$
 
-Coming soon.
+_Coming soon._
 
 ***
 
 # WAIT
 
-Coming soon.
+_Coming soon._
