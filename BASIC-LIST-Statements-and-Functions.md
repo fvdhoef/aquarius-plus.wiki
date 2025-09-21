@@ -37,15 +37,17 @@ LIST used in Program Mode:
   20 LIST
   30 PRINT "THIS  IS LINE 30"
 ```
-***
-
-# LIST$()
-
-**TYPE:** BASIC System Command
 
 ***
-
 # LLIST
 
 **TYPE:** BASIC Command
 
+_Coming soon._
+
+***
+# LIST$
+
+**TYPE:** BASIC System Command
+
+_Coming soon._
