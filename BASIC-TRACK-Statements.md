@@ -1,13 +1,15 @@
 # LOAD TRACK
 
+**TYPE:** _plusBASIC v???_ System statement
+
 **FORMAT:** LOAD TRACK "songfile.pt3" `
 
 _**stub**_
 
 
 # PLAY TRACK 
-**TYPE:** _BASIC_ System statement
-***
+
+**TYPE:** _plusBASIC v???_ System statement
 
 **FORMAT:** PLAY TRACK 
 
@@ -34,14 +36,27 @@ PLAY TRACK
 _**stub**_
 
 ***
+# LOOP TRACK
+
+**TYPE:** _plusBASIC v???_ System statement
+
+**FORMAT:** LOOP TRACK
+
+_**stub**_
+
+***
 # PAUSE TRACK
 
-**FORMAT:**  
+**TYPE:** _plusBASIC v???_ System statement
+
+**FORMAT:** PAUSE TRACK
 
 **Action:** Pauses the currently loaded and playing track file.
 
 ***
 # RESUME TRACK
+
+**TYPE:** _plusBASIC v???_ System statement
 
 **FORMAT:**  RESUME TRACK
 
@@ -49,6 +64,8 @@ _**stub**_
 
 ***
 # STOP TRACK
+
+**TYPE:** _plusBASIC v???_ System statement
 
 **FORMAT:**  STOP TRACK
 
