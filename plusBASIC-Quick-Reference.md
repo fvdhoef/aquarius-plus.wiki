@@ -1,4 +1,4 @@
-nvr Reference Guide
+plusBASIC Quick Reference Guide
 <!-- Do not edit this page. Contents are copied from file quickref_wiki.md which is generated from README.md-->
 
 <!-- Check Box key
@@ -204,8 +204,8 @@ nvr Reference Guide
  - **LEN(\*_array_)** - Return total length of array data.
  - **\{LET} _var_=_expression_** - Define and assigns value to variable.
  - **LINE {(_x1_,_y1_)}-(_x2_,_y2_){,{_color_}{,B{F}}}}** - _Not implemented._
- - **LINEH _x_,_y1_,_y2_** - _Not implemented._
- - **LINEV _x1_,_x2_,_y_** - _Not implemented._
+ - **LINE stringvar** - Read an entire line of input from keyboard.
+ - **[LINE INPUT #channel,stringvar](BASIC-File-IO-Statements-and-Functions#line-input)** - Read an entire line of input from keyboard or file.
  - **[LIST {_lineref_}](BASIC-LIST-Statements-and-Functions#list)** - Display program lines starting at beginning of program or specified line.
  - **[LIST$(_lineno_|NEXT)](BASIC-LIST-Statements-and-Functions#list-1)** - Detokenize program line.
  - **[LLIST {_lineref_}](BASIC-LIST-Statements-and-Functions#llist)** - Outputs program lines to printer starting at beginning of program or specified line.
@@ -213,7 +213,7 @@ nvr Reference Guide
  - **[LOAD _filespec_,«!_ext_addr_»|«{@_page_,}_address_»](BASIC-LOAD-Statement#load)** - Load binary file into memory.
  - **[LOAD _filespec_,\*_array_](BASIC-LOAD-Statement#load)** - Load binary file data into numeric or string array.
  - **[LOAD _filespec_,\*_array_,ASC](BASIC-LOAD-Statement#load)** - Load multi-line ASCII file into string array.
- - **[LOAD _filespec_,^_string_](BASIC-LOAD-Statement#load)** - Load up to 255 characters of file into string variable.
+ - **[LOAD _filespec_,^_stringvar_](BASIC-LOAD-Statement#load)** - Load up to 255 characters of file into string variable.
  - **[LOAD BITMAP _filespec_](BASIC-BITMAP-File-Statements#load-bitmap)** - Load bitmap file into Video RAM.
  - **LOAD CHRSET _filespec_** - Load character set into alternate character buffer.
  - **[LOAD COLORMAP _filespec_](BASIC-BITMAP-File-Statements#load-colormap)** - Load 1bpp color map file into Video RAM.
@@ -367,7 +367,7 @@ nvr Reference Guide
  - **[STOP](BASIC-Flow-Control-Statements#stop)** - Interrupt program execution.
  - **[STOP TRACK](BASIC-TRACK-Statements#stop-track)** - Stop currently playing track.
  - **[STR$(_float_)](BASIC-Conversion-Functions#str)** - Convert floating point number to ASCII string.
- - **[STRING$(_length_{,_byte_|_string_})](BASIC-String-Functions#string)** - Create string of repeated character.
+ - **STRING$(_length_{,_byte_|_string_})** - Create string of repeated character.
  - **STRPTR(_strvar_)** - Return address of text for string variable.
  - **SWAP BITMAP** - _Not implemented._
  - **SWAP SCREEN** - Swap current text screen with respective screen buffer.
