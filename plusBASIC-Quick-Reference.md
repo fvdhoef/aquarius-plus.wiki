@@ -255,11 +255,11 @@ plusBASIC Quick Reference Guide
  - **[ON ERROR GOTO _lineref_](BASIC-ON-Statement#on-error-goto)** - Enable or disable error trapping.
  - **[OFFSET(_column_,_row_)](BASIC-Screen-Statements-and-Functions#offset)** - Return offset into Screen or Color RAM.
  - **[OPEN _filespec_ FOR INPUT|OUTPUT|APPEND|RANDOM as _numvar_](BASIC-File-IO-Statements-and-Functions#open)** - Open file.
- - **[OUT _port_,_byte_|_string_{,...}{;...}](BASIC-OUT-Statement#out)** - Write to a Z80 port.
+ - **[OUT _port_,_byte_|_string_{,...}{;...}](BASIC-System-Statements-and-Functions#out)** - Write to a Z80 port.
  - **[PAD$(_string_,_length_{,_char_})](BASIC-PAD-Function#pad)** - Pad string on left or right with optional fill character.
- - **[PAUSE](BASIC-PAUSE-Statement#pause)** - Halt program execution until key is pressed.
- - **[PAUSE _jiffies_](BASIC-PAUSE-Statement#pause)** - Pauses program execution for the specified amount of time.
- - **[PAUSE UNTIL _expression_](BASIC-PAUSE-Statement#pause-until)** - Pauses program execution until _expression_ evaluates to true.
+ - **[PAUSE](BASIC-System-Statements-and-Functions#pause)** - Halt program execution until key is pressed.
+ - **[PAUSE _jiffies_](BASIC-System-Statements-and-Functions#pause)** - Pauses program execution for the specified amount of time.
+ - **[PAUSE UNTIL _expression_](BASIC-System-Statements-and-Functions#pause-until)** - Pauses program execution until _expression_ evaluates to true.
  - **[PAUSE TRACK](BASIC-TRACK-Statements#pause-track)** - Pause currently playing track.
  - **[PEEK(«!_ext_addr_»|«{@_page_,}_address_»)](BASIC-PEEK-and-DEEK-Functions#peek)** - Read byte from memory.
  - **[PEEK$(«!_ext_addr_»|«{@_page_,}_address_»,_length_)](BASIC-PEEK-and-DEEK-Functions#peek-1)** - Read string from memory.
