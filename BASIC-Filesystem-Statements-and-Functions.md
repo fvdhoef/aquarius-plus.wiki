@@ -110,7 +110,7 @@ PRINT D$
 
 **TYPE:** _USB BASIC_ filesystem statement
 
-**FORMAT:** NKDIR _path_spec_
+**FORMAT:** MKDIR _path_spec_
 
 **Action:** Creates a directory.
  - _[path-spec](#path-spec)_ specifies directory to create.
@@ -127,6 +127,21 @@ A _path-string_ is a string expression containing a path and/or filename.
 **No examples yet**
 
 </details>
+
+***
+FILEATTR
+
+***
+FILEDATETIME
+
+***
+FILEDIR
+
+***
+FILEEXT
+
+***
+FILELEN
 
 ***
 # Path-Spec
