@@ -149,12 +149,19 @@ _**plusBASIC v??? enhancement**_
  - *length* is the number of bytes to save.
 
 ***
-SET SAVE ASC
+# SET SAVE ASC
 
-**FORMAT:** SET SAVE ASC mode
+**TYPE:** _plusBASIC_ system statement_
 
-Action: Enables or disables forced saving of BASIC programs as ASCII text files.
+***
 
-_**stub**_
+**FORMAT:** SET SAVE ASC ON
 
+**Action:** Causes SAVE to always save BASIC programs as ASCII format.
+  - Programs will be SAVEd in ASCII format even if `,ASC` does not follow the filename.
 
+**FORMAT:** SET SAVE ASC OFF
+
+**Action:** Causes SAVE to save BASIC programs in ASCII format only when specified.
+  - Programs will be SAVEd in ASCII format only if `,ASC` follows the filename.
+  - This is the setting when BASIC starts up.
