@@ -20,7 +20,7 @@
 
 </details>
 
-### _plusBASIC v0.18x enhancement_
+_**plusBASIC v0.18x enhancement**_
 
 **FORMAT:** SAVE *filespec* , ASC
 
@@ -35,8 +35,7 @@
 
 **FORMAT:** SAVE *filespec* , CAQ
 
-**Action:** As above, but saves program in BAQ format even if [`SET SAVE ASCII ON`](BASIC-SET-SAVE-Statement) is active.
- - The program in memory will save to a text file containing a human-readable BASIC program in ASCII format.
+**Action:** As above, but saves program in BAQ format even if [`SET SAVE ASCII ON`](#set-save) is active.
  
 <details><summary>Examples</summary>
 
@@ -44,24 +43,25 @@
 
 </details>
 
-**FORMAT:** SAVE *filespec* , TOK
+**FORMAT:** SAVE *filespec* , BIN
 
 **Action:** As above, but saves program as tokenized file without CAQ header.
  
 <details><summary>Examples</summary>
 
-` SAVE "source.bas",TOK `
+` SAVE "source.baq",BIN `
 
 </details>
 
-**FORMAT:** SAVE *filespec* , \* *arrayvar*
+***
 
-**Action:** Saves a BASIC array to a file on the SD card.
+**FORMAT:** SAVE *filespec* , \* *num_array*
+
+**Action:** Saves a BASIC numeric array to a file on the SD card.
  - *filespec* is a string expression containing an optional path and the full file name.
- - *arrayvar* is the array variable name with no subscripts.
+ - *num_array* is a numeric array variable name with no subscripts.
    - The array must be **explicitly declared** with a DIM statement before saving it.
    - A numeric array contains binary data with a length of 4 times the total number of elements bytes.
-   - A string array is saved as a series of one byte string lengths each followed by the string text (if any).
  
 <details><summary>Examples</summary>
 
@@ -71,6 +71,22 @@ SAVE "data.arry",*A
 ```
 > Saves contents of numeric array `A()` from memory to file `data.arry` to SD card.
 
+   - A string array is saved as a series of one byte string lengths each followed by the string text (if any).
+
+</details>
+
+_**plusBASIC v??? enhancement**_
+
+**FORMAT:** SAVE *filespec* , \* *str_array*
+
+**Action:** Saves a BASIC string array to a file on the SD card.
+ - *filespec* is a string expression containing an optional path and the full file name.
+ - *str_array* is a string array variable name with no subscripts.
+   - The array must be **explicitly declared** with a DIM statement before saving it.
+   - A string array is saved as a series of one byte string lengths each followed by the string text (if any).
+
+<details><summary>Examples</summary>
+
 ```
 DIM G$(2,12)
 SAVE "text.arry",*G$
@@ -79,7 +95,9 @@ SAVE "text.arry",*G$
 
 </details>
 
-***
+_**plusBASIC v??? enhancement**_
+
+
 **FORMAT:** SAVE *filespec* , \* *arrayvar*, ASC
 
 **Action:** As above but saves a string array as an ASCII file.
