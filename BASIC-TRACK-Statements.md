@@ -1,3 +1,10 @@
+# LOAD TRACK
+
+**FORMAT:** LOAD TRACK "songfile.pt3" `
+
+_**stub**_
+
+
 # PLAY TRACK 
 **TYPE:** _BASIC_ System statement
 ***
@@ -10,26 +17,39 @@
 * Due to the complexities of system interrupts, the PLAY TRACK command only supports 3-voice songs (or the first three voices from a multi-part song).
 * Music is played on the FIRST virtual AY-3-8910 (PSG1). PSG2 is still available for additional AY calls, but performance may be degraded.
 
-***Examples of PLAY TRACK Statements:***
+<details><summary>Examples</summary>
 
-` LOAD TRACK "songfile.pt3" `
-
-> Stops the currently playing track (if applicable), and loads the file "songfile.pt3" into memory.
-
-` PLAY TRACK `
+```
+PLAY TRACK
+```
 
 > Plays the currently loaded song file asynchronously (in the background) as other plusBASIC commands are processed. Issuing another `PLAY TRACK ` command while the song is playing causes the song to restart from the beginning.
 
-` STOP TRACK `
+</details>
 
-> Stops and "rewinds" the currently loaded and playing track file to the beginning, but does not play the song.
+***
 
-` PAUSE TRACK `
+**FORMAT:** PLAY TRACK _filespec_
 
-> Pauses the currently loaded and playing track file.
+_**stub**_
 
-` RESUME TRACK `
+***
+# PAUSE TRACK
 
-> Resumes playing of the currently loaded track file from the point at which is was previously paused.
+**FORMAT:**  
 
+**Action:** Pauses the currently loaded and playing track file.
 
+***
+# RESUME TRACK
+
+**FORMAT:**  RESUME TRACK
+
+**Action:** Resumes playing of the currently loaded track file from the point at which is was previously paused.
+
+***
+# STOP TRACK
+
+**FORMAT:**  STOP TRACK
+
+**Action:**  Stops and "rewinds" the currently loaded and playing track file to the beginning, but does not play the song.
