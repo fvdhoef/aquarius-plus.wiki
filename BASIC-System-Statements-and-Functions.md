@@ -123,7 +123,11 @@ Coming soon.
 **Action:** Disables turbo mode. 
 
 ***
+# SET SOUND FAST
 
+_Coming soon.*_
+
+***
 # SET SPEED
 
 Coming soon.
