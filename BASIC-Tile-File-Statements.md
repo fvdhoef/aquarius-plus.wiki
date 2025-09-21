@@ -52,10 +52,10 @@ _**Note:** Tile definitions can also be loaded from a string array file (See **S
 
 **FORMAT:** TILEOFFSET
 
-_**stub**_
+_Coming soon._
 
 ***
 **FORMAT:** TILEOFFSET (_gfxmode_)
 
-_**stub**_
+_Coming soon._
 

@@ -1,18 +1,18 @@
 # DEF USR
 
-Coming soon.
+_Coming soon._
 
 ***
 
 # DEF USRINT
 
-Coming soon.
+_Coming soon._
 
 ***
 
 # GETSPEED
 
-Coming soon.
+_Coming soon._
 
 ***
 
@@ -52,7 +52,7 @@ _plusBASIC enhancement_
 
 # IN$
 
-Coming soon.
+_Coming soon._
 
 # OUT
 

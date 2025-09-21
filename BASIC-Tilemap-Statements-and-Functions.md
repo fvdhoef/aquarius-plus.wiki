@@ -42,7 +42,7 @@
 
 **FORMAT:** TILEMAP ( _row_ , _column_ )
 
-_**stub**_
+_Coming soon._
 
 ***
 # TILEMAPX

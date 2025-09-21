@@ -49,4 +49,4 @@
 ***
 **FORMAT:** TILEOFFSET ( _gfxmode_ )
 
-_**stub**_
+_Coming soon._

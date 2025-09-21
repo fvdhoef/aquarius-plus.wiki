@@ -4,7 +4,7 @@
 
 **FORMAT:** LOAD TRACK "songfile.pt3" `
 
-_**stub**_
+_Coming soon._
 
 
 # PLAY TRACK 
@@ -33,7 +33,7 @@ PLAY TRACK
 
 **FORMAT:** PLAY TRACK _filespec_
 
-_**stub**_
+_Coming soon._
 
 ***
 # LOOP TRACK
@@ -42,7 +42,7 @@ _**stub**_
 
 **FORMAT:** LOOP TRACK
 
-_**stub**_
+_Coming soon._
 
 ***
 # PAUSE TRACK
@@ -76,46 +76,46 @@ _**stub**_
 
 **TYPE:** _plusBASIC v???_ System statement
 
-_**stub**_
+_Coming soon._
 
 ***
 # SET TRACK LOOP
 
 **TYPE:** _plusBASIC v???_ System statement
 
-_**stub**_
+_Coming soon._
 
 ***
 # SET TRACK SPEED
 
 **TYPE:** _plusBASIC v???_ System statement
 
-_**stub**_
+_Coming soon._
 
 ***
 # TRACKFAST
 
 **TYPE:** _plusBASIC v???_ System function
 
-_**stub**_
+_Coming soon._
 
 ***
 # TRACKLOOP
 
 **TYPE:** _plusBASIC v???_ System function
 
-_**stub**_
+_Coming soon._
 
 ***
 # TRACKSPEED
 
 **TYPE:** _plusBASIC v???_ System function
 
-_**stub**_
+_Coming soon._
 
 ***
 # TRACKSTATUS
 
 **TYPE:** _plusBASIC v???_ System function
 
-_**stub**_
+_Coming soon._
