@@ -28,7 +28,7 @@ _**Note:**  This is a work in progress.  Please mind the dust while we flesh out
  - **[MID$()](BASIC-String-Functions#mid)** - Return or replace section of string
  - **[STRING$()](BASIC-STRING-Function)** - Create string of repeated character.
  - **[TRIM$()](BASIC-String-Functions#trim), [TRIML$()](BASIC-String-Functions#triml), and [TRIML$()](BASIC-String-Functions#triml)** - Remove characters from one or both ends of a string.
- - **[FILEDIR$()](BASIC-String-Functions#filedir), [FILEEXT$()](BASIC-String-Functions#fileext), [TRIMDIR$()](BASIC-String-Functions#trimdir) and [TRIMEXT$()](BASIC-String-Functions#trimext)** - Extract and remove path or extension from filespec.
+ - **[FILEDIR$()](BASIC-Filespec-Functions#filedir), [FILEEXT$()](BASIC-Filespec-Functions#fileext), [TRIMDIR$()](BASIC-Filespec-Functions#trimdir) and [TRIMEXT$()](BASIC-Filespec-Functions#trimext)** - Extract and remove path or extension from filespec.
  - **[DEF BYTELIST](BASIC-Stringlist-Statements#def-bytelist) and [DEF INTLIST](BASIC-Stringlist-Statements#def-intlist)** - Create a string list of 8-bit or 16-bit values.
 
 ### Conversion Functions
