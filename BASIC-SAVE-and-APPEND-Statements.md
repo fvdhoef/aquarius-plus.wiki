@@ -148,6 +148,15 @@ _**plusBASIC v??? enhancement**_
  - *ext_addr* is a number in the range 0 through 524288 that specified the starting address in paged memory.
  - *length* is the number of bytes to save.
 
+***
+SET SAVE ASC
+
+**FORMAT:** SET SAVE ASC mode
+
+Action: Enables or disables forced saving of BASIC programs as ASCII text files.
+
+_**stub**_
+
 # SAVE SCREEN
 
 **TYPE:** _plusBASIC_ disk statement
