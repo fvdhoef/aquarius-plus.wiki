@@ -11,10 +11,12 @@
   - If a `SET COLOR` statement is in effect, color RAM is filled with the specified colors those colors.
   - Otherwise color RAM is filled with foreground and background colors 0 and 6, respectively.
 
-***Examples of keyword type:***
+<details><summary>Examples:</summary>
 
 ` CLS `
 > Clears screen with default colors and moves the cursor to the top left position of the screen.
+
+</details>
 
 ***
 _plusBASIC enhancement_ 
