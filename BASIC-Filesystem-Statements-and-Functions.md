@@ -117,6 +117,21 @@ PRINT D$
  - **details here*
 
 ***
+# FILEATTR
+
+***
+# FILEDATETIME
+
+***
+# FILEDIR
+
+***
+# FILEEXT
+
+***
+# FILELEN
+
+***
 # Path-String
 
 A _path-string_ is a string expression containing a path and/or filename.
@@ -127,21 +142,6 @@ A _path-string_ is a string expression containing a path and/or filename.
 **No examples yet**
 
 </details>
-
-***
-FILEATTR
-
-***
-FILEDATETIME
-
-***
-FILEDIR
-
-***
-FILEEXT
-
-***
-FILELEN
 
 ***
 # Path-Spec
