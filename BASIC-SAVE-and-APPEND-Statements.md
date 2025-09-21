@@ -149,6 +149,11 @@ _**plusBASIC v??? enhancement**_
  - *length* is the number of bytes to save.
 
 ***
+# APPEND
+
+_Coming soon._
+
+***
 # SET SAVE ASC
 
 **TYPE:** _plusBASIC_ system statement_
