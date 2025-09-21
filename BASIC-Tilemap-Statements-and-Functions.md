@@ -84,10 +84,3 @@ Y = TILEMAPY
 
 </details>
 
-# TILEOFFSET _gfxmode_
-
-**TYPE:** _plusBASIC_ graphics function
-
-**FORMAT:** TILEMAP ( _row_ , _column_ )
-
-_**stub**_
