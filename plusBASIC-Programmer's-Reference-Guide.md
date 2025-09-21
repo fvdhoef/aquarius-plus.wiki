@@ -26,7 +26,7 @@ _**Note:**  This is a work in progress.  Please mind the dust while we flesh out
 ### String Statements and Functions
  - **[LEFT$()](BASIC-String-Functions#left) and [RIGHT$()](BASIC-String-Functions#right)** - Return left and right sections of a string.
  - **[MID$()](BASIC-String-Functions#mid)** - Return or replace section of string
- - **[STRING$()](BASIC-STRING-Function)** - Create string of repeated character.
+ - **[STRING$()](BASIC-String-Functions#string)** - Create string of repeated character.
  - **[TRIM$()](BASIC-String-Functions#trim), [TRIML$()](BASIC-String-Functions#triml), and [TRIML$()](BASIC-String-Functions#triml)** - Remove characters from one or both ends of a string.
  - **[FILEDIR$()](BASIC-Filespec-Functions#filedir), [FILEEXT$()](BASIC-Filespec-Functions#fileext), [TRIMDIR$()](BASIC-Filespec-Functions#trimdir) and [TRIMEXT$()](BASIC-Filespec-Functions#trimext)** - Extract and remove path or extension from filespec.
  - **[DEF BYTELIST](BASIC-Stringlist-Statements#def-bytelist) and [DEF INTLIST](BASIC-Stringlist-Statements#def-intlist)** - Create a string list of 8-bit or 16-bit values.
@@ -91,7 +91,7 @@ Get current border character or colors.
  - **[LOAD TILEMAP](BASIC-Tile-File-Statements#load-tilemap), and [SAVE TILEMAP](BASIC-Tile-File-Statements#save-tilemap)** - Load or save tilemap definitions from file. 
  - **[FILL TILEMAP](BASIC-FILL-TILEMAP-Statement)** - Fill tilemap with specified tile, attributes and palette.
  - **[GET TILEMAP](BASIC-GET-TILEMAP-Statement) and [PUT TILEMAP](BASIC-PUT-TILEMAP-Statement)** - Copy clip from array or string variable from and to tilemap.
- - **[SET TILEMAP](BASIC-SET-TILEMAP-Statement) and TILEMAP()** - Set and return tilemap cell contents.
+ - **[SET TILEMAP](BASIC-Tilemap-Statements-and-Functions#set-tilemap) and TILEMAP()** - Set and return tilemap cell contents.
  - **[SET TILEMAP OFFSET](BASIC-SET-TILEMAP-Statement), TILEMAPX, and TILEMAPY** - Set and return tilemap scroll position.
  - **TILEOFFSET and TILEOFFSET()** - Return first available tile index.
 
