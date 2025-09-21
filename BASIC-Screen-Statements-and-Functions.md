@@ -48,10 +48,14 @@
 
 **TYPE:** _Extended BASIC_ screen statement
 
+_Coming soon._
+
 ***
 # CLS COLOR
 
 **TYPE:** _plusBASIC v0.23f_ screen statement
+
+_Coming soon._
 
 ***
 # SET COLOR
@@ -139,17 +143,33 @@ Sets the border character to the at sign and colors to black on white.
 
 **TYPE:** _plusBASIC v0.23u_ screen statement
 
+_Coming soon._
+
 ***
 # GETBORDERCHR$
 
 **TYPE:** _plusBASIC v0.23u_ screen statement
+
+_Coming soon._
 
 ***
 # GETBORDERCOLOR
 
 **TYPE:** _plusBASIC v0.23u_ screen statement
 
+_Coming soon._
+
+***
 # GETBORDERCOLOR$
 
 **TYPE:** _plusBASIC v0.23u_ screen statement
+
+_Coming soon._
+
+***
+# OFFSET
+
+**TYPE:** _plusBASIC v???_ system statement
+
+_Coming soon._
 
