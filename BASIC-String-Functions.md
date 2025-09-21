@@ -207,141 +207,46 @@ TRIMR$("#*#abc#*#","*#")
 </details>
 
 ***
-# FILEDIR$
+# STRING$
 
-**TYPE:** plusBASIC _v0.21i_ [String Function
+**TYPE:** _plusBASIC_ string function
 
-**FORMAT:** FILEDIR$ ( _filespec_ )
+**FORMAT:** STRING$ ( _length_ )
 
-**Action:** Returns the directory portion of a file specification.
- - _filespec_ is a string containing the file specification.
- - Returns an empty string if the filespec does not contain directory name(s),
+Action: Returns a string of composed of _length_ spaces (ASCII code 32).
+ - _length _ is an expression that evaluates to an integer.
+ - Illegal Quantity Error results if _length_ is not in the range 0 through 255.
 
-<details><summary>Examples:</summary>
+***Example:***
 
-```
-FILEDIR$("file.ext")
-```
-> Returns string with length 0.
-
-```
-FILEDIR$("/no_ext")
-```
-> Returns string `/`
-
-```
-FILEDIR$("/a/b/file.tmp")
-```
-> Returns string `/a/b/`
-
-```
-FILEDIR$("a/")
-```
-> Returns string `a/`
-
-</details> 
+` PRINT "<";STRING$(20);">" `
+> Prints `<                    >`
 
 ***
-# FILEEXT$
 
-**TYPE:** plusBASIC _v0.21i_ [String Function
+**FORMAT:** STRING$ ( _length_ , _byte_ )
+Action: As above, but the string is composed of the characters with ASCII code _byte_.
+ - _byte _ is an expression that evaluates to an integer.
+ - Illegal Quantity Error results if _byte_ is not in the range 0 through 255.
 
-**FORMAT:** FILEDIR$ ( _filespec_ )
+***Example:***
 
-**Action:** Returns the extension portion of a filename.
- - _filespec_ is a string containing the filename.
- - Returns an empty string if the filename does not contain and extension.
+` PRINT STRING$(5,64) `
+> Prints `@@@@@`
 
-<details><summary>Examples:</summary>
-
-```
-FILEEXT$("file.ext")
-```
-> Returns string `ext`
-
-```
-FILEEXT$("no_ext")
-```
-> Returns string with length 0.
-
-```
-FILEEXT$("/a/b/file.tmp")
-```
-> Returns string `tmp`
-
-```
-FILEEXT$("a/")
-```
-> Returns string with length 0.
-
-</details> 
+` PRINT STRING$(3,'Z') `
+> Prints `ZZZ`
 
 ***
-# TRIMDIR$
 
-**TYPE:** plusBASIC _v0.21i_ [String Function
+**FORMAT:** STRING$ ( _length_ , _string_ )
 
-**FORMAT:** TRIMDIR$ ( _filespec_ )
+Action: As above, but the string is composed of the first character of _string_.
+ - Illegal Quantity Error results if _string_ is empty.
 
-**Action:** Returns a file specification with the directory portion removed.
- - _filespec_ is a string containing the file specification.
- - Returns an empty string if _filespec_ contains only directory name(s).
-
-<details><summary>Examples:</summary>
-
+***Example:***
 ```
-TIMRDIR$("file.ext")
+  10 X$=STRING$(10,"-")
+  20 PRINT X$;"MONTHLY REPORT";X$
 ```
-> Returns string `file.ext`
-
-```
-TRIMDIR$("/no_ext")
-```
-> Returns string `no_ext`
-
-```
-TRIMDIR$("/a/b/file.tmp")
-```
-> Returns string `file.tmp`
-
-```
-TRIMDIR$("a/")
-```
-> Returns string with length 0.
-
-</details> 
-
-***
-# TRIMEXT$
-
-**TYPE:** plusBASIC _v0.21i_ [String Function
-
-**FORMAT:** TRIMEXT$ ( _filespec_ )
-
-**Action:** Returns a filename with the extension removed.
- - _filespec_ is a string containing the filename.
- - Returns an empty string if _filespec_ contains only an extension.
-
-<details><summary>Examples:</summary>
-
-```
-TIMRDIR$("file.ext")
-```
-> Returns string `file`
-
-```
-TRIMDIR$("/no_ext")
-```
-> Returns string `/no_ext`
-
-```
-TRIMDIR$("/a/b/file.tmp")
-```
-> Returns string `/a/b/file`
-
-```
-TRIMDIR$(".txt")
-```
-> Returns string with length 0.
-
-</details> 
+Prints ` ----------MONTHLY REPORT---------- `
