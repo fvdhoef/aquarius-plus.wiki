@@ -171,6 +171,11 @@ DEF TILELIST A$ = 13, 13, 14
 </details>
 
 ***
+# RESET SPRITE
+
+_Coming soon._
+
+***
 # GETSPRITE$
 
 **TYPE:** _plusBASIC_ graphics function
