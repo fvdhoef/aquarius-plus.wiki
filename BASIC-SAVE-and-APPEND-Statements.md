@@ -157,16 +157,4 @@ Action: Enables or disables forced saving of BASIC programs as ASCII text files.
 
 _**stub**_
 
-# SAVE SCREEN
-
-**TYPE:** _plusBASIC_ disk statement
-
-***
-**FORMAT:** SAVE SCREEN *filespec*
-
-**Action:** As above, but saves the current text screen to a file.
-  - In 40 column mode, the 1024 bytes each of screen RAM and color RAM are saved to the file.
-  - In 80 column mode, the 2048 bytes each of screen RAM and color RAM are saved to the file.
-  - Palette 0 and the border flag are also saved to the file.
-
 
