@@ -162,7 +162,7 @@ PRINT MID$(H$,J+4,1);MID$(H$,J+1,2)
 ***
 # RGB
 
-**TYPE:** _plusBASIC_ graphics function
+**TYPE:** _plusBASIC v0.22_ graphics function
 
 **FORMAT:** RGB( _red_ , _green_ , _blue_ )
 
@@ -170,34 +170,58 @@ PRINT MID$(H$,J+4,1);MID$(H$,J+1,2)
    - _red_, _green_, and _blue_ are integer expressions specifying the intensity of each primary color.
    - Illegal quantity results if any argument is not in the range 0 through 15.
 
-<details><summary>Example:</summary>
+<details><summary>Examples:</summary>
 
 ` RGB(0,0,0) `
 > Returns 0 (black)
 
-` RGB$(15,15,15) `
+` RGB(15,15,15) `
 > Returns 4095 (white)
+
+</details>
+
+**FORMAT:** RGB( _rgbhex_ )
+
+**Action:** Returns an integer representing a single RGB palette entry.
+   - _rgbhex_ is a string containing a hexadecimal representation of the RGB value in one of the following formats
+     - Three hexadecimal digits indicating red, green, and blue values between 0 and 15, inclusive.
+     - Three pairs of hexadecimal digits indicating the red, green, and blue values between 0 and 255, inclusive.
+   - Illegal quantity results if any argument is not in the range 0 through 15.
+
+<details><summary>Examples:</summary>
+
+```
+RGB("F00")
+```
+> Returns `3840` (bright red)
+
+```
+RGB("880088")
+```
+> Returns `2056` (medium cyan)
 
 </details>
 
 ***
 # RGB$
 
-**TYPE:** _plusBASIC_ graphics function
+**TYPE:** _plusBASIC v0.22_ graphics function
 
 **FORMAT:** RGB$( _red_ , _green_ , _blue_ )
 
-**Action:** Returns a two-byte binary string containing a single RGB palette entry.
-   - _red_, _green_, and _blue_ are integer expressions specifying the intensity of each primary color.
-   - Illegal quantity results if any argument is not in the range 0 through 15.
+**Action:** As `RGB( _red_ , _green_ , _blue_ )`, but returns a two character binary string.
 
 <details><summary>Example:</summary>
 
-` RGB$(0,0,0) `
-> Returns an RGB$ string representing the color black.
+```
+RGB$(0,1,0)
+```
+> Returns binary string `$"1000"` (dark green)
 
-` RGB$(15,15,15) `
-> Returns an RGB$ string representing the color white.
+```
+RGB$("888888")
+```
+> Returns binary string `$"8808"` (medium gray)
 
 </details>
 
