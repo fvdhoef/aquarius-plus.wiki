@@ -4,12 +4,23 @@ _**ToDo:** Add RGB(string), RGB$(string), RGBDEC$(), RGBHEX$() and plusBASIC ver
 
 **TYPE:** _plusBASIC v0.15_ graphics statement
 
-**FORMAT:** DEF RGBLIST _var$_ = _rgb_values_
+**FORMAT:** DEF RGBLIST _var$_ = _rgb_list_
 
 **Action:** Creates an RGB color list.
  - _var$_ is a simple string variable.
- - *rgb_values* is a series of semi-colon separated _RGB triplets_. 
-   - Each _RGB triplet_ is a red, green, and blue value separated with commas.
+ - *rgb_list* is a series of semi-colon separated _rgb_specs_, each in one of the following formats. 
+
+## _rgb_specs_
+
+An _rgb_spec_ is used to specify an RGB value. It may take on of the following forms:
+   - An _rgb triplet_ consisting of decimal red, green, and blue value separated with commas.
+     - `Illegal quantity error` results if any of the values are not in the range 
+   - A string containing red, green, and blue values in one of the following formats:
+     - Three hexadecimal digits, representing the red, green, and blue values, respectively.
+     - Six decimal digits consisting of three two digit values for red, green, and blue.
+       - Only the first digit of each two digit value is significant; the second is ignored.
+     - `Empty string error` results if the string has a length of 0
+     - `Illegal quantity error` results if the string contains characters that are not hexadecimal digits or its length is not 3 or 6/
 
 <details><summary>Example:</summary>
 
