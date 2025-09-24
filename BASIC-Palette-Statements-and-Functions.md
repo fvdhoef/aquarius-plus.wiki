@@ -2,7 +2,7 @@ _**ToDo:** Add RGB(string), RGB$(string), RGBDEC$(), RGBHEX$() and plusBASIC ver
 
 # DEF RGBLIST
 
-**TYPE:** _plusBASIC_ graphics statement
+**TYPE:** _plusBASIC v0.15_ graphics statement
 
 **FORMAT:** DEF RGBLIST _var$_ = _rgb_values_
 
@@ -21,7 +21,7 @@ _**ToDo:** Add RGB(string), RGB$(string), RGBDEC$(), RGBHEX$() and plusBASIC ver
 ***
 # LOAD PALETTE
 
-**TYPE:** _plusBASIC_ disk statement
+**TYPE:** _plusBASIC v0.19n_ disk statement
 
 **FORMAT:** LOAD PALETTE *palette* , *filespec*
 
@@ -45,9 +45,9 @@ LOAD PALETTE 0,"grayscale.pal"
 ***
 # SAVE PALETTE
 
-**TYPE:** _plusBASIC_ disk statement
+**TYPE:** _plusBASIC v0.19n_ disk statement
 
-**FORMAT:** SAVES PALETTE *palette* , *filespec*
+**FORMAT:** SAVE PALETTE *palette* , *filespec*
 
 **Action:** Saves specified palette definition to a file.
  - *palette* is the palette number to be loaded (see [SET PALETTE](#SET-PALETTE)).
@@ -125,11 +125,10 @@ SET PALETTE 1 INDEX 8 TO P$
 
 </details>
 
-
 ***
 # RESET PALETTE
 
-**TYPE:** _plusBASIC_ graphics statement
+**TYPE:** _plusBASIC v0.19n_ graphics statement
 
 **FORMAT:** RESET PALETTE *palette*
 
@@ -139,7 +138,7 @@ SET PALETTE 1 INDEX 8 TO P$
 
 # GETPALETTE$
 
-**TYPE:** _plusBASIC_ graphics function
+**TYPE:** _plusBASIC v0.15n_ graphics function
 
 **FORMAT:** GETPALETTE$ ( _palette_ )
 
