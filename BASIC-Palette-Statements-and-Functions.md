@@ -186,11 +186,10 @@ PRINT MID$(H$,J+4,1);MID$(H$,J+1,2)
 
 **TYPE:** _plusBASIC v0.22_ graphics function
 
-**FORMAT:** RGB( _red_ , _green_ , _blue_ )
+**FORMAT:** RGB( _rgb_spec_ )
 
 **Action:** Returns an integer representing a single RGB palette entry.
-   - _red_, _green_, and _blue_ are integer expressions specifying the intensity of each primary color.
-   - Illegal quantity results if any argument is not in the range 0 through 15.
+   - _[_rgb_spec_](#rgb-specs) specifies the red, green, and blue values.
 
 <details><summary>Examples:</summary>
 
@@ -202,36 +201,15 @@ PRINT MID$(H$,J+4,1);MID$(H$,J+1,2)
 
 </details>
 
-**FORMAT:** RGB( _rgbhex_ )
-
-**Action:** Returns an integer representing a single RGB palette entry.
-   - _rgbhex_ is a string containing a hexadecimal representation of the RGB value in one of the following formats
-     - Three hexadecimal digits indicating red, green, and blue values between 0 and 15, inclusive.
-     - Three pairs of hexadecimal digits indicating the red, green, and blue values between 0 and 255, inclusive.
-   - Illegal quantity results if any argument is not in the range 0 through 15.
-
-<details><summary>Examples:</summary>
-
-```
-RGB("F00")
-```
-> Returns `3840` (bright red)
-
-```
-RGB("880088")
-```
-> Returns `2056` (medium cyan)
-
-</details>
-
 ***
 # RGB$
 
 **TYPE:** _plusBASIC v0.22_ graphics function
 
-**FORMAT:** RGB$( _red_ , _green_ , _blue_ )
+**FORMAT:** RGB$( _rgb_spec_ )
 
-**Action:** As `RGB( _red_ , _green_ , _blue_ )`, but returns a two character binary string.
+**Action:** Returns a two character binary string representing a single RGB palette entry.
+   - _[_rgb_spec_](#rgb-specs) specifies the red, green, and blue values.
 
 <details><summary>Example:</summary>
 
