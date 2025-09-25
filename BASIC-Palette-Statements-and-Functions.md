@@ -204,6 +204,29 @@ PRINT MID$(H$,J+4,1);MID$(H$,J+1,2)
 
 </details>
 
+**FORMAT:** RGB( _rgb_string_, _delimiter_ )
+
+**Action:** Returns an integer representing a single RGB palette entry.
+   - _rgb_string_ is a string containing decimal red, green, and blue values separated by a delimiter.
+   - _delimiter_ is a string or byte value that specifies the delimiter character.
+     - If the string is more than two characters long, the first character is used.
+   - The red, green, and blue values are each divided by 16 to create the entry.
+   - `Illegal quantity error` results if any value is not in the range 0 through 255, inclusive, _rgb_string_ does not conform to the above format, or _delimiter_ is a number not in the range 0 through 255, inclusive.
+
+<details><summary>Examples:</summary>
+
+```
+RGB("230,230,250",",")
+```
+> Returns 3823 (lavender).
+
+```
+RGB("250 240 230",32)
+```
+> Returns 4804 (linen).
+
+</details>
+
 ***
 # RGB$
 
