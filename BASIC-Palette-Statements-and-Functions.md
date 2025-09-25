@@ -193,11 +193,14 @@ PRINT MID$(H$,J+4,1);MID$(H$,J+1,2)
 
 <details><summary>Examples:</summary>
 
-` RGB(0,0,0) `
-> Returns 0 (black)
+` RGB(7,15,4) `
+> Returns 2036 (aquamarine).
 
-` RGB(15,15,15) `
-> Returns 4095 (white)
+` RGB("FFD") `
+> Returns 4093 (beige).
+
+` RGB("A52A2A") `
+> Returns 2594 (brown).
 
 </details>
 
@@ -214,14 +217,19 @@ PRINT MID$(H$,J+4,1);MID$(H$,J+1,2)
 <details><summary>Example:</summary>
 
 ```
-RGB$(0,1,0)
+RGB$(7,15,0)
 ```
-> Returns binary string `$"1000"` (dark green)
+> Returns binary string `$"F001"` (chartreuse).
 
 ```
-RGB$("888888")
+RGB$("FD0")
 ```
-> Returns binary string `$"8808"` (medium gray)
+> Returns binary string `$"D00F"` (gold).
+
+```
+RGB$("4B0082")
+```
+> Returns binary string `$"0804"` (indigo).
 
 </details>
 
