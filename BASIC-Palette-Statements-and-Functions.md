@@ -186,7 +186,7 @@ PRINT MID$(H$,J+4,1);MID$(H$,J+1,2)
 
 **TYPE:** _plusBASIC v0.22_ graphics function
 
-**FORMAT:** RGB( _rgb_spec_ )
+**FORMAT:** RGB ( _rgb_spec_ )
 
 **Action:** Returns an integer representing a single RGB palette entry.
    - _[_rgb_spec_](#rgb-specs) specifies the red, green, and blue values.
@@ -204,7 +204,7 @@ PRINT MID$(H$,J+4,1);MID$(H$,J+1,2)
 
 </details>
 
-**FORMAT:** RGB( _rgb_string_, _delimiter_ )
+**FORMAT:** RGB ( _rgb_string_, _delimiter_ )
 
 **Action:** Returns an integer representing a single RGB palette entry.
    - _rgb_string_ is a string containing decimal red, green, and blue values separated by a delimiter.
@@ -232,7 +232,7 @@ RGB("250 240 230",32)
 
 **TYPE:** _plusBASIC v0.22_ graphics function
 
-**FORMAT:** RGB$( _rgb_spec_ )
+**FORMAT:** RGB$ ( _rgb_spec_ )
 
 **Action:** Returns a two character binary string representing a single RGB palette entry.
    - _[_rgb_spec_](#rgb-specs) specifies the red, green, and blue values.
@@ -253,6 +253,22 @@ RGB$("FD0")
 RGB$("4B0082")
 ```
 > Returns binary string `$"0804"` (indigo).
+
+</details>
+
+**FORMAT:** RGB$ ( _rgb_string_, _delimiter_ )
+
+**Action:** As **RGB (** _rgb_string_**,** _delimiter_ **)**, but returns a two byte binary string.
+
+<details><summary>Example:</summary>
+
+```
+10 P$=0
+20 FOR I=0 TO 15
+30 P$=P$+RGB$(A$[I],9)
+40 NEXT I
+```
+> Converts array `A$()` containing a tab-delimited RGB value in each element to an Aquarius<sup>+</sup> palette in `P$`.
 
 </details>
 
