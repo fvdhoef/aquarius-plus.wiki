@@ -8,9 +8,28 @@ _**ToDo:** Add RGB(string), RGB$(string), RGBDEC$(), RGBHEX$() and plusBASIC ver
 
 **Action:** Creates an RGB color list.
  - _var$_ is a simple string variable.
- - *rgb_list* is a series of semi-colon separated _rgb_specs_, each in one of the following formats. 
+ - *rgb_list* is a series of semi-colon separated [_rgb_specs_](#rgb-specs)
 
-## _rgb_specs_
+<details><summary>Examples:</summary>
+
+```
+DEF RGBLIST R$ = 0,0,0;15,0,0;0,15,0;15,15,0;0,0,15;15,0,15;0,15,15;15,15,15
+```
+> Creates an RGB color list consisting of the colors black, red, green, yellow, blue, magenta, cyan, and white.
+
+```
+DEF RGBLIST G$="000";"111";"222";"333";"444";"555";"666";"777";"888";"999";"AAA";"BBB";"CCC";"DDD";"EEE";"FFF"
+```
+> Creates a grayscale RGB color list. 
+
+```
+DEF RGBLIST C$ = "000000";"0000AA";"00AA00";"00AAAA";"AA0000";"AA00AA";"AA5500";"AAAAAA";"555555";"5555FF";"55FF55";"55FFFF";"FF5555";"FF55FF";"FFFFFF";"FFFF55"
+```
+> Creates am RGB color list containing the CGA palette.
+
+</details>
+
+## RGB Specs
 
 An _rgb_spec_ is used to specify an RGB value. It may take on of the following forms:
    - An _rgb triplet_ consisting of decimal red, green, and blue value separated with commas.
@@ -21,13 +40,6 @@ An _rgb_spec_ is used to specify an RGB value. It may take on of the following f
        - Only the first digit of each two digit value is significant; the second is ignored.
      - `Empty string error` results if the string has a length of 0
      - `Illegal quantity error` results if the string contains characters that are not hexadecimal digits or its length is not 3 or 6/
-
-<details><summary>Example:</summary>
-
-` DEF RGBLIST R$ = 15,0,0; 0,15,0; 0,0,15 `
-> Creates an RGB color list consisting of the colors red, green, and blue. 
-
-</details>
 
 ***
 # LOAD PALETTE
