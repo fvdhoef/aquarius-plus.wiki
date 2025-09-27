@@ -174,6 +174,7 @@ plusBASIC Quick Reference Guide
  - **[GETKEY](BASIC-KEY-Functions#getkey)** - Wait for key and return ASCII code.
  - **[GETKEY$](BASIC-KEY-Functions#getkey-1)**  - Wait for key and return as string.
  - **[GETPALETTE$(_palette_)](BASIC-Palette-Statements-and-Functions#getpalette)** - Return palette contents.
+ - **[GETPALETTE$(_palette_,_index_)](BASIC-Palette-Statements-and-Functions#getpalette)** - Return palette entry.
  - **GETSOUNDFAST** - Return `SOUNS FAST` status.
  - **[GETSPEED](BASIC-System-Statements-and-Functions#getspeed)** - Return current turbo setting.
  - **[GETSPRITE$(_spritedef_)](BASIC-Sprite-Statements-and-Functions#getsprite)** - Return attributes of each spritle in the spritedef.
@@ -207,6 +208,7 @@ plusBASIC Quick Reference Guide
  - **LINE stringvar** - Read an entire line of input from keyboard.
  - **[LINE INPUT #channel,stringvar](BASIC-File-IO-Statements-and-Functions#line-input)** - Read an entire line of input from keyboard or file.
  - **[LIST {_lineref_}](BASIC-LIST-Statements-and-Functions#list)** - Display program lines starting at beginning of program or specified line.
+ - **[LIST \*_array_](BASIC-LIST-Statements-and-Functions#list)** - Display contemts of specified string array.
  - **[LIST$(_lineno_|NEXT)](BASIC-LIST-Statements-and-Functions#list-1)** - Detokenize program line.
  - **[LLIST {_lineref_}](BASIC-LIST-Statements-and-Functions#llist)** - Outputs program lines to printer starting at beginning of program or specified line.
  - **[LOAD _filespec_](BASIC-LOAD-Statement#load)** - Load BASIC program into memory.
