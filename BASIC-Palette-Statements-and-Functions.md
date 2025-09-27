@@ -166,18 +166,40 @@ SET PALETTE 1 INDEX 8 TO P$
 **FORMAT:** GETPALETTE$ ( _palette_ )
 
 **Action:** Returns the RGB values in the specified palette.
-  - _palette_ is a pallete number in the range 0 through 3.
+  - _palette_ is a palette number in the range 0 through 3.
   - Returns a 32 character binary string containing 16 RGB values.
 
-<details><summary>Example:</summary>
+<details><summary>Examples:</summary>
 
 ```
-C$ = GETPALETTE$(P)
-H$ = HEX$(C$)
-J = 4*I
-PRINT MID$(H$,J+4,1);MID$(H$,J+1,2)
+P$ = GETPALETTE$(P)
+PRINT HEX$({P$)
 ```
-> Prints the hexadecimal RGB value of index I of color palette P.
+> Prints the contents of palette 0 as a hexadecimal string.
+
+```
+SET PALETTE 1 TO GETPALETT$(0)
+```
+> Copies palette 0 to palette 1.
+
+</details>
+
+_plusBASIC v0.27i_ enhancement_
+
+**FORMAT:** GETPALETTE$ ( _palette_ , _index_ )
+
+**Action:** Returns the RGB value of the specified palette entry.
+  - _palette_ is a palette number in the range 0 through 3.
+  - _index_ is a palette index in the range 0 through 15.
+  - Returns a 2 character binary string containing the entry's RGB value.
+
+<details><summary>Examples:</summary>
+
+```
+E$=GETPALETTE$(0,1)
+PRINT RGBDEC$(E$,' ')
+```
+> Prints the red, green, and blue values, respectively, of index I of color palette P.
 
 </details>
 
