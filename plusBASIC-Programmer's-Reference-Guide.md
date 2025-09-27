@@ -64,7 +64,7 @@ _**Note:**  This is a work in progress.  Please mind the dust while we flesh out
  - **[DEF RGBLIST](BASIC-Palette-Statements-and-Functions#def-rgblist)** - Define a binary string list of RGB values.
  - **[LOAD PALETTE](BASIC-Palette-Statements-and-Functions#load-palette) and [SAVE PALETTE](BASIC-Palette-Statements-and-Functions#save-palette)** - Load or save palette from or to file. 
  - **[SET PALETTE](BASIC-Palette-Statements-and-Functions#set-palette) and [RESET PALETTE](BASIC-Palette-Statements-and-Functions#reset-palette)** - Set  or reset palette RGB values.
- - **[GETPALETTE()](BASIC-Palette-Statements-and-Functions#set-palette)** - Return palette RGB values.
+ - **[GETPALETTE$()](BASIC-Palette-Statements-and-Functions#set-palette)** - Return palette RGB values.
  - **[RGB()](BASIC-Palette-Statements-and-Functions#rgb) and [RGB$()](BASIC-Palette-Statements-and-Functions#rgb-1)** - Convert an RGB triplet oy string an integer RGB value.
  - **RGBDEC$() and RGBHEX$()** - Convert an integer RGB value to a string of decimal or hexadecimal red, green, and blue values.
 
