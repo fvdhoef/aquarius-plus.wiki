@@ -8,7 +8,8 @@ Below are options for connecting a keyboard to the Aquarius<sup>+</sup>:
 * A Bluetooth LE mouse can be connected, but currently, Bluetooth LE keyboards are not yet supported.
 * Prior to OS V1.3, the following list of wired and wireless USB keyboards are supported.
 
-### Verified Compatible Keyboards ###
+<details><summary>Verified Compatible Keyboards</summary>
+
 | Connection           | Make & Model                                    | Verified by                |
 | -------------------- | ----------------------------------------------- | -------------------------- |
 | Wireless, USB Dongle | Logitech MK235 Wireless Keyboard & Mouse        | van den Hoef, Harrington   |
@@ -26,6 +27,8 @@ Below are options for connecting a keyboard to the Aquarius<sup>+</sup>:
 | Wired                | perixx PERIBOARD-409WU                          | Wharton                    |
 | Wired                | Rii Rk100+                                      | Kaylor                     |
 | Wired                | Microsoft Wired Keyboard 600                    | D.W.Scott                  |
+
+</details>
 
 ## Keyboard Shortcuts (Hardware)
 
@@ -55,22 +58,25 @@ The use of modern, international USB keyboards on the **Aquarius<sup>+</sup>**, 
 | `CTRL+F`         | Enables turbo mode (while a program is running)                                                  |
 | `CTRL+G`         | Causes a beep to sound (Direct Mode and INPUT)                                                   |
 | `CTRL+H`         | Same as the Backspace key                                                                        | 
-| `CTRL+J`         | Turns key repeat on (Direct Mode and INPUT)                                                      |
-| `CTRL+K`         | Turns key repeat off (Direct Mode and INPUT)                                                     |
+| `CTRL+K`         | Turns key repeat on (Direct Mode only)                                                           |
+| `CTRL+L`         | Turns key repeat off (Direct Mode only)                                                          |
 | `CTRL+M`         | Same as the ENTER key                                                                            |
-| `CTRL+N`         | Enable the "New" (Latin-1) character set (Direct Mode and INPUT)                                 |
-| `CTRL+O`         | Enable the "Old/Original" Aquarius character set (Direct Mode and INPUT)                         |
-| `CTRL+P`         | Enable previously loaded Custom character set (Direct Mode and INPUT)                            |
+| `CTRL+N`         | Switch to custom character set (Direct Mode only)                                                |
+| `CTRL+O`         | Switch to "Old/Original" Aquarius character set (Direct Mode only)                               |
 | `CTRL+R`         | Retypes current line (Direct Mode and INPUT)                                                     |
 | `CTRL+S`         | Pauses running program, DIR, or LIST, cancels line entry in Direct Mode                          |
-| `CTRL+T`         | Switches to the primary 40 column text screen (in Direct Mode)                                   |
+| `CTRL+T`         | Switches to the primary 40 column text screen (Direct Mode only)                                 |
 | `CTRL+U`         | Clears input buffer and starts over (Direct Mode and INPUT)<br>Enables unlimited turbo mode (while a program is running)|
-| `CTRL+W`         | Switches to the 80 column text screen (in Direct Mode)                                           |
+| `CTRL+W`         | Switches to the 80 column text screen (Direct Mode only)                                         |
 | `CTRL+X`         | Clears input buffer and starts over (Direct Mode and INPUT)                                      |
-| `CTRL+Y`         | Switches to the secondary 40 column text screen (in Direct Mode)                                 |
+| `CTRL+Y`         | Switches to the secondary 40 column text screen (Direct Mode only)                               |
 
 ## Key Repeat
-With the introduction of Release V0.18a, the keyboard now repeats typing the letter when a key is held down in **Direct Mode**. Key repeat is turned **OFF** by default when a **plusBASIC** program is running, as it is generally undesirable due to the way the KEY, GETKEY, GETKEY$, and INKEY$ commands scan for keys. Within a **plusBASIC** program, you can use the `SET KEY 7` command to turn key repeat **ON**  and `SET KEY 3` to turn key repeat **OFF**.
+Starting with version v0.27l, key repeat is disabled by default in **Direct Mode** (from v0.18a through v0.27k, key repeat was enabled by default). Key repeat can be enabled or disabled by pressing Ctrl-K or Ctrl-L, respectively. This selection persists after a program is run.
+
+To enable key repeat on cold or warm boot, add the command `SET KEY REPEAT ON` to the _autoexec_ BASIC program in the root of your SD card.
+
+Key repeat is turned **OFF** by default when a **plusBASIC** program is running, as it is generally undesirable due to the way the KEY, GETKEY, GETKEY$, and INKEY$ commands scan for keys. Within a **plusBASIC** program, you can use the command `KEY REPEAT ON` or `KEY REPEAT OFF` to enable or disable key repeat during program execution.
 
 ## Compose Keys
 With the introduction of Release V0.18a, the **Aquarius<sup>+</sup>** can support typing extended characters. For the characters to be visible, the user must first enable the Latin-1 character set by typing `CTRL+N` (the Aquarius character set can be re-enabled by typing `CTRL+O`).
