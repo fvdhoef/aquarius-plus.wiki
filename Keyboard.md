@@ -37,6 +37,7 @@ Below are options for connecting a keyboard to the Aquarius<sup>+</sup>:
 | `ESC`            | Equivalent of pressing CTRL-C, for example used to stop a BASIC program                          |
 | `CTRL+ESC`       | Reset the Aquarius<sup>+</sup> (Z80 bus reset)                                                   |
 | `CTRL+SHIFT+ESC` | Reset the ESP32 + FPGA + Z80, somewhat equivalent to turning the system off and on again         |
+| `CTRL+TAB`       | Display overlay menu (OS V1.0 and later)                                                         |
 | `ScrollLock`     | When scroll lock (LED) is on, the cursor keys and F1-F6 will function as a hand controller connected to port 1. |
 | `NumLock`        | When num lock (LED) is on, the numbers of the keypad will type numbers on your Aquarius<sup>+</sup>. |
 | `PrintScreen`    | Take screenshot (text mode only). Saved as `screenshot01.scr`. Filename will increment every time the key is pressed, but will revert to 1 when the ESP32 is rebooted.|
@@ -81,12 +82,16 @@ Key repeat is turned **OFF** by default when a **plusBASIC** program is running,
 ## Compose Keys
 With the introduction of Release V0.18a, the **Aquarius<sup>+</sup>** can support typing extended characters. For the characters to be visible, the user must first enable the Latin-1 character set by typing `CTRL+N` (the Aquarius character set can be re-enabled by typing `CTRL+O`).
 
-For example, to type the copyright © character within a print statement like `PRINT "Copyright © 1982"` a user would have to type the following:
+<details><summary>Example:</summary>
+
+To enter the copyright © character within a print statement like `PRINT "Copyright © 1982"` type the following:
 * Type in `PRINT "Copyright ` (note a SPACE after 't' in Copyright).
 * Hold down the `LeftAlt` key and press the `o` key and then the `c` key, then release the `LeftAlt` key.
 * The © character should appear. If it looks like two pixel blocks, type `CTRL+N` to switch to the extended character set.
 * Continue typing ` 1982` followed by the RETURN key (note SPACE before '1982').
 * System should display `Copyright © 1982` followed by `Ok` on the next line.
+
+</details>
 
 | Char | LeftAlt       | | Char | LeftAlt      | | Char | LeftAlt | | Char | LeftAlt |
 | ---- | ------------- |-| ---- | ------------ |-| ---- | ------- |-| ---- | ------- |     
