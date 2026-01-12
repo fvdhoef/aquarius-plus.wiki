@@ -1,4 +1,4 @@
-plusBASIC Quick Reference Guide
+# plusBASIC Quick Reference Guide
 <!-- Do not edit this page. Contents are copied from file quickref_wiki.md which is generated from README.md-->
 
 <!-- Check Box key
@@ -52,6 +52,7 @@ plusBASIC Quick Reference Guide
    - **_integer_ [AND](BASIC-Logical-Operators#and) _integer_** - Sets resulting bit to 1 if both operand bits are 1.
    - **_integer_ [OR](BASIC-Logical-Operators#or) _integer_** - Sets the resulting bit to 1 if either operand bit is 1.
    - **_integer_ XOR _integer_** - Sets resulting bit to 1 if one operand bits is 1, and the other is 0.
+   - **_integer_ IMP _integer_** - _Not implemented_.
  - *String operators* create new temporary string.
    - **_string_ + _string_** - Concatenates second string to the end of first string.
    - **_string_ %% (_expression_{,...})** - Perform string substitution.
@@ -111,6 +112,7 @@ plusBASIC Quick Reference Guide
  - **COPY «!_ext_addr_»|«@_page_,_address_» TO SCREEN {CHR|ATTR}** - Copy paged memory to screen.
  - **COPY FILE _filespec_ TO _filespec_** - Copy file.
  - **COPY SCREEN {CHR|ATTR} TO «!_ext_addr_»|«@_page_,_address_» {FAST}** - Copy screen to paged memory.
+ - **COPY TILEMAP @page,width,height,x,y** - _Not implemented_.
  - **[COS(_float_)](BASIC-Math-Functions#cos)** - Return cosine of argument.
  - **CSAVE _filename_|\*_array_** - Save program or array data to cassette.
  - **[CURSOROFFSET](BASIC-Text-Cursor-Statements-and-Functions#cursoroffset)** - Return text screen relative address at cursor location.
@@ -127,6 +129,7 @@ plusBASIC Quick Reference Guide
  - **DEF FN _var_(_var_) = _expression_** - Define user-defined function.
  - **[DEF INTLIST _strvar_=_integer_,...](BASIC-Stringlist-Statements#def-intlist)** - Create a string list of integers.
  - **[DEF PALETTELIST _strvar_=_palette_,...](BASIC-Sprite-Statements-and-Functions#def-palettelist)** - Create a string list of palette numbers.
+ - **DEF PSGLIST _strvar_=_register_,_value_{;...}** - _Proposed enhancement_.
  - **[DEF RGBLIST _strvar_=_r_,_g_,_b_|_rgbstr_;...](BASIC-Palette-Statements-and-Functions#def-rgblist)** - Create a string list of RGB values.
  - **[DEF SPRITE _strvar_= _spritle_, _x-offset_, _y-offset_ ;...](BASIC-Sprite-Statements-and-Functions#def-sprite)** - Create a sprite definition.
  - **[DEF SPRITE _strvar_= ( _cols_, _rows_ ) , _spritle_](BASIC-Sprite-Statements-and-Functions#def-sprite)** - Create a sprite definition.
@@ -145,6 +148,7 @@ plusBASIC Quick Reference Guide
  - **DRAW TEXT (_col_,_row)_),_string_** - _Not implemented._
  - **DUMP VARS "_filespec_"** - Dump system and BASIC variables to YAML file.
  - **EDIT _lineno_** - Edit specified BASIC line.
+ - **ELSE** - _Not implemented_.
  - **[END](BASIC-Flow-Control-Statements#end)** - Terminate program execution.
  - **ENDKEY** - Return key used to exit enhanced INPUT.
  - **ERASE _\*array_{,_\*array_...}** - Delete arrays.
@@ -159,6 +163,7 @@ plusBASIC Quick Reference Guide
  - **[FILESTATUS$(_filespec_)](BASIC-Filesystem-Statements-and-Functions#filestatus)** - Return file information as binary string.
  - **FILL BYTES {@_page_},_address_,_oount_,_byte_** - Fill block of memory with byte.
  - **FILL WORDS {@_page_},_address_,_oount_,_integer_** - Fill block of memory with integer.
+ - **FILL BITMAP (_x_,_y_){,_color_}** - _Proposed enhancement_.
  - **FILL BITMAP {BYTES _byte_} {COLOR _fgcolor_, _bgcolor_}** - Fill bitmap and/or colormap with byte and/or color(s).
  - **FILL COLORMAP (_x_,y_)-(_x_,_y_) COLOR _fgcolor_, _bgcolor_** - Fill rectangular section of 1bpp colormap.
  - **[FILL SCREEN {(_x_,y_)-(_x_,_y_)} {CHR _char) {COLOR _fgcolor_,_bgcolor_}](BASIC-FILL-SCREEN-Statement#fill-screen)** - Fill screen with character and/or colors.
@@ -240,7 +245,7 @@ plusBASIC Quick Reference Guide
  - **[LOAD PALETTE _p_,_filespec_](BASIC-Palette-Statements-and-Functions#load-palette)** - Load file data ino palette.
  - **[LOAD SCREEN _filespec_](BASIC-Screen-IO-Statements-and-Functions#load-screen)** - Load text screen from file.
  - **LOAD SCREEN ATTR _filespec_** - Load text colors from file.
- - **LOAD SCREEN CHR _filespec_** - _Not implemented_
+ - **LOAD SCREEN CHR _filespec_** - _Not implemented_.
  - **[LOAD TILEMAP _filespec_](BASIC-Tile-File-Statements#load-tilemap)** - Load tile map into Video RAM.
  - **[LOAD TILESET {INDEX _tileno_|OFFSET _tileofs_}  _filespec_](BASIC-Tile-File-Statements#load-tileset)** - Load tile definitions to Video RAM.
  - **[LOAD TRACK _filespec_](BASIC-TRACK-Statements#load-track)** - Load tracker file track into tracker player buffer.
@@ -249,7 +254,7 @@ plusBASIC Quick Reference Guide
  - **[LONG(_string_{,_offset_})](BASIC-Conversion-Functions#long)** - Convert four consecutive bytes in string to unsigned long.
  - **[LONG$(_long_)](BASIC-Conversion-Functions#long-1)** - Convert long to unsigned four byte binary string.
  - **[LOOP TRACK {_filespec_}](BASIC-TRACK-Statements#loop-track)** - Play specified or previously loaded tracker file repeatedly.
- - **LPOS(_expression__)** - Return current column position of printer.
+ - **LPOS(_expression_)** - Return current column position of printer.
  - **[LPRINT TAB(_integer_)|SPC(_integer_)|_expression_|;|,{...}](BASIC-PRINT-Statements#lprint)** - Output data to printer.
  - **LWR(_char_)** - Lowercases numeric ASCII code or ASCII code of first character of string
  - **LWR$(_string_|_byte_)** - Lowercases argument string or argument ASCII code converted to string.
@@ -265,13 +270,16 @@ plusBASIC Quick Reference Guide
  - **[MOUSEY](BASIC-MOUSE-Functions#mousey)** - Return mouse y-position.
  - **[NEXT {_var_,...}](BASIC-Flow-Control-Statements#next)** - Terminate one or more _FOR_ loops.
  - **NEW** - Delete program and clears all variables.
+ - **[OFFSET(_column_,_row_)](BASIC-Screen-Statements-and-Functions#offset)** - Return offset into Screen or Color RAM.
  - **ON .. _integer_ .. GOSUB _lineref_,...** - `GOSUB` one of several line numbers based on _expression_.
  - **ON .. _integer_ .. GOTO _lineref_,...** - `GOTO` one of several line numbers based on _expression_.
  - **[ON ERROR GOTO _lineref_](BASIC-ON-Statement#on-error-goto)** - Enable or disable error trapping.
- - **[OFFSET(_column_,_row_)](BASIC-Screen-Statements-and-Functions#offset)** - Return offset into Screen or Color RAM.
+ - **ON MOUSE GOTO|GOSUB _lineref_** - _Proposed enhancement_
+ - **ON TIMER GOTO|GOSUB _lineref_** - _Proposed enhancement_
  - **[OPEN _filespec_ FOR INPUT|OUTPUT|APPEND|RANDOM as _numvar_](BASIC-File-IO-Statements-and-Functions#open)** - Open file.
  - **[OUT _port_,_byte_|_string_{,...}{;...}](BASIC-System-Statements-and-Functions#out)** - Write to a Z80 port.
  - **[PAD$(_string_,_length_{,_char_})](BASIC-PAD-Function#pad)** - Pad string on left or right with optional fill character.
+ - **[PAD$(_number_,_length_{,_char_})](BASIC-PAD-Function#pad)** - Convert number to padded string.
  - **[PAUSE](BASIC-System-Statements-and-Functions#pause)** - Halt program execution until key is pressed.
  - **[PAUSE _jiffies_](BASIC-System-Statements-and-Functions#pause)** - Pauses program execution for the specified amount of time.
  - **[PAUSE UNTIL _expression_](BASIC-System-Statements-and-Functions#pause-until)** - Pauses program execution until _expression_ evaluates to true.
@@ -288,7 +296,7 @@ plusBASIC Quick Reference Guide
  - **[POKE «!_ext_addr_»|«{@_page_,}_address_»,_byte_|_string_{;..}.](BASIC-POKE-and-DOKE-Statements#poke)** - Write bytes and/or strings to memory.
  - **[POKE COLOR _address_,_byte_|_string_{;...}](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements#poke-color)** - Write bytes and/or strings to color RAM.
  - **[POKE SCREEN _address_,_byte_|_string_{;...}](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements#poke-screen)** - Write bytes and/or strings to screen RAM.
- - **[POS(_expression__)](BASIC-Text-Cursor-Statements-and-Functions#pos)** - Return cursor position in current line.
+ - **[POS(_expression_)](BASIC-Text-Cursor-Statements-and-Functions#pos)** - Return cursor position in current line.
  - **[POSX](BASIC-Bloxel-and-Pixel-Functions#posx)** - Return last pixel or bloxel x-position.
  - **[POSY](BASIC-Bloxel-and-Pixel-Functions#posy)** - Return 1bpp pixel or bloxel y-position.
  - **[PRESET (_x_,_y_)](BASIC-Bloxel-and-Pixel-Functions#preset)** - Erase bloxel or pixel.
@@ -309,6 +317,7 @@ plusBASIC Quick Reference Guide
  - **RESET BIT _var_,_bit#_** - Set specified bit in numeric ot string variable to 0.
  - **[RESET BORDER](BASIC-Screen-Statements-and-Functions#reset-border)** - Set border character and colors to default values.
  - **[RESET CHRDEF _char_](BASIC-CHRSET-and-CHRDEF-Statements#reset-chrdef)** - Revert character to default definition.
+ - **RESET CHRSET _byte_** - _Not implemented_.
  - **[RESET PALETTE _palette_](BASIC-Palette-Statements-and-Functions#reset-palette)** - Reset palette to default RGB values.
  - **RESET SCREEN** - Reset current text screen to default settings.
  - **[RESET SPRITE _spritedef_|#_spritle_|\*](BASIC-Sprite-Statements-and-Functions#reset-sprite)** - Reset all spritle properties.
@@ -324,7 +333,8 @@ plusBASIC Quick Reference Guide
  - **[RIGHT$(_string_,_len_)](BASIC-String-Functions#right)** - Return the last up to _byte_ characters of string.
  - **[RND(_integer_)](BASIC-Math-Functions#rnd)** - Return new or previous psuedo-random number or seeds the random number generator.
  - **[RUN {_lineref_}](BASIC-RUN-Command-and-ARGS-Functions#run)** - Start program execution at first or specified line.
- - **[RUN _filespec_](BASIC-RUN-Command-and-ARGS-Functions#run)** - Load a.d runs specified program, cartridge image, or FPGA core.
+ - **[RUN _filespec_](BASIC-RUN-Command-and-ARGS-Functions#run)** - Load and run specified program, cartridge image, or FPGA core.
+ - **RUN _filespec_ _arg_{ ...}** - _Not implemented_.
  - **[SAVE _filespec_{,ASC|CAQ|BIN}](BASIC-SAVE-and-APPEND-Statements#save)** - Save BASIC program to CAQ or ASCII or raw tokenized file.
  - **[SAVE _filespec_,{@_page_,}_address_,_length_](BASIC-SAVE-and-APPEND-Statements#save)** - Save memory to binary file.
  - **[SAVE _filespec_,\*_array_](BASIC-SAVE-and-APPEND-Statements#save)** - Save numeric or string array data to file.
@@ -335,8 +345,8 @@ plusBASIC Quick Reference Guide
  - **SAVE FNKEYS _filespec_** - Save function key definitions to file.
  - **[SAVE PALETTE _p_,_filespec_](BASIC-Palette-Statements-and-Functions#save-palette)** - Save palette contents to file.
  - **[SAVE SCREEN _filespec_{{,PALETTE},BORDERMAP}](BASIC-Screen-IO-Statements-and-Functions#save-screen)** - Save text screen to file.
- - **SAVE SCREEN ATTR _filespec_** - _Not implemented_
- - **SAVE SCREEN CHR _filespec_** - _Not implemented_
+ - **SAVE SCREEN ATTR _filespec_** - _Not implemented_.
+ - **SAVE SCREEN CHR _filespec_** - _Not implemented_.
  - **[SAVE TILEMAP _filespec_](BASIC-Tile-File-Statements#save-tilemap)** - Save tile map to file.
  - **[SAVE TILESET _tileno_,_tilecount_,_filespec_](BASIC-Tile-File-Statements#save-tileset)** - Save tile definitions to disk.
  - **[SCREEN {_text_mode_},{_gfx_mode_},{_sprites_},{_priority_},{_remap_}](BASIC-Screen-Statements-and-Functions#screen)** - Set screen mode.
@@ -356,8 +366,11 @@ plusBASIC Quick Reference Guide
  - **SET FNKEY _key_ TO _string_** - Set auto-typed text when function key is pressed.
  - **[SET KEY _byte_](BASIC-System-Statements-and-Functions#set-key)** - Temporarily change keyboard buffer settings.
  - **[SET KEY REPEAT ON|OFF](BASIC-System-Statements-and-Functions#set-key-repeat)** - Enable or disable key repeat in direct mode.
+ - **SET MOUSE ON|OFF** - _Proposed enhancement_.
+ - **SET MOUSE TILE** - _Proposed enhancement_.
  - **[SET PALETTE _palette_ {INDEX _index_} TO _rgblist_](BASIC-Palette-Statements-and-Functions#set-palette)** - Set palette entries.
  - **SET SAVE ASC ON|OFF** - Enable or disable forced saving of BASIC programs in ASCII format.
+ - **SET SCROLL ON|OFF** - Enable or disable scrolling of text screen when PRINTing.
  - **[SET SOUND FAST ON|OFF_](BASIC-System-Statements-and-Functions#set-sound-fast)** - Set whether SOUND is affected by turbo mode.
  - **[SET SPEED _speed_](BASIC-System-Statements-and-Functions#set-speed)** - Set turbo mode.
  - **[SET SPRITE #_spritle_ {ON|OFF} {POS _x_,_y_} {TILE _tileno_} {PALETTE _palette_} {ATTR _attrs_}](BASIC-Sprite-Statements-and-Functions#set-sprite)** - Set spritle properties.
@@ -406,10 +419,11 @@ plusBASIC Quick Reference Guide
  - **[TRACKSPEED](BASIC-TRACK-Statements#trackspeed)** - Return tracker playback speed in Hertz.
  - **[TRACKSTATUS](BASIC-TRACK-Statements#trackstatus)** - Return -1 if track is playing, else 0.
  - **[TRIM$(_string_{,_string_})](BASIC-String-Functions#trim)** - Remove characters from both ends of string.
+ - **[TRIM$(_number_)](BASIC-String-Functions#trim)** - Convert number to string with no leading space.
  - **[TRIMDIR$(_filespec_)](BASIC-Filespec-Functions#trimdir)** - Remove path from filespec.
  - **[TRIMEXT$(_filespec_)](BASIC-Filespec-Functions#trimext)** - Remove extension from filespec.
- - **[TRIML$(_string_{,_string_})](BASIC-String-Functions#triml)** - Remove characters from left end of string.
- - **[TRIMR$(_string_{,_string_})](BASIC-String-Functions#trimr)** - Remove characters from right end of string.
+ - **[TRIML$(_expression_{,_string_})](BASIC-String-Functions#triml)** - Remove characters from left end of string.
+ - **[TRIMR$(_expression_{,_string_})](BASIC-String-Functions#trimr)** - Remove characters from right end of string.
  - **TRON** - Enable line tracing.
  - **TROFF** - Disable line tracing.
  - **UPR(_char_)** - Uppercases numeric ASCII code or ASCII code of first character of string
@@ -421,6 +435,7 @@ plusBASIC Quick Reference Guide
  - **[USR(_float_)](BASIC-USR-Function#usr)** - Call user-defined machine language routine passing argument and returning result.
  - **[VAL(_string_)](BASIC-Conversion-Functions#val)** - Convert ASCII string to floating point number.
  - **VARDEF(\*_array{$}_)** - Return True if array is defined.
+ - **VARDEF(_variable_)** - _Proposed enhancement_.
  - **VARPTR(_var{$}_|\*_array{$}_)** - Return address of variable, array element, or array
  - **[VER(_expression_)](BASIC-System-Statements-and-Functions#ver)** - Return System or plusBASIC version as integer.
  - **[VER$(_expression_)](BASIC-System-Statements-and-Functions#ver-1)** - Return System or plusBASIC version as printable string.
@@ -429,3 +444,16 @@ plusBASIC Quick Reference Guide
  - **[WORD$(_integer_)](BASIC-Conversion-Functions#word-1)** - Convert integer to unsigned two byte binary string.
  - **[WRITE #_channel_,^_strvar_](BASIC-File-IO-Statements-and-Functions#write)** - Write string to open file.
  - **WRITE KEYS _string_** - Write string to auto-type buffer.
+
+## PRINT control characters
+ - **CHR$(8) / $"08"** - Move cursor left, wrapping to previous line, and delete character in the new position.
+ - **CHR$(10) / $"0A"** - Move cursor down one line or scroll screen up if on last line.
+ - **CHR$(11) / $"0B"** - Clear screen to default colors and do `SET COLOR OFF` and `SET CURSOR ON`.
+ - **CHR$(13) / $"0D"** - Move cursor to first column of line.
+
+ <!--
+  331 statements+Functions
+   22 not implemented
+    9 proposed
+ -->
+
