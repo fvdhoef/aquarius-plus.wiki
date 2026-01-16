@@ -48,7 +48,7 @@ _**Note:**  This is a work in progress.  Please mind the dust while we flesh out
 ### Keyboard Statements and Functions
  - **[GETKEY](BASIC-KEY-Functions#getkey), [GETKEY$](BASIC-KEY-Functions#getkey-1)**, **[GETLWR](BASIC-KEY-Functions#getlwr), [GETLWR$](BASIC-KEY-Functions#getlwr-1), **[GETUPR](BASIC-KEY-Functions#getupr)**, and **[GETUPR$](BASIC-KEY-Functions#getupr-1)**** - Wait for keypress.
  - **[GETKEY()](BASIC-KEY-Functions#getkey)**, **[GETLWR()](BASIC-KEY-Functions#getlwr)**, and **[GETUPR()](BASIC-KEY-Functions#getupr)** - Wait for keypress and return position in string.
- - **[INKEY](BASIC-KEY-Functions#inkey)**, **[INKEY$](BASIC-KEY-Functions#inkey-1)**, **[LWRKEY](BASIC-KEY-Functions#lwrkey)**, **[LWRKEY$](BASIC-KEY-Functions#lwrkey-1)**, **[UPRKEY](BASIC-KEY-Functions#uprkey)**, and [**UPRKEY$](BASIC-KEY-Functions#uprkey-1)** - Return last keypress.
+ - **[INKEY](BASIC-KEY-Functions#inkey)**, **[INKEY$](BASIC-KEY-Functions#inkey-1)**, **[LWRKEY](BASIC-KEY-Functions#lwrkey)**, **[LWRKEY$](BASIC-KEY-Functions#lwrkey-1)**, **[UPRKEY](BASIC-KEY-Functions#uprkey)**, and **[UPRKEY$](BASIC-KEY-Functions#uprkey-1)** - Return last keypress.
  - **[INKEY()](BASIC-KEY-Functions#inkey)**, **[LWRKEY()](BASIC-KEY-Functions#lwrkey)**, and **[UPRKEY()](BASIC-KEY-Functions#uprkey)** - Wait for keypress and return position in string.
  - **[KEY](BASIC-KEY-Functions#key)** and **[KEY()](BASIC-KEY-Functions#key)** - Check for keypress(es).
 
