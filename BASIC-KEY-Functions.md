@@ -12,8 +12,8 @@ _**plusBASIC v0.32 enhancement**_
 
 **FORMAT:** GETKEY(_string_)
 
-**Action:** Waits for a key press, then returns the position of the keys ASCII value in _string_.
-  - Returns 0 if the keys ASCII value is not in _string_.
+**Action:** Waits for a key press, then returns the position of the key's ASCII value in _string_.
+  - Returns 0 if the key's ASCII value is not in _string_.
   - _Empty string error_ results if length of _string_ is 0.
 
 ***
@@ -34,7 +34,7 @@ _**plusBASIC v0.32 enhancement**_
 
 **FORMAT:** GETLWR
 
-**Action:** As **GETKEY**, but converts uppercase letters to lowercase.
+**Action:** As **GETKEY**, but characters `A` through `Z` are converted to lowercase.
 
 **FORMAT:** GETLWR(_string_)
 
@@ -47,7 +47,7 @@ _**plusBASIC v0.32 enhancement**_
 
 **FORMAT:** GETLWR$
 
-**Action:** As **GETKEY$**, but converts lowercase letters to uppercase.
+**Action:** As **GETKEY$**, but characters `A` through `Z` are converted to lowercase.
 
 ***
 # GETUPR
@@ -118,6 +118,14 @@ _**plusBASIC v0.32 enhancement**_
 
 </details>
 
+_**plusBASIC v0.32 enhancement**_
+
+**FORMAT:** INKEY(_string_)
+
+**Action:** Returns the position of the ASCII value of the last key pressed in _string_.
+  - Returns 0 if no key was pressed or the key's ASCII value is not in _string_.
+  - _Empty string error_ results if length of _string_ is 0.
+
 ***        
 # INKEY$
 
@@ -137,6 +145,12 @@ _**plusBASIC v0.32 enhancement**_
 
 **Action:** As **INKEY**, but characters `A` through `Z` are converted to lowercase.
 
+_**plusBASIC v0.32 enhancement**_
+
+**FORMAT:** LWRKEY(_string_)
+
+**Action:** As **INKEY()** but converts to lowercase before searching string.
+
 ***
 # LWRKEY$
 
@@ -154,6 +168,12 @@ _**plusBASIC v0.32 enhancement**_
 **FORMAT:** UPRKEY
 
 **Action:** As **INKEY**, but characters `a` through `z` are converted to uppercase.
+
+_**plusBASIC v0.32 enhancement**_
+
+**FORMAT:** UPRKEY(_string_)
+
+**Action:** As **INKEY()** but converts to uppercase before searching string.
 
 ***
 # UPRKEY$
