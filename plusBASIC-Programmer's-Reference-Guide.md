@@ -46,7 +46,7 @@ _**Note:**  This is a work in progress.  Please mind the dust while we flesh out
  - **[LEN()](BASIC-Variable-and-Memory-Statements-and-Functions#len)** - Return length of string or array.
 
 ### Keyboard Statements and Functions
- - **[GETKEY](BASIC-KEY-Functions#getkey) and [GETKEY$](BASIC-KEY-Functions#getkey-1)** - Wait for a keypress.
+ - **[GETKEY](BASIC-KEY-Functions#getkey), [GETKEY$](BASIC-KEY-Functions#getkey-1)**, **[GETLWR](BASIC-KEY-Functions#getlwr), [GETLWR$](BASIC-KEY-Functions#getlwr-1), **[GETUPR](BASIC-KEY-Functions#getupr) and [GETUPR$](BASIC-KEY-Functions#getupr-1)**** - Wait for a keypress.
  - **[INKEY](BASIC-KEY-Functions#inkey), [INKEY$](BASIC-KEY-Functions#inkey-1), [LWRKEY](BASIC-KEY-Functions#lwrkey), [LWRKEY$](BASIC-KEY-Functions#lwrkey-1), [UPRKEY](BASIC-KEY-Functions#uprkey), [UPRKEY$](BASIC-KEY-Functions#uprkey-1)** - Return last keypress.
  - **[KEY](BASIC-KEY-Functions#key)** - Check for keypress(es).
 
