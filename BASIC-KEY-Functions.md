@@ -4,11 +4,17 @@
 
 **FORMAT:** GETKEY
 
-**Action:** Waits for a key press, then returns the value of that key.
-  - In ASCII mode, returns the ASCII value of the key pressed.
-  - In scan-code mode, return the key-down 
+**Action:** Waits for a key press, then returns the ASCII value of the key pressed.
 
-**Note:** The **GETKEY** function causes your **plusBASIC** program to wait until a key has been pressed. If you need to check for a key press as part of a program loop that performs other tasks while waiting for a key press, use [**INKEY**](#inkey), below.
+**Note:** The **GETKEY** function causes your **plusBASIC** program to wait until a key has been pressed. If you need to check for a key press as part of a program loop that performs other tasks while waiting for a key press, use **[INKEY](#inkey)** or **[KEY](#key)** , below.
+
+_**plusBASIC v0.32 enhancement**_
+
+**FORMAT:** GETKEY(_string_)
+
+**Action:** Waits for a key press, then returns the position of the keys ASCII value in _string_.
+  - Returns 0 if the keys ASCII value is not in _string_.
+  - _Empty string error_ results if length of _string_ is 0.
 
 ***
 # GETKEY$
@@ -17,9 +23,53 @@
 
 **FORMAT:** GETKEY$
 
-**Action:** As above, but returns a string containing the ASCII character or scan code.
+**Action:** As **GETKEY**, but returns a string containing the ASCII character or scan code.
 
 **Note:** The **GETKEY$** function causes your **plusBASIC** program to wait until a key has been pressed. If you need to check for a key press as part of a program loop that performs other tasks while waiting for a key press, use [**INKEY$**](#inkey-1), below.
+
+***
+# GETLWR
+
+**TYPE:** _plusBASIC v0.32_ system function
+
+**FORMAT:** GETLWR
+
+**Action:** As **GETKEY**, but converts uppercase letters to lowercase.
+
+**FORMAT:** GETLWR(_string_)
+
+**Action:** As **GETKEY()** but converts to lowercase before searching string.
+
+***
+# GETLWR$
+
+**TYPE:** _plusBASIC_ system function
+
+**FORMAT:** GETLWR$
+
+**Action:** As **GETKEY$**, but converts lowercase letters to uppercase.
+
+***
+# GETUPR
+
+**TYPE:** _plusBASIC v0.32_ system function
+
+**FORMAT:** GETUPR
+
+**Action:** As **GETKEY**, but converts lowercase letters to uppercase.
+
+**FORMAT:** GETUPR(_string_)
+
+**Action:** As **GETKEY()** but converts to uppercase before searching string.
+
+***
+# GETUPR$
+
+**TYPE:** _plusBASIC_ system function
+
+**FORMAT:** GETUPR$
+
+**Action:** As **GETKEY$**, but converts lowercase letters to uppercase.
 
 # INKEY
 **TYPE:** _plusBASIC_ system function
