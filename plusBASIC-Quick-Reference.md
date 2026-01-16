@@ -63,7 +63,7 @@
 
 ## Statements and Functions
  - **[ABS(_float_)](BASIC-Math-Functions#abs)** - Return absolute value of expression.
- - **[APPEND _filespec_,«!_ext_addr_»|«{@_page_,}_address_](BASIC-SAVE-and-APPEND-Statements#append)** - Append memory to binary file.
+ - **[APPEND _filespec_,Â«!_ext_addr_Â»|Â«{@_page_,}_address_](BASIC-SAVE-and-APPEND-Statements#append)** - Append memory to binary file.
  - **[APPEND _filespec_,^_strvar_](BASIC-SAVE-and-APPEND-Statements#append)** - Append string to file.
  - **[APPEND _filespec_,\*_array_{,ASC|ASCX}](BASIC-SAVE-and-APPEND-Statements#append)** - Append string array to file.
  - **[APPEND ATTRLIST _strvar_=_attr_,...](BASIC-Sprite-Statements-and-Functions#append-attrlist)** - Add to string list of sprite and/or tile attributes.
@@ -101,17 +101,17 @@
  - **[CLS COLOR {_fgcolor_,_bgcolor_}](BASIC-Screen-Statements-and-Functions#cls-color)** - Fill Color RAM with current or specified foreground and background colors.
  - **[COLOR _fgcolor_{,_bgcolor_}](BASIC-Bitmap-Statements-and-Functions#color)** - Set or get bitmap default color(s).
  - **[COMPARE (*_array_,*_array_)](BASIC-Variable-and-Memory-Statements-and-Functions#compare)** - Compare the binary contents of two numeric arrays.
- - **[COMPARE («!_ext_addr_»|«{@_page_,}_address_»,«!_ext_addr_»|«{@_page_,}_address_»,_length_)](BASIC-Variable-and-Memory-Statements-and-Functions#compare)** - Compare two blocks of memory.
+ - **[COMPARE (Â«!_ext_addr_Â»|Â«{@_page_,}_address_Â»,Â«!_ext_addr_Â»|Â«{@_page_,}_address_Â»,_length_)](BASIC-Variable-and-Memory-Statements-and-Functions#compare)** - Compare two blocks of memory.
  - **COMPARE (_filespec_,_filespec_)** - _Not implemented._
  - **[CONT](BASIC-Flow-Control-Statements#cont)** - Resume program execution after STOP, Ctrl-C/Escape, or error.
  - **[COPY](BASIC-Screen-IO-Statements-and-Functions#copy)** - Copy text screen to serial printer.
  - **[COPY \*_array_ TO \*array](BASIC-Variable-and-Memory-Statements-and-Functions#copy)** - Copy contents of one numeric array to another.
- - **[COPY \*_array_ TO «!_ext_addr_»|«{@_page_,}_address_» {FAST}](BASIC-Variable-and-Memory-Statements-and-Functions#copy)** - Copy numeric array contents to memory.
- - **[COPY «!_ext_addr_»|«{@_page_,}_address_»,_length_ TO «!_ext_addr_»|«{@_page_,}_address_» {FAST}](BASIC-Variable-and-Memory-Statements-and-Functions#copy)** - Copy bytes from one section of memory to another.
- - **COPY «!_ext_addr_»|«{@_page_,}_address_»{,_length(=_} TO \*_array_** - Copy memory to array contents.
- - **COPY «!_ext_addr_»|«@_page_,_address_» TO SCREEN {CHR|ATTR}** - Copy paged memory to screen.
+ - **[COPY \*_array_ TO Â«!_ext_addr_Â»|Â«{@_page_,}_address_Â» {FAST}](BASIC-Variable-and-Memory-Statements-and-Functions#copy)** - Copy numeric array contents to memory.
+ - **[COPY Â«!_ext_addr_Â»|Â«{@_page_,}_address_Â»,_length_ TO Â«!_ext_addr_Â»|Â«{@_page_,}_address_Â» {FAST}](BASIC-Variable-and-Memory-Statements-and-Functions#copy)** - Copy bytes from one section of memory to another.
+ - **COPY Â«!_ext_addr_Â»|Â«{@_page_,}_address_Â»{,_length(=_} TO \*_array_** - Copy memory to array contents.
+ - **COPY Â«!_ext_addr_Â»|Â«@_page_,_address_Â» TO SCREEN {CHR|ATTR}** - Copy paged memory to screen.
  - **COPY FILE _filespec_ TO _filespec_** - Copy file.
- - **COPY SCREEN {CHR|ATTR} TO «!_ext_addr_»|«@_page_,_address_» {FAST}** - Copy screen to paged memory.
+ - **COPY SCREEN {CHR|ATTR} TO Â«!_ext_addr_Â»|Â«@_page_,_address_Â» {FAST}** - Copy screen to paged memory.
  - **COPY TILEMAP @page,width,height,x,y** - _Not implemented_.
  - **[COS(_float_)](BASIC-Math-Functions#cos)** - Return cosine of argument.
  - **CSAVE _filename_|\*_array_** - Save program or array data to cassette.
@@ -123,7 +123,7 @@
  - **[DATETIME$](BASIC-DATE-and-TIME-Functions#datetime)** - Return the current date and time.
  - **DEC _numvar_** - Decrement numeric variable.
  - **[DEC(_hexstring_)](BASIC-Conversion-Functions#dec)** - Convert hexadecimal string to long.
- - **[DEEK(«!_ext_addr_»|«@_page_,_address_»)](BASIC-PEEK-and-DEEK-Functions#deek)** - Read integer from memory.
+ - **[DEEK(Â«!_ext_addr_Â»|Â«@_page_,_address_Â»)](BASIC-PEEK-and-DEEK-Functions#deek)** - Read integer from memory.
  - **[DEF ATTRLIST _strvar_=_attr_,...](BASIC-Sprite-Statements-and-Functions#def-attrlist)** - Create a string list of sprite and/or tile attributes.
  - **[DEF BYTELIST _strvar_=_byte_,...](BASIC-Stringlist-Statements#def-bytelist)** - Create a string list of bytes.
  - **DEF FN _var_(_var_) = _expression_** - Define user-defined function.
@@ -143,7 +143,7 @@
  - **[DIM(\*_array_)](BASIC-DIM-Statement#dim)** - Return number of dimensions in array.
  - **[DIM(\*_array_,_dim_)](BASIC-DIM-Statement#dim)** - Return size of array dimension.
  - **[DIR {_dirspec_}](BASIC-Filesystem-Statements-and-Functions#dir)** - Display disk directory.
- - **[DOKE {«!_ext_addr_»|«@_page_,_address_»,_integer_{;...}](BASIC-POKE-and-DOKE-Statements#doke)** - Write one or more integers to memory.
+ - **[DOKE {Â«!_ext_addr_Â»|Â«@_page_,_address_Â»,_integer_{;...}](BASIC-POKE-and-DOKE-Statements#doke)** - Write one or more integers to memory.
  - **DRAW _command_string_** - _Not implemented._
  - **DRAW TEXT (_col_,_row)_),_string_** - _Not implemented._
  - **DUMP VARS "_filespec_"** - Dump system and BASIC variables to YAML file.
@@ -185,7 +185,11 @@
  - **GETCURSOR** - Return cursor display mode.
  - **[GETKEY](BASIC-KEY-Functions#getkey)** - Wait for key and return ASCII code.
  - **[GETKEY$](BASIC-KEY-Functions#getkey-1)**  - Wait for key and return as string.
+ - **[GETKEY(_string_)](BASIC-KEY-Functions#getkey)** - Wait for key and return position in string.
  - **[GETKEYREPEAT](BASIC-System-Statements-and-Functions#getkeyrepeat)** - Return Direct mode key repeat status.
+ - **GETLWR** - Wait for key and return lowercased ASCII code.
+ - **GETLWR$** - Wait for key and return as lowercased string.
+ - **GETLWR(_string_)** - Wait for key, convert to lowercase, and return position in string.
  - **[GETPALETTE$(_palette_)](BASIC-Palette-Statements-and-Functions#getpalette)** - Return palette contents.
  - **[GETPALETTE$(_palette_,_index_)](BASIC-Palette-Statements-and-Functions#getpalette)** - Return palette entry.
  - **GETSOUNDFAST** - Return `SOUND FAST` status.
@@ -195,6 +199,9 @@
  - **[GETSPRITEX(_spritedef_|_spritle_)](BASIC-Sprite-Statements-and-Functions#getspritex)** - Return sprite or spritle x-position.
  - **[GETSPRITEY(_spritedef_|_spritle_)](BASIC-Sprite-Statements-and-Functions#getspritey)** - Return sprite or spritle y-position.
  - **[GETTILE$(_tileno_)](BASIC-Tile-Statements-and-Functions#gettile)** - Return tile pixels.
+ - **GETUPR** - Wait for key and return uppercased ASCII code.
+ - **GETUPR$** - Wait for key and return as uppercased string.
+ - **GETUPR(_string_)** - Wait for key, convert to uppercase, and return position in string.
  - **[GOSUB _lineref_{:ARGS _expression_{,...} {RETURN _var_{,...}}](BASIC-Flow-Control-Statements#gosub)** - Branch to subroutine with optional call and return arguments.
  - **[GOTO _lineref_](BASIC-Flow-Control-Statements#goto)** - Branch to line specified by line number or label.
  - **[HEX$(_number_)](BASIC-Conversion-Functions#hex)** - Convert byte or integer into hexadecimal string.
@@ -208,6 +215,7 @@
  - **[INT(_number_)](BASIC-Math-Functions#int)** - Return expression rounded down to nearest integer.
  - **[INT(_string_{,_offset_})](BASIC-Conversion-Functions#int)** - Convert two consecutive bytes in string to signed integer.
  - **INKEY** - Return ASCII code of most recently pressed key.
+ - **INKEY(_string_)** - Return position in string of most recently pressed key.
  - **INKEY$** - Return most recently pressed key as string.
  - **INPUT {_stringliteral_;}_var_{,...}** - Prompt for keyboard input and assigns entries to variables.
  - **INPUT (_col_,_row_),_minlen_,_maxlen_,INT _var_** - Enhanced keyboard input routine.
@@ -215,7 +223,8 @@
  - **JOIN \*_array$_ INTO _string_ DEL _delimiter_** - Join string array elements into delimited string.
  - **[JOY(_stick_)](BASIC-JOY-Function#joy)** - Read one or both game controllers.
  - **[JOY$(_id_)](BASIC-JOY-Function#joy-1)** - Read wireless game controller.
- - **[KEY({_keycode_|_string_})](BASIC-KEY-Functions#key)** - Check if key is currently pressed.
+ - **[KEY(_keycode_)](BASIC-KEY-Functions#key)** - Check if key is currently pressed.
+ - **[KEY(_string_)](BASIC-KEY-Functions#key)** - Return position in in string of keycodes of currently pressed key.
  - **[KEY REPEAT ON|OFF](BASIC-System-Statements-and-Functions#key-repeat)** - Temporarily enable or disable key repeat during program execution.
  - **[LEFT$(_string_,_len_)](BASIC-String-Functions#left)** - Return the first up to _len_ characters of string.
  - **LEN(_string_)** - Return length of string.
@@ -230,7 +239,7 @@
  - **[LLIST {_lineref_}](BASIC-LIST-Statements-and-Functions#llist)** - Outputs program lines to printer starting at beginning of program or specified line.
  - **LLIST \*_array_** - Outputs contemts of specified string array to printer.
  - **[LOAD _filespec_](BASIC-LOAD-Statement#load)** - Load BASIC program into memory.
- - **[LOAD _filespec_,«!_ext_addr_»|«{@_page_,}_address_»](BASIC-LOAD-Statement#load)** - Load binary file into memory.
+ - **[LOAD _filespec_,Â«!_ext_addr_Â»|Â«{@_page_,}_address_Â»](BASIC-LOAD-Statement#load)** - Load binary file into memory.
  - **[LOAD _filespec_,\*_array_](BASIC-LOAD-Statement#load)** - Load binary file data into numeric or string array.
  - **[LOAD _filespec_,\*_array_,ASC](BASIC-LOAD-Statement#load)** - Load multi-line ASCII file into string array.
  - **[LOAD _filespec_,^_stringvar_](BASIC-LOAD-Statement#load)** - Load up to 255 characters of file into string variable.
@@ -260,6 +269,7 @@
  - **LWR$(_string_|_byte_)** - Lowercases argument string or argument ASCII code converted to string.
  - **LWRKEY** - Return lowercased ASCII code of last key presed.
  - **LWRKEY$** - Return lowercased string containing last key pressed.
+ - **LWRKEY(_string_)** - Convert last key pressed to lowercase, and return position in string.
  - **MENU** - _Not implemented._
  - **[MID$(_string_,_start_{,_len_})](BASIC-String-Functions#mid)** - Return first up to _len_ or all remaining characters starting at character _start_ of string.
  - **MID$(_strvar_,_start__{,_len_})=_string_** - Replace text in string variable.
@@ -284,16 +294,16 @@
  - **[PAUSE _jiffies_](BASIC-System-Statements-and-Functions#pause)** - Pauses program execution for the specified amount of time.
  - **[PAUSE UNTIL _expression_](BASIC-System-Statements-and-Functions#pause-until)** - Pauses program execution until _expression_ evaluates to true.
  - **[PAUSE TRACK](BASIC-TRACK-Statements#pause-track)** - Pause currently playing track.
- - **[PEEK(«!_ext_addr_»|«{@_page_,}_address_»)](BASIC-PEEK-and-DEEK-Functions#peek)** - Read byte from memory.
- - **[PEEK$(«!_ext_addr_»|«{@_page_,}_address_»,_length_)](BASIC-PEEK-and-DEEK-Functions#peek-1)** - Read string from memory.
+ - **[PEEK(Â«!_ext_addr_Â»|Â«{@_page_,}_address_Â»)](BASIC-PEEK-and-DEEK-Functions#peek)** - Read byte from memory.
+ - **[PEEK$(Â«!_ext_addr_Â»|Â«{@_page_,}_address_Â»,_length_)](BASIC-PEEK-and-DEEK-Functions#peek-1)** - Read string from memory.
  - **[PEEKCOLOR(_address_)](BASIC-PEEK-and-DEEK-Functions#peekcolor)** - Read byte from color RAM.
  - **[PEEKCOLOR$(_address_,_length_)](BASIC-PEEK-and-DEEK-Functions#peekcolor-1)** - Read string from color RAM.
  - **[PEEKSCREEN(_address_)](BASIC-PEEK-and-DEEK-Functions#peekscreen)** - Read byte from screen RAM.
  - **[PEEKSCREEN$(_address_,_length_)](BASIC-PEEK-and-DEEK-Functions#peekscreen-1)** - Read string from screen RAM.
- - **[PLAY SAMPLE «!_ext_addr_»|«@_page_,_address_»](BASIC-PLAY-SAMPLE-Statement#play-sample)** - Play digital sample from previously loaded file.
+ - **[PLAY SAMPLE Â«!_ext_addr_Â»|Â«@_page_,_address_Â»](BASIC-PLAY-SAMPLE-Statement#play-sample)** - Play digital sample from previously loaded file.
  - **[PLAY TRACK \{_filespec_}](BASIC-TRACK-Statements#play-track)** - Play specified or previously loaded tracker file.
  - **[POINT(_x_,_y_)](BASIC-Bloxel-and-Pixel-Functions#point)** - Return status of bloxel or pixel.
- - **[POKE «!_ext_addr_»|«{@_page_,}_address_»,_byte_|_string_{;..}.](BASIC-POKE-and-DOKE-Statements#poke)** - Write bytes and/or strings to memory.
+ - **[POKE Â«!_ext_addr_Â»|Â«{@_page_,}_address_Â»,_byte_|_string_{;..}.](BASIC-POKE-and-DOKE-Statements#poke)** - Write bytes and/or strings to memory.
  - **[POKE COLOR _address_,_byte_|_string_{;...}](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements#poke-color)** - Write bytes and/or strings to color RAM.
  - **[POKE SCREEN _address_,_byte_|_string_{;...}](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements#poke-screen)** - Write bytes and/or strings to screen RAM.
  - **[POS(_expression_)](BASIC-Text-Cursor-Statements-and-Functions#pos)** - Return cursor position in current line.
@@ -326,8 +336,8 @@
  - **RESTORE BITMAP|TILEMAP** - _Not implemented._
  - **RESTORE SCREEN** - Copy respective screen buffer to current text screen.
  - **[RETURN {_expression_{,...}}](BASIC-Flow-Control-Statements#return)** - Resume program execution after GOSUB, optionally returning results.
- - **[RGB(«_r_,_g_,_b_»|«_rgbstr_»|«_string_,_delimiter_»)](BASIC-Palette-Statements-and-Functions#rgb)** - Return integer representing a single palette entry.
- - **[RGB$(«_r_,_g_,_b_»|«_rgbstr_»|«_string_,_delimiter_»)](BASIC-Palette-Statements-and-Functions#rgb-1)** - Return string representing a single palette entry.
+ - **[RGB(Â«_r_,_g_,_b_Â»|Â«_rgbstr_Â»|Â«_string_,_delimiter_Â»)](BASIC-Palette-Statements-and-Functions#rgb)** - Return integer representing a single palette entry.
+ - **[RGB$(Â«_r_,_g_,_b_Â»|Â«_rgbstr_Â»|Â«_string_,_delimiter_Â»)](BASIC-Palette-Statements-and-Functions#rgb-1)** - Return string representing a single palette entry.
  - **[RGBDEC$(_string_{,_char_})](BASIC-Palette-Statements-and-Functions#rgbdec)** - Convert binary RGB value to decimal red,green, and blue.
  - **[RGBHEX$(_string_{,_char_})](BASIC-Palette-Statements-and-Functions#rgbhex)** - Convert binary RGB value to decimal red,green, and blue.
  - **[RIGHT$(_string_,_len_)](BASIC-String-Functions#right)** - Return the last up to _byte_ characters of string.
@@ -430,6 +440,7 @@
  - **UPR$(_string_|_byte_)** - Uppercases argument string or argument ASCII code converted to string.
  - **UPRKEY** - Return uppercased ASCII code of last key presed.
  - **UPRKEY$** - Return uppercased string containing last key pressed.
+ - **UPRKEY(_string_)** - Convert last key pressed to uppercase, and return position in string.
  - **USE CHRSET _0_|_1_|_filespec_** - Copy specified character set to character RAM.
  - **USE SCREEN {@_page_,}_text_mode_,_gfx_mode_** - _Not implemented._
  - **[USR(_float_)](BASIC-USR-Function#usr)** - Call user-defined machine language routine passing argument and returning result.
