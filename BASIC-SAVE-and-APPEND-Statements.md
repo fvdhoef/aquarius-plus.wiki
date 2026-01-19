@@ -4,7 +4,7 @@
 
 **FORMAT:** SAVE *filespec*
 
-**Action:** Saves tokenized BASIC program in BAQ format to SD card.
+**Action:** Saves tokenized BASIC program in BAQ format.
  - *filespec* is a string expression containing an optional path and the full file name.
  
 <details><summary>Examples</summary>
@@ -57,7 +57,7 @@ _**plusBASIC v0.18x enhancement**_
 
 **FORMAT:** SAVE *filespec* , \* *num_array*
 
-**Action:** Saves a BASIC numeric array to a file on the SD card.
+**Action:** Saves a BASIC numeric array to a file.
  - *filespec* is a string expression containing an optional path and the full file name.
  - *num_array* is a numeric array variable name with no subscripts.
    - The array must be **explicitly declared** with a DIM statement before saving it.
@@ -69,7 +69,7 @@ _**plusBASIC v0.18x enhancement**_
 DIM A(99)
 SAVE "data.arry",*A
 ```
-> Saves contents of numeric array `A()` from memory to file `data.arry` to SD card.
+> Saves contents of numeric array `A()` from memory to file `data.arry`.
 
    - A string array is saved as a series of one byte string lengths each followed by the string text (if any).
 
@@ -79,7 +79,7 @@ _**plusBASIC enhancement**_
 
 **FORMAT:** SAVE *filespec* , \* *str_array*
 
-**Action:** Saves a BASIC string array to a file on the SD card.
+**Action:** Saves a BASIC string array to a file.
  - *filespec* is a string expression containing an optional path and the full file name.
  - *str_array* is a string array variable name with no subscripts.
    - The array must be **explicitly declared** with a DIM statement before saving it.
@@ -91,7 +91,7 @@ _**plusBASIC enhancement**_
 DIM G$(2,12)
 SAVE "text.arry",*G$
 ```
->  Saves contents of string array `G$()` from memory to file `text.arry` to SD card.
+>  Saves contents of string array `G$()` from memory to file `text.arry`.
 
 </details>
 
@@ -123,9 +123,15 @@ _**plusBASIC v0.27i enhancement**_
  - *address* is the starting location in memory that the file will be saved from.
  - *length* is the number of bytes to save.
 
-***Example:***
-` SAVE"capture.scr",12288, 2048 `
-> Saves the SCREEN/COLOR RAM to a file named `capture.scr` on the SD card.
+<details><summary>Examples</summary>
+
+```
+SAVE "vars.bin",DEEK($38D6),DEEK($38D8)-DEEK($38D6)
+```
+
+> Saves the the BASIC programs simple variables to a binary file named `vars.bin`.
+
+</details>
 
 _plusBASIC v0.27q enhancement_
 
