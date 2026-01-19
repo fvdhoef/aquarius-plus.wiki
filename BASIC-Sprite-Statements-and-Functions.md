@@ -1,19 +1,3 @@
-# DEF SPRITE
-
-**TYPE:** _plusBASIC_ graphics statement
-
-**FORMAT:** DEF SPRITE _spritedef_ , _def_list_
-
-Action: Creates a _sprite definition_ data structure.
- - This data structure specifies the spritles that comprise the sprite, and their relative positions.
- - _spritedef_ is the string variable that will contain the _sprite definition_.
- - _def_list_ is a series of _spritle specifiers_ separated by semicolons.
- - Each _spritle specifier_ consists of three byte values:
-   - The spritle number (`0` through `63`).
-   - The spritle X-offset.
-   - The spritle Y-offset.
-
-***
 # DEF ATTRLIST
 
 **TYPE:** _plusBASIC_ string statement
@@ -56,28 +40,7 @@ DEF ATTRLIST A$ = "PH", "PV", "PD",
 
 </details>
 
-***
-_plusBASIC v0.24b_
-
-**FORMAT:** DEF SPRITE _spritedef_ , ^ _stringvar_
-
-Action: As above, but creates the _sprite definition_ from a string list.
-  - _stringvar_ is a binary string containing a series of _spritle specifiers_ 
-  - Each _spritle specifier_ consist of 3 bytes: spritle number, X-offset and Y-offset.
-
-<details><summary>Examples</summary>
-
-```
-100 D1$=$"010000":'Spritle 1, X-offset 0, Y-Offset 0
-102 D2$=$"020800":'Spritle 2, X-offset 8, Y-Offset 0
-104 D3$=$"030008":'Spritle 3, X-offset 0, Y-Offset 8
-108 D$=D1$+D2$+D3$
-120 DEF SPRITE S$ = ^D$
-```
-
-</details>
-
-***
+b***
 # DEF PALETTELIST
 
 **TYPE:** _plusBASIC_ graphics statement
@@ -118,6 +81,51 @@ DEF TILELIST A$ = 13, 13, 14
 </details>
 
 ***
+# DEF SPRITE
+
+**TYPE:** _plusBASIC_ graphics statement
+
+**FORMAT:** DEF SPRITE _spritedef_ , _def_list_
+
+Action: Creates a _sprite definition_ data structure.
+ - This data structure specifies the spritles that comprise the sprite, and their relative positions.
+ - _spritedef_ is the string variable that will contain the _sprite definition_.
+ - _def_list_ is a series of _spritle specifiers_ separated by semicolons.
+ - Each _spritle specifier_ consists of three byte values:
+   - The spritle number (`0` through `63`).
+   - The spritle X-offset.
+   - The spritle Y-offset.
+
+_plusBASIC v0.24b enhancement_
+
+**FORMAT:** DEF SPRITE _spritedef_ , ^ _stringvar_
+
+Action: As above, but creates the _sprite definition_ from a string list.
+  - _stringvar_ is a binary string containing a series of _spritle specifiers_ 
+  - Each _spritle specifier_ consist of 3 bytes: spritle number, X-offset and Y-offset.
+
+<details><summary>Examples</summary>
+
+```
+100 D1$=$"010000":'Spritle 1, X-offset 0, Y-Offset 0
+102 D2$=$"020800":'Spritle 2, X-offset 8, Y-Offset 0
+104 D3$=$"030008":'Spritle 3, X-offset 0, Y-Offset 8
+108 D$=D1$+D2$+D3$
+120 DEF SPRITE S$ = ^D$
+```
+
+</details>
+
+_plusBASIC v0.25a enhancement_
+
+**FORMAT:** DEF SPRITE _spritedef_ , ( _width_ , _height_ ) , _spritle_
+
+Action: As above, but creates a rectangular _sprite definition_.
+  - _width_ is the width of the sprite in tiles.
+  - _height_ is the height of the sprite in tiles.
+  - Error 5, `Illegal quantity` results if _width_ x _height_ + _spritle_ > 64.
+  - The sprite will be _width_ x 8 pixels wide and _height_ x 8 pixels tall.
+
 # SET SPRITE
 
 **TYPE:** _plusBASIC_ graphics statement
