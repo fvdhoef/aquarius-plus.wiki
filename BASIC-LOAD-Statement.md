@@ -88,6 +88,17 @@ _**plusBASIC v0.21u enhancement**_
 **Action:** As above but from an ASCII text file.
  - Each line in the file must be terminated with either a line feed, or a carriage return plus line feed.
 
+<details><summary>Examples</summary>
+
+```
+DIM T$(20)
+LOAD "text.txt",*T$
+```
+> Loads up to 20 line of ASCII file `text.txt` into array T$.
+
+</details>
+
+
 ***
 **FORMAT:** LOAD *filespec* , *address*
 
@@ -144,23 +155,6 @@ DIM G$(2,12)
 LOAD "text.arry",*G$
 ```
 > Loads contents of array file `text.arry` into string array G$().
-
-</details>
-
-***
-**FORMAT:** LOAD _filespec_ , \* _arrayvar_ , ASC
-
-**Action:** As above but loads an ASCII text file into the array.
- - The file contents are loaded into the array starting at index 1.
- - Index 0 will contain the number of lines read as a decimal string. 
- 
-<details><summary>Examples</summary>
-
-```
-DIM T$(20)
-LOAD "text.txt",*T$
-```
-> Loads up to 20 line of ASCII file `text.txt` into array T$.
 
 </details>
 
