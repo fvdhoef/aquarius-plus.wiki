@@ -60,7 +60,7 @@ _**plusBASIC v0.18x enhancement**_
 **Action:** Saves a BASIC numeric array to a file.
  - *filespec* is a string expression containing an optional path and the full file name.
  - *num_array* is a numeric array variable name with no subscripts.
-   - The array must be **explicitly declared** with a DIM statement before saving it.
+   - Error 27, `Undimensioned array` results if the array does not exist.
    - A numeric array contains binary data with a length of 4 times the total number of elements bytes.
  
 <details><summary>Examples</summary>
@@ -82,9 +82,9 @@ _**plusBASIC v0.27v enhancement**_
 **Action:** Saves a BASIC string array to a binary file.
  - *filespec* is a string expression containing an optional path and the full file name.
  - *str_array* is a string array variable name with no subscripts.
-   - The array must be **explicitly declared** with a DIM statement before saving it.
+   - Error 27, `Undimensioned array` results if the array does not exist.
    - A string array is saved as a series of one byte string lengths each followed by the string text (if any).
-   - Type mismatch error results if *arrayvar* is not a string array.
+   - Error 12, `Type mismatch` results if *arrayvar* is not a string array.
 
 <details><summary>Examples</summary>
 
