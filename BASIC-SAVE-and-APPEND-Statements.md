@@ -79,7 +79,7 @@ _**plusBASIC v0.27v enhancement**_
 
 **FORMAT:** SAVE *filespec* , \* *str_array*
 
-**Action:** Saves a BASIC string array to a file.
+**Action:** Saves a BASIC string array to a binary file.
  - *filespec* is a string expression containing an optional path and the full file name.
  - *str_array* is a string array variable name with no subscripts.
    - The array must be **explicitly declared** with a DIM statement before saving it.
@@ -110,7 +110,19 @@ _**plusBASIC v0.27q enhancement**_
 **Action:** As above but saves a string array as a Unix ASCII file.
   - The lines in the file are delimited with line feed.
 
+_**plusBASIC v0.27q enhancement**_
 
+**FORMAT:** APPEND *filespec* , \* *str_array*
+
+**Action:** As `SAVE` but appends string array to binary file.
+
+**FORMAT:** APPEND *filespec* , \* *str_array*, ASC
+
+**Action:** As `SAVE` but appends string array to ASCII file.
+
+**FORMAT:** APPEND *filespec* , \* *str_array*
+
+**Action:** As `SAVE` but appends string array to Unix ASCII file.
 
 ***
 **FORMAT:** SAVE *filespec* , \^ *stringvar*
@@ -119,7 +131,8 @@ _**plusBASIC v0.27q enhancement**_
  - *filespec* is a string expression containing an optional path and the full file name.
  - *stringvar* is the string variable name.
 
-***
+_**plusBASIC v0.22y enhancement**_
+
 **FORMAT:** APPEND *filespec* , \^ *stringvar*
 
 **Action:** As above but appends the contents of the string variable to the end of the file.
