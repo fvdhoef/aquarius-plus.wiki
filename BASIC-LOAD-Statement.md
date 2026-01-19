@@ -23,22 +23,32 @@
        - is longer than 255 characters
    - **Input past end error** will result if the file is empty (a size of 0 bytes)
 
-***Examples:***
+<details><summary>Examples</summary>
 
-` LOAD "demo.baq" `
+```
+LOAD "demo.baq" 
+```
 > Loads BASIC program file `demo.baq` in current directory into memory.
 
-` LOAD "/subdir/prog.baq" `
+```
+LOAD "/subdir/prog.baq"
+```
 > Loads BASIC program file `prog.baq` in subdirectory `subdir` into memory.
 
-` LOAD "/main.baq" `
+```
+LOAD "/main.baq"
+```
 > Loads BASIC program file `main.baq` in root directory into memory.
 
-` LOAD "source.bas" `
+```
+LOAD "source.bas"
+```
+
 > Tokenizes ASCII file `source.bas` in current directory into BASIC program in memory.
 
-***
+</details>
 
+***
 **FORMAT:** LOAD *filespec* , * _arrayvar_
 
 **Action:** Loads CAQ formatted numeric array file into BASIC array.
@@ -57,6 +67,26 @@ LOAD "data.arry",*A
 ```
 > Loads contents of array file `data.arry` into numeric array A().
 
+_**plusBASIC v0.20v enhancement**_
+
+**FORMAT:** LOAD *filespec* , \* *str_array*
+
+**Action:** Loads a BASIC string array from a binary string file.
+ - *filespec* is a string expression containing an optional path and the full file name.
+ - *str_array* is a string array variable name with no subscripts.
+   - The array must be **explicitly declared** with a DIM statement before loading it.
+   - `LOAD` expects the file to contain a series of one byte string lengths each followed by the string text (if any).
+   - The first element of the string array will contain the number of strings loaded.
+   - If the number of strings in the array exceeds the number of elements in the array, the load ends when the array is filled.
+   - Type mismatch error results if *arrayvar* is not a string array.
+
+_**plusBASIC v0.21u enhancement**_
+
+**FORMAT:** LOAD *filespec* , \* *str_array*, ASC
+
+**Action:** As above but from an ASCII text file.
+ - Each line in the file must be terminated with either a line feed, or a carriage return plus line feed.
+
 ***
 **FORMAT:** LOAD *filespec* , *address*
 
@@ -71,8 +101,6 @@ LOAD "data.arry",*A
 
 ***
 
-## _plusBASIC_ Extensions
-
 **FORMAT:** LOAD *filespec* , @*page* , *address*
 
 **Action:** As above, but loads the file into paged memory.
@@ -82,6 +110,10 @@ LOAD "data.arry",*A
  - Error 5, `Illegal quantity` results if either *page* or *address* is not within it's respective range, or if the specified range is not RAM.
  - Error 6, `Overflow` results if the file overflows the end of page 20, 21, or 63.
  - Error 50, `File not found` results if the file does not exist. (as of v0.17f)
+
+
+
+## _plusBASIC_ Extensions
 
 ***
 **FORMAT:** LOAD _filespec_ , ^ _stringvar_
