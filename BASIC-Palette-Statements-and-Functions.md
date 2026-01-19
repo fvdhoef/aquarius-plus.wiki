@@ -311,7 +311,28 @@ _Coming soon._
 ***
 # RGBHEX$
 
-_Coming soon._
+**TYPE:** _plusBASIC v0.27b_ graphics function
+
+**FORMAT:** RGB$ ( _rgb_val_ )
+
+**Action:** Returns a six digit string of hexadecimal numbers representing a single RGB value.
+  - _rgb_val_ is a two byte binary string containing a single palette entry.
+  - The resulting string consists of the red, green, and blue values, each repeated twice.
+
+<details><summary>Examples:</summary>
+
+```
+R$ = RGB$(1,2,3)
+PRINT RGBHEX$(R$)
+```
+> Prints `112233`
+
+```
+PRINT RGBHEX$($"5604")
+```
+> Prints `445566`
+
+</details>
 
 ***
 ## The Default Palette
