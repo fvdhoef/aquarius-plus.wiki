@@ -1,4 +1,4 @@
-_**ToDo:** Add RGB(string), RGB$(string), RGBDEC$(), RGBHEX$() and plusBASIC versions to type_
+_**ToDo:** Add RGB(string), RGB$(string), RGBDEC$(), and plusBASIC versions to type_
 
 # DEF RGBLIST
 
@@ -219,7 +219,7 @@ PRINT RGBDEC$(E$,' ')
 
 **FORMAT:** RGB ( _rgb_spec_ )
 
-**Action:** Returns an integer representing a single RGB palette entry.
+**Action:** Returns an integer representing a single RGB value.
    - _[_rgb_spec_](#rgb-specs) specifies the red, green, and blue values.
 
 <details><summary>Examples:</summary>
@@ -237,7 +237,7 @@ PRINT RGBDEC$(E$,' ')
 
 **FORMAT:** RGB ( _rgb_string_, _delimiter_ )
 
-**Action:** Returns an integer representing a single RGB palette entry.
+**Action:** Returns an integer representing a single RGB value.
    - _rgb_string_ is a string containing decimal red, green, and blue values separated by a delimiter.
    - _delimiter_ is a string or byte value that specifies the delimiter character.
      - If the string is more than two characters long, the first character is used.
@@ -265,7 +265,7 @@ RGB("250 240 230",32)
 
 **FORMAT:** RGB$ ( _rgb_spec_ )
 
-**Action:** Returns a two character binary string representing a single RGB palette entry.
+**Action:** Returns a two character binary string representing a single RGB value.
    - _[_rgb_spec_](#rgb-specs) specifies the red, green, and blue values.
 
 <details><summary>Example:</summary>
@@ -306,17 +306,38 @@ RGB$("4B0082")
 ***
 # RGBDEC$
 
-_Coming soon._
+**TYPE:** _plusBASIC v0.27b_ graphics function
+
+**FORMAT:** RGBDEC$ ( _rgb_val_ )
+
+**Action:** Returns a string of comma-separated decimal numbers representing a single RGB value.
+  - _rgb_val_ is a two byte binary string containing the RGB value.
+  - The resulting string contains the red, green, and blue values, respectively.
+
+<details><summary>Examples:</summary>
+
+```
+R$ = RGB$(1,2,3)
+PRINT RGBDEC$(R$)
+```
+> Prints `1,2,3`
+
+```
+PRINT RGBHEX$($"5604")
+```
+> Prints `4,5,6`
+
+</details>
 
 ***
 # RGBHEX$
 
 **TYPE:** _plusBASIC v0.27b_ graphics function
 
-**FORMAT:** RGB$ ( _rgb_val_ )
+**FORMAT:** RGBHEX$ ( _rgb_val_ )
 
 **Action:** Returns a six digit string of hexadecimal numbers representing a single RGB value.
-  - _rgb_val_ is a two byte binary string containing a single palette entry.
+  - _rgb_val_ is a two byte binary string containing a single RGB value.
   - The resulting string consists of the red, green, and blue values, each repeated twice.
 
 <details><summary>Examples:</summary>
@@ -334,7 +355,7 @@ PRINT RGBHEX$($"5604")
 
 </details>
 
-**FORMAT:** RGB$ ( _rgb_val_ , _char_ )
+**FORMAT:** RGBHEX$ ( _rgb_val_ , _char_ )
 
 **Action:** As above, but the specified character is prepended to the string.
   - _char_ can be either
