@@ -89,7 +89,9 @@ Get current border character or colors.
  - **[SET TILE](BASIC-Tile-Statements-and-Functions#set-tile) and [GETTILE$](BASIC-Tile-Statements-and-Functions#gettile)** - Write and read tile definition to and from Video RAM.
  - **[LOAD TILESET](BASIC-Tile-File-Statements#load-tileset), and [SAVE TILESET](BASIC-Tile-File-Statements#save-tileset)** - Load or save tilemap from or to file. 
  - **[DEF ATTRLIST](BASIC-Sprite-Statements-and-Functions#def-attrlist), [DEF PALETTELIST](BASIC-Sprite-Statements-and-Functions#def-palettelist) and [DEF TILELIST](BASIC-Sprite-Statements-and-Functions#def-tilelist)** - Create a string list of spritle/tile attributes, palette numbers, or tile indexes.
- - **[DEF SPRITE](BASIC-Sprite-Statements-and-Functions#def-sprite), [SET SPRITE](BASIC-Sprite-Statements-and-Functions#set-sprite) and [GETSPRITE$](BASIC-Sprite-Statements-and-Functions#getsprite)** - Create a sprite definition and set and return sprite properties.
+ - **[APPEND ATTRLIST](BASIC-Sprite-Statements-and-Functions#append-attrlist), [APPEND PALETTELIST](BASIC-Sprite-Statements-and-Functions#append-palettelist) and [APPEND TILELIST](BASIC-Sprite-Statements-and-Functions#append-tilelist)** - Append to a string list of spritle/tile attributes, palette numbers, or tile indexes.
+ - **[DEF SPRITE](BASIC-Sprite-Statements-and-Functions#def-sprite)** and **[APPEND SPRITE](BASIC-Sprite-Statements-and-Functions#append-sprite)** - Create and append to sprite definition.
+ - **[SET SPRITE](BASIC-Sprite-Statements-and-Functions#set-sprite)** and **[GETSPRITE$](BASIC-Sprite-Statements-and-Functions#getsprite)** - Set and return sprite properties.
  - **[LOAD TILEMAP](BASIC-Tile-File-Statements#load-tilemap), and [SAVE TILEMAP](BASIC-Tile-File-Statements#save-tilemap)** - Load or save tilemap definitions from file. 
  - **[FILL TILEMAP](BASIC-FILL-TILEMAP-Statement)** - Fill tilemap with specified tile, attributes and palette.
  - **[GET TILEMAP](BASIC-GET-TILEMAP-Statement) and [PUT TILEMAP](BASIC-PUT-TILEMAP-Statement)** - Copy clip from array or string variable from and to tilemap.
