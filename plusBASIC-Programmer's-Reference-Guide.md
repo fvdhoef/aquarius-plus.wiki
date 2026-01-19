@@ -29,7 +29,7 @@ _**Note:**  This is a work in progress.  Please mind the dust while we flesh out
  - **[STRING$()](BASIC-String-Functions#string)** - Create string of repeated character.
  - **[TRIM$()](BASIC-String-Functions#trim), [TRIML$()](BASIC-String-Functions#triml), and [TRIML$()](BASIC-String-Functions#triml)** - Remove characters from one or both ends of a string.
  - **[FILEDIR$()](BASIC-Filespec-Functions#filedir), [FILEEXT$()](BASIC-Filespec-Functions#fileext), [TRIMDIR$()](BASIC-Filespec-Functions#trimdir) and [TRIMEXT$()](BASIC-Filespec-Functions#trimext)** - Extract and remove path or extension from filespec.
- - **[DEF BYTELIST](BASIC-Stringlist-Statements#def-bytelist)**, **[APPEND BYTELIST](BASIC-Stringlist-Statements#append-bytelist)**, **[DEF INTLIST](BASIC-Stringlist-Statements#def-intlist)**, and **[APPEND INTLIST](BASIC-Stringlist-Statements#append-intlist)** - Create or append to a string list of 8-bit or 16-bit values.
+ - **[DEF BYTELIST](BASIC-Stringlist-Statements#def-bytelist)**, **[APPEND BYTELIST](BASIC-Stringlist-Statements#append-bytelist)**, **[DEF INTLIST](BASIC-Stringlist-Statements#def-intlist)**, and **[APPEND INTLIST](BASIC-Stringlist-Statements#append-intlist)** - Create or append to a binary string list of 8-bit or 16-bit values.
 
 ### Conversion Functions
  - **[ASC()](BASIC-Conversion-Functions#asc) and [CHR$()](BASIC-Conversion-Functions#asc)** - Convert string to and from numeric ASCII code.
@@ -63,7 +63,7 @@ _**Note:**  This is a work in progress.  Please mind the dust while we flesh out
  - **[SAVE and APPEND](BASIC-SAVE-and-APPEND-Statements)** - Save program or data or append data to file.
 
 ### Palette Statements and Functions
- - **[DEF RGBLIST](BASIC-Palette-Statements-and-Functions#def-rgblist)** - Define a binary string list of RGB values.
+ - **[DEF RGBLIST](BASIC-Palette-Statements-and-Functions#def-rgblist)** and **[APPEND RGBLIST](BASIC-Palette-Statements-and-Functions#append-rgblist)** - Create and append to a binary string list of RGB values.
  - **[LOAD PALETTE](BASIC-Palette-Statements-and-Functions#load-palette) and [SAVE PALETTE](BASIC-Palette-Statements-and-Functions#save-palette)** - Load or save palette from or to file. 
  - **[SET PALETTE](BASIC-Palette-Statements-and-Functions#set-palette) and [RESET PALETTE](BASIC-Palette-Statements-and-Functions#reset-palette)** - Set  or reset palette RGB values.
  - **[GETPALETTE$()](BASIC-Palette-Statements-and-Functions#set-palette)** - Return palette RGB values.
@@ -88,8 +88,8 @@ Get current border character or colors.
 ### Sprite and Tilemap Statements and Functions
  - **[SET TILE](BASIC-Tile-Statements-and-Functions#set-tile) and [GETTILE$](BASIC-Tile-Statements-and-Functions#gettile)** - Write and read tile definition to and from Video RAM.
  - **[LOAD TILESET](BASIC-Tile-File-Statements#load-tileset), and [SAVE TILESET](BASIC-Tile-File-Statements#save-tileset)** - Load or save tilemap from or to file. 
- - **[DEF ATTRLIST](BASIC-Sprite-Statements-and-Functions#def-attrlist), [DEF PALETTELIST](BASIC-Sprite-Statements-and-Functions#def-palettelist) and [DEF TILELIST](BASIC-Sprite-Statements-and-Functions#def-tilelist)** - Create a string list of spritle/tile attributes, palette numbers, or tile indexes.
- - **[APPEND ATTRLIST](BASIC-Sprite-Statements-and-Functions#append-attrlist), [APPEND PALETTELIST](BASIC-Sprite-Statements-and-Functions#append-palettelist) and [APPEND TILELIST](BASIC-Sprite-Statements-and-Functions#append-tilelist)** - Append to a string list of spritle/tile attributes, palette numbers, or tile indexes.
+ - **[DEF ATTRLIST](BASIC-Sprite-Statements-and-Functions#def-attrlist), [DEF PALETTELIST](BASIC-Sprite-Statements-and-Functions#def-palettelist) and [DEF TILELIST](BASIC-Sprite-Statements-and-Functions#def-tilelist)** - Create a binary string list of spritle/tile attributes, palette numbers, or tile indexes.
+ - **[APPEND ATTRLIST](BASIC-Sprite-Statements-and-Functions#append-attrlist), [APPEND PALETTELIST](BASIC-Sprite-Statements-and-Functions#append-palettelist) and [APPEND TILELIST](BASIC-Sprite-Statements-and-Functions#append-tilelist)** - Append to a binary string list of spritle/tile attributes, palette numbers, or tile indexes.
  - **[DEF SPRITE](BASIC-Sprite-Statements-and-Functions#def-sprite)** and **[APPEND SPRITE](BASIC-Sprite-Statements-and-Functions#append-sprite)** - Create and append to sprite definition.
  - **[SET SPRITE](BASIC-Sprite-Statements-and-Functions#set-sprite)** and **[GETSPRITE$](BASIC-Sprite-Statements-and-Functions#getsprite)** - Set and return sprite properties.
  - **[LOAD TILEMAP](BASIC-Tile-File-Statements#load-tilemap), and [SAVE TILEMAP](BASIC-Tile-File-Statements#save-tilemap)** - Load or save tilemap definitions from file. 
