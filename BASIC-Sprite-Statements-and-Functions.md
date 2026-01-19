@@ -1,6 +1,6 @@
 # DEF ATTRLIST
 
-**TYPE:** _plusBASIC_ string statement
+**TYPE:** _plusBASIC v0.12_ string statement
 
 **FORMAT:** DEF ATTRLIST _var$_ = _attribute_list_
 
@@ -40,10 +40,19 @@ DEF ATTRLIST A$ = "PH", "PV", "PD",
 
 </details>
 
-b***
+***
+# APPEND ATTRLIST
+
+**TYPE:** _plusBASIC v0.27i_ string statement
+
+**FORMAT:** APPEND ATTRLIST _var$_ = _attribute_list_
+
+**Action:** As `DEF ATTRLIST` but appends to the string list.
+
+***
 # DEF PALETTELIST
 
-**TYPE:** _plusBASIC_ graphics statement
+**TYPE:** _plusBASIC v0.15_ graphics statement
 
 **FORMAT:** DEF PALETTELIST _var$_ = _palette_list_
 
@@ -61,9 +70,18 @@ b***
 </details>
 
 ***
+# APPEND PALETTELIST
+
+**TYPE:** _plusBASIC v0.27i_ string statement
+
+**FORMAT:** APPEND PALETTELIST _var$_ = _attribute_list_
+
+**Action:** As `DEF PALETTELIST` but appends to the string list.
+
+***
 # DEF TILELIST
 
-**TYPE:** _plusBASIC_ string statement
+**TYPE:** _plusBASIC v0.12_ string statement
 
 **FORMAT:** DEF TILELIST _var$_ = _tile_list_
 
@@ -81,9 +99,18 @@ DEF TILELIST A$ = 13, 13, 14
 </details>
 
 ***
+# APPEND TILELIST
+
+**TYPE:** _plusBASIC v0.27i_ string statement
+
+**FORMAT:** APPEND TILELIST _var$_ = _attribute_list_
+
+**Action:** As `DEF TILELIST` but appends to the string list.
+
+***
 # DEF SPRITE
 
-**TYPE:** _plusBASIC_ graphics statement
+**TYPE:** _plusBASIC v0.12_ graphics statement
 
 **FORMAT:** DEF SPRITE _spritedef_ , _def_list_
 
