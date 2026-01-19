@@ -334,6 +334,27 @@ PRINT RGBHEX$($"5604")
 
 </details>
 
+**FORMAT:** RGB$ ( _rgb_val_ , _char_ )
+
+**Action:** As above, but the specified character is prepended to the string.
+  - _char_ can be either
+    - A number between 0 and 255
+    - A string, the first character of which is used.
+
+<details><summary>Examples:</summary>
+
+```
+PRINT RGBHEX$($"8907",64)
+```
+> Prints `@778899`
+
+```
+PRINT RGBHEX$($"BC0A","#")
+```
+> Prints `#AABBCC`
+
+</details>
+
 ***
 ## The Default Palette
 
