@@ -3,7 +3,6 @@
 **TYPE:** _USB BASIC_ disk statement
 
 ***
-
 **FORMAT:** LOAD *filespec*
 
 **Action:** Loads tokenized BASIC program in CAQ format to memory.
@@ -60,12 +59,15 @@ LOAD "source.bas"
      - A file containing too much array data will be truncated to fit in the array.
  - `?Bad file` results if file is not array data in CAQ format.
  
-***Examples:***
+<details><summary>Examples</summary>
+
 ```
 DIM A(99)
 LOAD "data.arry",*A
 ```
 > Loads contents of array file `data.arry` into numeric array A().
+
+</details>
 
 _**plusBASIC v0.20v enhancement**_
 
@@ -95,12 +97,16 @@ _**plusBASIC v0.21u enhancement**_
  - *address* is the starting location in memory that the file will be loaded to.
  - Error 50, `File not found` results if the file does not exist. (as of v0.17f)
 
-***Example:***
-` LOAD "capture.scr",12288 `
+<details><summary>Examples</summary>
+
+```
+LOAD "capture.scr",12288
+```
 > Loads the file `capture.scr` into SCREEN RAM.
 
-***
+</details>
 
+***
 **FORMAT:** LOAD *filespec* , @*page* , *address*
 
 **Action:** As above, but loads the file into paged memory.
@@ -123,13 +129,15 @@ _**plusBASIC v0.21u enhancement**_
  - *stringvar* is a string variable name.
  - Up to the first 255 characters will be loaded into the string.
  
-***Examples:***
+<details><summary>Examples</summary>
 
 ```
 DIM G$(2,12)
 LOAD "text.arry",*G$
 ```
 > Loads contents of array file `text.arry` into string array G$().
+
+</details>
 
 ***
 **FORMAT:** LOAD _filespec_ , \* _arrayvar_
@@ -141,13 +149,15 @@ LOAD "text.arry",*G$
    - A file containing too much array data will be truncated to fit in the array.
    - The array will be padded with "" elements if the data does not fill the array.
  
-***Examples:***
+<details><summary>Examples</summary>
 
 ```
 DIM G$(2,12)
 LOAD "text.arry",*G$
 ```
 > Loads contents of array file `text.arry` into string array G$().
+
+</details>
 
 ***
 **FORMAT:** LOAD _filespec_ , \* _arrayvar_ , ASC
@@ -156,10 +166,12 @@ LOAD "text.arry",*G$
  - The file contents are loaded into the array starting at index 1.
  - Index 0 will contain the number of lines read as a decimal string. 
  
-***Examples:***
+<details><summary>Examples</summary>
 
 ```
 DIM T$(20)
 LOAD "text.txt",*T$
 ```
 > Loads up to 20 line of ASCII file `text.txt` into array T$.
+
+</details>
