@@ -42,6 +42,15 @@ An _rgb_spec_ is used to specify an RGB value. It may take on of the following f
      - `Illegal quantity error` results if the string contains characters that are not hexadecimal digits or its length is not 3 or 6/
 
 ***
+# APPEND RGBLIST
+
+**TYPE:** _plusBASIC v0.27i_ graphics statement
+
+**FORMAT:** Append RGBLIST _var$_ = _rgb_list_
+
+**Action:** As `DEF RGBLIAT` but appends to the RGB color list.
+
+***
 # LOAD PALETTE
 
 **TYPE:** _plusBASIC v0.19n_ disk statement
