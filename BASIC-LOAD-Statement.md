@@ -117,17 +117,6 @@ LOAD "capture.scr",12288
  - Error 50, `File not found` results if the file does not exist. (as of v0.17f)
 
 
-
-## _plusBASIC_ Extensions
-
-***
-**FORMAT:** LOAD _filespec_ , ^ _stringvar_
-
-**Action:** Loads text file into a string variable.
- - *filespec* is a string expression containing an optional path and the full file name.
- - *stringvar* is a string variable name.
- - Up to the first 255 characters will be loaded into the string.
- 
 <details><summary>Examples</summary>
 
 ```
@@ -174,3 +163,13 @@ LOAD "text.txt",*T$
 > Loads up to 20 line of ASCII file `text.txt` into array T$.
 
 </details>
+
+_**plusBASIC v0.22y enhancement**_
+
+**FORMAT:** LOAD _filespec_ , ^ _stringvar_
+
+**Action:** Loads text file into a string variable.
+ - *filespec* is a string expression containing an optional path and the full file name.
+ - *stringvar* is a string variable name.
+ - Up to the first 255 characters will be loaded into the string.
+ 
