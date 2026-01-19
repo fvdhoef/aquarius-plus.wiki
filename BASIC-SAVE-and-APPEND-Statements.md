@@ -75,7 +75,7 @@ SAVE "data.arry",*A
 
 </details>
 
-_**plusBASIC enhancement**_
+_**plusBASIC v0.27v enhancement**_
 
 **FORMAT:** SAVE *filespec* , \* *str_array*
 
@@ -84,6 +84,7 @@ _**plusBASIC enhancement**_
  - *str_array* is a string array variable name with no subscripts.
    - The array must be **explicitly declared** with a DIM statement before saving it.
    - A string array is saved as a series of one byte string lengths each followed by the string text (if any).
+   - Type mismatch error results if *arrayvar* is not a string array.
 
 <details><summary>Examples</summary>
 
@@ -100,8 +101,16 @@ _**plusBASIC v0.27i enhancement**_
 **FORMAT:** SAVE *filespec* , \* *arrayvar*, ASC
 
 **Action:** As above but saves a string array as an ASCII file.
-  - Type mismatch error results if *arrayvar* is not a string array.
   - The lines in the file are delimited with carriage return followed by line feed.
+
+_**plusBASIC v0.27q enhancement**_
+
+**FORMAT:** SAVE *filespec* , \* *arrayvar*, ASCX
+
+**Action:** As above but saves a string array as a Unix ASCII file.
+  - The lines in the file are delimited with line feed.
+
+
 
 ***
 **FORMAT:** SAVE *filespec* , \^ *stringvar*
