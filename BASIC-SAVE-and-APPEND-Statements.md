@@ -75,7 +75,7 @@ SAVE "data.arry",*A
 
 </details>
 
-_**plusBASIC v??? enhancement**_
+_**plusBASIC enhancement**_
 
 **FORMAT:** SAVE *filespec* , \* *str_array*
 
@@ -95,8 +95,7 @@ SAVE "text.arry",*G$
 
 </details>
 
-_**plusBASIC v??? enhancement**_
-
+_**plusBASIC v0.27i enhancement**_
 
 **FORMAT:** SAVE *filespec* , \* *arrayvar*, ASC
 
@@ -128,18 +127,26 @@ _**plusBASIC v??? enhancement**_
 ` SAVE"capture.scr",12288, 2048 `
 > Saves the SCREEN/COLOR RAM to a file named `capture.scr` on the SD card.
 
-***
+_plusBASIC v0.27q enhancement_
+
 **FORMAT:** APPEND *filespec* , *address*, *length*
 
-**Action:** As above, but appends the contents of memory to the end of the binary file.
+**Action:**  As above but appends the contents of memory to the end of the binary file.
 
 ***
 **FORMAT:** SAVE *filespec* , @*page* , *address*, *length*
 
-**Action:** As above, but saves paged memory to a file.
+**Action:** Saves paged memory to a file.
+ - *filespec* is a string expression containing an optional path and the full file name.
  - *page* is a number in the range 0 through 255 that specified the memory page to save the file from.
  - *address* is a number in the range 0 through 16383 that specified the starting address in the page.
  - *length* is the number of bytes to save.
+
+_plusBASIC v0.27q enhancement_
+
+**FORMAT:** APPEND *filespec* , @*page* , *address*, *length*
+
+**Action:** As above, but appends contents of paged memory to end of file.
 
 ***
 **FORMAT:** SAVE *filespec* , !*ext_addr*
@@ -148,10 +155,11 @@ _**plusBASIC v??? enhancement**_
  - *ext_addr* is a number in the range 0 through 524288 that specified the starting address in paged memory.
  - *length* is the number of bytes to save.
 
-***
-# APPEND
+_plusBASIC v0.27q enhancement_
 
-_Coming soon._
+**FORMAT:** APPEND *filespec* , !*ext_addr*
+
+**Action:** As above, but appends contents of paged memory to end of file.
 
 ***
 # SET SAVE ASC
