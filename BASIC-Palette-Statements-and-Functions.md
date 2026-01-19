@@ -330,6 +330,28 @@ PRINT RGBHEX$($"5604")
 </details>
 
 ***
+**FORMAT:** RGBDEC$ ( _rgb_val_ , _char_ )
+
+**Action:** As above, but the specified character is used as the delimiter.
+  - _char_ can be either
+    - A number between 0 and 255
+    - A string, the first character of which is used.
+
+<details><summary>Examples:</summary>
+
+```
+RGBDEC$($"8907",9)
+```
+> Returns `\"7\t8\t9"'.
+
+```
+PRINT RGBDEC$($"BC0A"," ")
+```
+> Prints `170 187 204`
+
+</details>
+
+***
 # RGBHEX$
 
 **TYPE:** _plusBASIC v0.27b_ graphics function
@@ -355,6 +377,7 @@ PRINT RGBHEX$($"5604")
 
 </details>
 
+***
 **FORMAT:** RGBHEX$ ( _rgb_val_ , _char_ )
 
 **Action:** As above, but the specified character is prepended to the string.
