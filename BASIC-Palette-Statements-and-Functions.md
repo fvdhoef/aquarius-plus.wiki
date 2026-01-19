@@ -1,5 +1,3 @@
-_**ToDo:** Add RGB(string), RGB$(string), RGBDEC$(), and plusBASIC versions to type_
-
 # DEF RGBLIST
 
 **TYPE:** _plusBASIC v0.15_ graphics statement
@@ -82,9 +80,9 @@ LOAD PALETTE 0,"grayscale.pal"
 **FORMAT:** SAVE PALETTE *palette* , *filespec*
 
 **Action:** Saves specified palette definition to a file.
- - *palette* is the palette number to be loaded (see [SET PALETTE](#SET-PALETTE)).
+ - *palette* is the palette number to be saved (see [SET PALETTE](#SET-PALETTE)).
  - *filespec* is a string expression containing an optional path and the full file name.
- - The resuling file is 32 bytes long and contain the binary palette definition as returned by `GET_PALLETE$()`.
+ - The resulting file is 32 bytes long and contain the binary palette definition as returned by `GET_PALLETE$()`.
 
 <details><summary>Example:</summary>
 
