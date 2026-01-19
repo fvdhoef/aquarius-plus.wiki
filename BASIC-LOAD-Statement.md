@@ -9,18 +9,17 @@
  - *filespec* is a string expression containing an optional path and the full file name.
  - plusBASIC will attempt to auto-detect the program file format.
    - If a CAQ header is detected, the program will be loaded accordingly.
-     - **Bad file error** will result if the CAQ header is invalid.
+     - Error 50, `Bad file` results if the CAQ header is invalid.
    - If no CAQ header is found, load checks to see if the file is in TOK format.
      - A TOK file contains the binary tokenized program minus the CAQ header and trailer.
    - If neither of the above formats are detected, the file is assumed to be ASCII.
      - If the file is not in ASCII format, the results will be unpredictable.
      - The maximum length of any one line is 255 characters.
      - Any blank lines (empty or all spaces) in the file will be ignored.
-     - **Undefined line number error** will result if a line
+     - Error 8, `Undefined line` results ifthe file is empty (length 0 bytes) or any line
        - has no line number
        - has a line number less than or equal to the previous line number
        - is longer than 255 characters
-   - **Input past end error** will result if the file is empty (a size of 0 bytes)
 
 <details><summary>Examples</summary>
 
@@ -57,7 +56,7 @@ LOAD "source.bas"
      - The array must be explicitly declared with a DIM statement before loading into it.
      - A numeric array contains binary data with a length of 4 times the total number of elements bytes.
      - A file containing too much array data will be truncated to fit in the array.
- - `?Bad file` results if file is not array data in CAQ format.
+ - Error 50, `Bad file` results if file is not array data in CAQ format.
  
 <details><summary>Examples</summary>
 
@@ -80,7 +79,7 @@ _**plusBASIC v0.20v enhancement**_
    - `LOAD` expects the file to contain a series of one byte string lengths each followed by the string text (if any).
    - The first element of the string array will contain the number of strings loaded.
    - If the number of strings in the array exceeds the number of elements in the array, the load ends when the array is filled.
-   - Type mismatch error results if *arrayvar* is not a string array.
+   - Error 13, `Type mismatch` results if *arrayvar* is not a string array.
 
 _**plusBASIC v0.21u enhancement**_
 
