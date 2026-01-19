@@ -29,7 +29,7 @@ _**Note:**  This is a work in progress.  Please mind the dust while we flesh out
  - **[STRING$()](BASIC-String-Functions#string)** - Create string of repeated character.
  - **[TRIM$()](BASIC-String-Functions#trim), [TRIML$()](BASIC-String-Functions#triml), and [TRIML$()](BASIC-String-Functions#triml)** - Remove characters from one or both ends of a string.
  - **[FILEDIR$()](BASIC-Filespec-Functions#filedir), [FILEEXT$()](BASIC-Filespec-Functions#fileext), [TRIMDIR$()](BASIC-Filespec-Functions#trimdir) and [TRIMEXT$()](BASIC-Filespec-Functions#trimext)** - Extract and remove path or extension from filespec.
- - **[DEF BYTELIST](BASIC-Stringlist-Statements#def-bytelist) and [DEF INTLIST](BASIC-Stringlist-Statements#def-intlist)** - Create a string list of 8-bit or 16-bit values.
+ - **[DEF BYTELIST](BASIC-Stringlist-Statements#def-bytelist)**, **[APPEND BYTELIST](BASIC-Stringlist-Statements#append-bytelist)**, **[DEF INTLIST](BASIC-Stringlist-Statements#def-intlist)**, and **[APPEND INTLIST](BASIC-Stringlist-Statements#append-intlist)** - Create or append to a string list of 8-bit or 16-bit values.
 
 ### Conversion Functions
  - **[ASC()](BASIC-Conversion-Functions#asc) and [CHR$()](BASIC-Conversion-Functions#asc)** - Convert string to and from numeric ASCII code.
