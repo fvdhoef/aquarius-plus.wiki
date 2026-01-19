@@ -116,7 +116,8 @@ LOAD "capture.scr",12288
 
 </details>
 
-***
+_plusBASIC v0.20i enhancement_
+
 **FORMAT:** LOAD *filespec* , @*page* , *address*
 
 **Action:** As above, but loads the file into paged memory.
@@ -127,7 +128,6 @@ LOAD "capture.scr",12288
  - Error 6, `Overflow` results if the file overflows the end of page 20, 21, or 63.
  - Error 50, `File not found` results if the file does not exist. (as of v0.17f)
 
-
 <details><summary>Examples</summary>
 
 ```
@@ -137,6 +137,13 @@ LOAD "text.arry",*G$
 > Loads contents of array file `text.arry` into string array G$().
 
 </details>
+
+_plusBASIC v0.20i enhancement_
+
+**FORMAT:** LOAD *filespec* , !_ext_addr_
+
+**Action:** As above, but loads the file into paged memory.
+ - _ext_addr_ is a number in the range `0` through `524288` that specified the starting address in paged memory.
 
 ***
 **FORMAT:** LOAD _filespec_ , \* _arrayvar_
