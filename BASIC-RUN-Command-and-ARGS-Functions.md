@@ -57,6 +57,20 @@ RUN 500
  - Currently returns `1` after a program file is run.
  - Returns `0` after a `NEW`, `LOAD` of a BASIC program, or hard or soft reset.
 
+<details><summary>Examples:</summary>
+
+```
+100 PRINT ARGS
+
+SAVE "/u/args.bas"
+
+RUN /u/args.bas
+```
+
+> Prints `/u/args.bas`
+
+</details>
+
 ***
 # ARGS$
 
@@ -67,6 +81,19 @@ RUN 500
 **Action:** Returns a `RUN` argument.
  - _arg_num_ is the positional index of the specified argument.
  - `ARGS$(0)` returns the filespec supplied to the `RUN` command.
- - `Illegal quantity error` results if _arg_num_ is less than `0` or greater than or equal to the value of `ARGS`
+ - `Illegal quantity error` results if _arg_num_ is less than `0` or greater than or equal to `ARGS` - 1.
  - Passing additional arguments after the program filespec is not yet supported.
+
+<details><summary>Examples:</summary>
+
+```
+100 IF ARGS<1 THEN PRINT "No arguments":END
+110 FOR I=0 TO ARGS-1
+120 PRINT ARGS$(I)
+130 NEXT
+```
+
+> Prints all arguments of RUN statement.
+
+</details>
 
