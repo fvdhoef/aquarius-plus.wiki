@@ -101,10 +101,9 @@ Get current border character or colors.
 
 ### System Statements and Functions
   - **[RUN](BASIC-RUN-Command-and-ARGS-Functions#run)** - Execute a program in memory or load and execute a program file.
-  - **[ARGS](BASIC-RUN-Command-and-ARGS-Functions#args)**  - Return number of argument supplied to RUN statement.
-  - **[ARGS$](BASIC-RUN-Command-and-ARGS-Functions#args-1)** - Return specified argument supplied to RUN statement.
+  - **[ARGS](BASIC-RUN-Command-and-ARGS-Functions#args)** and **[ARGS$](BASIC-RUN-Command-and-ARGS-Functions#args-1)** - Return number of arguments specified argument supplied to RUN statement.
   - **[CALL](BASIC-CALL-Statement#call)** - Execute a machine language routine.
-  - **[DATE$](BASIC-DATE-and-TIME-Functions#date), [TIME$](BASIC-DATE-and-TIME-Functions#time), and [DATETIME$](BASIC-DATE-and-TIME-Functions#datetime)** - Return current date and or time
-  - **[JOY()](BASIC-JOY-Function#joy) and [JOY$()](BASIC-JOY-Function#joy-1)** - Return game pad or Xbox controller status.
-  - **[PAUSE](BASIC-System-Statements-and-Functions#pause) and [PAUSE UNTIL](BASIC-System-Statements-and-Functions#pause-until)** - Suspend program execution.
+  - **[DATE$](BASIC-DATE-and-TIME-Functions#date)**, **[TIME$](BASIC-DATE-and-TIME-Functions#time)**, and **[DATETIME$](BASIC-DATE-and-TIME-Functions#datetime)** - Return current date and or time
+  - **[JOY()](BASIC-JOY-Function#joy)** and **[JOY$()](BASIC-JOY-Function#joy-1)** - Return game pad and Xbox controller status.
+  - **[PAUSE](BASIC-System-Statements-and-Functions#pause)** and **[PAUSE UNTIL](BASIC-System-Statements-and-Functions#pause-until)** - Suspend program execution.
   - **[TIMER](BASIC-DATE-and-TIME-Functions#timer)** - Set, reset or query jiffy countdown timer.
