@@ -187,33 +187,6 @@ _EXAMPLES of RETURN Statement:_
 
 ---
 
-# GOTO
-
-**TYPE:** _BASIC_ Flow Control Statement
-
-**FORMAT:** GOTO _line_number_ 
-
-**FORMAT:** GOTO _label_ 
-
-**Action:** 
-
-This statement allows the BASIC program to execute lines out of numerical order. The word `GOTO` followed by a number will make the
-program jump to the line with that number. :warning: `GOTO` NOT followed by a number equals GOTO 0. It must have the line number after the word `GOTO`. :warning:
-
-It is possible to create loops with `GOTO` that will never end. The simplest example of this is a line that GOes TO itself, like `10 GOTO 10`.  These loops can be stopped using the `RUN/STOP` key or `CTRL-C` on the keyboard.
-
-_EXAMPLES of GOTO Statement:_
-
-
-`GOTO 100`
-
-`10 GO TO 50`
-
-`20 GOTO 999`
-
-
----
-
 # IF ... THEN ...
 
 **TYPE:** _BASIC_ Flow Control Statement
