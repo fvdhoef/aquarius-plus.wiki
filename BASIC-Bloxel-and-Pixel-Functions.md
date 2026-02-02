@@ -11,32 +11,26 @@
   - In 40 and 80 text mode, the bloxel is drawn in the foreground color of the 2x3 character cell it occupies.
   - In 1bpp bitmap mode, the pixel is drawn in the foreground color of the 8x8 color cell it occupies.
   - In 4bpp bitmap mode, the pixel is drawn in the default color set with the COLOR statement.
-  - `Illegal quantity error results` if _x-coordinate_ is less than 0 or greater than
-    - 79 in 40 column text mode
-    - 159 in 80 column text mode or 4bpp bitmap mode
-    - 319 in 1bpp bitmap mode
-  - `Illegal quantity error results` if _y-coordinate_ is less than 0 or greater than
-    - 71 in 40 or 80 column text mode
-    - 199 in 1bpp or 4bpp bitmap mode
+  - Error `5`, _Illegal quantity_ results` if _x-coordinate_ is not in the range:
+    - `0` through `79` in 40 column text mode
+    - `0` through `159` in 80 column text mode or 4bpp bitmap mode
+    - `0` through `319` in 1bpp bitmap mode
+  - Error `5`, _Illegal quantity_ results` if _y-coordinate_ is not in the range:
+    - `0` through `71` in 40 or 80 column text mode
+    - `0` through `199` in 1bpp or 4bpp bitmap mode
 
 ---
-
-**FORMAT:** PSET ( _x-coordinate_ , _y-coordinate_ ), _color_
+**FORMAT:** PSET ( _x-coordinate_ , _y-coordinate_ ) , _color_
 
 **Action:** As above, with the following stipulations:
+  - Error `5`, _Illegal quantity_ results` _color_ is not in the range `0` through `15`.
   - In 4bpp bitmap mode, the pixel is drawn in the specified color.
-    - `Illegal quantity error` results if _color_ is not in the range 0 through 15.
   - In 40 or 80 column text mode, `Syntax error` results.
   - In 1bpp bitmap mode, `Missing operand error` results.
 
-**FORMAT:** PSET ( _x-coordinate_ , _y-coordinate_ ), _fgcolor_, _bgcolor_
+**FORMAT:** PSET ( _x-coordinate_ , _y-coordinate_ ) , XOR
 
-**Action:** As above, with the following stipulations:
-  - In 1bpp bitmap mode, sets the foreground and background color of the pixel's 8x8 color cell to _fgcolor_ and _bgcolor_, respectively.
-    - `Illegal quantity error` results if _fgcolor_ or _bgcolor_ are not in the range 0 through 15, or both are 0.
-  - In 40 or 80 column text mode, `Syntax error` results.
-  - In 4bpp bitmap mode, `Too many operands error` results.
-
+**Action:** 
 ---
 
 # PRESET
