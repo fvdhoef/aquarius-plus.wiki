@@ -66,8 +66,16 @@
 
 **FORMAT:** POSX
 
+Action: Returns the current bloxel or pixel X-position.
+  - This the _x-coordinate_ of the last `PSET` or `PRESET` <!-- future `LINE`, `CIRCLE`, `DRAW`--> command.
+  - Set to 0 by CLEAR BITMAP and cold boot.
+
 # POSY
 
 **TYPE:** _plusBASIC_ graphics function
 
 **FORMAT:** POSY
+
+Action: Returns the current bloxel or pixel Y-position.
+  - This the _x-coordinate_ of the last `PSET` or `PRESET` <!-- future `LINE`, `CIRCLE`, `DRAW`--> command.
+  - Set to 0 by CLEAR BITMAP and cold boot.
