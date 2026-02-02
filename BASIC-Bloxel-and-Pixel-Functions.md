@@ -23,23 +23,26 @@
 **FORMAT:** PSET ( _x-coordinate_ , _y-coordinate_ ) , _color_
 
 **Action:** As above, with the following stipulations:
-  - Error `5`, _Illegal quantity_ results` _color_ is not in the range `0` through `15`.
+  - Error `5`, _Illegal quantity_ results` if _color_ is not in the range `0` through `15`.
   - In 4bpp bitmap mode, the pixel is drawn in the specified color.
-  - In 40 or 80 column text mode, `Syntax error` results.
-  - In 1bpp bitmap mode, `Missing operand error` results.
+  - In 40 or 80 column text mode all pixels in the 2x3 character block are set to the specified color.
+  - In 1bpp bitmap text mode all pixels in the 8x8 colormap block are set to the specified color.
 
 **FORMAT:** PSET ( _x-coordinate_ , _y-coordinate_ ) , XOR
 
-**Action:** 
----
+**Action:** As above, but toggles the pixel.
+  - If the specified pixel is blank, it will be drawn.
+  - If the pixel is currently drawn it will be erased.
+  - Error `5`, _Illegal quantity_ results` in 4bpp bitmap mode.
 
+---
 # PRESET
 
 **TYPE:** _plusBASIC_ graphics statement
 
 **FORMAT:** PRESET ( _x-coordinate_ , _y-coordinate_ )
 
-**Action:** As above, but erases a bloxel or pixel at the specified position on the screen.
+**Action:** As PSET, but erases a bloxel or pixel at the specified position on the screen.
 
 ---
 
@@ -49,10 +52,11 @@
 
 **FORMAT:** POINT ( _x-coordinate_ , _y-coordinate_ )
 
-**Action:** As above, but returns the status of the bloxel or pixel at the specified position on the screen.
+**Action:** Returns the status of the bloxel or pixel at the specified position on the screen.
   - In 40 and 80 text mode, returns `1` if the bloxel is set, or `0` if it is reset.
   - In 1bpp bitmap mode, returns `1` if the pixel is set, or `0` if it is reset.
   - In 4bpp bitmap mode, returns the color of the pixel (`0` if it is reset).
+  - _x-coordinate_ and _y-coordinate_ have the same range restrictions as [`PSET`](#PSET)
 
 ---
 
