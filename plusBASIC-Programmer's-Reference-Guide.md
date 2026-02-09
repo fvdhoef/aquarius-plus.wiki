@@ -84,6 +84,8 @@ Get current border character or colors.
 ### Bitmap Graphics Statements and Functions
  - **[COLOR](https://github.com/fvdhoef/aquarius-plus/wiki/BASIC-Bitmap-Statements-and-Functions#color)** - Set bitmap screen drawing colors.
  - **[LOAD BITMAP](BASIC-BITMAP-File-Statements#load-bitmap), [LOAD COLORMAP](BASIC-BITMAP-File-Statements#load-colormap), [SAVE BITMAP](BASIC-BITMAP-File-Statements#save-bitmap), and [SAVE COLORMAP](BASIC-BITMAP-File-Statements#save-colormap)** - Load or save bitmap data.
+ - **[PSET](BASIC-Bloxel-and-Pixel-Functions#pset)**, **[PRESET](BASIC-Bloxel-and-Pixel-Functions#preset)**, and **[POINT](BASIC-Bloxel-and-Pixel-Functions#point)** - Draw, erase, and return status of bloxel or pixel.
+ - **[LINE](BASIC-Bloxel-and-Pixel-Functions#line)** - Draw line of bloxels or pixels.
 
 ### Sprite and Tilemap Statements and Functions
  - **[SET TILE](BASIC-Tile-Statements-and-Functions#set-tile) and [GETTILE$](BASIC-Tile-Statements-and-Functions#gettile)** - Write and read tile definition to and from Video RAM.
