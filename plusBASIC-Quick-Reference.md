@@ -63,13 +63,14 @@
 
 ## Statements and Functions
  - **[ABS(_float_)](BASIC-Math-Functions#abs)** - Return absolute value of expression.
- - **[APPEND _filespec_,Â«!_ext_addr_Â»|Â«{@_page_,}_address_](BASIC-SAVE-and-APPEND-Statements#append)** - Append memory to binary file.
+ - **[APPEND _filespec_,«!_ext_addr_»|«{@_page_,}_address_»,_length_](BASIC-SAVE-and-APPEND-Statements#append)** - Append memory to binary file.
  - **[APPEND _filespec_,^_strvar_](BASIC-SAVE-and-APPEND-Statements#append)** - Append string to file.
  - **[APPEND _filespec_,\*_array_{,ASC|ASCX}](BASIC-SAVE-and-APPEND-Statements#append)** - Append string array to file.
  - **[APPEND ATTRLIST _strvar_=_attr_,...](BASIC-Sprite-Statements-and-Functions#append-attrlist)** - Add to string list of sprite and/or tile attributes.
  - **[APPEND BYTELIST _strvar_=_byte_,...](BASIC-Stringlist-Statements#append-bytelist)** - Add to a string list of bytes.
  - **[APPEND INTLIST _strvar_=_integer_,...](BASIC-Stringlist-Statements#append-intlist)** - Add to a string list of integers.
  - **[APPEND PALETTELIST _strvar_=_palette_,...](BASIC-Sprite-Statements-and-Functions#append-palettelist)** - Add to a string list of palette numbers.
+ - **APPEND PSGLIST _strvar_=_register_,_value_{;...}** - _Proposed enhancement_.
  - **[APPEND RGBLIST _strvar_=_r_,_g_,_b_|_rgbstr_;...](BASIC-Palette-Statements-and-Functions#append-rgblist)** - Add to a string list of RGB values.
  - **[APPEND TILELIST _strvar_=_tileno_,...](BASIC-Sprite-Statements-and-Functions#append-tilelist)** - Add to a string list of tile indexes.
  - **ARGS  _arg_{,...} {RETURN _var_{,...}}** - Specify subroutine arguments and return variables.
@@ -101,17 +102,17 @@
  - **[CLS COLOR {_fgcolor_,_bgcolor_}](BASIC-Screen-Statements-and-Functions#cls-color)** - Fill Color RAM with current or specified foreground and background colors.
  - **[COLOR _fgcolor_{,_bgcolor_}](BASIC-Bitmap-Statements-and-Functions#color)** - Set or get bitmap default color(s).
  - **[COMPARE (*_array_,*_array_)](BASIC-Variable-and-Memory-Statements-and-Functions#compare)** - Compare the binary contents of two numeric arrays.
- - **[COMPARE (Â«!_ext_addr_Â»|Â«{@_page_,}_address_Â»,Â«!_ext_addr_Â»|Â«{@_page_,}_address_Â»,_length_)](BASIC-Variable-and-Memory-Statements-and-Functions#compare)** - Compare two blocks of memory.
+ - **[COMPARE («!_ext_addr_»|«{@_page_,}_address_»,«!_ext_addr_»|«{@_page_,}_address_»,_length_)](BASIC-Variable-and-Memory-Statements-and-Functions#compare)** - Compare two blocks of memory.
  - **COMPARE (_filespec_,_filespec_)** - _Not implemented._
  - **[CONT](BASIC-Flow-Control-Statements#cont)** - Resume program execution after STOP, Ctrl-C/Escape, or error.
  - **[COPY](BASIC-Screen-IO-Statements-and-Functions#copy)** - Copy text screen to serial printer.
  - **[COPY \*_array_ TO \*array](BASIC-Variable-and-Memory-Statements-and-Functions#copy)** - Copy contents of one numeric array to another.
- - **[COPY \*_array_ TO Â«!_ext_addr_Â»|Â«{@_page_,}_address_Â» {FAST}](BASIC-Variable-and-Memory-Statements-and-Functions#copy)** - Copy numeric array contents to memory.
- - **[COPY Â«!_ext_addr_Â»|Â«{@_page_,}_address_Â»,_length_ TO Â«!_ext_addr_Â»|Â«{@_page_,}_address_Â» {FAST}](BASIC-Variable-and-Memory-Statements-and-Functions#copy)** - Copy bytes from one section of memory to another.
- - **COPY Â«!_ext_addr_Â»|Â«{@_page_,}_address_Â»{,_length(=_} TO \*_array_** - Copy memory to array contents.
- - **COPY Â«!_ext_addr_Â»|Â«@_page_,_address_Â» TO SCREEN {CHR|ATTR}** - Copy paged memory to screen.
+ - **[COPY \*_array_ TO «!_ext_addr_»|«{@_page_,}_address_» {FAST}](BASIC-Variable-and-Memory-Statements-and-Functions#copy)** - Copy numeric array contents to memory.
+ - **[COPY «!_ext_addr_»|«{@_page_,}_address_»,_length_ TO «!_ext_addr_»|«{@_page_,}_address_» {FAST}](BASIC-Variable-and-Memory-Statements-and-Functions#copy)** - Copy bytes from one section of memory to another.
+ - **COPY «!_ext_addr_»|«{@_page_,}_address_»{,_length(=_} TO \*_array_** - Copy memory to array contents.
+ - **COPY «!_ext_addr_»|«@_page_,_address_» TO SCREEN {CHR|ATTR}** - Copy paged memory to screen.
  - **COPY FILE _filespec_ TO _filespec_** - Copy file.
- - **COPY SCREEN {CHR|ATTR} TO Â«!_ext_addr_Â»|Â«@_page_,_address_Â» {FAST}** - Copy screen to paged memory.
+ - **COPY SCREEN {CHR|ATTR} TO «!_ext_addr_»|«@_page_,_address_» {FAST}** - Copy screen to paged memory.
  - **COPY TILEMAP @page,width,height,x,y** - _Not implemented_.
  - **[COS(_float_)](BASIC-Math-Functions#cos)** - Return cosine of argument.
  - **CSAVE _filename_|\*_array_** - Save program or array data to cassette.
@@ -123,7 +124,7 @@
  - **[DATETIME$](BASIC-DATE-and-TIME-Functions#datetime)** - Return the current date and time.
  - **DEC _numvar_** - Decrement numeric variable.
  - **[DEC(_hexstring_)](BASIC-Conversion-Functions#dec)** - Convert hexadecimal string to long.
- - **[DEEK(Â«!_ext_addr_Â»|Â«@_page_,_address_Â»)](BASIC-PEEK-and-DEEK-Functions#deek)** - Read integer from memory.
+ - **[DEEK(«!_ext_addr_»|«@_page_,_address_»)](BASIC-PEEK-and-DEEK-Functions#deek)** - Read integer from memory.
  - **[DEF ATTRLIST _strvar_=_attr_,...](BASIC-Sprite-Statements-and-Functions#def-attrlist)** - Create a string list of sprite and/or tile attributes.
  - **[DEF BYTELIST _strvar_=_byte_,...](BASIC-Stringlist-Statements#def-bytelist)** - Create a string list of bytes.
  - **DEF FN _var_(_var_) = _expression_** - Define user-defined function.
@@ -143,7 +144,7 @@
  - **[DIM(\*_array_)](BASIC-DIM-Statement#dim)** - Return number of dimensions in array.
  - **[DIM(\*_array_,_dim_)](BASIC-DIM-Statement#dim)** - Return size of array dimension.
  - **[DIR {_dirspec_}](BASIC-Filesystem-Statements-and-Functions#dir)** - Display disk directory.
- - **[DOKE {Â«!_ext_addr_Â»|Â«@_page_,_address_Â»,_integer_{;...}](BASIC-POKE-and-DOKE-Statements#doke)** - Write one or more integers to memory.
+ - **[DOKE {«!_ext_addr_»|«@_page_,_address_»,_integer_{;...}](BASIC-POKE-and-DOKE-Statements#doke)** - Write one or more integers to memory.
  - **DRAW _command_string_** - _Not implemented._
  - **DRAW TEXT (_col_,_row)_),_string_** - _Not implemented._
  - **DUMP VARS "_filespec_"** - Dump system and BASIC variables to YAML file.
@@ -230,7 +231,7 @@
  - **LEN(_string_)** - Return length of string.
  - **LEN(\*_array_)** - Return total length of array data.
  - **\{LET} _var_=_expression_** - Define and assigns value to variable.
- - **LINE {(_x1_,_y1_)}-(_x2_,_y2_){,{_color_}{,B{F}}}}** - _Not implemented._
+ - **[LINE (_x1_,_y1_)-(_x2_,_y2_){,_color_|PRESET|XOR}](BASIC-Bloxel-and-Pixel-Functions#line)** - Draw line of bloxels or pixels.
  - **LINE stringvar** - Read an entire line of input from keyboard.
  - **[LINE INPUT #channel,stringvar](BASIC-File-IO-Statements-and-Functions#line-input)** - Read an entire line of input from keyboard or file.
  - **[LIST {_lineref_}](BASIC-LIST-Statements-and-Functions#list)** - Display program lines starting at beginning of program or specified line.
@@ -239,7 +240,7 @@
  - **[LLIST {_lineref_}](BASIC-LIST-Statements-and-Functions#llist)** - Outputs program lines to printer starting at beginning of program or specified line.
  - **LLIST \*_array_** - Outputs contemts of specified string array to printer.
  - **[LOAD _filespec_](BASIC-LOAD-Statement#load)** - Load BASIC program into memory.
- - **[LOAD _filespec_,Â«!_ext_addr_Â»|Â«{@_page_,}_address_Â»](BASIC-LOAD-Statement#load)** - Load binary file into memory.
+ - **[LOAD _filespec_,«!_ext_addr_»|«{@_page_,}_address_»](BASIC-LOAD-Statement#load)** - Load binary file into memory.
  - **[LOAD _filespec_,\*_array_](BASIC-LOAD-Statement#load)** - Load binary file data into numeric or string array.
  - **[LOAD _filespec_,\*_array_,ASC](BASIC-LOAD-Statement#load)** - Load multi-line ASCII file into string array.
  - **[LOAD _filespec_,^_stringvar_](BASIC-LOAD-Statement#load)** - Load up to 255 characters of file into string variable.
@@ -294,26 +295,27 @@
  - **[PAUSE _jiffies_](BASIC-System-Statements-and-Functions#pause)** - Pauses program execution for the specified amount of time.
  - **[PAUSE UNTIL _expression_](BASIC-System-Statements-and-Functions#pause-until)** - Pauses program execution until _expression_ evaluates to true.
  - **[PAUSE TRACK](BASIC-TRACK-Statements#pause-track)** - Pause currently playing track.
- - **[PEEK(Â«!_ext_addr_Â»|Â«{@_page_,}_address_Â»)](BASIC-PEEK-and-DEEK-Functions#peek)** - Read byte from memory.
- - **[PEEK$(Â«!_ext_addr_Â»|Â«{@_page_,}_address_Â»,_length_)](BASIC-PEEK-and-DEEK-Functions#peek-1)** - Read string from memory.
+ - **[PEEK(«!_ext_addr_»|«{@_page_,}_address_»)](BASIC-PEEK-and-DEEK-Functions#peek)** - Read byte from memory.
+ - **[PEEK$(«!_ext_addr_»|«{@_page_,}_address_»,_length_)](BASIC-PEEK-and-DEEK-Functions#peek-1)** - Read string from memory.
  - **[PEEKCOLOR(_address_)](BASIC-PEEK-and-DEEK-Functions#peekcolor)** - Read byte from color RAM.
  - **[PEEKCOLOR$(_address_,_length_)](BASIC-PEEK-and-DEEK-Functions#peekcolor-1)** - Read string from color RAM.
  - **[PEEKSCREEN(_address_)](BASIC-PEEK-and-DEEK-Functions#peekscreen)** - Read byte from screen RAM.
  - **[PEEKSCREEN$(_address_,_length_)](BASIC-PEEK-and-DEEK-Functions#peekscreen-1)** - Read string from screen RAM.
- - **[PLAY SAMPLE Â«!_ext_addr_Â»|Â«@_page_,_address_Â»](BASIC-PLAY-SAMPLE-Statement#play-sample)** - Play digital sample from previously loaded file.
+ - **[PLAY SAMPLE «!_ext_addr_»|«@_page_,_address_»](BASIC-PLAY-SAMPLE-Statement#play-sample)** - Play digital sample from previously loaded file.
  - **[PLAY TRACK \{_filespec_}](BASIC-TRACK-Statements#play-track)** - Play specified or previously loaded tracker file.
- - **[POINT(_x_,_y_)](BASIC-Bloxel-and-Pixel-Functions#point)** - Return status of bloxel or pixel.
- - **[POKE Â«!_ext_addr_Â»|Â«{@_page_,}_address_Â»,_byte_|_string_{;..}.](BASIC-POKE-and-DOKE-Statements#poke)** - Write bytes and/or strings to memory.
+ - [X] **[POINT(_x_,_y_)](BASIC-Bloxel-and-Pixel-Functions)** - Return status of bloxel or pixel.
+ - **[POKE «!_ext_addr_»|«{@_page_,}_address_»,_byte_|_string_{;..}.](BASIC-POKE-and-DOKE-Statements#poke)** - Write bytes and/or strings to memory.
  - **[POKE COLOR _address_,_byte_|_string_{;...}](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements#poke-color)** - Write bytes and/or strings to color RAM.
  - **[POKE SCREEN _address_,_byte_|_string_{;...}](BASIC-POKE-SCREEN-and-POKE-COLOR-Statements#poke-screen)** - Write bytes and/or strings to screen RAM.
  - **[POS(_expression_)](BASIC-Text-Cursor-Statements-and-Functions#pos)** - Return cursor position in current line.
- - **[POSX](BASIC-Bloxel-and-Pixel-Functions#posx)** - Return last pixel or bloxel x-position.
- - **[POSY](BASIC-Bloxel-and-Pixel-Functions#posy)** - Return 1bpp pixel or bloxel y-position.
- - **[PRESET (_x_,_y_)](BASIC-Bloxel-and-Pixel-Functions#preset)** - Erase bloxel or pixel.
+ - [X] **[POSX](BASIC-Bloxel-and-Pixel-Functions)** - Return last pixel or bloxel x-position.
+ - [X] **[POSY](BASIC-Bloxel-and-Pixel-Functions)** - Return 1bpp pixel or bloxel y-position.
+ - [X] **[PRESET (_x_,_y_)](BASIC-Bloxel-and-Pixel-Functions)** - Erase bloxel or pixel.
  - **[PRINT {@(_x_,_y_)} TAB(_integer_)|SPC(_integer_)|_expression_|;|,{...}](BASIC-PRINT-Statements#print)** - Display data on screen.
  - **PSG _register_,_byte_{,...}** - Write bytes to PSG register
  - **PSG _register_,_byte_{;...}** - Not implemented
- - **[PSET (_x_,_y_)](BASIC-Bloxel-and-Pixel-Functions#pset)** - Draw bloxel or pixel.
+ - [X] **[PSET (_x_,_y_){,color}](BASIC-Bloxel-and-Pixel-Functions)** - Draw bloxel or pixel.
+ - [X] **[PSET (_x_,_y_),XOR](BASIC-Bloxel-and-Pixel-Functions)** - Toggle bloxel or pixel.
  - **[PUT SCREEN {CHR|ATTR} (_x_,y_) \*_array_|^_strvar_](BASIC-PUT-SCREEN-Statement#put-screen)** - Copy clip from array or string variable to text screen.
  - **[PUT TILEMAP (_x_,y_),\*_array_|^_strvar_](BASIC-PUT-TILEMAP-Statement#put-tilemap)** - Copy clip from array or string variable to tilemap.
  - **[READ _var_{,...}](BASIC-READ-Statement#read)** - Read values from DATA statements into variables.
@@ -336,8 +338,8 @@
  - **RESTORE BITMAP|TILEMAP** - _Not implemented._
  - **RESTORE SCREEN** - Copy respective screen buffer to current text screen.
  - **[RETURN {_expression_{,...}}](BASIC-Flow-Control-Statements#return)** - Resume program execution after GOSUB, optionally returning results.
- - **[RGB(Â«_r_,_g_,_b_Â»|Â«_rgbstr_Â»|Â«_string_,_delimiter_Â»)](BASIC-Palette-Statements-and-Functions#rgb)** - Return integer representing a single palette entry.
- - **[RGB$(Â«_r_,_g_,_b_Â»|Â«_rgbstr_Â»|Â«_string_,_delimiter_Â»)](BASIC-Palette-Statements-and-Functions#rgb-1)** - Return string representing a single palette entry.
+ - **[RGB(«_r_,_g_,_b_»|«_rgbstr_»|«_string_,_delimiter_»)](BASIC-Palette-Statements-and-Functions#rgb)** - Return integer representing a single palette entry.
+ - **[RGB$(«_r_,_g_,_b_»|«_rgbstr_»|«_string_,_delimiter_»)](BASIC-Palette-Statements-and-Functions#rgb-1)** - Return string representing a single palette entry.
  - **[RGBDEC$(_string_{,_char_})](BASIC-Palette-Statements-and-Functions#rgbdec)** - Convert binary RGB value to decimal red,green, and blue.
  - **[RGBHEX$(_string_{,_char_})](BASIC-Palette-Statements-and-Functions#rgbhex)** - Convert binary RGB value to decimal red,green, and blue.
  - **[RIGHT$(_string_,_len_)](BASIC-String-Functions#right)** - Return the last up to _byte_ characters of string.
@@ -346,8 +348,8 @@
  - **[RUN _filespec_](BASIC-RUN-Command-and-ARGS-Functions#run)** - Load and run specified program, cartridge image, or FPGA core.
  - **RUN _filespec_ _arg_{ ...}** - _Not implemented_.
  - **[SAVE _filespec_{,ASC|CAQ|BIN}](BASIC-SAVE-and-APPEND-Statements#save)** - Save BASIC program to CAQ or ASCII or raw tokenized file.
- - **[SAVE _filespec_,{@_page_,}_address_,_length_](BASIC-SAVE-and-APPEND-Statements#save)** - Save memory to binary file.
- - **[SAVE _filespec_,\*_array_](BASIC-SAVE-and-APPEND-Statements#save)** - Save numeric or string array data to file.
+ - **[SAVE _filespec_,«!_ext_addr_»|«{@_page_,}_address_»,_length_](BASIC-SAVE-and-APPEND-Statements#save)** - Save memory to binary file.
+ - **[SAVE _filespec_,\*_array_](BASIC-SAVE-and-APPEND-Statements#save)** {ASC|ASCX} - Save numeric or string array data to file.
  - **[SAVE _filespec_,^_strvar_](BASIC-SAVE-and-APPEND-Statements#save)** - Save string to file.
  - **[SAVE BITMAP _filespec_](BASIC-BITMAP-File-Statements#save-bitmap)** - Save bitmap screen data from Video RAM to file.
  - **[SAVE CHRSET _filespec_](BASIC-CHRSET-and-CHRDEF-Statements#save-chrset)** - Save curent character set to file.
