@@ -22,7 +22,8 @@
 ---
 **FORMAT:** PSET ( _x-coordinate_ , _y-coordinate_ ) , _color_
 
-**Action:** As above, with the following stipulations:
+**Action:** As above, but draws the pixel in the specified color.
+  - _color_ is the color index to use.
   - Error `5`, _Illegal quantity_ results` if _color_ is not in the range `0` through `15`.
   - In 4bpp bitmap mode, the pixel is drawn in the specified color.
   - In 40 or 80 column text mode all pixels in the 2x3 character block are set to the specified color.
@@ -68,7 +69,7 @@
 
 Action: Returns the current bloxel or pixel X-position.
   - This the _x-coordinate_ of the last `PSET` or `PRESET` <!-- future `LINE`, `CIRCLE`, `DRAW`--> command.
-  - Set to 0 by CLEAR BITMAP and cold boot.
+  - Set to 0 by CLEAR BITMAP and cold start.
 
 # POSY
 
@@ -77,5 +78,35 @@ Action: Returns the current bloxel or pixel X-position.
 **FORMAT:** POSY
 
 Action: Returns the current bloxel or pixel Y-position.
-  - This the _x-coordinate_ of the last `PSET` or `PRESET` <!-- future `LINE`, `CIRCLE`, `DRAW`--> command.
-  - Set to 0 by CLEAR BITMAP and cold boot.
+  - This the _y-coordinate_ of the last `PSET` or `PRESET` <!-- future `LINE`, `CIRCLE`, `DRAW`--> command.
+  - Set to 0 by CLEAR BITMAP and cold start.
+
+---
+# LINE
+
+**TYPE:** _plusBASIC v0.70d_ graphics statement
+
+**FORMAT:** LINE ( _start-x_ , _start-y_ ) - ( _end-x_ , _end-y_ ) 
+
+**Action:** Draws a line of bloxels or pixels on the screen.
+  - _start-x_, _start-y_, _end-x_, and _end-y_ specify the start and end positions of the line.
+    - These parameters are subject to the same restrictions as the `PSET` command.
+  - The color of the line is determined in the same manner as the `PSET` command.
+
+---
+**FORMAT:** LINE ( _start-x_ , _start-y_ ) - ( _end-x_ , _end-y_ ) , _color_
+
+**Action:** As above, but draws the line in the specified color.
+  - _color_ is the color to use when drawing the line
+    - It is subject to the same restrictions as when used with the `PSET` statement.
+  - Each pixel is drawn as if with the corresponding `PSET` statement.
+
+---
+**FORMAT:** LINE ( _start-x_ , _start-y_ ) - ( _end-x_ , _end-y_ ) , PRESET
+
+**Action:** As above, but erases the pixels along the path of the line.
+
+---
+**FORMAT:** LINE ( _start-x_ , _start-y_ ) - ( _end-x_ , _end-y_ ) , XOR
+
+**Action:** As above, but toggles each pixel along the path of the line.
