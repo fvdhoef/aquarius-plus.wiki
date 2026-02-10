@@ -94,19 +94,24 @@ Action: Returns the current bloxel or pixel Y-position.
   - The color of the line is determined in the same manner as the `PSET` command.
 
 ---
-**FORMAT:** LINE ( _start-x_ , _start-y_ ) - ( _end-x_ , _end-y_ ) , _color_
+**FORMAT:** LINE ( _start-x_ , _start-y_ ) - ( _end-x_ , _end-y_ ) , _line_option_
 
 **Action:** As above, but draws the line in the specified color.
-  - _color_ is the color to use when drawing the line
-    - It is subject to the same restrictions as when used with the `PSET` statement.
-  - Each pixel is drawn as if with the corresponding `PSET` statement.
+  - _line_option_ can be any of the following:
+    - A color as used with the `PSET` statement
+    - `PRESET`, which erases the line
+    - `XOR`, which toggles each pixel in the line
+  - Each pixel is drawn as if with the corresponding `PSET` or `PRESET` statement.
 
 ---
-**FORMAT:** LINE ( _start-x_ , _start-y_ ) - ( _end-x_ , _end-y_ ) , PRESET
+**FORMAT:** LINE ( _start-x_ , _start-y_ ) - ( _end-x_ , _end-y_ ) , _line_option_, RECT
 
-**Action:** As above, but erases the pixels along the path of the line.
+**Action:** As above, but draws an unfilled rectangle.
+  - _line_option_ can be blank, in which case the default mode is used.
 
 ---
-**FORMAT:** LINE ( _start-x_ , _start-y_ ) - ( _end-x_ , _end-y_ ) , XOR
+**FORMAT:** LINE ( _start-x_ , _start-y_ ) - ( _end-x_ , _end-y_ ) , _line_option_, FILL
 
-**Action:** As above, but toggles each pixel along the path of the line.
+**Action:** As above, but draws an unfilled rectangle.
+  - _line_option_ can be blank, in which case the default mode is used.
+
