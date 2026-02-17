@@ -62,6 +62,7 @@ _**Note:**  This is a work in progress.  Please mind the dust while we flesh out
 ### File I/O Statements and Functions
  - **[LOAD](BASIC-LOAD-Statement)** - Load program or data from file.
  - **[SAVE and APPEND](BASIC-SAVE-and-APPEND-Statements)** - Save program or data or append data to file.
+ - **[OUTPUT#](BASIC-File-IO-Statements-and-Functions)** - Write data to file.
 
 ### Palette Statements and Functions
  - **[DEF RGBLIST](BASIC-Palette-Statements-and-Functions#def-rgblist)** and **[APPEND RGBLIST](BASIC-Palette-Statements-and-Functions#append-rgblist)** - Create and append to a binary string list of RGB values.
