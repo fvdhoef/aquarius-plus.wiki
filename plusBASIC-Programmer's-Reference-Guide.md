@@ -27,6 +27,7 @@ _**Note:**  This is a work in progress.  Please mind the dust while we flesh out
  - **[LEFT$()](BASIC-String-Functions#left) and [RIGHT$()](BASIC-String-Functions#right)** - Return left and right sections of a string.
  - **[MID$()](BASIC-String-Functions#mid)** - Return or replace section of string
  - **[STRING$()](BASIC-String-Functions#string)** - Create string of repeated character.
+ - **[PAD$()](BASIC-PAD-Function)** - Add characters to the left or right of a string.
  - **[TRIM$()](BASIC-String-Functions#trim), [TRIML$()](BASIC-String-Functions#triml), and [TRIML$()](BASIC-String-Functions#triml)** - Remove characters from one or both ends of a string.
  - **[FILEDIR$()](BASIC-Filespec-Functions#filedir), [FILEEXT$()](BASIC-Filespec-Functions#fileext), [TRIMDIR$()](BASIC-Filespec-Functions#trimdir) and [TRIMEXT$()](BASIC-Filespec-Functions#trimext)** - Extract and remove path or extension from filespec.
  - **[DEF BYTELIST](BASIC-Stringlist-Statements#def-bytelist)**, **[APPEND BYTELIST](BASIC-Stringlist-Statements#append-bytelist)**, **[DEF INTLIST](BASIC-Stringlist-Statements#def-intlist)**, and **[APPEND INTLIST](BASIC-Stringlist-Statements#append-intlist)** - Create or append to a binary string list of 8-bit or 16-bit values.
@@ -84,6 +85,8 @@ Get current border character or colors.
 ### Bitmap Graphics Statements and Functions
  - **[COLOR](https://github.com/fvdhoef/aquarius-plus/wiki/BASIC-Bitmap-Statements-and-Functions#color)** - Set bitmap screen drawing colors.
  - **[LOAD BITMAP](BASIC-BITMAP-File-Statements#load-bitmap), [LOAD COLORMAP](BASIC-BITMAP-File-Statements#load-colormap), [SAVE BITMAP](BASIC-BITMAP-File-Statements#save-bitmap), and [SAVE COLORMAP](BASIC-BITMAP-File-Statements#save-colormap)** - Load or save bitmap data.
+ - **[PSET](BASIC-Bloxel-and-Pixel-Functions#pset)**, **[PRESET](BASIC-Bloxel-and-Pixel-Functions#preset)**, and **[POINT](BASIC-Bloxel-and-Pixel-Functions#point)** - Draw, erase, and return status of bloxel or pixel.
+ - **[LINE](BASIC-Bloxel-and-Pixel-Functions#line)** - Draw line of bloxels or pixels.
 
 ### Sprite and Tilemap Statements and Functions
  - **[SET TILE](BASIC-Tile-Statements-and-Functions#set-tile) and [GETTILE$](BASIC-Tile-Statements-and-Functions#gettile)** - Write and read tile definition to and from Video RAM.
