@@ -64,6 +64,11 @@ _**Note:**  This is a work in progress.  Please mind the dust while we flesh out
  - **[SAVE and APPEND](BASIC-SAVE-and-APPEND-Statements)** - Save program or data or append data to file.
  - **[OUTPUT#](BASIC-File-IO-Statements-and-Functions#output)** - Write data to file.
 
+### Character Set Statements and Functions
+ - **[LOAD CHRSET](BASIC-CHRSET-and-CHRDEF-Statements#load-chrset)** and **[SAVE CHRSET](BASIC-CHRSET-and-CHRDEF-Statements#save-chrset)** - Load character set from and save character set to file.
+ - **[USE CHRSET](BASIC-CHRSET-and-CHRDEF-Statements#use-chrset)** and **[GETCHRSET](BASIC-CHRSET-and-CHRDEF-Statements#getchrset)** - Select character set and return selected character set.
+ - **[SET CHRDEFT](BASIC-CHRSET-and-CHRDEF-Statements#setchrdef)** and **[GETCHRDEF](BASIC-CHRSET-and-CHRDEF-Statements#getchrdef)** - Set character definition and return current character definition.
+
 ### Palette Statements and Functions
  - **[DEF RGBLIST](BASIC-Palette-Statements-and-Functions#def-rgblist)** and **[APPEND RGBLIST](BASIC-Palette-Statements-and-Functions#append-rgblist)** - Create and append to a binary string list of RGB values.
  - **[LOAD PALETTE](BASIC-Palette-Statements-and-Functions#load-palette) and [SAVE PALETTE](BASIC-Palette-Statements-and-Functions#save-palette)** - Load or save palette from or to file. 
