@@ -27,7 +27,7 @@ _**Note:**  This is a work in progress.  Please mind the dust while we flesh out
  - **[LEFT$()](BASIC-String-Functions#left) and [RIGHT$()](BASIC-String-Functions#right)** - Return left and right sections of a string.
  - **[MID$()](BASIC-String-Functions#mid)** - Return or replace section of string
  - **[STRING$()](BASIC-String-Functions#string)** - Create string of repeated character.
- - **[PAD$()](BASIC-PAD-Function)** - Add characters to the left or right of a string.
+ - **[PAD$()](BASIC-String-Functions#string)** - Add characters to the left or right of a string.
  - **[TRIM$()](BASIC-String-Functions#trim), [TRIML$()](BASIC-String-Functions#triml), and [TRIML$()](BASIC-String-Functions#triml)** - Remove characters from one or both ends of a string.
  - **[FILEDIR$()](BASIC-Filespec-Functions#filedir), [FILEEXT$()](BASIC-Filespec-Functions#fileext), [TRIMDIR$()](BASIC-Filespec-Functions#trimdir) and [TRIMEXT$()](BASIC-Filespec-Functions#trimext)** - Extract and remove path or extension from filespec.
  - **[DEF BYTELIST](BASIC-Stringlist-Statements#def-bytelist)**, **[APPEND BYTELIST](BASIC-Stringlist-Statements#append-bytelist)**, **[DEF INTLIST](BASIC-Stringlist-Statements#def-intlist)**, and **[APPEND INTLIST](BASIC-Stringlist-Statements#append-intlist)** - Create or append to a binary string list of 8-bit or 16-bit values.
