@@ -6,14 +6,33 @@
 
 **Action:** Loads a binary character ROM file.
  - *filespec* is a string expression containing an optional path and the full file name.
- - The character ROM file must be exactly 2 kilobytes (2048 bytes) long.
-   - It is loaded into the alternate character set buffer but not into character RAM.
+ - The character ROM file must be exactly one of the following lengths:
+   - 768 bytes - The standard ASCII printable characters block (ASCII `32` through `127`) are replaced with the contents of the file.
+   - 1024 bytes - The extended ASCII characters block (ASCII `128` through `255`) are replaced with the contents of the file.
+   - 2048 bytes - The entire character set is replaced with the contents of the file.
+ - The character set is loaded into the alternate character set buffer but not into character RAM.
+   - The `USE CHRSET 1` command copies the character set into character RAM.
  - Error 50, `File not found` results if the file does not exist. (as of v0.17f)
 
 <details><summary>Examples:</summary>
 
-`LOAD "custchars.chr"`
+```
+LOAD "custchars.chr"
+```
 > Loads the character ROM file `custchars.chr` into the alternate character set buffer.
+
+</details>
+
+**FORMAT:** LOAD CHARSET *filespec* , SWAP
+
+**Action:** As above, but loads the file into the character set swap buffer.
+
+<details><summary>Examples:</summary>
+
+```
+LOAD "custchars.chr",SWAP
+```
+> Loads the character ROM file `custchars.chr` into the character set swap buffer.
 
 </details>
 
