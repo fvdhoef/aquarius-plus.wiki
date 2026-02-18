@@ -68,6 +68,7 @@ LOAD "custchars.chr",SWAP
     - 0 - The standard AQUASCII character set.
     - 1 - The character set in the alternate character set buffer.
         - The Latin-1 character set is loaded into the buffer during cold boot.
+  - Any redefined characters will be overwritten.
 
 **FORMAT:** USE CHRSET _filespec_
 
@@ -87,6 +88,33 @@ LOAD "custchars.chr",SWAP
     - `0` - The standard AQUASCII character set.
     - `1` - The character set in the alternate character set buffer.
     - `-1` - The current character set has been altered using the `SET CHRDEF` statement.
+
+***
+# STASH CHRSET
+
+**TYPE:** _plusBASIC_ _v0.70g_ graphics statement
+
+**FORMAT:** STASH CHRSET
+
+**Action:** Copies the contents of character RAM to the character set swap buffer.
+
+***
+# RESTORE CHRSET
+
+**TYPE:** _plusBASIC_ _v0.70g_ graphics statement
+
+**FORMAT:** RESTORE CHRSET
+
+**Action:** Copies the contents of character set swap buffer to character RAM.
+
+***
+# SWAP CHRSET
+
+**TYPE:** _plusBASIC_ _v0.70g_ graphics statement
+
+**FORMAT:** SWAP CHRSET
+
+**Action:** Swaps the contents of character set swap buffer with character RAM.
 
 ***
 # SET CHRDEF
@@ -111,4 +139,3 @@ LOAD "custchars.chr",SWAP
   - _ascii_code_ is the ASCII code of the requested character.
     - Illegal quantity error results if _ascii_code_ is not in the range '0' through '255'.
   - Returns a binary string of 8 byte containing the character definition.
-  
