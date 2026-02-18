@@ -119,19 +119,31 @@ LOAD "custchars.chr",SWAP
 ***
 # SET CHRDEF
 
-**TYPE:** _plusBASIC_ _v022.x_ graphics statement
+**TYPE:** _plusBASIC_ _v0.22x_ graphics statement
 
 **FORMAT:**  SET CHRDEF$ _ascii_code_ TO _string_
 
 **Action:** Redefines a character.
   - _ascii_code_ is the ASCII code of the character to be defined.
   - _string is an 8 byte binary stringcontaining the character definition.
-  - Illegal quantity error results if _ascii_code_ is not in the range '0' through '255' or _string_ is not exactly 8 characters long.
+  - Illegal quantity error results if _ascii_code_ is not in the range '0' through '255'
+  - String length error occurs if _string_ is not exactly 8 characters long.
+  
+***
+# RESET CHRDEF
+
+**TYPE:** _plusBASIC_ _v022?_ graphics statement
+
+**FORMAT:**  RESET CHRDEF _ascii_code_
+
+**Action:** Sets a character to it's default definition.
+  - The character definition is copied from the default character set (CHRSET 0).
+  - Illegal quantity error results if _ascii_code_ is not in the range '0' through '255'.
   
 ***
 # GETCHRDEF
 
-**TYPE:** _plusBASIC_ _v022.x_ graphics statement
+**TYPE:** _plusBASIC_ _v0.22x_ graphics statement
 
 **FORMAT:** GETCHRDEF$ ( _ascii_code_ )
 
