@@ -64,7 +64,7 @@ RUN
 </details>
 
 ***
-# PAD
+# PAD$
 
 **TYPE:** _plusBASIC v0.22t_ string function
 
