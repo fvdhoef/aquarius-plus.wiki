@@ -67,7 +67,8 @@ _**Note:**  This is a work in progress.  Please mind the dust while we flesh out
 ### Character Set Statements and Functions
  - **[LOAD CHRSET](BASIC-CHRSET-and-CHRDEF-Statements#load-chrset)** and **[SAVE CHRSET](BASIC-CHRSET-and-CHRDEF-Statements#save-chrset)** - Load character set from and save character set to file.
  - **[USE CHRSET](BASIC-CHRSET-and-CHRDEF-Statements#use-chrset)** and **[GETCHRSET](BASIC-CHRSET-and-CHRDEF-Statements#getchrset)** - Select character set and return selected character set.
- - **[SET CHRDEFT](BASIC-CHRSET-and-CHRDEF-Statements#setchrdef)** and **[GETCHRDEF](BASIC-CHRSET-and-CHRDEF-Statements#getchrdef)** - Set character definition and return current character definition.
+ - **[STASH CHRSET](BASIC-CHRSET-and-CHRDEF-Statements#stash-chrset)**, **[RESTORE CHRSET](BASIC-CHRSET-and-CHRDEF-Statements#restore-chrset)**, and **[SWAP CHRSET](BASIC-CHRSET-and-CHRDEF-Statements#swap-chrset)** - Select character set and return selected character set.
+ - **[SET CHRDEF](BASIC-CHRSET-and-CHRDEF-Statements#set-chrdef)**, **[RESET CHRDEF](BASIC-CHRSET-and-CHRDEF-Statements#reset-chrdef)**, and **[GETCHRDEF](BASIC-CHRSET-and-CHRDEF-Statements#getchrdef)** - Set character definition, restore character definition,  and return current character definition.
 
 ### Palette Statements and Functions
  - **[DEF RGBLIST](BASIC-Palette-Statements-and-Functions#def-rgblist)** and **[APPEND RGBLIST](BASIC-Palette-Statements-and-Functions#append-rgblist)** - Create and append to a binary string list of RGB values.
