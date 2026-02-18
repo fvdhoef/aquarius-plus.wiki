@@ -81,7 +81,7 @@ _**Note:**  This is a work in progress.  Please mind the dust while we flesh out
 [GETBORDERCOLOR](BASIC-Screen-Statements-and-Functions#getbordercolor), and [GETBORDERCOLOR$](BASIC-Screen-Statements-and-Functions#getbordercolor-1)** - 
 Get current border character or colors.
  - **[SET COLOR](BASIC-Screen-Statements-and-Functions#set-color) and [GETCOLOR](BASIC-Screen-Statements-and-Functions#getcolor)** - Set or get default screen printing colors.
- - **[SET CURSOR](BASIC-Text-Cursor-Statements-and-Functions#set-cursor), and [CLEAR CURSOR](BASIC-Text-Cursor-Statements-and-Functions#clear-cursor)** - Enable or disable display of cursor on screen or temporarily hide the cursor.
+ - **[SET CURSOR](BASIC-Text-Cursor-Statements-and-Functions#set-cursor) and [CLEAR CURSOR](BASIC-Text-Cursor-Statements-and-Functions#clear-cursor)** - Enable or disable display of cursor on screen or temporarily hide the cursor.
 
 ### Bitmap Graphics Statements and Functions
  - **[COLOR](https://github.com/fvdhoef/aquarius-plus/wiki/BASIC-Bitmap-Statements-and-Functions#color)** - Set bitmap screen drawing colors.
