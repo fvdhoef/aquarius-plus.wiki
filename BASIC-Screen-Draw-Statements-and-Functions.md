@@ -16,7 +16,4 @@ RECT (9,6)-(28,17)
 ```
 > Prints a 20 by 12 rectangle centered on the screen using the standard line drawing characters.
 
-&#33;
-
-
 </details>
