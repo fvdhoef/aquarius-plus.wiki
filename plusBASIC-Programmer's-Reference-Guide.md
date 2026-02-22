@@ -82,7 +82,7 @@ _**Note:**  This is a work in progress.  Please mind the dust while we flesh out
  - **[COPY](BASIC-Screen-IO-Statements-and-Functions#copy)** - Copy text screen to serial printer or to and from paged memory.
  - **[LOAD SCREEN](BASIC-Screen-IO-Statements-and-Functions#load-screen) and [SAVE SCREEN](BASIC-Screen-IO-Statements-and-Functions#save-screen)** - Load or save text screen contents from or to file. 
  - **[LOCATE](BASIC-Text-Cursor-Statements-and-Functions#locate), [CURSOROFFSET](BASIC-Text-Cursor-Statements-and-Functions#cursoroffset), [CURSORX](BASIC-Text-Cursor-Statements-and-Functions#cursorx), and [CURSORY](BASIC-Text-Cursor-Statements-and-Functions#cursory)** - Set or return cursor location.
- - **[RECT](BASIC-Screen-Statements-and-Functions#rect)** - Draw rectangle on text screen.
+ - **[RECT](BASIC-Screen-Draw-Statements-and-Functions#rect)** - Draw rectangle on text screen.
  - **[SET BORDER](BASIC-Screen-Statements-and-Functions#set-color) and [RESET BORDER](BASIC-Screen-Statements-and-Functions#reset-border)** - Set or reset border character and colors.
  - **[GETBORDERCHR](BASIC-Screen-Statements-and-Functions#getborderchr), [GETBORDERCHR$](BASIC-Screen-Statements-and-Functions#getborderchr-1), 
 [GETBORDERCOLOR](BASIC-Screen-Statements-and-Functions#getbordercolor), and [GETBORDERCOLOR$](BASIC-Screen-Statements-and-Functions#getbordercolor-1)** - 
