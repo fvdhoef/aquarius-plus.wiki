@@ -38,6 +38,14 @@ The box draw characters are in the string are in the following order:
  + Bottom middle
  + Bottom right
 
-</details?
+</details>
  
 <details><summary>Examples:</summary>
+
+```
+RECT (1,1)-(5,6),$"B7A3EBB5A0EAF5F0FA"
+```
+
+> Draws a 5 x 6 rectangle in the upper left hand corner of the screen using bloxel characters.
+
+</details>
