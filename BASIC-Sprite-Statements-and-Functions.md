@@ -163,7 +163,7 @@ Action: As above, but creates a rectangular _sprite definition_.
     - Enables the sprite, making it visible on the screen.
   - **OFF**
     - Disables the sprite, making it no longer visible.
-<details>
+</details>
 
 <summary>Examples</summary>
 
