@@ -132,3 +132,22 @@ PRINT TILEOFFSET(3)
 ```
 > Prints ` 500`
 </details>
+
+***
+# Tile Attributes
+
+Tile attributes are used to modify the appearance of a tile when used in a tilemap or sprite. 
+- Attributes for a sprite can be specified as:
+  - A numeric byte value calculated by adding the following values for each desired property:
+    - `2` = Horizontal Flip
+    - `4` = Vertical Flip
+    - `8` - Double Height (sprite only)
+  - The value `0` resets all properties.
+  - Error 5, Illegal Quantity, results if the byte value is less than `0` or greater than `255`
+  - A string containing one or more of the following letters, either upper or lowercase:
+    - H - Horizontal Flip
+    - V - Vertical Flip
+    - D - Double Height (sprite only)
+    - P - Priority
+  - The string `""` resets all properties.
+  - Error 5, Illegal Quantity, results if the string contains any character other than the ones listed.
