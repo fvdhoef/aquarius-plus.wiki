@@ -149,21 +149,23 @@ Action: As above, but creates a rectangular _sprite definition_.
 
 **Action:** Sets the properties of a sprite.
   - _spritedef_ is a string containing the sprite definition.
-  - _commandlist_ is a series of the following commands that set various properties of the sprite.
-    - **ATTR** _attrlist_ 
-      - _attrlist_ is a string of attributes to created with the **DEF ATTRLIST** statement.
-    - **PALETTE** _palletelist_
-      - _palletelist_ is a string of palette numbers created with the **DEF PALETELIST** statement.
-    - **TILE** _tilelist_ 
-      - _tilelist_ is a string of tiles indexes created with the **DEF TILELIST** statement.
-    - **ON**
-      - Enables the sprite, making it visible on the screen.
-    - **OFF**
-      - Disables the sprite, making it no longer visible.
-    - **POS** _x_ , _y_
-      - Moves the sprite to screen pixel coordinate _x_ , _y_.
+  - _commandlist_ is a series of commands that set various properties of the sprite.
 
-<details><summary>Examples</summary>
+<details><summary>Commands</summary>
+
+  - **ATTR** _attrlist_ 
+    - _attrlist_ is a string of attributes to created with the **DEF ATTRLIST** statement.
+  - **PALETTE** _palletelist_
+    - _palletelist_ is a string of palette numbers created with the **DEF PALETELIST** statement.
+  - **TILE** _tilelist_ 
+    - _tilelist_ is a string of tiles indexes created with the **DEF TILELIST** statement.
+  - **ON**
+    - Enables the sprite, making it visible on the screen.
+  - **OFF**
+    - Disables the sprite, making it no longer visible.
+<details>
+
+<summary>Examples</summary>
 
 ` SET SPRITE S$ TILE T$ ATTR A$ POS X,Y ON `
 > Sets tile and attributes for the individual spritles, positions the sprite at coordinates _X_,_Y_ and enables the sprite.
