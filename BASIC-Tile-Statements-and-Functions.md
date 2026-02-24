@@ -11,9 +11,9 @@
 <details><summary>Example</summary>
 
 ```
-SET TILE 7 TO $"FFFFFFFFF0000000FF0000000FF0000000FF0000000FF0000000FF0000000FFFFFFFFF"
+SET TILE 128 TO $"FFFFFFFFF0000000FF0000000FF0000000FF0000000FF0000000FF0000000FFFFFFFFF"
 ```
-> Sets tile 7 to an unfilled square with color index 15.
+> Sets tile 128 to an unfilled square with color index 15.
 </details>
 
 **FORMAT:** SET TILE tileno TO CHR char , fg_color , bg_color
@@ -29,8 +29,23 @@ SET TILE 7 TO $"FFFFFFFFF0000000FF0000000FF0000000FF0000000FF0000000FF0000000FFF
   - _bg_color_ is the color index to use for pixels that copied from background pixels in the character definition.
     - Error 5, Illegal quantity, results if _fg_color_ or _bg_color_ are less than `0` or greater than `15`.
 
+<details><summary>Examples</summary>
 
-<details><summary>Example</summary>
+```
+SET TILE 200 TO CHR 0,7,0
+```
+> Copies the character definition from ASCII character to 0 (English Pound) to tile 200, using white on black pixels.
+```
+..7777..
+..7.....
+..7.....
+.7777...
+..7.....
+.77.....
+7.7.77..
+........
+```
+
 </details>
 
 
