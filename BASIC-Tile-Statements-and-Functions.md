@@ -16,9 +16,27 @@ SET TILE 7 TO $"FFFFFFFFF0000000FF0000000FF0000000FF0000000FF0000000FF0000000FFF
 > Sets tile 7 to an unfilled square with color index 15.
 </details>
 
+**FORMAT:** SET TILE tileno TO CHR char , fg_color , bg_color
+
+**Action:** Creates a tile from a character definition in Character RAM.
+  - _tileno_ is the index of the tile to be populated.
+  - _char_ is the character the character to be copied. It can be either:
+    - A numeric byte value.
+      - Error 5, Illegal quantity, results if _char_ is less than `0` or greater than `255`.
+    - A string, in which case the first character is used.
+      - Error 31, Empty string, results if the string has a length of `0`.
+  - _fg_color_ and _bg_color_ are the color indexes to use for pixels copied from foreground and background pixels in the character definition.
+  - _bg_color_ is the color index to use for pixels that copied from background pixels in the character definition.
+    - Error 5, Illegal quantity, results if _fg_color_ or _bg_color_ are less than `0` or greater than `15`.
+
+
+<details><summary>Example</summary>
+</details>
+
+
 **FORMAT:** SET TILE \* _strarray_
 
-**Action:** Populates the pixels in multiple iiles.
+**Action:** Populates the pixels in multiple tiles.
   - _strarray_ is a string array containing tile indexes and tile data.
     - Each element of the array is a binary string containing a 2 byte tile index followed by 32 bytes of pixel data.
 
