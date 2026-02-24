@@ -48,12 +48,24 @@ SET TILE 200 TO CHR 0,7,0
 
 </details>
 
-
 **FORMAT:** SET TILE \* _strarray_
 
 **Action:** Populates the pixels in multiple tiles.
   - _strarray_ is a string array containing tile indexes and tile data.
     - Each element of the array is a binary string containing a 2 byte tile index followed by 32 bytes of pixel data.
+
+<details><summary>Examples</summary>
+
+```
+A$(0)=WORD$(200)+$"..888888..844444..844444..888888....7777....8444....8444....8444"
+A$(1)=WORD$(201)+$"88888...444448..444448..88888...77.......8....11.81111...8....11"
+A$(2)=WORD$(202)+$"...84444...84444...84444...77777.88888888FFFFFFF8FFFFFFF.8888888"
+A$(3)=WORD$(203)+$"448.....4448....44448...788888......77..8....88.8...8FF8.....88."
+
+SET TILE *A$
+```
+> Sets tiles `200`,`201`,`202`, and `203` to the specified tile definitions.
+</details>
 
 ***
 # GETTILE$
