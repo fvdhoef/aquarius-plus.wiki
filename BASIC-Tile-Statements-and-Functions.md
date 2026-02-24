@@ -10,12 +10,12 @@
 
 <details><summary>Example</summary>
 
-` SET TILE 7 TO $"FFFFFFFFF0000000FF0000000FF0000000FF0000000FF0000000FF0000000FFFFFFFFF" `
+```
+SET TILE 7 TO $"FFFFFFFFF0000000FF0000000FF0000000FF0000000FF0000000FF0000000FFFFFFFFF"
+```
 > Sets tile 7 to an unfilled square with color index 15.
-
 </details>
 
-***
 **FORMAT:** SET TILE \* _strarray_
 
 **Action:** Populates the pixels in multiple iiles.
@@ -35,9 +35,10 @@
 
 <details><summary>Example</summary>
 
-` T$ = GETTILE$(13) `
+```
+T$ = GETTILE$(13)
+```
 > Populates string variable T$ with the pixel data from tile 13.
-
 </details>
 
 # TILEOFFSET
@@ -46,7 +47,17 @@
 
 **FORMAT:** TILEOFFSET
 
-***
+**Action:** Returns the first available tile number for the current graphics mode.
+  - If no graphics mode is enabled, the first tile number for tilemap mode is returned.
+
+<details><summary>Examples</summary>
+
+```
+PRINT TILEOFFSET
+```
+> Prints ` 288` if 1bpp mode is active or ` 500` if 2bpp mode is active. Otherwise, prints ` 128`.
+</details>
+
 **FORMAT:** TILEOFFSET ( _gfxmode_ )
 
 _Coming soon._
