@@ -145,7 +145,7 @@ Action: As above, but creates a rectangular _sprite definition_.
 
 **TYPE:** _plusBASIC_ graphics statement
 
-**FORMAT:** SET SPRITE _spritedef_ _commandlist_ [ ; _commandlist_ ...]
+**FORMAT:** SET SPRITE _spritedef_ _commandlist_
 
 **Action:** Sets the properties of a sprite.
   - _spritedef_ is a string containing the sprite definition.
@@ -173,7 +173,6 @@ Action: As above, but creates a rectangular _sprite definition_.
 
 </details>
 
-***
 **FORMAT:** SET SPRITE * _command_ 
 
 **Action:** Sets properties of all spritles.
@@ -191,6 +190,28 @@ Action: As above, but creates a rectangular _sprite definition_.
 ` SET SPRITE * CLEAR `
 > Clears all spritles.
 
+</details>
+
+**FORMAT:** SET SPRITE # _spritle_ _commandlist_
+
+**Action:** Sets the properties of a sprite.
+  - _spritedef_ is the spritle to be set.
+  - _commandlist_ is a series of the commands that set various properties of the sprite.
+
+<details><summary>Commands</summary>
+
+ - **ATTR** [tile attributes](BASIC-Tile-Statements-and-Functions#tile-attributes) 
+   - Specifies the spritle's tile propeties.
+ - **PALETTE** palette number.
+   - Specifies the palette to use when displaying the sprite.
+ - **TILE** tile id 
+   - Specifies the tile to be displayed by the spritle.
+ - **ON**
+   - Enables the spritle, making it visible on the screen.
+ - **OFF**
+   - Disables the spritle, making it no longer visible.
+  - **POS** _x_ , _y_
+    - Moves the spritle to screen pixel coordinate _x_ , _y_.
 </details>
 
 ***
