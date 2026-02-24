@@ -16,7 +16,7 @@ SET TILE 128 TO $"FFFFFFFFF0000000FF0000000FF0000000FF0000000FF0000000FF0000000F
 > Sets tile 128 to an unfilled square with color index 15.
 </details>
 
-**FORMAT:** SET TILE tileno TO CHR char , fg_color , bg_color
+**FORMAT:** SET TILE _tileno_ TO CHR _char_ , _fg_color_ , _bg_color_
 
 **Action:** Creates a tile from a character definition in Character RAM.
   - _tileno_ is the index of the tile to be populated.
@@ -82,8 +82,9 @@ SET TILE *A$
 
 ```
 T$ = GETTILE$(13)
+SET TILE 130
 ```
-> Populates string variable T$ with the pixel data from tile 13.
+> Copies the tile data from tile `13` to tile `130`.
 </details>
 
 # TILEOFFSET
@@ -105,4 +106,29 @@ PRINT TILEOFFSET
 
 **FORMAT:** TILEOFFSET ( _gfxmode_ )
 
-_Coming soon._
+**Action:** Returns the first available tile number for the specified graphics mode.
+  - _gfxmode_ is the graphics mode as used in the second parameter of the `SCREEN` statement.  
+  - Error 5, Illegal quantity, results if _gfxmode_ is less than 0 or greater than 3.
+
+<details><summary>Examples</summary>
+
+```
+PRINT TILEOFFSET(0)
+```
+> Prints ` 128`
+
+```
+PRINT TILEOFFSET(1)
+```
+> Prints ` 128`
+
+```
+PRINT TILEOFFSET(2)
+```
+> Prints ` 288`
+
+```
+PRINT TILEOFFSET(3)
+```
+> Prints ` 500`
+</details>
