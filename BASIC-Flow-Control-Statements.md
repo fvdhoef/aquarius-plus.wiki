@@ -42,7 +42,23 @@ This finishes a program's execution and displays the `Ok` message, returning con
 
 The `END` statement is similar to the `STOP` statement. The only difference is that STOP causes the computer to display the message `BREAK IN LINE XX` and `END` just displays `Ok`. Both statements allow the computer to resume execution by typing the `CONT` command.
 
-_EXAMPLES of END Statement:_
+_plusBASIC v0.30 enhancement:_
+
+- `END` turns off turbo mode, as if `SET SPEED 0` was executed.
+
+_plusBASIC v0.70k enhancement:_
+
+- `END` clears the command line arguments accessed with functions `ARGS` and `ARGS$()`.
+
+_plusBASIC v0.27u enhancements:_
+
+- `END` does the following:
+  - Closes all open files.
+  - Turns off error trapping, as if `ON ERROR GOTO 0` was executed.
+  - 
+- Executing `CONT` after `END` has terminated results in `Can't continue` error.
+
+<details><summary>Examples:</summary>
 
 ```
 10 PRINT"DO YOU REALLY WANT TO RUN THIS PROGRAM"
@@ -51,9 +67,7 @@ _EXAMPLES of END Statement:_
 40 REM REST OF PROGRAM . . .
 999 END
 ```
-
----
-
+</details>
 
 # FOR ... TO ... [STEP] ... [NEXT](BASIC-Flow-Control-Commands#next)
 
