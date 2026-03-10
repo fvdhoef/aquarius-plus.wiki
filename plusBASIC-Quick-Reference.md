@@ -54,6 +54,11 @@
  - **\__label_** - Line label. Valid at the beginining of a line, or as the operand of a GOTO or GOSUB.
  - **'comment** - Shortcut for REM. Valid at the beginning of a line, or after a statement terminating colon.
 
+## Direct Mode Aliases
+ - **/** -  Performs the `LIST` command.
+ - **$** -  Performs the `DIR` command.
+ - **LS** -  Performs the `DIR` command.
+
 ## Statements and Functions
  - **[ABS(_float_)](BASIC-Math-Functions#abs)** - Return absolute value of expression.
  - **[APPEND _filespec_,«!_ext_addr_»|«{@_page_,}_address_»,_length_](BASIC-SAVE-and-APPEND-Statements#append)** - Append memory to binary file.
@@ -342,6 +347,9 @@
  - **RESTORE SCREEN** - Copy respective screen buffer to current text screen.
  - **[RETURN {_expression_{,...}}](BASIC-Flow-Control-Statements#return)** - Resume program execution after GOSUB, optionally returning results.
  - **[RGB(«_r_,_g_,_b_»|«_rgbstr_»|«_string_,_delimiter_»)](BASIC-Palette-Statements-and-Functions#rgb)** - Return integer representing a single palette entry.
+ - **[RGBB(«_r_,_g_,_b_»|«_rgbstr_»|«_string_,_delimiter_»)](BASIC-Palette-Statements-and-Functions#rgbb)** - Return blue component of a single palette entry.
+ - **[RGBG(«_r_,_g_,_b_»|«_rgbstr_»|«_string_,_delimiter_»)](BASIC-Palette-Statements-and-Functions#rgbg)** - Return green component of a single palette entry.
+ - **[RGBR(«_r_,_g_,_b_»|«_rgbstr_»|«_string_,_delimiter_»)](BASIC-Palette-Statements-and-Functions#rgbr)** - Return red component of a single palette entry.
  - **[RGB$(«_r_,_g_,_b_»|«_rgbstr_»|«_string_,_delimiter_»)](BASIC-Palette-Statements-and-Functions#rgb-1)** - Return string representing a single palette entry.
  - **[RGBDEC$(_string_{,_char_})](BASIC-Palette-Statements-and-Functions#rgbdec)** - Convert binary RGB value to decimal red,green, and blue.
  - **[RGBHEX$(_string_{,_char_})](BASIC-Palette-Statements-and-Functions#rgbhex)** - Convert binary RGB value to decimal red,green, and blue.
@@ -360,6 +368,7 @@
  - **SAVE FNKEYS _filespec_** - Save function key definitions to file.
  - **[SAVE PALETTE _p_,_filespec_](BASIC-Palette-Statements-and-Functions#save-palette)** - Save palette contents to file.
  - **[SAVE SCREEN _filespec_{{,PALETTE},BORDERMAP}](BASIC-Screen-IO-Statements-and-Functions#save-screen)** - Save text screen to file.
+ - **[SAVE SCREEN _filespec_,ASC](BASIC-Screen-IO-Statements-and-Functions#save-screen)** - Save text screen to text file.
  - **SAVE SCREEN ATTR _filespec_** - _Not implemented_.
  - **SAVE SCREEN CHR _filespec_** - _Not implemented_.
  - **[SAVE TILEMAP _filespec_](BASIC-Tile-File-Statements#save-tilemap)** - Save tile map to file.
