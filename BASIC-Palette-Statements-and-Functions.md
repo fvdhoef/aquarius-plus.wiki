@@ -33,6 +33,7 @@ An _rgb_spec_ is used to specify an RGB value. It may take on of the following f
    - An _rgb triplet_ consisting of decimal red, green, and blue value separated with commas.
      - `Illegal quantity error` results if any of the values are not in the range 
    - A string containing red, green, and blue values in one of the following formats:
+     - A two byte string containing a single RGB value as returned by the `GETPALETTE` function
      - Three hexadecimal digits, representing the red, green, and blue values, respectively.
      - Six decimal digits consisting of three two digit values for red, green, and blue.
        - Only the first digit of each two digit value is significant; the second is ignored.
