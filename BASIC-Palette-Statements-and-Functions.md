@@ -303,6 +303,66 @@ RGB$("4B0082")
 </details>
 
 ***
+# RGBR
+
+**TYPE:** _plusBASIC v0.71f_ graphics function
+
+**FORMAT:** RGBR ( _rgb_spec_ )
+
+**Action:** Returns an integer representing the red component of an RGB value.
+   - _[_rgb_spec_](#rgb-specs) specifies the red, green, and blue values.
+
+<details><summary>Example:</summary>
+
+```
+R$=RGB$(1,2,3)
+PRINT GRBR(R$)
+```
+> Prints `1`
+
+</details>
+
+***
+# RGBG
+
+**TYPE:** _plusBASIC v0.71f_ graphics function
+
+**FORMAT:** RGBG ( _rgb_spec_ )
+
+**Action:** Returns an integer representing the green component of an RGB value.
+   - _[_rgb_spec_](#rgb-specs) specifies the red, green, and blue values.
+
+<details><summary>Example:</summary>
+
+```
+R$=RGB$(1,2,3)
+PRINT GRBG(R$)
+```
+> Prints `2`
+
+</details>
+
+***
+# RGBB
+
+**TYPE:** _plusBASIC v0.71f_ graphics function
+
+**FORMAT:** RGBG ( _rgb_spec_ )
+
+**Action:** Returns an integer representing the blue component of an RGB value.
+   - _[_rgb_spec_](#rgb-specs) specifies the red, green, and blue values.
+
+<details><summary>Example:</summary>
+
+```
+R$=RGB$(1,2,3)
+PRINT GRBB(R$)
+```
+> Prints `3`
+
+</details>
+
+***
 # RGBDEC$
 
 **TYPE:** _plusBASIC v0.27b_ graphics function
