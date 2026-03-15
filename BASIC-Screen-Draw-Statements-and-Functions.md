@@ -72,3 +72,18 @@ RECT (1,1)-(38,5),,1,7
 > Draws a red on white 38 by 5 rectangle at the top of the screen using line drawing characters characters.
 
 </details>
+
+**FORMAT:** RECT ( _start-x_ , _start-y_ ) - ( _end-x_ , _end-y_ ) , _drawchars_ , _drawcolors_
+
+**Action:** As above, but draws the box using the specified color list.
+  - _drawcolors_ is a string containing the drawing colors.
+    - Each character of the string is a byte value representing the combined colors for the respective draw character.
+  - String length error results _drawchars_ is not exactly 9 characters long.
+
+  - _drawchars_ can be omitted, in which case the default line drawing characters will be used.
+
+<details><summary>Examples:</summary>
+
+_Coming soon._
+
+</details>
