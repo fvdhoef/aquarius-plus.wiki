@@ -223,8 +223,9 @@
  - **INKEY$** - Return most recently pressed key as string.
  - **INPUT {_stringliteral_;}_var_{,...}** - Prompt for keyboard input and assigns entries to variables.
  - **INPUT (_col_,_row_),_minlen_,_maxlen_,INT _var_** - Enhanced keyboard input routine.
+ - **INRECT (_rectlist_,_x_,_y_)** - Return index of first rectangle containing coordinates.
  - **INSTR({_offset_,}_haystack_,_needle)** - Search for string _needle_ in string _haystack_.
- - **JOIN \*_array$_ INTO _string_ DEL _delimiter_** - Join string array elements into delimited string.
+ - **JOIN \*_array_$ INTO _string_ DEL _delimiter_** - Join string array elements into delimited string.
  - **[JOY(_stick_)](BASIC-JOY-Function#joy)** - Read one or both game controllers.
  - **[JOY$(_id_)](BASIC-JOY-Function#joy-1)** - Read wireless game controller.
  - **[KEY(_keycode_)](BASIC-KEY-Functions#key)** - Check if key is currently pressed.
