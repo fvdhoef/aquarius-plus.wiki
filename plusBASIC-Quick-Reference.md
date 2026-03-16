@@ -482,48 +482,47 @@
  - **CHR$(13) / $"0D"** - Move cursor to first column of line.
 
 ## Error Codes
-- [ ] **` 1`** - NEXT without FOR
-- [ ] **` 2`** - Syntax
-- [ ] **` 3`** - RETURN without GOSUB
-- [ ] **` 4`** - Out of DATA
-- [ ] **` 5`** - Illegal quantity
-- [ ] **` 6`** - Overflow
-- [ ] **` 7`** - Out of memory
-- [ ] **` 8`** - Undefined line number
-- [ ] **` 9`** - Subscript out of range
-- [ ] **`10`** - Duplicate definition
-- [ ] **`11`** - Division by zero
-- [ ] **`12`** - Illegal direct
-- [ ] **`13`** - Type mismatch
-- [ ] **`14`** - Out of string space
-- [ ] **`15`** - String too long
-- [ ] **`16`** - String formula too complex
-- [ ] **`17`** - Can't continue
-- [ ] **`18`** - Undefined user function
-- [ ] **`19`** - Missing operand
-- [ ] **`20`** - No RESUME
-- [ ] **`21`** - RESUME without GOSUB
-- [ ] **`22`** - Unprintable
-- [ ] **`23`** - Line buffer overflow
-- [ ] **`24`** - Statement not implemented
-- [ ] **`25`** - Undefined line label
-- [ ] **`26`** - ARGS without GOSUB
-- [ ] **`27`** - Undimensioned array
-- [ ] **`28`** - Too many operands
-- [ ] **`29`** - Invalid mode
-- [ ] **`30`** - Bad range
-- [ ] **`31`** - Empty string
-- [ ] **`32`** - String length
-- [ ] **`49`** - Bad file
-- [ ] **`50`** - File not found
-- [ ] **`51`** - Too many files
-- [ ] **`52`** - Invalid parameter
-- [ ] **`53`** - Input past end
-- [ ] **`54`** - File already exists
-- [ ] **`55`** - I/O
-- [ ] **`56`** - No disk
-- [ ] **`57`** - Not empty
-
+ - **` 1`** - NEXT without FOR
+ - **` 2`** - Syntax
+ - **` 3`** - RETURN without GOSUB
+ - **` 4`** - Out of DATA
+ - **` 5`** - Illegal quantity
+ - **` 6`** - Overflow
+ - **` 7`** - Out of memory
+ - **` 8`** - Undefined line number
+ - **` 9`** - Subscript out of range
+ - **`10`** - Duplicate definition
+ - **`11`** - Division by zero
+ - **`12`** - Illegal direct
+ - **`13`** - Type mismatch
+ - **`14`** - Out of string space
+ - **`15`** - String too long
+ - **`16`** - String formula too complex
+ - **`17`** - Can't continue
+ - **`18`** - Undefined user function
+ - **`19`** - Missing operand
+ - **`20`** - No RESUME
+ - **`21`** - RESUME without GOSUB
+ - **`22`** - Unprintable
+ - **`23`** - Line buffer overflow
+ - **`24`** - Statement not implemented
+ - **`25`** - Undefined line label
+ - **`26`** - ARGS without GOSUB
+ - **`27`** - Undimensioned array
+ - **`28`** - Too many operands
+ - **`29`** - Invalid mode
+ - **`30`** - Bad range
+ - **`31`** - Empty string
+ - **`32`** - String length
+ - **`49`** - Bad file
+ - **`50`** - File not found
+ - **`51`** - Too many files
+ - **`52`** - Invalid parameter
+ - **`53`** - Input past end
+ - **`54`** - File already exists
+ - **`55`** - I/O
+ - **`56`** - No disk
+ - **`57`** - Not empty
 
  <!--
   331 statements+Functions
