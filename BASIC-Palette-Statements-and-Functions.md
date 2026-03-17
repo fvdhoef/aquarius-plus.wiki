@@ -161,12 +161,19 @@ SET PALETTE 1 INDEX 8 TO P$
 
 **TYPE:** _plusBASIC v0.19n_ graphics statement
 
-**FORMAT:** RESET PALETTE *palette*
+**FORMAT:** RESET PALETTE _palette_
 
 **Action:** Sets the specified palette to the [default palette](#the-default-palette)
  - *palette* is the palette to modify (0 through 3).
    - `Illegal quantity` results if *palette* is not between 0 and 3.
 
+_plusBASIC v0.71i enhancement_
+
+**FORMAT:** RESET PALETTE \*
+
+**Action:**  Sets all 4 palettes to the [default palette](#the-default-palette)
+
+***
 # GETPALETTE$
 
 **TYPE:** _plusBASIC v0.15n_ graphics function
