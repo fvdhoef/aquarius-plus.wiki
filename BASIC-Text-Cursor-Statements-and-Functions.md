@@ -27,6 +27,26 @@ CLS:LOCATE 19,11:PRINT"&"
 
 </details>
 
+## Text Screen Coordinates
+
+### Screen Rows
+ - The physical text screen is 25 rows high.
+   - The top physical row is reserved and can not be printed to.
+ - The logical text screen is 24 lines high.
+   - The first logical row is the second physical row.
+     - This is row 0 in all relevant BASIC statements and functions.
+   - The last logical row is also the last physical row.
+     - This is row 23 in all relevant BASIC statements and functions.
+
+### Screen Columns
+ - The physical text screen is either 40 or 80 columns wide, depending on the current screen mode.
+   - The first and last columns cannot be printed to. 
+     - New lines start at the second column of a line.
+ - The logical text screen is the same width as the physical text screen.
+     - Columns 0 and 39 (79 in 80-column mode) can not be used as an argument to BASIC statements.
+ - Screen output uses relative columns.
+     - Relative column 0 is the second column of the screen (physical and logical column 0).
+     - This is the value returned by the _POS()_ function.
 
 # CURSOROFFSET
 
