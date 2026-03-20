@@ -53,6 +53,11 @@ _**Note:**  This is a work in progress.  Please mind the dust while we flesh out
  - **[INKEY()](BASIC-KEY-Functions#inkey)**, **[LWRKEY()](BASIC-KEY-Functions#lwrkey)**, and **[UPRKEY()](BASIC-KEY-Functions#uprkey)** - Wait for keypress and return position in string.
  - **[KEY](BASIC-KEY-Functions#key)** and **[KEY()](BASIC-KEY-Functions#key)** - Check for keypress(es).
 
+### Input/Output Statements
+ - **[INPUT](BASIC-INPUT-statement#input)** - Prompt user and allow data entry from keyboard.
+ - **[PRINT](BASIC-PRINT-Statements#print)** - Display data on screen.
+ - **[LPRINT](BASIC-PRINT-Statements#print)** - Send data to printer.
+
 ### Filesystem Statements and Functions
  - **[CD](BASIC-Filesystem-Statements-and-Functions#cd) and [CD$](BASIC-Filesystem-Statements-and-Functions#cd-1)** - Change, display, or return current filesystem path.
  - **[DEL](BASIC-Filesystem-Statements-and-Functions#del)** - Delete file or directory.
