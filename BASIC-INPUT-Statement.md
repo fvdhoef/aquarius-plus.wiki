@@ -24,9 +24,17 @@ _Examples:_
 
 _Examples:_
 
-**FORMAT:** INPUT "_prompt_" ; _variable_list_
+**FORMAT:** INPUT "_prompt_" ; _variables_
 
 **Action:** As above but displays the specified text before prompting for input.
+  - _variables_ is either a single variable or a comma separated list of variables
+  - _prompt_ is the text to be displayed before the question mark.
+    - The text must be surrounded by quotation marks.
+    - String expressions are not allowed.
 
 _Examples:_
 
+**FORMAT:** INPUT ( _row_ , _column_ ) , _maxlen_ , _minlen_ , _type_ _variable_
+
+** Action:** Accepts data input at the specified screen position.
+  - 
