@@ -2,16 +2,32 @@
 
 **TYPE:** _BASIC_ I/O Statement
 
-**FORMAT:** INPUT ["\<prompt\>";] _variable list_
+**FORMAT:** INPUT _variable_
 
-**Action:** 
+**Action**: Displays prompt and accepts input from keyboard. 
+  - _variable_ is a simple variable or array element.
+  - Prints a question mark and space, after which the cursor is displayed.
+    - The user then types the data to be assigned to the variable, then the _Enter_ key.
+    - The _Backspace_ key will delete the character to the left of the cursor.
+      - If there are no characters to delete, a beep is generated.
+    - If _Enter_ is pressed with no characters entered, `INPUT` ends leaving the variable unchanged.
+    - If a numeric variable is specified and the entered data is not a valid numeric literal:
+      - The message `? Redo from start` is displayed on a new line.
+      - The question mark is printed at the beginning of the next line and entry starts over.
 
-This is a statement that lets the person RUNning the program
-"feed" information into the computer. When executed, this statement
-PRINTs a question mark (?) on the screen, and positions the cursor 1
-space to the right of the question mark. Now the computer waits, cursor
-blinking, for the operator to type in the answer and press the \<RETURN\>
-key.
+
+**FORMAT:** INPUT _variable_list_
+
+
+
+
+
+**Action**: Displays prompt and accepts input from keyboard. 
+  - _variable_list_ is a series of one or more variables separated with commas.
+    - Each variable can be a simple variable or array element.
+    - Both numeric and string variables are allowed
+  - Prints a question mark and space, after which the cursor is displayed.
+  - The user types the valu
 
 The word INPUT may be followed by any text contained in quote marks
 (""). This text is PRINTed on the screen, followed by the question mark.
@@ -30,14 +46,6 @@ EXAMPLES of INPUT Statement:
 120 INPUT "PROMPT"; E
 ```
 
-When this program RUNs, the question mark appears to prompt the
-operator that the Aquarius is expecting an input for line 100. Any
-number typed in goes into A, for later use in the program. If the answer
-typed was not a number, the [?REDO FROM START message](plusBASIC-Error-Messages) appears, which means
-that a string was received when a number was expected.
-
-If the operator just hits \<RETURN\> without typing anything, the vari-
-able's value doesn't change.
 
 Now the next question mark, for line 110, appears. If we type only
 one number and hit the \<RETURN\>, the Aquarius will now display 2
