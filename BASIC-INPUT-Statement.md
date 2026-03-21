@@ -50,13 +50,17 @@ _Examples:_
     - A maximum of _maxlen_ + 1 characters will be displayed on screen during entry.
   - _token_ specifies the type of entry:
     - `INT` specifies an integer value.
+      - _**This option is currently under development**_
+<!--
       - _variable_ must be a numeric simple variable or array element.
       - The initial value of _variable_ is rounded to an integer using the same rules as the `INT` function/
       - The rounded value is converted to a string and displayed as the initial entry.
         - If the length of the resulting string is greater than _maxlen_, _Overflow error_ results.
       - The the rounded value is 0, the initial entry will be blank.
+-->
     - `STR` specifies a string value.
       - _variable_ must be a string simple variable or array element.
+        - If the initial length of string is greater than _maxlen_, _String too long error_ results.
       - **ToDo:** finish this
     - Action keys: **think of a better phrase**
-      - **ToDo:** finish this
+      - **ToDo:** finish thi
