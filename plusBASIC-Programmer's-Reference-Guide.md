@@ -116,6 +116,10 @@ Get current border character or colors.
  - **[SET TILEMAP OFFSET](BASIC-Tilemap-Statements-and-Functions#set-tilemap-offset), TILEMAPX, and TILEMAPY** - Set and return tilemap scroll position.
  - **TILEOFFSET and TILEOFFSET()** - Return first available tile index.
 
+### Sound and Music Statements
+ - **[LOAD SAMPLE](BASIC-SAMPLE-Statementsload-sample)** and **[PLAY SAMPLE](BASIC-SAMPLE-Statements play-sample)** - Load and play digitized sound files.
+ - 
+
 ### System Statements and Functions
   - **[RUN](BASIC-RUN-Command-and-ARGS-Functions#run)** - Execute a program in memory or load and execute a program file.
   - **[ARGS](BASIC-RUN-Command-and-ARGS-Functions#args)** and **[ARGS$](BASIC-RUN-Command-and-ARGS-Functions#args-1)** - Return number of arguments specified argument supplied to RUN statement.
