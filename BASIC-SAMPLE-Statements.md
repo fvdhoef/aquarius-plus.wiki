@@ -1,11 +1,11 @@
 # PLAY SAMPLE
 **TYPE:** _BASIC_ System statement
 
-**FORMAT:** PLAY SAMPLE _@page_ , address
+**FORMAT:** PLAY SAMPLE @ _page_ , _offset_
 
-Action: The PLAY SAMPLE statement is used to play an 8-bit digital sample stored at a specific memory address.
- - _@page_ is a number in the range 0 through 255 that specifies the memory page on which the sample data resides.
- - _address_ is a number in the range 0 through 16383 that specifies the starting address of the sample data.
+Action: Plays an 8-bit digital sample stored stored in paged memory.
+ - _@page_ is a number in the range 0 through 63 that specifies the memory page on which the sample data resides.
+ - _offset_ is a number in the range 0 through 16383 that specifies the starting address within the memory page.
 
 <details><summary>Examples:</summary>
 
@@ -16,6 +16,12 @@ PLAY SAMPLE @40,0 `
 > Plays the audio sample "file.saq" stored on page @40, starting at address 0.
 
 </details>
+
+**FORMAT:** PLAY SAMPLE ! _ext_address_
+
+Action: As above, but using extended address notation.
+
+ - _ext_address_ is a number in the range `0` through ??? that specifies the sample data address relative to the start of paged RAM.
 
 ***
 # Creating a digital sample file:
