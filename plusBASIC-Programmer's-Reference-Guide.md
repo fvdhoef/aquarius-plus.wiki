@@ -118,9 +118,9 @@ Get current border character or colors.
 
 ### Sound and Music Statements
  - **[LOAD SAMPLE](BASIC-SAMPLE-Statements#load-sample)** and **[PLAY SAMPLE](BASIC-SAMPLE-Statements#play-sample)** - Load and play digitized sound files.
- - **[LOAD TRACK](BASIC-TRACK-Statements#load-track)**, **[PLAY TRACK](BASIC-TRACK-Statements#play-track)**, **[LOOP TRACK](BASIC-TRACK-Statements#loop-track)**, **[PAUSE TRACK](BASIC-PAUSE-Statements#pause-track)**, **[RESUME TRACK](BASIC-TRACK-Statements#resume-track)**, **[STOP TRACK](BASIC-TRACK-Statements#stop-track)** - Load and play/pause/resume/stop music tracker file.
- - **[SET TRACK FAST](BASIC-TRACK-Statements#set-track-fast)**, **[SET TRACK SPEED](BASIC-TRACK-Statements#set-track-speed)**, **[TRACKFAST](BASIC-TRACK-Statements#trackfast)**, **[TRACKSPEED](BASIC-TRACK-Statements#trackspeed)** - Set and return track play speed.
- - **[SET TRACK LOOP](BASIC-TRACK-Statements#set-track-loop)**, **[TRACKLOOP](BASIC-TRACK-Statements#trackloop)**, **[TRACKSTATUS](BASIC-TRACK-Statements#trackstatus)** - Set and return track player status.
+ - **[LOAD TRACK](BASIC-TRACK-Statements#load-track)**, **[PLAY TRACK](BASIC-TRACK-Statements#play-track)**, **[LOOP TRACK](BASIC-TRACK-Statements#loop-track)**, **[PAUSE TRACK](BASIC-PAUSE-Statements#pause-track)**, **[RESUME TRACK](BASIC-TRACK-Statements#resume-track)**, and **[STOP TRACK](BASIC-TRACK-Statements#stop-track)** - Load and play/pause/resume/stop music tracker file.
+ - **[SET TRACK FAST](BASIC-TRACK-Statements#set-track-fast)**, **[SET TRACK SPEED](BASIC-TRACK-Statements#set-track-speed)**, **[TRACKFAST](BASIC-TRACK-Statements#trackfast)**, and **[TRACKSPEED](BASIC-TRACK-Statements#trackspeed)** - Set and return track play speed.
+ - **[SET TRACK LOOP](BASIC-TRACK-Statements#set-track-loop)**, **[TRACKLOOP](BASIC-TRACK-Statements#trackloop)**, and **[TRACKSTATUS](BASIC-TRACK-Statements#trackstatus)** - Set and return track player status.
 
 ### System Statements and Functions
   - **[RUN](BASIC-RUN-Command-and-ARGS-Functions#run)** - Execute a program in memory or load and execute a program file.
@@ -128,5 +128,6 @@ Get current border character or colors.
   - **[CALL](BASIC-CALL-Statement#call)** - Execute a machine language routine.
   - **[DATE$](BASIC-DATE-and-TIME-Functions#date)**, **[TIME$](BASIC-DATE-and-TIME-Functions#time)**, and **[DATETIME$](BASIC-DATE-and-TIME-Functions#datetime)** - Return current date and or time
   - **[JOY()](BASIC-JOY-Function#joy)** and **[JOY$()](BASIC-JOY-Function#joy-1)** - Return game pad and Xbox controller status.
+  - **[MOUSEX](BASIC-MOUSE-Functions#mousex)**,  **[MOUSEY](BASIC-MOUSE-Functions#mousey)**,  **[MOUSEB](BASIC-MOUSE-Functions#mouseb)**, and  **[MOUSEW](BASIC-MOUSE-Functions#mousew)** - Return mouse position, button status, and wheel movement.
   - **[PAUSE](BASIC-System-Statements-and-Functions#pause)** and **[PAUSE UNTIL](BASIC-System-Statements-and-Functions#pause-until)** - Suspend program execution.
   - **[TIMER](BASIC-DATE-and-TIME-Functions#timer)** - Set, reset or query jiffy countdown timer.
