@@ -119,6 +119,8 @@ Get current border character or colors.
 ### Sound and Music Statements
  - **[LOAD SAMPLE](BASIC-SAMPLE-Statements#load-sample)** and **[PLAY SAMPLE](BASIC-SAMPLE-Statements#play-sample)** - Load and play digitized sound files.
  - **[LOAD TRACK](BASIC-TRACK-Statements#load-track)**, **[PLAY TRACK](BASIC-TRACK-Statements#play-track)**, **[LOOP TRACK](BASIC-TRACK-Statements#loop-track)**, **[PAUSE TRACK](BASIC-PAUSE-Statements#pause-track)**, **[RESUME TRACK](BASIC-TRACK-Statements#resume-track)**, **[STOP TRACK](BASIC-TRACK-Statements#stop-track)** - Load and play/pause/resume/stop music tracker file.
+ - **[SET TRACK FAST](BASIC-TRACK-Statements#set-track-fast)**, **[SET TRACK SPEED](BASIC-TRACK-Statements#set-track-speed)**, **[TRACKFAST](BASIC-TRACK-Statements#trackfast)**, **[TRACKSPEED](BASIC-TRACK-Statements#trackspeed)** - Set and return track play speed.
+ - **[SET TRACK LOOP](BASIC-TRACK-Statements#set-track-loop)**, **[TRACKLOOP](BASIC-TRACK-Statements#trackloop)**, **[TRACKSTATUS](BASIC-TRACK-Statements#trackstatus)** - Set and return track player status.
 
 ### System Statements and Functions
   - **[RUN](BASIC-RUN-Command-and-ARGS-Functions#run)** - Execute a program in memory or load and execute a program file.
