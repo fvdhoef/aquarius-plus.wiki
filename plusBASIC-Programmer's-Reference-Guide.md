@@ -117,7 +117,7 @@ Get current border character or colors.
  - **TILEOFFSET and TILEOFFSET()** - Return first available tile index.
 
 ### Sound and Music Statements
- - **[LOAD SAMPLE](BASIC-SAMPLE-Statementsload-sample)** and **[PLAY SAMPLE](BASIC-SAMPLE-Statements play-sample)** - Load and play digitized sound files.
+ - **[LOAD SAMPLE](BASIC-SAMPLE-Statements#load-sample)** and **[PLAY SAMPLE](BASIC-SAMPLE-Statements#play-sample)** - Load and play digitized sound files.
  - 
 
 ### System Statements and Functions
