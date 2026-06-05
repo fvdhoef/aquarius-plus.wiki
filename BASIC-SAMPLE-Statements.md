@@ -1,3 +1,16 @@
+# LOAD SAMPLE
+**TYPE:** _BASIC_ File I/O statement
+
+**FORMAT:** LOAD SAMPLE @ _page_ , _offset_
+
+_coming soon_
+
+***
+**FORMAT:** LOAD SAMPLE ! _ext_address_
+
+_coming soon_
+
+***
 # PLAY SAMPLE
 **TYPE:** _BASIC_ System statement
 
@@ -17,11 +30,17 @@ PLAY SAMPLE @40,0 `
 
 </details>
 
+***
 **FORMAT:** PLAY SAMPLE ! _ext_address_
 
 Action: As above, but using extended address notation.
 
  - _ext_address_ is a number in the range `0` through ??? that specifies the sample data address relative to the start of paged RAM.
+
+***
+**FORMAT:** PLAY SAMPLE _filespec_
+
+_coming soon_
 
 ***
 # Creating a digital sample file:
