@@ -46,6 +46,10 @@ _**Note:**  This is a work in progress.  Please mind the dust while we flesh out
  - **[COPY](BASIC-Variable-and-Memory-Statements-and-Functions#copy)** - Copy bytes from one block of memory to another.
  - **[LEN()](BASIC-Variable-and-Memory-Statements-and-Functions#len)** - Return length of string or array.
 
+### Flow Control Statements
+ - **[FOR](BASIC-Loop-Control-Statements#for)** and **[NEXT](BASIC-Loop-Control-Statements#next)** - Initiate and iterate a _FOR_ loop.
+ - **[REPEAT](BASIC-Loop-Control-Statements#repeat)**,  **[LOOP](BASIC-Loop-Control-Statements#loop)**,  **[UNTIL](BASIC-Loop-Control-Statements#until)**,  and **[END REPEAT](BASIC-Loop-Control-Statements#end-repeat)** - Initiate, iterate, and terminate a _REPEAT_ loop.
+
 ### Keyboard Statements and Functions
  - **[GETKEY](BASIC-KEY-Functions#getkey), [GETKEY$](BASIC-KEY-Functions#getkey-1)**, **[GETLWR](BASIC-KEY-Functions#getlwr), [GETLWR$](BASIC-KEY-Functions#getlwr-1), **[GETUPR](BASIC-KEY-Functions#getupr)**, and **[GETUPR$](BASIC-KEY-Functions#getupr-1)**** - Wait for keypress.
  - **[GETKEY()](BASIC-KEY-Functions#getkey)**, **[GETLWR()](BASIC-KEY-Functions#getlwr)**, and **[GETUPR()](BASIC-KEY-Functions#getupr)** - Wait for keypress and return position in string.
