@@ -46,27 +46,37 @@
 ```
 100 FOR L = 1 TO 10
 110 PRINT L;
-120 NEXT L
-130 END
-140 PRINT
-150 PRINT L
+120 NEXT
+130 PRINT
+140 PRINT L
 ```
 
-> Prints the following to the screen
-
+> Prints the following to the screen:
 ```
  1 2 3 4 5 6 7 8 9 10`
  11`
 ```
+---
 
 ```
-100 FOR L = 1 TO 10
-110 PRINT L;
-120 NEXT L
-130 END
+100 FOR I=32 TO 126 STEP 16
+110 FOR J=I TO I+15 
+120 IF J<127 THEN PRINT CHR$(J);
+130 NEXT J
 140 PRINT
-150 PRINT L
+150 NEXT I
 ```
+
+> Prints the following to the screen:
+```
+ !"#$%&'()*+,-./
+0123456789:;<=>?
+@ABCDEFGHIJKLMNO
+PQRSTUVWXYZ[\]^_
+`abcdefghijklmno
+pqrstuvwxyz{|}~ 
+```
+
 
 
 </details>
