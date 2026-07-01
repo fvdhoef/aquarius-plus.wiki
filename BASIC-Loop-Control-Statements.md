@@ -36,6 +36,10 @@
 
 **Notes:**
   - A `FOR` loop always executes at least once.
+  - If `RETURN` is executed inside a `GOSUB`ed subroutine:
+    - All `FOR` loops within that subroutine will be discarded.
+    - Program execution is transferred to the statement immediately following the corresponding `GOSUB`.
+
 
 <details><summary>Examples of FOR/NEXT</summary>
 
@@ -49,10 +53,21 @@
 ```
 
 > Prints the following to the screen
+
 ```
- 1 2 3 4 5 6 7 8 9 10
- 11
+ 1 2 3 4 5 6 7 8 9 10`
+ 11`
 ```
+
+```
+100 FOR L = 1 TO 10
+110 PRINT L;
+120 NEXT L
+130 END
+140 PRINT
+150 PRINT L
+```
+
 
 </details>
 
