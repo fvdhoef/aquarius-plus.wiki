@@ -16,7 +16,6 @@
   - _start_, _limit_, and _increment_ are set by the `FOR` statement and cannot be changed within the loop.
   - The counter variable and _start_, _limit_, and _increment_ values are pushed on to the machine stack.
 
----
 # NEXT
 
 **FORMAT:** NEXT { _counter_ }
@@ -39,7 +38,6 @@
   - If `RETURN` is executed inside a `GOSUB`ed subroutine:
     - All `FOR` loops within that subroutine will be discarded.
     - Program execution is transferred to the statement immediately following the corresponding `GOSUB`.
-
 
 <details><summary>Examples of FOR/NEXT</summary>
 
@@ -77,7 +75,21 @@ PQRSTUVWXYZ[\]^_
 pqrstuvwxyz{|}~ 
 ```
 
-
-
 </details>
 
+---
+# REPEAT
+
+_Coming soon._
+
+# LOOP
+
+_Coming soon._
+
+# UNTIL
+
+_Coming soon._
+
+# END REPEAT
+
+_Coming soon._
