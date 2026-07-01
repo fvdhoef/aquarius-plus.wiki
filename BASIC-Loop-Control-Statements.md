@@ -2,21 +2,18 @@
 
 **TYPE:** _BASIC_ Loop Control Statement
 
-**FORMAT:** FOR _counter_ = _start_ TO _limit_
+**FORMAT:** FOR _counter_ = _start_ TO _limit_ { STEP _increment_ }
 
 **Action:** Initiates a loop using a counter variable.
   - _counter_ is a numeric simple variable which is used as the counter.
+    - The value of this variable can be changed dynamically inside the loop.
   - _start_ is a floating point number specifying the initial value of _counter_.
   - _limit_ is a floating point number specifying the final value of _counter_.
   - _Type mismatch error_ results if _counter_ is a string variable.
   - _Syntax error_ results if _counter_ is an indexed array element.
-
----
-**FORMAT:** FOR _variable_ = _start_ TO _limit_ STEP _increment_
-
-**Action:** As above with a specified value value to add to the _counter_ each loop iteration.
-  - _increment_ is a floating point number specifying the initial value of _counter_.
-
+  - _increment_ is a floating point number specifying the value to add to the counter each iteration of the loop.
+    - If the `STEP` clause is omitted, the increment value defaults to 1.
+  - _start_, _limit_, and _increment_ are set by the `FOR` statement and cannot be changed within the loop.
 
 
 
