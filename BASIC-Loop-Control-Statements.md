@@ -14,7 +14,7 @@
   - _increment_ is a floating point number specifying the value to add to the counter each iteration of the loop.
     - If the `STEP` clause is omitted, the increment value defaults to 1.
   - _start_, _limit_, and _increment_ are set by the `FOR` statement and cannot be changed within the loop.
-  - The counter variable and _start_, _limit_, and _increment_ values are pushed on to the machine stack.
+  - The counter variable, and _start_, _limit_, and _increment_ values are pushed on to the machine stack.
 
 # NEXT
 
@@ -35,6 +35,7 @@
 
 **Notes:**
   - A `FOR` loop always executes at least once.
+  - An arbitrary number of `FOR` and `REPEAT` loops may be nested within each other.
   - If `RETURN` is executed inside a `GOSUB`ed subroutine:
     - All `FOR` loops within that subroutine will be discarded.
     - Program execution is transferred to the statement immediately following the corresponding `GOSUB`.
@@ -80,16 +81,39 @@ pqrstuvwxyz{|}~
 ---
 # REPEAT
 
-_Coming soon._
+**FORMAT:** REPEAT
+
+**Action:** Initiates a conditional loop.
+  - A `REPEAT` control structure is pushed onto the machine stack.
 
 # LOOP
 
-_Coming soon._
+**FORMAT:** LOOP
+
+**Action:** Unconditionally transfers program execution to the statement after the most recently executed `REPEAT`.
+  - The `REPEAT` control structure remains on the stack.
 
 # UNTIL
 
-_Coming soon._
+**FORMAT:** UNTIL _expression_
+
+**Action:** Conditionally transfers program execution to the statement after the most recently executed `REPEAT`.
+  - If _expression_ evaluates to `0`:
+    - Program execution is transferred to the statement after the most recently executed `REPEAT`.
+    - The `REPEAT` control structure remains on the stack.
+  - If _expression_ does not evaluate to `0`:
+    - The `REPEAT` control structure is popped off of the machine stack.
+    - Program execution continues with the statement immediately following the `UNTIL` statement.
 
 # END REPEAT
 
-_Coming soon._
+**Action:** Unconditionally terminates a `REPEAT` loop.
+  - The `REPEAT` control structure is popped off of the machine stack.
+  - Program execution continues with the statement immediately following the `END REPEAT` statement.
+
+**Notes:**
+  - A `FOR` loop always executes at least once.
+
+<details><summary>Examples of REPEAT/LOOP/UNTIL/END REPEAT</summary>
+
+</details>
