@@ -45,6 +45,38 @@ RUN 500
 **Action:** Loads program file and executes program.
  - If the file is a BASIC program, execution starts at the beginning of the program.
  - If the file is a binary executable program, execution starts at the address specified in the file header.
+ - In direct mode only, if _filespec_ does not begin with a `"`:
+   - _filespec_ is treated as a string literal instead of a string expression.
+   - The characters ` ` or `:` or an end of line are treated as terminated.
+   - To run a file with a name containing the ` ` character, _filespec_ must begin with the `"` character.
+   - To used a string expression in as _filespec_ preceded the expression with `""+`
+   - _filespec_ contains the wildcard characters `?` and/or '*':
+     - The current directory is searched for files matching _filespec_.
+     - The first matching file with one of the following extension is loaded and executed:
+       - `.AQEX`
+       - `.AQX`
+       - `.BAQ`
+       - `.BAS`
+       - `.CAQ`
+       - `.CORE`
+       - `.RUN`
+     - `Invalid parameter error` results if a path is specified (_filespec_ includes a `/`).
+ - `File not found error` results if no file matching _filespec_ is found.
+
+<details><summary>Examples:</summary>
+
+```
+RUN run-me.bas
+```
+>Runs the program `run-me.bas` in the current directory.
+
+```
+RUN /demos/plusbasic/mouse.bas
+```
+>Runs the program `mouse.bas` in the directory `/demos/plusbasic`.
+
+
+</details>
 
 ***
 # ARGS
