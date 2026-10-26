@@ -17,6 +17,8 @@ When setting the **_Overlay RAM_** bit of the **BANK**x registers, the memory at
 | $3400 - $37FF | COLRAM (1KB)                          |
 | $3800 - $3FFF | BASIC RAM (2KB) (last 2KB of page 32) |
 
+**_NOTE: Please use the overlay bit only with RAM pages (32-63). Using the overlay bit with video RAM / character RAM (page 20/21) will give unexpected behavior._**
+
 # Banking
 
 ## Banked Memory Pointers
